@@ -2166,15 +2166,31 @@ if (!window.oceanViewReaderInitialized) {
                 } catch (err) {}
 
                 /* `'reset'` clears either one Crossroads decision (`delete choicesMap[cxId]`)
-                 * or all decisions in the novel; otherwise save `choicesMap[cxId] = pathId`. */
+                 * or all decisions in the novel; otherwise merge any ancestor `data-story-required-choices`
+                 * (used when jumping directly into a nested branch from `/<book>/story-map`) and save `choicesMap[cxId] = pathId`. */
                 if (pathId === 'reset' || pathId === '') {
                     if (cxId && Object.prototype.hasOwnProperty.call(choicesMap, cxId)) {
                         delete choicesMap[cxId];
                     } else {
                         choicesMap = {};
                     }
-                } else if (cxId) {
-                    choicesMap[cxId] = pathId;
+                } else {
+                    const reqChoicesAttr = pathTrigger.getAttribute('data-story-required-choices');
+                    if (reqChoicesAttr) {
+                        try {
+                            const parsedReq = JSON.parse(reqChoicesAttr);
+                            if (parsedReq && typeof parsedReq === 'object') {
+                                Object.keys(parsedReq).forEach((rk) => {
+                                    if (typeof parsedReq[rk] === 'string' && parsedReq[rk] !== '') {
+                                        choicesMap[rk] = parsedReq[rk];
+                                    }
+                                });
+                            }
+                        } catch (reqErr) {}
+                    }
+                    if (cxId) {
+                        choicesMap[cxId] = pathId;
+                    }
                 }
 
                 if (Object.keys(choicesMap).length === 0) {

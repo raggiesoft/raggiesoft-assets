@@ -29,7 +29,6 @@
                     "source_dir": "paths/norfolk-ticket-counter",
                     "entry_part": "paths/norfolk-ticket-counter/e001/c001/p001.md",
                     "forbidden_terms": [
-                        "The Admiral Center",
                         "Puget Sound General Hospital",
                         "Pasco Intermodal Terminal",
                         "RCW 9A.44.050"
@@ -69,7 +68,6 @@
                     "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p001.md",
                     "forbidden_terms": [
                         "Denise Carter",
-                        "The Admiral Center",
                         "Puget Sound General Hospital",
                         "Pasco Intermodal Terminal"
                     ]
@@ -77,16 +75,413 @@
             ]
         },
         {
-            "id": "blue-tech-missed-shift-alarm-2001",
+            "id": "hampton-transit-center-2001",
+            "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p001.md",
+            "kicker": "Story Crossroads • Tuesday, August 21, 2001, 10:25 AM — Hampton Transit Center (2 W. Pembroke Ave)",
+            "title": "Across the Bridge-Tunnel in Hampton: Catch CVTA Route 61 Home or Stay Aboard?",
+            "prompt": "Twenty-five minutes out of Norfolk, rigid bus vinyl is already aching beneath Nolan's tailbone—and right across the sawtooth brick island at Hampton Transit Center idles a familiar high-floor CVTA Route 61 bus heading straight back across the Hampton Roads Bridge-Tunnel into Norfolk on the thirty-day pass in Nolan's wallet, twenty yards from working payphones.",
+            "options": [
+                {
+                    "id": "hampton-cvta-escape",
+                    "label": "Get Off at West Pembroke Avenue & Ride CVTA Route 61 Home",
+                    "subtitle": "Have the Pathfinder driver pull your wheelchair out of the bay right in Hampton, call Grandpa Walter and Gwen from the brick shelter payphone, and ride CVTA Routes 61, 20, and 15 straight home on your monthly pass with zero shifts missed.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/hampton-cvta-escape",
+                    "entry_part": "paths/hampton-cvta-escape/e001/c001/p001.md",
+                    "rejoin_part": "e001/c001/p011.md",
+                    "forbidden_terms": [
+                        "Federal Trade Corps",
+                        "St. Louis Municipal Airport",
+                        "Pasco Intermodal Terminal",
+                        "Puget Sound General Hospital",
+                        "RCW 9A.44.050"
+                    ]
+                },
+                {
+                    "id": "continue-past-hampton",
+                    "label": "Believe Tammy's Richmond Promise & Stay on the Coach",
+                    "subtitle": "Take Tammy's gentle reassurance at face value—letting the Hampton luggage door latch shut and continuing northwest up the Virginia Peninsula toward Newport News.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p002.md",
+                    "forbidden_terms": [
+                        "Denise Carter",
+                        "Puget Sound General Hospital",
+                        "Pasco Intermodal Terminal"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "newport-news-ft-eustis-2001",
+            "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p002.md",
+            "kicker": "Story Crossroads • Tuesday, August 21, 2001, 10:58 AM — Ft. Eustis / Newport News Stop (US-60)",
+            "title": "Outside the Converted Route 60 Burger Stand: Catch CVTA South or Wait for Tammy?",
+            "prompt": "Parked on Warwick Boulevard (US-60) outside Pathfinder's cramped Ft. Eustis / Newport News agency stop—a converted former Quick-N-Hot double-drive-thru burger stand—Tammy steps inside alone to buy a soda. Forty feet away stand a southbound CVTA Route 116 stop sign and an open corner payphone.",
+            "options": [
+                {
+                    "id": "newport-news-ft-eustis-escape",
+                    "label": "Step Off on Route 60 & Ride CVTA 116, 107, and 61 Home",
+                    "subtitle": "Reclaim your wheelchair on Warwick Boulevard while Tammy is inside, call Grandpa Walter from the corner payphone, and ride CVTA down the Peninsula and across the harbor home before mid-afternoon with zero shifts missed.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/newport-news-ft-eustis-escape",
+                    "entry_part": "paths/newport-news-ft-eustis-escape/e001/c001/p001.md",
+                    "rejoin_part": "e001/c001/p011.md",
+                    "forbidden_terms": [
+                        "Federal Trade Corps",
+                        "St. Louis Municipal Airport",
+                        "Pasco Intermodal Terminal",
+                        "Puget Sound General Hospital",
+                        "RCW 9A.44.050"
+                    ]
+                },
+                {
+                    "id": "continue-past-newport-news",
+                    "label": "Stay in Row Seven Until Tammy Returns & Roll Toward Williamsburg",
+                    "subtitle": "Keep your seat saved while Tammy comes back out with her bottle of root beer and the coach turns back toward Interstate 64 for Williamsburg.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p003.md",
+                    "forbidden_terms": [
+                        "Denise Carter",
+                        "Puget Sound General Hospital",
+                        "Pasco Intermodal Terminal"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "williamsburg-station-2001",
             "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p003.md",
-            "kicker": "Story Crossroads • Wednesday, August 22, 2001, 8:05 PM — Emerald Creek Blue Tech",
-            "title": "Missed Shift Number One: Does Mallory Check on Nolan Tonight or Wait Until Friday?",
-            "prompt": "Eight-oh-five clicks onto the Emerald Creek Blue Tech breakroom timeclock—marking the first No-Call No-Show of Nolan Lennox's spotless two-year career. Quietly in love with Nolan yet bound both by respect for his relationship and by corporate HR's rule to wait until Friday's third missed shift before calling an emergency contact, Computers Shift Supervisor Mallory Walsh stands beside her car four blocks from Grandpa Walter's house off Eden Way North.",
+            "kicker": "Story Crossroads • Tuesday, August 21, 2001, 11:35 AM — Williamsburg Transportation Center",
+            "title": "Last Public-Transit Link Before New Kent: Board CTTA to Lee Hall or Ride to Richmond?",
+            "prompt": "Across the colonial red-brick bus loop on North Boundary Street idles a Colonial Triangle Transit Authority Grey Line bus heading down Pocahontas Trail (US-60) to Lee Hall, where riders connect directly onto CVTA Route 116. West of Williamsburg lie forty-five miles of pine forest with zero transit routes.",
+            "options": [
+                {
+                    "id": "williamsburg-ctta-escape",
+                    "label": "Pay 75 Cents on CTTA to Lee Hall & Connect Into CVTA Home",
+                    "subtitle": "Pull your wheelchair off at the Williamsburg train depot, call home, feed a dollar bill into CTTA's Grey Line down Pocahontas Trail to Elmhurst Street at Lee Hall, and ride CVTA home on your monthly pass with zero shifts missed.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/williamsburg-ctta-escape",
+                    "entry_part": "paths/williamsburg-ctta-escape/e001/c001/p001.md",
+                    "rejoin_part": "e001/c001/p011.md",
+                    "forbidden_terms": [
+                        "Federal Trade Corps",
+                        "St. Louis Municipal Airport",
+                        "Pasco Intermodal Terminal",
+                        "Puget Sound General Hospital",
+                        "RCW 9A.44.050"
+                    ]
+                },
+                {
+                    "id": "continue-past-williamsburg",
+                    "label": "Leave Tidewater Transit Behind & Continue Up I-64 to Richmond",
+                    "subtitle": "Let the front doors close on North Boundary Street—relying completely on Tammy's word that you will use the payphones once you reach the Richmond terminal.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p004.md",
+                    "forbidden_terms": [
+                        "Denise Carter",
+                        "Puget Sound General Hospital",
+                        "Pasco Intermodal Terminal"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "richmond-terminal-2001",
+            "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p004.md",
+            "kicker": "Story Crossroads • Tuesday, August 21, 2001, 12:50 PM — Richmond Pathfinder Terminal",
+            "title": "Tammy Blocks the Richmond Payphones: Flag the Supervisor or Board Gate Two?",
+            "prompt": "One hundred miles from Chesapeake—beyond all CVTA transit lines—Tammy drops her sweet Week-One mask completely, steps across Nolan's crutches ten feet from the wall payphones, and threatens to board Gate Two in four minutes with his wheelchair locked underneath. Fifteen feet away stands a uniformed Richmond terminal supervisor.",
+            "options": [
+                {
+                    "id": "richmond-call-escape",
+                    "label": "Call Out to the Richmond Terminal Supervisor & Phone Grandpa Walter",
+                    "subtitle": "Refuse Tammy's hostage bluff in plain view—having the Richmond supervisor hold Gate Two to pull your wheelchair off so Grandpa Walter and Gwen can drive up Interstate 64 and bring you home with zero shifts missed.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/richmond-call-escape",
+                    "entry_part": "paths/richmond-call-escape/e001/c001/p001.md",
+                    "rejoin_part": "e001/c001/p011.md",
+                    "forbidden_terms": [
+                        "Federal Trade Corps",
+                        "St. Louis Municipal Airport",
+                        "Pasco Intermodal Terminal",
+                        "Puget Sound General Hospital",
+                        "RCW 9A.44.050"
+                    ]
+                },
+                {
+                    "id": "continue-past-richmond",
+                    "label": "Freeze at Tammy's Baggage Threat & Board Gate Two West",
+                    "subtitle": "Caught off guard by the sudden whiplash from kindness back to threats, freeze long enough for Tammy to march you up the steep steps toward Charlottesville and Roanoke.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p005.md",
+                    "forbidden_terms": [
+                        "Denise Carter",
+                        "Puget Sound General Hospital",
+                        "Pasco Intermodal Terminal"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "roanoke-blue-ridge-2001",
+            "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p005.md",
+            "kicker": "Story Crossroads • Tuesday, August 21, 2001, 6:30 PM — Downtown Roanoke Depot",
+            "title": "Blue Ridge Dusk in Roanoke: Last Stop to Make Tomorrow's Shift or Roll Into the Night?",
+            "prompt": "Two hundred and fifty-five miles from home at crew change in Roanoke, Nolan reads the eastbound departure board: Roanoke is the farthest city on the map where calling Grandpa Walter tonight puts him on the 7:00 AM Wednesday express back to Norfolk in time to clock into his 4:00 PM Blue Tech shift without missing a single day.",
+            "options": [
+                {
+                    "id": "roanoke-call-escape",
+                    "label": "Reclaim Your Wheelchair in Roanoke & Make Wednesday's 4:00 PM Shift",
+                    "subtitle": "Ask the crew-change drivers to pull your wheelchair off right in Roanoke, call Grandpa Walter from the ticket desk for a motel room and lift-equipped 7:00 AM eastbound express home, and clock in Wednesday on time.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/roanoke-call-escape",
+                    "entry_part": "paths/roanoke-call-escape/e001/c001/p001.md",
+                    "rejoin_part": "e001/c001/p011.md",
+                    "forbidden_terms": [
+                        "Federal Trade Corps",
+                        "St. Louis Municipal Airport",
+                        "Pasco Intermodal Terminal",
+                        "Puget Sound General Hospital",
+                        "RCW 9A.44.050"
+                    ]
+                },
+                {
+                    "id": "continue-past-roanoke",
+                    "label": "Stay Silent Beside Tammy & Roll Down Dark Interstate 81",
+                    "subtitle": "Keep quiet as dusk fades over the Blue Ridge and the relief driver steers southwest down Interstate 81 past Wytheville toward Marion and Bristol.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p006.md",
+                    "forbidden_terms": [
+                        "Denise Carter",
+                        "Puget Sound General Hospital",
+                        "Pasco Intermodal Terminal"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "bristol-state-line-2001",
+            "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p006.md",
+            "kicker": "Story Crossroads • Tuesday, August 21, 2001, 11:45 PM — Bristol, Virginia State Line",
+            "title": "Twenty Yards From Tennessee: Stay Inside Virginia or Cross the Border?",
+            "prompt": "Packed solid after Marion's Federal Trade Corps crowd, the coach pauses ten minutes at the brick Bristol depot—twenty yards short of the Tennessee line—while Tammy sleeps under her headphones. Turning around here misses Wednesday's shift, yet calling Store #421 at daybreak logs one excused absence and saves Nolan's Blue Tech job.",
+            "options": [
+                {
+                    "id": "bristol-state-line-escape",
+                    "label": "Step Off on the Virginia Side of Bristol & Call Home at Daybreak",
+                    "subtitle": "Slip quietly down the stairwell while Tammy sleeps, have the driver unload your wheelchair twenty yards shy of Tennessee, call Ray Halstead for an excused Wednesday absence, and ride east home with your job intact.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/bristol-state-line-escape",
+                    "entry_part": "paths/bristol-state-line-escape/e001/c001/p001.md",
+                    "rejoin_part": "e001/c001/p011.md",
+                    "forbidden_terms": [
+                        "St. Louis Municipal Airport",
+                        "Pasco Intermodal Terminal",
+                        "Puget Sound General Hospital",
+                        "RCW 9A.44.050"
+                    ]
+                },
+                {
+                    "id": "continue-past-bristol",
+                    "label": "Stay in Row Seven as the Coach Crosses Into Tennessee",
+                    "subtitle": "Press your forehead silently against the aisle headrest as the driver pulls across State Street out of Virginia into the Tennessee dark.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p007.md",
+                    "forbidden_terms": [
+                        "Denise Carter",
+                        "Puget Sound General Hospital",
+                        "Pasco Intermodal Terminal"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "nashville-terminal-2001",
+            "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p007.md",
+            "kicker": "Story Crossroads • Wednesday, August 22, 2001, 10:02 AM CDT — Nashville Pathfinder Terminal",
+            "title": "Rainy Nashville & Bay Three to Norfolk: Speak Up to Security or Climb Back On?",
+            "prompt": "After Tammy clamps onto Nolan's sleeve five paces from the Nashville payphones, an eastbound RICHMOND | NORFOLK cruiser idles right across the wet apron in Bay Three—five full hours before Nolan's 4:00 PM EDT Wednesday shift—while a uniformed Nashville security guard stands twenty feet away.",
+            "options": [
+                {
+                    "id": "nashville-payphone-escape",
+                    "label": "Call Out to Nashville Security, Phone Ray Ahead of 4:00 PM & Board Bay Three",
+                    "subtitle": "Alert terminal security and the baggage supervisor so your wheelchair comes off Gate Five immediately, call Ray Halstead five hours before your shift to protect your job, and ride Bay Three east toward Norfolk.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/nashville-payphone-escape",
+                    "entry_part": "paths/nashville-payphone-escape/e001/c001/p001.md",
+                    "rejoin_part": "e001/c001/p011.md",
+                    "forbidden_terms": [
+                        "St. Louis Municipal Airport",
+                        "Pasco Intermodal Terminal",
+                        "Puget Sound General Hospital",
+                        "RCW 9A.44.050"
+                    ]
+                },
+                {
+                    "id": "continue-past-nashville",
+                    "label": "Climb Back Onto Gate Five & Watch the Norfolk Bus Pull Away",
+                    "subtitle": "Paralyzed three hundred and fifty miles across the Appalachians with four quarters in your pocket, let Tammy march you back aboard as your first missed shift ticks closer.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p008.md",
+                    "forbidden_terms": [
+                        "Denise Carter",
+                        "Puget Sound General Hospital",
+                        "Pasco Intermodal Terminal"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "st-louis-airport-2001",
+            "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p008.md",
+            "kicker": "Story Crossroads • Wednesday, August 22, 2001, 5:15 PM CDT — St. Louis Municipal Airport",
+            "title": "Falling Wheelchair Steel by Terminal One: Step Off at the Airport or Keep Rolling?",
+            "prompt": "Hard braking on the St. Louis Municipal Airport loop sends both three-pound steel wheelchair legrests crashing off the shallow overhead rack onto Tammy's head. Parked two hundred yards from Terminal One, the shaken driver offers to pull Nolan's wheelchair and bags out of the bay right now.",
+            "options": [
+                {
+                    "id": "st-louis-airport-escape",
+                    "label": "Accept the Driver's Offer, Roll Into Terminal One & Fly Gateway Home",
+                    "subtitle": "Have the driver unload your wheelchair right on the Terminal One shoulder, call Grandpa Walter and Store #421 before Wednesday closing to save your Blue Tech job, and fly Gateway via Midway back to Norfolk.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/st-louis-airport-escape",
+                    "entry_part": "paths/st-louis-airport-escape/e001/c001/p001.md",
+                    "rejoin_part": "e001/c001/p011.md",
+                    "forbidden_terms": [
+                        "Pasco Intermodal Terminal",
+                        "Puget Sound General Hospital",
+                        "RCW 9A.44.050"
+                    ]
+                },
+                {
+                    "id": "continue-past-st-louis",
+                    "label": "Let Tammy Wave Off Help & Merge Back Onto I-70 West",
+                    "subtitle": "Stay quiet in Row Seven as Tammy refuses paramedics, shoves the metal footrests under the seat, and orders the driver to keep rolling into the Missouri sunset.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p009.md",
+                    "forbidden_terms": [
+                        "Denise Carter",
+                        "Puget Sound General Hospital",
+                        "Pasco Intermodal Terminal"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "colby-kansas-plaza-2001",
+            "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p009.md",
+            "kicker": "Story Crossroads • Friday, August 24, 2001, 2:40 AM CDT — Colby, Kansas Travel Plaza",
+            "title": "Prairie Wind at Two-Forty AM: Step Inside to the State Trooper or Re-Board?",
+            "prompt": "Out on the windswept Kansas plains after two missed shifts, Tammy stares east toward Virginia in silent regret before her pride snaps shut. Twenty feet behind Nolan inside the warm twenty-four-hour diner sits a uniformed Kansas Highway Patrol trooper beside a working wall payphone—sixteen hours before corporate's Friday-night three-strike cutoff.",
+            "options": [
+                {
+                    "id": "colby-prairie-escape",
+                    "label": "Turn Into the 24-Hour Colby Diner & Ask the State Trooper for Help",
+                    "subtitle": "Walk inside to the Kansas Highway Patrol trooper so your wheelchair comes off the fueling coach, call Ray Halstead at Friday sunrise to stop Strike Three, and fly home before your skin ever breaks.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/colby-prairie-escape",
+                    "entry_part": "paths/colby-prairie-escape/e001/c001/p001.md",
+                    "rejoin_part": "e001/c001/p011.md",
+                    "forbidden_terms": [
+                        "Pasco Intermodal Terminal",
+                        "Puget Sound General Hospital",
+                        "RCW 9A.44.050"
+                    ]
+                },
+                {
+                    "id": "continue-past-colby",
+                    "label": "Obey Tammy's Snap & Climb Back Aboard Toward Colorado",
+                    "subtitle": "Swallow that flicker of hope in the bitter prairie wind and haul yourself back up the four aluminum steps toward Denver.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p010.md",
+                    "forbidden_terms": [
+                        "Denise Carter",
+                        "Puget Sound General Hospital",
+                        "Pasco Intermodal Terminal"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "denver-terminal-2001",
+            "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p010.md",
+            "kicker": "Story Crossroads • Friday, August 24, 2001, 11:30 AM MDT (1:30 PM EDT) — Denver Terminal",
+            "title": "Mile-High Gate Eight: Last Chance Before Strike Three or Board for Laramie?",
+            "prompt": "As the Gate Eight relief driver calls scheduled stops for Fort Collins, Laramie, Rawlins, Rock Springs, and Salt Lake City, Nolan's watch reads 1:30 PM EDT—one hour before his Friday shift starts and six and a half hours before corporate's automated 8:00 PM three-strike termination wipes out his Blue Tech career.",
+            "options": [
+                {
+                    "id": "denver-mile-high-escape",
+                    "label": "Step to the Denver Counter, Call Store #421 Before 2:30 PM & Fly Dulles Home",
+                    "subtitle": "Pull out of the Gate Eight line to reclaim your wheelchair, phone Ray Halstead ahead of your third shift to save your Blue Tech job, spare your hip rough US-287, and fly Meridian via Dulles home.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/denver-mile-high-escape",
+                    "entry_part": "paths/denver-mile-high-escape/e001/c001/p001.md",
+                    "rejoin_part": "e001/c001/p011.md",
+                    "forbidden_terms": [
+                        "Pasco Intermodal Terminal",
+                        "Puget Sound General Hospital",
+                        "RCW 9A.44.050"
+                    ]
+                },
+                {
+                    "id": "continue-past-denver",
+                    "label": "Bite Your Tongue & Board Gate Eight Up US-287 Toward Laramie",
+                    "subtitle": "Afraid of triggering another loud scene in front of strangers, climb aboard for five rough hours up two-lane Highway 287 into Wyoming as Friday's clock runs out.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p011.md",
+                    "forbidden_terms": [
+                        "Denise Carter",
+                        "Puget Sound General Hospital",
+                        "Pasco Intermodal Terminal"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "salt-lake-midnight-2001",
+            "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p011.md",
+            "kicker": "Story Crossroads • Friday, August 24, 2001, 11:50 PM MDT — Salt Lake City Terminal",
+            "title": "Midnight Broken Skin in Salt Lake: Stop Eight Hours Before Pasco or Board Gate Nine?",
+            "prompt": "Four hours after corporate's Friday-night three-strike computer terminated his Blue Tech badge back in Virginia, Nolan discovers inside the Salt Lake restroom that his left sitting-bone skin has broken open into a burning stage-two pressure sore. Tammy rolls her eyes and tugs his wrist toward Gate Nine fifteen feet from the night ticket booth.",
+            "options": [
+                {
+                    "id": "salt-lake-ulcer-escape",
+                    "label": "Pull Back From Gate Nine & Ask the Salt Lake Night Agent for Medical Help",
+                    "subtitle": "Even with your Blue Tech job already lost to Friday's clock, stop eight hours short of Pasco—getting your open sore dressed cleanly in Utah, speaking with Ray Halstead by phone for his home reference number, and flying safely home Sunday.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/salt-lake-ulcer-escape",
+                    "entry_part": "paths/salt-lake-ulcer-escape/e001/c001/p001.md",
+                    "rejoin_part": "e002/c001/p001.md",
+                    "forbidden_terms": [
+                        "Puget Sound General Hospital",
+                        "Pasco Intermodal Terminal",
+                        "RCW 9A.44.050",
+                        "The Admiral Center"
+                    ]
+                },
+                {
+                    "id": "continue-past-salt-lake",
+                    "label": "Let Tammy Pull You Onto Gate Nine Overnight Toward Pasco",
+                    "subtitle": "Exhausted past eighty hours without sleep, stumble up the steps of the overnight Idaho and eastern Washington coach—where what happens Saturday morning depends on Thursday morning back in Chesapeake.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p012.md",
+                    "forbidden_terms": [
+                        "Denise Carter",
+                        "The Admiral Center"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "chesapeake-thursday-phone-check-2001",
+            "trigger_part": "paths/seattle-pathfinder-exodus/e001/c001/p012.md",
+            "kicker": "Story Crossroads • Thursday, August 23, 2001, 9:12 AM — Grandpa Walter's Kitchen, Chesapeake",
+            "title": "Four Quiet Days Since Sunday: Does Gwen Call Store #421 Now or Hold Back?",
+            "prompt": "Forty hours before Nolan's overnight coach reaches eastern Washington, seventeen-year-old Gwen stands beside Grandpa Walter's kitchen wall phone staring at Nolan's Week A schedule on the refrigerator. Nolan hasn't called since Sunday supper. Does Gwen dial Blue Tech right now to check whether Nolan worked last night, or hang up assuming Tammy is just picking another stubborn May-style silent-treatment fight?",
             "options": [
                 {
                     "id": "pasco-early-intercept",
-                    "label": "Drive Down Eden Way North Tonight",
-                    "subtitle": "Trust your gut over corporate HR's three-day waiting rule—driving four blocks down Eden Way North right after closing tonight to check on Nolan with Gwen and Grandpa Walter before another day slips away.",
+                    "label": "Dial Store #421 Right Now to Ask If Nolan Worked Last Night",
+                    "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter—uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/pasco-early-intercept",
                     "entry_part": "paths/pasco-early-intercept/e001/c001/p001.md",
@@ -101,8 +496,8 @@
                 },
                 {
                     "id": "seattle-full-exodus-rescue",
-                    "label": "Respect Corporate Protocol & Wait Until Friday's Third No-Show",
-                    "subtitle": "Honor corporate HR rules and off-the-clock boundaries—holding back until Friday evening's third missed shift gives you official reason to call Grandpa Walter's landline.",
+                    "label": "Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight",
+                    "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night after his third missed shift.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/seattle-full-exodus-rescue",
                     "entry_part": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
