@@ -103,6 +103,7 @@
   var MEMORIAM_EXPIRES_ISO = '2026-11-28T23:59:59-05:00';
   var SNOW_STORAGE_KEY = 'rs_holiday_snow_pref';
   var HOLIDAY_PREVIEW_SESSION_KEY = 'rs_holiday_preview_mode';
+  var PWA_SNOW_PILL_HIDDEN_SESSION_KEY = 'rs_pwa_snow_pill_hidden';
 
   /**
    * Checks whether the current moment (or an optional `customDate` passed by unit tests)
@@ -296,29 +297,42 @@
     root.classList.toggle('rs-snow-paused', paused);
     root.classList.toggle('rs-snow-force-play', !paused && pref === 'playing');
 
-    var btns = document.querySelectorAll('.rs-holiday-snow-btn');
+    var btns = document.querySelectorAll('.rs-holiday-snow-btn, [data-rs-snow-toggle]');
     for (var i = 0; i < btns.length; i++) {
       var btn = btns[i];
       btn.setAttribute('aria-pressed', paused ? 'true' : 'false');
       btn.setAttribute(
         'aria-label',
-        paused ? 'Resume gentle falling snow animation' : 'Pause falling snow animation'
+        paused ? 'Turn falling snow back on' : 'Turn off falling snow'
       );
-      btn.innerHTML = paused
-        ? '<span aria-hidden="true">❄️</span><span>Play Snow</span>'
-        : '<span aria-hidden="true">⏸</span><span>Pause Snow</span>';
+      if (btn.getAttribute('data-rs-snow-custom-label') !== 'true') {
+        btn.innerHTML = paused
+          ? '<span aria-hidden="true">❄️</span><span>Play Snow</span>'
+          : '<span aria-hidden="true">⏸</span><span>Pause Snow</span>';
+      }
     }
+
+    if (typeof window !== 'undefined' && typeof window.CustomEvent === 'function') {
+      try {
+        window.dispatchEvent(new CustomEvent('raggiesoft:snowchange', { detail: { paused: paused } }));
+      } catch (e2) {}
+    }
+  }
+
+  /* Explicitly sets snow playback (`true` = paused/off, `false` = playing/on), saves to
+   * `localStorage` (wrapped in `try/catch` for Safari Private Browsing), and syncs the DOM. */
+  function setSnowPaused(nextPaused) {
+    var shouldPause = Boolean(nextPaused);
+    try {
+      localStorage.setItem(SNOW_STORAGE_KEY, shouldPause ? 'paused' : 'playing');
+    } catch (e) {}
+    applySnowPlaybackState();
   }
 
   /* Flips snow playback between `'paused'` and `'playing'`, saves to `localStorage`
    * (wrapped in `try/catch` for Safari Private Browsing), and updates the DOM immediately. */
   function toggleSnowPlayback() {
-    var currentlyPaused = isSnowPaused();
-    var nextPaused = !currentlyPaused;
-    try {
-      localStorage.setItem(SNOW_STORAGE_KEY, nextPaused ? 'paused' : 'playing');
-    } catch (e) {}
-    applySnowPlaybackState();
+    setSnowPaused(!isSnowPaused());
   }
 
   /**
@@ -943,7 +957,15 @@
       '[data-bs-theme="dark"] .btn-outline-light:hover, [data-bs-theme="dark"] .btn-outline-light:focus-visible, [data-theme="dark"] .btn-outline-light:hover, [data-theme="dark"] .btn-outline-light:focus-visible, .memoriam-hero .btn-outline-light:hover, .memoriam-hero .btn-outline-light:focus-visible { color: #090d16 !important; background-color: #ffffff !important; border-color: #ffffff !important; }',
       '.rs-network-links > li > a.rs-network-memoriam-pill { background-color: rgba(251, 191, 36, 0.14) !important; color: #fde68a !important; border: 1px solid rgba(251, 191, 36, 0.55) !important; font-weight: 700; }',
       '.rs-network-links > li > a.rs-network-memoriam-pill:hover, .rs-network-links > li > a.rs-network-memoriam-pill:focus-visible { background-color: #fbbf24 !important; color: #090d16 !important; border-color: #fbbf24 !important; }',
-      '@media print { .rs-memoriam-bar, .rs-holiday-bar, .rs-snowfall-layer, .rs-network-bar, .rs-mobile-network-section { display: none !important; } }',
+      '@media print { .rs-memoriam-bar, .rs-holiday-bar, .rs-pwa-snow-fab, .rs-snowfall-layer, .rs-network-bar, .rs-mobile-network-section { display: none !important; } }',
+      '@media (forced-colors: active) { .rs-pwa-snow-fab { background: ButtonFace !important; color: ButtonText !important; border: 1px solid ButtonText !important; } }',
+      '.rs-pwa-snow-fab { position: fixed; right: max(0.85rem, env(safe-area-inset-right, 0px)); bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px)); z-index: 9991; display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.25rem 0.35rem 0.25rem 0.4rem; border-radius: 999px; background-color: rgba(15, 23, 42, 0.94) !important; color: #f8fafc !important; border: 1px solid rgba(226, 232, 240, 0.55) !important; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }',
+      '.rs-pwa-snow-fab .rs-holiday-snow-btn { min-block-size: 32px; padding: 0.28rem 0.72rem; background-color: transparent !important; border-color: transparent !important; font-size: 0.76rem; }',
+      '.rs-pwa-snow-fab .rs-holiday-snow-btn:hover, .rs-pwa-snow-fab .rs-holiday-snow-btn:focus-visible { background-color: #f8fafc !important; color: #090d16 !important; }',
+      '.rs-pwa-snow-dismiss-btn { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; min-width: 28px; min-height: 28px; padding: 0; border-radius: 999px; border: 1px solid transparent; background: rgba(148, 163, 184, 0.18); color: #cbd5e1; font-size: 0.78rem; font-weight: 700; line-height: 1; cursor: pointer; }',
+      '.rs-pwa-snow-dismiss-btn:hover, .rs-pwa-snow-dismiss-btn:focus-visible { background: #f8fafc; color: #090d16; }',
+      '.rs-pwa-snow-dismiss-btn:focus-visible { outline: 3px solid #38bdf8 !important; outline-offset: 2px !important; }',
+      'html:not(.rs-holiday-season) [data-rs-holiday-only="true"] { display: none !important; }',
       '@media (display-mode: standalone), (display-mode: window-controls-overlay), (display-mode: minimal-ui), (display-mode: fullscreen) { .rs-memoriam-bar, .rs-holiday-bar, .rs-network-bar, .rs-mobile-network-section { display: none !important; } }',
       'html.is-pwa-standalone .rs-memoriam-bar, html.is-pwa-standalone .rs-holiday-bar, html.is-pwa-standalone .rs-network-bar, html.is-pwa-standalone .rs-mobile-network-section, body.is-pwa-standalone .rs-memoriam-bar, body.is-pwa-standalone .rs-holiday-bar, body.is-pwa-standalone .rs-network-bar, body.is-pwa-standalone .rs-mobile-network-section { display: none !important; }'
     ].join('\n');
@@ -2139,6 +2161,17 @@
       document.documentElement.classList.toggle('rs-tab-hidden', document.hidden === true);
     });
 
+    /* Document-level delegated click listener for any `[data-rs-snow-toggle]` button
+     * (including sidebars or SPA views mounted dynamically after initial page load). */
+    document.addEventListener('click', function (ev) {
+      var target = ev.target;
+      if (!target || typeof target.closest !== 'function') return;
+      var snowTrigger = target.closest('[data-rs-snow-toggle]');
+      if (!snowTrigger) return;
+      ev.preventDefault();
+      toggleSnowPlayback();
+    });
+
     try {
       if (window.matchMedia) {
         var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -2149,6 +2182,64 @@
         }
       }
     } catch (e) {}
+  }
+
+  /**
+   * Ensures installed Standalone PWAs (which hide `.rs-network-bar` and `.rs-holiday-bar`)
+   * always have a direct, accessible one-tap button (`#rs-pwa-snow-fab`) to pause or resume
+   * the falling snow effect—plus a session dismiss (`✕`) once they've set their preference!
+   */
+  function ensureStandalonePwaSnowControl(active) {
+    if (!document.body) return;
+    var existingFab = document.getElementById('rs-pwa-snow-fab');
+    var shouldShow = Boolean(active && isStandalonePwa());
+
+    if (shouldShow) {
+      try {
+        if (sessionStorage.getItem(PWA_SNOW_PILL_HIDDEN_SESSION_KEY) === '1') {
+          shouldShow = false;
+        }
+      } catch (e) {}
+    }
+
+    if (!shouldShow) {
+      if (existingFab && existingFab.parentNode) {
+        existingFab.parentNode.removeChild(existingFab);
+      }
+      return;
+    }
+
+    if (existingFab) {
+      return;
+    }
+
+    var fab = document.createElement('div');
+    fab.id = 'rs-pwa-snow-fab';
+    fab.className = 'rs-pwa-snow-fab';
+    fab.setAttribute('role', 'region');
+    fab.setAttribute('aria-label', 'Snowfall Controls');
+    fab.innerHTML =
+      '<button type="button" class="rs-holiday-snow-btn" data-rs-snow-toggle="true" aria-pressed="false">' +
+      '<span aria-hidden="true">⏸</span><span>Pause Snow</span>' +
+      '</button>' +
+      '<button type="button" class="rs-pwa-snow-dismiss-btn" aria-label="Hide snow button for this session" title="Hide button">' +
+      '<span aria-hidden="true">✕</span>' +
+      '</button>';
+
+    var dismissBtn = fab.querySelector('.rs-pwa-snow-dismiss-btn');
+    if (dismissBtn) {
+      dismissBtn.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        try {
+          sessionStorage.setItem(PWA_SNOW_PILL_HIDDEN_SESSION_KEY, '1');
+        } catch (e2) {}
+        if (fab.parentNode) {
+          fab.parentNode.removeChild(fab);
+        }
+      });
+    }
+
+    document.body.appendChild(fab);
   }
 
   /**
@@ -2183,6 +2274,7 @@
     if (!document.body) return;
 
     ensureSnowfallLayer(active);
+    ensureStandalonePwaSnowControl(active);
 
     var existingBars = document.querySelectorAll('.rs-holiday-bar');
     if (!active || isStandalonePwa()) {
@@ -2467,6 +2559,7 @@
       isActive: isHolidaySeasonActive,
       getBlackFridayDay: getBlackFridayDay,
       isSnowPaused: isSnowPaused,
+      setSnowPaused: setSnowPaused,
       toggleSnow: toggleSnowPlayback,
       sync: syncHolidaySeason
     };

@@ -1455,6 +1455,7 @@ html[data-bs-theme="light"] .terminal-card .text-muted {
 @media print {
   .rs-memoriam-bar,
   .rs-holiday-bar,
+  .rs-pwa-snow-fab,
   .rs-snowfall-layer,
   .rs-network-bar,
   .rs-mobile-network-section {
@@ -1463,14 +1464,88 @@ html[data-bs-theme="light"] .terminal-card .text-muted {
 }
 
 /* ==========================================================================
-   4. Native PWA Immersion Mode (Standalone / Window-Controls-Overlay)
+   4. Native PWA Immersion Mode & Standalone Snowfall Pill
    ==========================================================================
    When RaggieSoft Book Reader (books.raggiesoft.com), The Listening Room
-   (music.raggiesoft.com), or any other RaggieSoft property is installed to a
-   user's Dock / Taskbar / Home Screen as a Progressive Web App, CSS
-   `@media (display-mode: standalone)` matches automatically and hides the
-   cross-site browser network bar & ribbons so the app feels 100% native!
+   (music.raggiesoft.com), Backstage (backstage.raggiesoft.com), or any other
+   RaggieSoft property is installed to a user's Dock / Taskbar / Home Screen
+   as a Progressive Web App, CSS `@media (display-mode: standalone)` hides the
+   cross-site browser network bar & ribbons so the app feels 100% native—while
+   `.rs-pwa-snow-fab` gives standalone PWA users a compact, high-contrast
+   one-tap control to pause or resume seasonal snowfall!
    ========================================================================== */
+.rs-pwa-snow-fab {
+  position: fixed;
+  right: max(0.85rem, env(safe-area-inset-right, 0px));
+  bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px));
+  z-index: 9991;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.25rem 0.35rem 0.25rem 0.4rem;
+  border-radius: 999px;
+  background-color: rgba(15, 23, 42, 0.94) !important;
+  color: #f8fafc !important;
+  border: 1px solid rgba(226, 232, 240, 0.55) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.rs-pwa-snow-fab .rs-holiday-snow-btn {
+  min-block-size: 32px;
+  padding: 0.28rem 0.72rem;
+  background-color: transparent !important;
+  border-color: transparent !important;
+  font-size: 0.76rem;
+}
+
+.rs-pwa-snow-fab .rs-holiday-snow-btn:hover,
+.rs-pwa-snow-fab .rs-holiday-snow-btn:focus-visible {
+  background-color: #f8fafc !important;
+  color: #090d16 !important;
+}
+
+.rs-pwa-snow-dismiss-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  min-height: 28px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: rgba(148, 163, 184, 0.18);
+  color: #cbd5e1;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.rs-pwa-snow-dismiss-btn:hover,
+.rs-pwa-snow-dismiss-btn:focus-visible {
+  background: #f8fafc;
+  color: #090d16;
+}
+
+.rs-pwa-snow-dismiss-btn:focus-visible {
+  outline: 3px solid #38bdf8 !important;
+  outline-offset: 2px !important;
+}
+
+html:not(.rs-holiday-season) [data-rs-holiday-only="true"] {
+  display: none !important;
+}
+
+@media (forced-colors: active) {
+  .rs-pwa-snow-fab {
+    background: ButtonFace !important;
+    color: ButtonText !important;
+    border: 1px solid ButtonText !important;
+  }
+}
 @media (display-mode: standalone),
        (display-mode: window-controls-overlay),
        (display-mode: minimal-ui),

@@ -17,9 +17,9 @@
         "pdf_bytes": 27625767,
         "text_epub_bytes": 370295,
         "text_pdf_bytes": 838228,
-        "package_7z_bytes": 225082
+        "package_7z_bytes": 225343
     },
-    "illustration_count": 73,
+    "illustration_count": 75,
     "word_stats": {
         "story_word_count": 103739,
         "lore_word_count": 13940,
@@ -35,7 +35,7 @@
         "era_count": 2,
         "chapter_count": 33,
         "part_count": 88,
-        "illustration_count": 73,
+        "illustration_count": 75,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -452,7 +452,7 @@
             "era_num": 2,
             "era_title": "Book Two: Vaeloria \u2014 Beyond the Studio Rift",
             "era_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift",
-            "illustration_count": 9,
+            "illustration_count": 11,
             "word_count": 10892,
             "chapters": [
                 {
@@ -632,7 +632,7 @@
                     "chap_num": 7,
                     "chap_title": "Chapter 7: The Heart Suite and the Grand Mansion of Keepers' Hall",
                     "chap_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall",
-                    "illustration_count": 0,
+                    "illustration_count": 2,
                     "word_count": 2154,
                     "parts": [
                         {
@@ -645,7 +645,16 @@
                             "realm_time": "Fifth Morning of the Twin Moons, Keepers' Hall Mansion",
                             "start_time": "09:45",
                             "location": "The Heart Suite & West Star-Archive Library Wing, Keepers' Hall, The Uncharted Waystation",
-                            "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026"
+                            "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026",
+                            "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                            "image_alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                    "alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 2,
@@ -657,7 +666,16 @@
                             "realm_time": "Fifth Afternoon of the Twin Moons, Keepers' Hall Mansion",
                             "start_time": "14:15",
                             "location": "The Winter Orchard Conservatory & East Artisan Wings, Keepers' Hall, The Uncharted Waystation",
-                            "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026"
+                            "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026",
+                            "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                            "image_alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                    "alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 },
@@ -11229,7 +11247,7 @@
                     "era_num": 2,
                     "era_title": "Book Two: Vaeloria \u2014 Beyond the Studio Rift",
                     "era_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift#rejoin-lantern-barge-canal",
-                    "illustration_count": 5,
+                    "illustration_count": 7,
                     "word_count": 5968,
                     "chapters": [
                         {
@@ -11321,7 +11339,7 @@
                             "chap_num": 7,
                             "chap_title": "Chapter 7: The Heart Suite and the Grand Mansion of Keepers' Hall",
                             "chap_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall",
-                            "illustration_count": 0,
+                            "illustration_count": 2,
                             "word_count": 2154,
                             "parts": [
                                 {
@@ -11334,7 +11352,16 @@
                                     "realm_time": "Fifth Morning of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "09:45",
                                     "location": "The Heart Suite & West Star-Archive Library Wing, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026"
+                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 },
                                 {
                                     "part_num": 2,
@@ -11346,7 +11373,16 @@
                                     "realm_time": "Fifth Afternoon of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "14:15",
                                     "location": "The Winter Orchard Conservatory & East Artisan Wings, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026"
+                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 }
                             ]
                         },
@@ -11525,7 +11561,7 @@
                     "era_num": 2,
                     "era_title": "Book Two: Vaeloria \u2014 Beyond the Studio Rift",
                     "era_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift#rejoin-whisperwood-moss-road",
-                    "illustration_count": 5,
+                    "illustration_count": 7,
                     "word_count": 5968,
                     "chapters": [
                         {
@@ -11617,7 +11653,7 @@
                             "chap_num": 7,
                             "chap_title": "Chapter 7: The Heart Suite and the Grand Mansion of Keepers' Hall",
                             "chap_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall",
-                            "illustration_count": 0,
+                            "illustration_count": 2,
                             "word_count": 2154,
                             "parts": [
                                 {
@@ -11630,7 +11666,16 @@
                                     "realm_time": "Fifth Morning of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "09:45",
                                     "location": "The Heart Suite & West Star-Archive Library Wing, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026"
+                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 },
                                 {
                                     "part_num": 2,
@@ -11642,7 +11687,16 @@
                                     "realm_time": "Fifth Afternoon of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "14:15",
                                     "location": "The Winter Orchard Conservatory & East Artisan Wings, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026"
+                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 }
                             ]
                         },
@@ -11821,7 +11875,7 @@
                     "era_num": 2,
                     "era_title": "Book Two: Vaeloria \u2014 Beyond the Studio Rift",
                     "era_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift#rejoin-brass-counterweight-way",
-                    "illustration_count": 5,
+                    "illustration_count": 7,
                     "word_count": 5968,
                     "chapters": [
                         {
@@ -11913,7 +11967,7 @@
                             "chap_num": 7,
                             "chap_title": "Chapter 7: The Heart Suite and the Grand Mansion of Keepers' Hall",
                             "chap_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall",
-                            "illustration_count": 0,
+                            "illustration_count": 2,
                             "word_count": 2154,
                             "parts": [
                                 {
@@ -11926,7 +11980,16 @@
                                     "realm_time": "Fifth Morning of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "09:45",
                                     "location": "The Heart Suite & West Star-Archive Library Wing, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026"
+                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 },
                                 {
                                     "part_num": 2,
@@ -11938,7 +12001,16 @@
                                     "realm_time": "Fifth Afternoon of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "14:15",
                                     "location": "The Winter Orchard Conservatory & East Artisan Wings, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026"
+                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 }
                             ]
                         },
@@ -21225,7 +21297,7 @@
                     "era_num": 2,
                     "era_title": "Book Two: Vaeloria \u2014 Beyond the Studio Rift",
                     "era_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift#rejoin-lantern-barge-canal",
-                    "illustration_count": 5,
+                    "illustration_count": 7,
                     "word_count": 5968,
                     "chapters": [
                         {
@@ -21317,7 +21389,7 @@
                             "chap_num": 7,
                             "chap_title": "Chapter 7: The Heart Suite and the Grand Mansion of Keepers' Hall",
                             "chap_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall",
-                            "illustration_count": 0,
+                            "illustration_count": 2,
                             "word_count": 2154,
                             "parts": [
                                 {
@@ -21330,7 +21402,16 @@
                                     "realm_time": "Fifth Morning of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "09:45",
                                     "location": "The Heart Suite & West Star-Archive Library Wing, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026"
+                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 },
                                 {
                                     "part_num": 2,
@@ -21342,7 +21423,16 @@
                                     "realm_time": "Fifth Afternoon of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "14:15",
                                     "location": "The Winter Orchard Conservatory & East Artisan Wings, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026"
+                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 }
                             ]
                         },
@@ -21521,7 +21611,7 @@
                     "era_num": 2,
                     "era_title": "Book Two: Vaeloria \u2014 Beyond the Studio Rift",
                     "era_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift#rejoin-whisperwood-moss-road",
-                    "illustration_count": 5,
+                    "illustration_count": 7,
                     "word_count": 5968,
                     "chapters": [
                         {
@@ -21613,7 +21703,7 @@
                             "chap_num": 7,
                             "chap_title": "Chapter 7: The Heart Suite and the Grand Mansion of Keepers' Hall",
                             "chap_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall",
-                            "illustration_count": 0,
+                            "illustration_count": 2,
                             "word_count": 2154,
                             "parts": [
                                 {
@@ -21626,7 +21716,16 @@
                                     "realm_time": "Fifth Morning of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "09:45",
                                     "location": "The Heart Suite & West Star-Archive Library Wing, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026"
+                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 },
                                 {
                                     "part_num": 2,
@@ -21638,7 +21737,16 @@
                                     "realm_time": "Fifth Afternoon of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "14:15",
                                     "location": "The Winter Orchard Conservatory & East Artisan Wings, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026"
+                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 }
                             ]
                         },
@@ -21817,7 +21925,7 @@
                     "era_num": 2,
                     "era_title": "Book Two: Vaeloria \u2014 Beyond the Studio Rift",
                     "era_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift#rejoin-brass-counterweight-way",
-                    "illustration_count": 5,
+                    "illustration_count": 7,
                     "word_count": 5968,
                     "chapters": [
                         {
@@ -21909,7 +22017,7 @@
                             "chap_num": 7,
                             "chap_title": "Chapter 7: The Heart Suite and the Grand Mansion of Keepers' Hall",
                             "chap_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-7-the-heart-suite-and-the-grand-mansion-of-keepers-hall",
-                            "illustration_count": 0,
+                            "illustration_count": 2,
                             "word_count": 2154,
                             "parts": [
                                 {
@@ -21922,7 +22030,16 @@
                                     "realm_time": "Fifth Morning of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "09:45",
                                     "location": "The Heart Suite & West Star-Archive Library Wing, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026"
+                                    "excerpt": "On our fifth morning under Vaeloria's sun, a soft, musical chime echoed from the western wall of our hearth room right as I finished pouring hot cinnamon-pear cider into three earthenware mugs at the seated\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p001_keepers_mansion_star_library.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit two-story West Star-Archive Library Wing with its curved one-in-twenty rose-quartz balcony ramp and circular brass-and-lapis Vaeloria floor map, Gwen Lennox turns a seated-height brass hand-wheel to lower a counterweighted shelf cradle of star-folios while Nolan Lennox in his wheelchair and Mallory Walsh look on."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 },
                                 {
                                     "part_num": 2,
@@ -21934,7 +22051,16 @@
                                     "realm_time": "Fifth Afternoon of the Twin Moons, Keepers' Hall Mansion",
                                     "start_time": "14:15",
                                     "location": "The Winter Orchard Conservatory & East Artisan Wings, Keepers' Hall, The Uncharted Waystation",
-                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026"
+                                    "excerpt": "By quarter past two in the afternoon, my spiral notebook had six fresh pages of architectural sketches and all three of us were still discovering whole sunlit wings of Keepers' Hall Mansion we hadn't known\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                    "image_alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c007_p002_keepers_mansion_winter_orchard.jpg",
+                                            "alt": "Inside Keepers' Hall Mansion's sunlit crystal-vaulted Glass Winter Orchard Conservatory with dwarf lemon and jasmine espaliers and a gentle one-in-sixteen rose-quartz ramp with twin brass handrails sloping into a steaming turquoise mineral lagoon, Gwen Lennox trails her fingertips in the warm water from her wheelchair beside Nolan Lennox and Mallory Walsh."
+                                        }
+                                    ],
+                                    "image_count": 1
                                 }
                             ]
                         },
@@ -21973,5 +22099,5 @@
             ]
         }
     },
-    "content_revision": "e98c98d61888"
+    "content_revision": "5a7670ddcfbf"
 }
