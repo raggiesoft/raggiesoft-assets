@@ -79,9 +79,9 @@ document.addEventListener('DOMContentLoaded', () => {
         // Let the browser navigate normally when `origin` (`https://books.raggiesoft.com`) differs!
         if (targetUrl.origin !== currentUrl.origin) return;
         
-        // Guard 4: Same-page `#section` hash jump (e.g., clicking a heading anchor on the current page).
-        // Smoothly scroll to the target element and update the URL hash without fetching the server.
-        if (targetUrl.pathname === currentUrl.pathname && targetUrl.hash !== '') {
+        // Guard 4: Same-page `#section` hash jump ONLY when both pathname AND query string match
+        // (so `/waystation/toc?path=reset#rs-toc-crossroads` still fetches the reset TOC from PHP!).
+        if (targetUrl.pathname === currentUrl.pathname && targetUrl.search === currentUrl.search && targetUrl.hash !== '') {
             e.preventDefault();
             const targetId = targetUrl.hash.substring(1);
             const targetElement = document.getElementById(targetId);

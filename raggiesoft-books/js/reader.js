@@ -4843,6 +4843,31 @@ function initTranslationSwaps() {
  */
 if (!window.oceanViewReaderInitialized) {
     document.addEventListener('click', (e) => {
+        /* Local PWA fallback for `[data-rs-snow-toggle]` in case `raggiesoft-network.js` hasn't initialized yet */
+        const snowBtn = e.target && typeof e.target.closest === 'function' ? e.target.closest('[data-rs-snow-toggle]') : null;
+        if (snowBtn && (!window.RaggieSoftHoliday || typeof window.RaggieSoftHoliday.setSnowPaused !== 'function')) {
+            e.preventDefault();
+            e.stopPropagation();
+            const currentlyPaused = localStorage.getItem('rs_holiday_snow_pref') === 'paused' || document.documentElement.classList.contains('rs-snow-paused');
+            const nextPaused = !currentlyPaused;
+            try { localStorage.setItem('rs_holiday_snow_pref', nextPaused ? 'paused' : 'playing'); } catch (err) {}
+            document.documentElement.classList.toggle('rs-snow-paused', nextPaused);
+            document.documentElement.classList.toggle('rs-snow-force-play', !nextPaused);
+            const layer = document.getElementById('rs-snowfall-layer');
+            if (layer) {
+                layer.hidden = nextPaused;
+                if (nextPaused) layer.style.setProperty('display', 'none', 'important');
+                else layer.style.removeProperty('display');
+            }
+            document.querySelectorAll('.rs-holiday-snow-btn, [data-rs-snow-toggle]').forEach((b) => {
+                b.setAttribute('aria-pressed', nextPaused ? 'true' : 'false');
+                b.innerHTML = nextPaused
+                    ? '<span aria-hidden="true">❄️</span><span>Play Snow</span>'
+                    : '<span aria-hidden="true">⏸</span><span>Pause Snow</span>';
+            });
+            return;
+        }
+
         const pathTrigger = e.target.closest('[data-story-path]');
         if (pathTrigger) {
             const pathId = (pathTrigger.getAttribute('data-story-path') || '').trim();

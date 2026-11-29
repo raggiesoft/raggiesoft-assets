@@ -297,6 +297,18 @@
     root.classList.toggle('rs-snow-paused', paused);
     root.classList.toggle('rs-snow-force-play', !paused && pref === 'playing');
 
+    /* Directly toggle `#rs-snowfall-layer` visibility in the DOM as well so pausing
+     * stops falling snow on frame 1 even if a browser or PWA cached an older stylesheet! */
+    var snowLayer = document.getElementById('rs-snowfall-layer');
+    if (snowLayer) {
+      snowLayer.hidden = paused;
+      if (paused) {
+        snowLayer.style.setProperty('display', 'none', 'important');
+      } else {
+        snowLayer.style.removeProperty('display');
+      }
+    }
+
     var btns = document.querySelectorAll('.rs-holiday-snow-btn, [data-rs-snow-toggle]');
     for (var i = 0; i < btns.length; i++) {
       var btn = btns[i];
@@ -2161,16 +2173,38 @@
       document.documentElement.classList.toggle('rs-tab-hidden', document.hidden === true);
     });
 
-    /* Document-level delegated click listener for any `[data-rs-snow-toggle]` button
-     * (including sidebars or SPA views mounted dynamically after initial page load). */
-    document.addEventListener('click', function (ev) {
-      var target = ev.target;
-      if (!target || typeof target.closest !== 'function') return;
-      var snowTrigger = target.closest('[data-rs-snow-toggle]');
-      if (!snowTrigger) return;
-      ev.preventDefault();
-      toggleSnowPlayback();
-    });
+    /* Capture-phase (`true`) + `composedPath()` delegated click listener for any
+     * `[data-rs-snow-toggle]` or `.rs-holiday-snow-btn` button—including inside
+     * Web Awesome `<wa-drawer>` Shadow DOM, off-canvas sidebars, or `#rs-pwa-snow-fab`! */
+    document.addEventListener(
+      'click',
+      function (ev) {
+        var snowTrigger = null;
+        if (typeof ev.composedPath === 'function') {
+          var path = ev.composedPath();
+          for (var pIdx = 0; pIdx < path.length; pIdx++) {
+            var node = path[pIdx];
+            if (
+              node &&
+              node.nodeType === 1 &&
+              typeof node.matches === 'function' &&
+              node.matches('[data-rs-snow-toggle], .rs-holiday-snow-btn')
+            ) {
+              snowTrigger = node;
+              break;
+            }
+          }
+        }
+        if (!snowTrigger && ev.target && typeof ev.target.closest === 'function') {
+          snowTrigger = ev.target.closest('[data-rs-snow-toggle], .rs-holiday-snow-btn');
+        }
+        if (!snowTrigger) return;
+        ev.preventDefault();
+        ev.stopPropagation();
+        toggleSnowPlayback();
+      },
+      true
+    );
 
     try {
       if (window.matchMedia) {
@@ -2346,19 +2380,11 @@
       '<span>' + musicLabel + '</span>' +
       '<span aria-hidden="true">' + musicArrow + '</span>' +
       '</a>' +
-      '<button type="button" class="rs-holiday-snow-btn" aria-pressed="false">' +
+      '<button type="button" class="rs-holiday-snow-btn" data-rs-snow-toggle="true" aria-pressed="false">' +
       '<span aria-hidden="true">⏸</span><span>Pause Snow</span>' +
       '</button>' +
       '</div>' +
       '</div>';
-
-    var snowBtn = ribbon.querySelector('.rs-holiday-snow-btn');
-    if (snowBtn) {
-      snowBtn.addEventListener('click', function (ev) {
-        ev.preventDefault();
-        toggleSnowPlayback();
-      });
-    }
 
     if (networkBar && networkBar.parentNode) {
       if (networkBar.nextElementSibling !== ribbon) {
@@ -2574,21 +2600,25 @@
     setTimeout(initRaggieSoftNetworkMenu, 300);
   }
 
-  /* Re-run on window load and after SPA route transitions (Elara CMS & History API Back/Forward) */
+  /* Re-run on window load and after SPA route transitions (Elara CMS, Stardust Book Reader SPA & History API Back/Forward) */
   window.addEventListener('load', initRaggieSoftNetworkMenu);
   document.addEventListener('elara:loaded', initRaggieSoftNetworkMenu);
+  document.addEventListener('stardust:loaded', initRaggieSoftNetworkMenu);
   window.addEventListener('popstate', function () {
     setTimeout(initRaggieSoftNetworkMenu, 100);
   });
 
   /* 100-Level DOM Concept — `MutationObserver`:
    * When RaggieSoft Book Reader (`#stardust-app`) swaps `#stardust-sidebar` via AJAX,
-   * or when Angular 19 (`<mpr-root>`) finishes hydrating its client-side template,
-   * `MutationObserver` fires automatically as soon as child DOM nodes are inserted! */
+   * `MutationObserver` fires automatically as soon as child DOM nodes are inserted—
+   * including syncing `[data-rs-snow-toggle]` button labels inside standalone PWAs! */
   var stardustApp = document.getElementById('stardust-app');
   if (stardustApp && typeof MutationObserver !== 'undefined') {
     var obs = new MutationObserver(function () {
-      if (isStandalonePwa()) return;
+      if (isStandalonePwa()) {
+        syncHolidaySeason();
+        return;
+      }
       initRaggieSoftNetworkMenu();
     });
     obs.observe(stardustApp, { childList: true });
