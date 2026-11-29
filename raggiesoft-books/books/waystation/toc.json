@@ -9,33 +9,33 @@
     "next_series_url": "",
     "ebook_sizes": {
         "epub": "24.2 MB",
-        "pdf": "26.1 MB",
-        "text_epub": "353 KB",
-        "text_pdf": "796 KB",
-        "package_7z": "215 KB",
-        "epub_bytes": 25370111,
-        "pdf_bytes": 27413119,
-        "text_epub_bytes": 361910,
-        "text_pdf_bytes": 815042,
-        "package_7z_bytes": 220102
+        "pdf": "26.2 MB",
+        "text_epub": "358 KB",
+        "text_pdf": "809 KB",
+        "package_7z": "217 KB",
+        "epub_bytes": 25375479,
+        "pdf_bytes": 27431251,
+        "text_epub_bytes": 366857,
+        "text_pdf_bytes": 828741,
+        "package_7z_bytes": 222480
     },
-    "illustration_count": 68,
+    "illustration_count": 72,
     "word_stats": {
-        "story_word_count": 101077,
+        "story_word_count": 102411,
         "lore_word_count": 13940,
-        "combined_word_count": 115017,
-        "story_page_count": 368,
-        "combined_page_count": 418,
-        "reading_hours": 6.7,
-        "reading_minutes": 404,
+        "combined_word_count": 116351,
+        "story_page_count": 372,
+        "combined_page_count": 423,
+        "reading_hours": 6.8,
+        "reading_minutes": 410,
         "novel_equivalent": 1.1,
         "scale_category": "Full-Length Contemporary Novel",
         "scale_badge": "Full-Length Novel",
         "benchmark_note": "1.1\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
         "era_count": 2,
         "chapter_count": 33,
-        "part_count": 83,
-        "illustration_count": 68,
+        "part_count": 87,
+        "illustration_count": 72,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -687,16 +687,16 @@
                     "id": "food-court-hint-panic",
                     "crossroads_id": "emerald-creek-food-court-1999",
                     "label": "Catch the Day-One Proposition, Panic & Politely Walk Away",
-                    "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014politely declining her number, rolling home up Grandpa Walter's porch ramp, keeping every Blue Tech paycheck, and befriending Mallory Walsh in 2001.",
+                    "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014unlocking your wheelchair brakes, politely declining her number, rolling home up Grandpa Walter's porch ramp, and keeping every Blue Tech paycheck intact.",
                     "entry_part": "paths/food-court-hint-panic/e001/c001/p001.md",
-                    "entry_url": "/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table",
+                    "entry_url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "food-court-hint-panic"
                     },
-                    "part_count": 1,
-                    "word_count": 1247,
-                    "reading_minutes": 5,
-                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                    "part_count": 2,
+                    "word_count": 1781,
+                    "reading_minutes": 8,
+                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
                     "id": "miss-food-court-hint-mainline",
@@ -732,15 +732,15 @@
                     "label": "Get Spooked by the Pre-Planned Bedroom Setup & Call Grandpa Walter Home",
                     "subtitle": "Realize Tammy planned this entire Saturday sleepover expecting sex after barely one week\u2014stepping back into the hallway on your crutches, phoning Grandpa Walter on the kitchen wall phone for a ride home, and ending things before ever sleeping together.",
                     "entry_part": "paths/clinic-papers-spooked-exit/e001/c001/p001.md",
-                    "entry_url": "/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1/spooked-by-the-top-drawer-grandpa-s-ten-pm-headlights-and-mallory-s-corner-table",
+                    "entry_url": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
                     },
-                    "part_count": 1,
-                    "word_count": 1035,
-                    "reading_minutes": 5,
-                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                    "part_count": 2,
+                    "word_count": 1309,
+                    "reading_minutes": 6,
+                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
                     "id": "stay-first-night-mainline",
@@ -778,16 +778,16 @@
                     "label": "Have Second Thoughts the Day After & End Things Cleanly Tonight",
                     "subtitle": "Realize back on familiar kitchen linoleum that one week moved way too fast and peace at home matters more than bedroom rush\u2014phoning Tammy politely after Sunday supper to step back cleanly and never moving out of Grandpa's house.",
                     "entry_part": "paths/morning-after-second-thoughts/e001/c001/p001.md",
-                    "entry_url": "/waystation/paths/morning-after-second-thoughts/era-1/chapter-1/second-thoughts-around-our-kitchen-table-ending-it-cleanly-and-mallory-s-corner-chair",
+                    "entry_url": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                         "sunday-morning-after-1999": "morning-after-second-thoughts"
                     },
-                    "part_count": 1,
-                    "word_count": 934,
-                    "reading_minutes": 4,
-                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                    "part_count": 2,
+                    "word_count": 1227,
+                    "reading_minutes": 5,
+                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
                     "id": "keep-dating-toward-november",
@@ -827,17 +827,17 @@
                     "label": "Turn Down the Massive Trailer Downgrade & Keep Living at Grandpa's",
                     "subtitle": "Point honestly to Grandpa's adapted ramps, four-block work commute, and Route 15's blank Sunday mall column\u2014causing Tammy's sweet mask to crack two years early over losing half her December rent so you walk away free before Saturday.",
                     "entry_part": "paths/refuse-trailer-downgrade/e001/c001/p001.md",
-                    "entry_url": "/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1/turning-down-the-trailer-downgrade-seeing-the-mask-crack-early-and-mallory-s-corner-chair",
+                    "entry_url": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early",
                     "required_choices": {
                         "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                         "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                         "sunday-morning-after-1999": "keep-dating-toward-november",
                         "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
                     },
-                    "part_count": 1,
-                    "word_count": 998,
-                    "reading_minutes": 4,
-                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg"
+                    "part_count": 2,
+                    "word_count": 1231,
+                    "reading_minutes": 5,
+                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg"
                 },
                 {
                     "id": "sign-pinecrest-lease-mainline",
@@ -2006,50 +2006,75 @@
             "id": "food-court-hint-panic",
             "crossroads_id": "emerald-creek-food-court-1999",
             "label": "Catch the Day-One Proposition, Panic & Politely Walk Away",
-            "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014politely declining her number, rolling home up Grandpa Walter's porch ramp, keeping every Blue Tech paycheck, and befriending Mallory Walsh in 2001.",
+            "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014unlocking your wheelchair brakes, politely declining her number, rolling home up Grandpa Walter's porch ramp, and keeping every Blue Tech paycheck intact.",
             "entry_part": "paths/food-court-hint-panic/e001/c001/p001.md",
-            "entry_url": "/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table",
+            "entry_url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
             "next_crossroads_id": "borderland-three-roads",
             "required_choices": {
                 "emerald-creek-food-court-1999": "food-court-hint-panic"
             },
-            "part_count": 1,
-            "word_count": 1247,
-            "reading_minutes": 5,
-            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
+            "part_count": 2,
+            "word_count": 1781,
+            "reading_minutes": 8,
+            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
             "eras": [
                 {
                     "era_num": 1,
-                    "era_title": "Era 1",
-                    "era_url": "/raggiesoft-books/books/waystation/paths/food-court-hint-panic/era-1",
-                    "illustration_count": 1,
-                    "word_count": 1247,
+                    "era_title": "Emerald Creek Escape: Locking My Own Brakes First",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first",
+                    "illustration_count": 2,
+                    "word_count": 1781,
                     "chapters": [
                         {
                             "chap_num": 1,
-                            "chap_title": "Chapter 1",
-                            "chap_url": "/raggiesoft-books/books/waystation/paths/food-court-hint-panic/era-1/chapter-1",
-                            "illustration_count": 1,
-                            "word_count": 1247,
+                            "chap_title": "Chapter 1B: Four Flat Blocks Home and Store Four-Twenty-One",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one",
+                            "illustration_count": 2,
+                            "word_count": 1781,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Catching the Hint Under the Skylights, Saving Every Check, and Mallory's Corner Table",
+                                    "part_title": "Part 1: Catching the Subtext Under the Skylights and Four Flat Blocks Home",
                                     "file_path": "paths/food-court-hint-panic/e001/c001/p001.md",
-                                    "url": "/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table",
-                                    "word_count": 1247,
-                                    "reading_minutes": 5,
+                                    "url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
+                                    "word_count": 837,
+                                    "reading_minutes": 4,
                                     "path_id": "food-court-hint-panic",
                                     "date": "1999-10-23",
                                     "start_time": "12:59",
                                     "location": "Emerald Creek Mall Food Court & Grandpa Walter's Adapted House Near Emerald Creek Mall, Chesapeake, Virginia",
-                                    "excerpt": "Most days of my twenty-one-year-old life, unspoken neurotypical body language flew six feet above my head without leaving a blip on my radar. Sitting across that narrow wood-grain food-court table under the\u2026",
+                                    "excerpt": "Across the narrow wood-grain laminate table under the white peaked skylight canopy of the Emerald Creek Mall food court, four physical variables executed in deliberate sequence right in front of my red plastic\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                    "image_alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                            "alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "food-court-hint-panic"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+                                    "file_path": "paths/food-court-hint-panic/e001/c001/p002.md",
+                                    "url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+                                    "word_count": 944,
+                                    "reading_minutes": 4,
+                                    "path_id": "food-court-hint-panic",
+                                    "date": "2001-05-15",
+                                    "start_time": "12:30",
+                                    "location": "Emerald Creek Blue Tech (Store #421) Employee Breakroom, Chesapeake, Virginia",
+                                    "excerpt": "In the back corner of the Emerald Creek Blue Tech employee breakroom\u2014the one quiet gray Formica table twelve feet clear of the buzzing vending bank and the burnt-popcorn smell of the countertop microwave\u2014a\u2026",
                                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                    "image_alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
+                                    "image_alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
                                     "images": [
                                         {
                                             "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                            "alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
+                                            "alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
                                         }
                                     ],
                                     "image_count": 1,
@@ -2437,49 +2462,75 @@
             "label": "Get Spooked by the Pre-Planned Bedroom Setup & Call Grandpa Walter Home",
             "subtitle": "Realize Tammy planned this entire Saturday sleepover expecting sex after barely one week\u2014stepping back into the hallway on your crutches, phoning Grandpa Walter on the kitchen wall phone for a ride home, and ending things before ever sleeping together.",
             "entry_part": "paths/clinic-papers-spooked-exit/e001/c001/p001.md",
-            "entry_url": "/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1/spooked-by-the-top-drawer-grandpa-s-ten-pm-headlights-and-mallory-s-corner-table",
+            "entry_url": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights",
             "next_crossroads_id": "borderland-three-roads",
             "required_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
             },
-            "part_count": 1,
-            "word_count": 1035,
-            "reading_minutes": 5,
-            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
+            "part_count": 2,
+            "word_count": 1309,
+            "reading_minutes": 6,
+            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
             "eras": [
                 {
                     "era_num": 1,
-                    "era_title": "Era 1",
-                    "era_url": "/raggiesoft-books/books/waystation/paths/clinic-papers-spooked-exit/era-1",
-                    "illustration_count": 1,
-                    "word_count": 1035,
+                    "era_title": "Pinecrest Escape: Calling Grandpa From the Kitchen Wall",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall",
+                    "illustration_count": 2,
+                    "word_count": 1309,
                     "chapters": [
                         {
                             "chap_num": 1,
-                            "chap_title": "Chapter 1",
-                            "chap_url": "/raggiesoft-books/books/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1",
-                            "illustration_count": 1,
-                            "word_count": 1035,
+                            "chap_title": "Chapter 1B: Ten-PM Headlights and Store Four-Twenty-One",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one",
+                            "illustration_count": 2,
+                            "word_count": 1309,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Spooked by the Top Drawer, Grandpa's Ten-PM Headlights, and Mallory's Corner Table",
+                                    "part_title": "Part 1: Spooked by the Top Drawer and Grandpa's Ten-PM Headlights",
                                     "file_path": "paths/clinic-papers-spooked-exit/e001/c001/p001.md",
-                                    "url": "/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1/spooked-by-the-top-drawer-grandpa-s-ten-pm-headlights-and-mallory-s-corner-table",
-                                    "word_count": 1035,
-                                    "reading_minutes": 5,
+                                    "url": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights",
+                                    "word_count": 737,
+                                    "reading_minutes": 3,
                                     "path_id": "clinic-papers-spooked-exit",
                                     "date": "1999-10-30",
                                     "start_time": "21:36",
                                     "location": "Pinecrest Court Off Route 13 & Grandpa Walter's Adapted House Near Emerald Creek Mall, Chesapeake, Virginia",
                                     "excerpt": "Under the dim amber nightstand shade inside Tammy's close, un-air-conditioned nine-by-twelve bedroom, my literal eyes read the bold black clinic headers across her Virginia Medicaid OB/GYN birth-control notes\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                    "image_alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                            "alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+                                    "file_path": "paths/clinic-papers-spooked-exit/e001/c001/p002.md",
+                                    "url": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+                                    "word_count": 572,
+                                    "reading_minutes": 3,
+                                    "path_id": "clinic-papers-spooked-exit",
+                                    "date": "2001-05-15",
+                                    "start_time": "12:30",
+                                    "location": "Emerald Creek Blue Tech (Store #421) Employee Breakroom, Chesapeake, Virginia",
+                                    "excerpt": "In the back corner of the Emerald Creek Blue Tech employee breakroom\u2014twelve feet clear of the loud countertop microwave and buzzing soda machines\u2014a chrome retractable key-reel clinked softly as Mallory Walsh\u2026",
                                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                    "image_alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
+                                    "image_alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
                                     "images": [
                                         {
                                             "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                            "alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
+                                            "alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
                                         }
                                     ],
                                     "image_count": 1,
@@ -2840,50 +2891,77 @@
             "label": "Have Second Thoughts the Day After & End Things Cleanly Tonight",
             "subtitle": "Realize back on familiar kitchen linoleum that one week moved way too fast and peace at home matters more than bedroom rush\u2014phoning Tammy politely after Sunday supper to step back cleanly and never moving out of Grandpa's house.",
             "entry_part": "paths/morning-after-second-thoughts/e001/c001/p001.md",
-            "entry_url": "/waystation/paths/morning-after-second-thoughts/era-1/chapter-1/second-thoughts-around-our-kitchen-table-ending-it-cleanly-and-mallory-s-corner-chair",
+            "entry_url": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly",
             "next_crossroads_id": "borderland-three-roads",
             "required_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "morning-after-second-thoughts"
             },
-            "part_count": 1,
-            "word_count": 934,
-            "reading_minutes": 4,
-            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
+            "part_count": 2,
+            "word_count": 1227,
+            "reading_minutes": 5,
+            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
             "eras": [
                 {
                     "era_num": 1,
-                    "era_title": "Era 1",
-                    "era_url": "/raggiesoft-books/books/waystation/paths/morning-after-second-thoughts/era-1",
-                    "illustration_count": 1,
-                    "word_count": 934,
+                    "era_title": "Chesapeake Choice: Honest Second Thoughts Around Our Kitchen Table",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table",
+                    "illustration_count": 2,
+                    "word_count": 1227,
                     "chapters": [
                         {
                             "chap_num": 1,
-                            "chap_title": "Chapter 1",
-                            "chap_url": "/raggiesoft-books/books/waystation/paths/morning-after-second-thoughts/era-1/chapter-1",
-                            "illustration_count": 1,
-                            "word_count": 934,
+                            "chap_title": "Chapter 1B: Sunday Second Thoughts and Store Four-Twenty-One",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one",
+                            "illustration_count": 2,
+                            "word_count": 1227,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Second Thoughts Around Our Kitchen Table, Ending It Cleanly, and Mallory's Corner Chair",
+                                    "part_title": "Part 1: Second Thoughts Around Our Kitchen Table and Ending Things Cleanly",
                                     "file_path": "paths/morning-after-second-thoughts/e001/c001/p001.md",
-                                    "url": "/waystation/paths/morning-after-second-thoughts/era-1/chapter-1/second-thoughts-around-our-kitchen-table-ending-it-cleanly-and-mallory-s-corner-chair",
-                                    "word_count": 934,
-                                    "reading_minutes": 4,
+                                    "url": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly",
+                                    "word_count": 651,
+                                    "reading_minutes": 3,
                                     "path_id": "morning-after-second-thoughts",
                                     "date": "1999-10-31",
                                     "start_time": "16:10",
-                                    "location": "Grandpa Walter's Adapted House Near Emerald Creek Mall & Blue Tech, Chesapeake, Virginia",
-                                    "excerpt": "By ten minutes past four\u2014with sixteen-year-old Gwen's trig worksheet and Biology flash cards packed neat inside her backpack and two steaming mugs of hot chocolate resting on our sunlit oak kitchen table\u2014that\u2026",
+                                    "location": "Grandpa Walter's Adapted House Near Emerald Creek Mall, Chesapeake, Virginia",
+                                    "excerpt": "Two steaming ceramic mugs of hot chocolate cooled on our sunlit oak kitchen table beside sixteen-year-old Gwen's freshly checked trigonometry worksheet and freshman Biology flash cards\u2014and that dizzy\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                    "image_alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                            "alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "morning-after-second-thoughts"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+                                    "file_path": "paths/morning-after-second-thoughts/e001/c001/p002.md",
+                                    "url": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+                                    "word_count": 576,
+                                    "reading_minutes": 3,
+                                    "path_id": "morning-after-second-thoughts",
+                                    "date": "2001-05-15",
+                                    "start_time": "12:30",
+                                    "location": "Emerald Creek Blue Tech (Store #421) Employee Breakroom, Chesapeake, Virginia",
+                                    "excerpt": "In the quiet back corner of Store Four-Twenty-One's employee breakroom\u2014twelve feet clear of the buzzing vending bank and countertop microwave\u2014Mallory Walsh set her insulated lunch bag down across from my manual\u2026",
                                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                    "image_alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
+                                    "image_alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
                                     "images": [
                                         {
                                             "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                            "alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
+                                            "alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
                                         }
                                     ],
                                     "image_count": 1,
@@ -3260,7 +3338,7 @@
             "label": "Turn Down the Massive Trailer Downgrade & Keep Living at Grandpa's",
             "subtitle": "Point honestly to Grandpa's adapted ramps, four-block work commute, and Route 15's blank Sunday mall column\u2014causing Tammy's sweet mask to crack two years early over losing half her December rent so you walk away free before Saturday.",
             "entry_part": "paths/refuse-trailer-downgrade/e001/c001/p001.md",
-            "entry_url": "/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1/turning-down-the-trailer-downgrade-seeing-the-mask-crack-early-and-mallory-s-corner-chair",
+            "entry_url": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early",
             "next_crossroads_id": "borderland-three-roads",
             "required_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
@@ -3268,43 +3346,71 @@
                 "sunday-morning-after-1999": "keep-dating-toward-november",
                 "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
             },
-            "part_count": 1,
-            "word_count": 998,
-            "reading_minutes": 4,
-            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
+            "part_count": 2,
+            "word_count": 1231,
+            "reading_minutes": 5,
+            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
             "eras": [
                 {
                     "era_num": 1,
-                    "era_title": "Era 1",
-                    "era_url": "/raggiesoft-books/books/waystation/paths/refuse-trailer-downgrade/era-1",
-                    "illustration_count": 1,
-                    "word_count": 998,
+                    "era_title": "Chesapeake Choice: Turning Down the Trailer Lease Downgrade",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade",
+                    "illustration_count": 2,
+                    "word_count": 1231,
                     "chapters": [
                         {
                             "chap_num": 1,
-                            "chap_title": "Chapter 1",
-                            "chap_url": "/raggiesoft-books/books/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1",
-                            "illustration_count": 1,
-                            "word_count": 998,
+                            "chap_title": "Chapter 1B: Plain Math Across the Dinette and Store Four-Twenty-One",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one",
+                            "illustration_count": 2,
+                            "word_count": 1231,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Turning Down the Trailer Downgrade, Seeing the Mask Crack Early, and Mallory's Corner Chair",
+                                    "part_title": "Part 1: Turning Down the Trailer Downgrade and Seeing the Mask Crack Early",
                                     "file_path": "paths/refuse-trailer-downgrade/e001/c001/p001.md",
-                                    "url": "/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1/turning-down-the-trailer-downgrade-seeing-the-mask-crack-early-and-mallory-s-corner-chair",
-                                    "word_count": 998,
-                                    "reading_minutes": 4,
+                                    "url": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early",
+                                    "word_count": 673,
+                                    "reading_minutes": 3,
                                     "path_id": "refuse-trailer-downgrade",
                                     "date": "1999-11-18",
                                     "start_time": "18:52",
                                     "location": "Pinecrest Court Off Route 13 & Grandpa Walter's Adapted House Near Emerald Creek Mall, Chesapeake, Virginia",
                                     "excerpt": "Looking down at Tammy's yellow legal pad beside the completely blank Emerald Creek Mall Sunday column on my folded CVTA Route 15 pocket schedule, my literal brain refused to pretend bad engineering was an\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                    "image_alt": "Under golden November 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                            "alt": "Under golden November 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+                                    "file_path": "paths/refuse-trailer-downgrade/e001/c001/p002.md",
+                                    "url": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+                                    "word_count": 558,
+                                    "reading_minutes": 3,
+                                    "path_id": "refuse-trailer-downgrade",
+                                    "date": "2001-05-15",
+                                    "start_time": "12:30",
+                                    "location": "Emerald Creek Blue Tech (Store #421) Employee Breakroom, Chesapeake, Virginia",
+                                    "excerpt": "In the quiet back corner of Store Four-Twenty-One's employee breakroom\u2014twelve feet clear of the loud countertop microwave and vending machines\u2014a chrome retractable key-reel gave a soft clink as Mallory Walsh\u2026",
                                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                    "image_alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
+                                    "image_alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
                                     "images": [
                                         {
                                             "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                            "alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
+                                            "alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
                                         }
                                     ],
                                     "image_count": 1,
@@ -11875,50 +11981,75 @@
             "id": "food-court-hint-panic",
             "crossroads_id": "emerald-creek-food-court-1999",
             "label": "Catch the Day-One Proposition, Panic & Politely Walk Away",
-            "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014politely declining her number, rolling home up Grandpa Walter's porch ramp, keeping every Blue Tech paycheck, and befriending Mallory Walsh in 2001.",
+            "subtitle": "Recognize Tammy's arched posture and unmistakable bedroom proposition from someone you met thirty-five minutes ago\u2014unlocking your wheelchair brakes, politely declining her number, rolling home up Grandpa Walter's porch ramp, and keeping every Blue Tech paycheck intact.",
             "entry_part": "paths/food-court-hint-panic/e001/c001/p001.md",
-            "entry_url": "/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table",
+            "entry_url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
             "next_crossroads_id": "borderland-three-roads",
             "required_choices": {
                 "emerald-creek-food-court-1999": "food-court-hint-panic"
             },
-            "part_count": 1,
-            "word_count": 1247,
-            "reading_minutes": 5,
-            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
+            "part_count": 2,
+            "word_count": 1781,
+            "reading_minutes": 8,
+            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
             "eras": [
                 {
                     "era_num": 1,
-                    "era_title": "Era 1",
-                    "era_url": "/raggiesoft-books/books/waystation/paths/food-court-hint-panic/era-1",
-                    "illustration_count": 1,
-                    "word_count": 1247,
+                    "era_title": "Emerald Creek Escape: Locking My Own Brakes First",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first",
+                    "illustration_count": 2,
+                    "word_count": 1781,
                     "chapters": [
                         {
                             "chap_num": 1,
-                            "chap_title": "Chapter 1",
-                            "chap_url": "/raggiesoft-books/books/waystation/paths/food-court-hint-panic/era-1/chapter-1",
-                            "illustration_count": 1,
-                            "word_count": 1247,
+                            "chap_title": "Chapter 1B: Four Flat Blocks Home and Store Four-Twenty-One",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one",
+                            "illustration_count": 2,
+                            "word_count": 1781,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Catching the Hint Under the Skylights, Saving Every Check, and Mallory's Corner Table",
+                                    "part_title": "Part 1: Catching the Subtext Under the Skylights and Four Flat Blocks Home",
                                     "file_path": "paths/food-court-hint-panic/e001/c001/p001.md",
-                                    "url": "/waystation/paths/food-court-hint-panic/era-1/chapter-1/catching-the-hint-under-the-skylights-saving-every-check-and-mallory-s-corner-table",
-                                    "word_count": 1247,
-                                    "reading_minutes": 5,
+                                    "url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-1-catching-the-subtext-under-the-skylights-and-four-flat-blocks-home",
+                                    "word_count": 837,
+                                    "reading_minutes": 4,
                                     "path_id": "food-court-hint-panic",
                                     "date": "1999-10-23",
                                     "start_time": "12:59",
                                     "location": "Emerald Creek Mall Food Court & Grandpa Walter's Adapted House Near Emerald Creek Mall, Chesapeake, Virginia",
-                                    "excerpt": "Most days of my twenty-one-year-old life, unspoken neurotypical body language flew six feet above my head without leaving a blip on my radar. Sitting across that narrow wood-grain food-court table under the\u2026",
+                                    "excerpt": "Across the narrow wood-grain laminate table under the white peaked skylight canopy of the Emerald Creek Mall food court, four physical variables executed in deliberate sequence right in front of my red plastic\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                    "image_alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                            "alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "food-court-hint-panic"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+                                    "file_path": "paths/food-court-hint-panic/e001/c001/p002.md",
+                                    "url": "/waystation/paths/food-court-hint-panic/emerald-creek-escape-locking-my-own-brakes-first/chapter-1b-four-flat-blocks-home-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+                                    "word_count": 944,
+                                    "reading_minutes": 4,
+                                    "path_id": "food-court-hint-panic",
+                                    "date": "2001-05-15",
+                                    "start_time": "12:30",
+                                    "location": "Emerald Creek Blue Tech (Store #421) Employee Breakroom, Chesapeake, Virginia",
+                                    "excerpt": "In the back corner of the Emerald Creek Blue Tech employee breakroom\u2014the one quiet gray Formica table twelve feet clear of the buzzing vending bank and the burnt-popcorn smell of the countertop microwave\u2014a\u2026",
                                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                    "image_alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
+                                    "image_alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
                                     "images": [
                                         {
                                             "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                            "alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
+                                            "alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
                                         }
                                     ],
                                     "image_count": 1,
@@ -12306,49 +12437,75 @@
             "label": "Get Spooked by the Pre-Planned Bedroom Setup & Call Grandpa Walter Home",
             "subtitle": "Realize Tammy planned this entire Saturday sleepover expecting sex after barely one week\u2014stepping back into the hallway on your crutches, phoning Grandpa Walter on the kitchen wall phone for a ride home, and ending things before ever sleeping together.",
             "entry_part": "paths/clinic-papers-spooked-exit/e001/c001/p001.md",
-            "entry_url": "/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1/spooked-by-the-top-drawer-grandpa-s-ten-pm-headlights-and-mallory-s-corner-table",
+            "entry_url": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights",
             "next_crossroads_id": "borderland-three-roads",
             "required_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
             },
-            "part_count": 1,
-            "word_count": 1035,
-            "reading_minutes": 5,
-            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
+            "part_count": 2,
+            "word_count": 1309,
+            "reading_minutes": 6,
+            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
             "eras": [
                 {
                     "era_num": 1,
-                    "era_title": "Era 1",
-                    "era_url": "/raggiesoft-books/books/waystation/paths/clinic-papers-spooked-exit/era-1",
-                    "illustration_count": 1,
-                    "word_count": 1035,
+                    "era_title": "Pinecrest Escape: Calling Grandpa From the Kitchen Wall",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall",
+                    "illustration_count": 2,
+                    "word_count": 1309,
                     "chapters": [
                         {
                             "chap_num": 1,
-                            "chap_title": "Chapter 1",
-                            "chap_url": "/raggiesoft-books/books/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1",
-                            "illustration_count": 1,
-                            "word_count": 1035,
+                            "chap_title": "Chapter 1B: Ten-PM Headlights and Store Four-Twenty-One",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one",
+                            "illustration_count": 2,
+                            "word_count": 1309,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Spooked by the Top Drawer, Grandpa's Ten-PM Headlights, and Mallory's Corner Table",
+                                    "part_title": "Part 1: Spooked by the Top Drawer and Grandpa's Ten-PM Headlights",
                                     "file_path": "paths/clinic-papers-spooked-exit/e001/c001/p001.md",
-                                    "url": "/waystation/paths/clinic-papers-spooked-exit/era-1/chapter-1/spooked-by-the-top-drawer-grandpa-s-ten-pm-headlights-and-mallory-s-corner-table",
-                                    "word_count": 1035,
-                                    "reading_minutes": 5,
+                                    "url": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-1-spooked-by-the-top-drawer-and-grandpa-s-ten-pm-headlights",
+                                    "word_count": 737,
+                                    "reading_minutes": 3,
                                     "path_id": "clinic-papers-spooked-exit",
                                     "date": "1999-10-30",
                                     "start_time": "21:36",
                                     "location": "Pinecrest Court Off Route 13 & Grandpa Walter's Adapted House Near Emerald Creek Mall, Chesapeake, Virginia",
                                     "excerpt": "Under the dim amber nightstand shade inside Tammy's close, un-air-conditioned nine-by-twelve bedroom, my literal eyes read the bold black clinic headers across her Virginia Medicaid OB/GYN birth-control notes\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                    "image_alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                            "alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "clinic-papers-spooked-exit"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+                                    "file_path": "paths/clinic-papers-spooked-exit/e001/c001/p002.md",
+                                    "url": "/waystation/paths/clinic-papers-spooked-exit/pinecrest-escape-calling-grandpa-from-the-kitchen-wall/chapter-1b-ten-pm-headlights-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+                                    "word_count": 572,
+                                    "reading_minutes": 3,
+                                    "path_id": "clinic-papers-spooked-exit",
+                                    "date": "2001-05-15",
+                                    "start_time": "12:30",
+                                    "location": "Emerald Creek Blue Tech (Store #421) Employee Breakroom, Chesapeake, Virginia",
+                                    "excerpt": "In the back corner of the Emerald Creek Blue Tech employee breakroom\u2014twelve feet clear of the loud countertop microwave and buzzing soda machines\u2014a chrome retractable key-reel clinked softly as Mallory Walsh\u2026",
                                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                    "image_alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
+                                    "image_alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
                                     "images": [
                                         {
                                             "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                            "alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
+                                            "alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
                                         }
                                     ],
                                     "image_count": 1,
@@ -12709,50 +12866,77 @@
             "label": "Have Second Thoughts the Day After & End Things Cleanly Tonight",
             "subtitle": "Realize back on familiar kitchen linoleum that one week moved way too fast and peace at home matters more than bedroom rush\u2014phoning Tammy politely after Sunday supper to step back cleanly and never moving out of Grandpa's house.",
             "entry_part": "paths/morning-after-second-thoughts/e001/c001/p001.md",
-            "entry_url": "/waystation/paths/morning-after-second-thoughts/era-1/chapter-1/second-thoughts-around-our-kitchen-table-ending-it-cleanly-and-mallory-s-corner-chair",
+            "entry_url": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly",
             "next_crossroads_id": "borderland-three-roads",
             "required_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
                 "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
                 "sunday-morning-after-1999": "morning-after-second-thoughts"
             },
-            "part_count": 1,
-            "word_count": 934,
-            "reading_minutes": 4,
-            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
+            "part_count": 2,
+            "word_count": 1227,
+            "reading_minutes": 5,
+            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
             "eras": [
                 {
                     "era_num": 1,
-                    "era_title": "Era 1",
-                    "era_url": "/raggiesoft-books/books/waystation/paths/morning-after-second-thoughts/era-1",
-                    "illustration_count": 1,
-                    "word_count": 934,
+                    "era_title": "Chesapeake Choice: Honest Second Thoughts Around Our Kitchen Table",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table",
+                    "illustration_count": 2,
+                    "word_count": 1227,
                     "chapters": [
                         {
                             "chap_num": 1,
-                            "chap_title": "Chapter 1",
-                            "chap_url": "/raggiesoft-books/books/waystation/paths/morning-after-second-thoughts/era-1/chapter-1",
-                            "illustration_count": 1,
-                            "word_count": 934,
+                            "chap_title": "Chapter 1B: Sunday Second Thoughts and Store Four-Twenty-One",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one",
+                            "illustration_count": 2,
+                            "word_count": 1227,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Second Thoughts Around Our Kitchen Table, Ending It Cleanly, and Mallory's Corner Chair",
+                                    "part_title": "Part 1: Second Thoughts Around Our Kitchen Table and Ending Things Cleanly",
                                     "file_path": "paths/morning-after-second-thoughts/e001/c001/p001.md",
-                                    "url": "/waystation/paths/morning-after-second-thoughts/era-1/chapter-1/second-thoughts-around-our-kitchen-table-ending-it-cleanly-and-mallory-s-corner-chair",
-                                    "word_count": 934,
-                                    "reading_minutes": 4,
+                                    "url": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-1-second-thoughts-around-our-kitchen-table-and-ending-things-cleanly",
+                                    "word_count": 651,
+                                    "reading_minutes": 3,
                                     "path_id": "morning-after-second-thoughts",
                                     "date": "1999-10-31",
                                     "start_time": "16:10",
-                                    "location": "Grandpa Walter's Adapted House Near Emerald Creek Mall & Blue Tech, Chesapeake, Virginia",
-                                    "excerpt": "By ten minutes past four\u2014with sixteen-year-old Gwen's trig worksheet and Biology flash cards packed neat inside her backpack and two steaming mugs of hot chocolate resting on our sunlit oak kitchen table\u2014that\u2026",
+                                    "location": "Grandpa Walter's Adapted House Near Emerald Creek Mall, Chesapeake, Virginia",
+                                    "excerpt": "Two steaming ceramic mugs of hot chocolate cooled on our sunlit oak kitchen table beside sixteen-year-old Gwen's freshly checked trigonometry worksheet and freshman Biology flash cards\u2014and that dizzy\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                    "image_alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                            "alt": "Under golden late-October 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "morning-after-second-thoughts"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+                                    "file_path": "paths/morning-after-second-thoughts/e001/c001/p002.md",
+                                    "url": "/waystation/paths/morning-after-second-thoughts/chesapeake-choice-honest-second-thoughts-around-our-kitchen-table/chapter-1b-sunday-second-thoughts-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+                                    "word_count": 576,
+                                    "reading_minutes": 3,
+                                    "path_id": "morning-after-second-thoughts",
+                                    "date": "2001-05-15",
+                                    "start_time": "12:30",
+                                    "location": "Emerald Creek Blue Tech (Store #421) Employee Breakroom, Chesapeake, Virginia",
+                                    "excerpt": "In the quiet back corner of Store Four-Twenty-One's employee breakroom\u2014twelve feet clear of the buzzing vending bank and countertop microwave\u2014Mallory Walsh set her insulated lunch bag down across from my manual\u2026",
                                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                    "image_alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
+                                    "image_alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
                                     "images": [
                                         {
                                             "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                            "alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
+                                            "alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
                                         }
                                     ],
                                     "image_count": 1,
@@ -13129,7 +13313,7 @@
             "label": "Turn Down the Massive Trailer Downgrade & Keep Living at Grandpa's",
             "subtitle": "Point honestly to Grandpa's adapted ramps, four-block work commute, and Route 15's blank Sunday mall column\u2014causing Tammy's sweet mask to crack two years early over losing half her December rent so you walk away free before Saturday.",
             "entry_part": "paths/refuse-trailer-downgrade/e001/c001/p001.md",
-            "entry_url": "/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1/turning-down-the-trailer-downgrade-seeing-the-mask-crack-early-and-mallory-s-corner-chair",
+            "entry_url": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early",
             "next_crossroads_id": "borderland-three-roads",
             "required_choices": {
                 "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
@@ -13137,43 +13321,71 @@
                 "sunday-morning-after-1999": "keep-dating-toward-november",
                 "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
             },
-            "part_count": 1,
-            "word_count": 998,
-            "reading_minutes": 4,
-            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
+            "part_count": 2,
+            "word_count": 1231,
+            "reading_minutes": 5,
+            "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
             "eras": [
                 {
                     "era_num": 1,
-                    "era_title": "Era 1",
-                    "era_url": "/raggiesoft-books/books/waystation/paths/refuse-trailer-downgrade/era-1",
-                    "illustration_count": 1,
-                    "word_count": 998,
+                    "era_title": "Chesapeake Choice: Turning Down the Trailer Lease Downgrade",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade",
+                    "illustration_count": 2,
+                    "word_count": 1231,
                     "chapters": [
                         {
                             "chap_num": 1,
-                            "chap_title": "Chapter 1",
-                            "chap_url": "/raggiesoft-books/books/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1",
-                            "illustration_count": 1,
-                            "word_count": 998,
+                            "chap_title": "Chapter 1B: Plain Math Across the Dinette and Store Four-Twenty-One",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one",
+                            "illustration_count": 2,
+                            "word_count": 1231,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Turning Down the Trailer Downgrade, Seeing the Mask Crack Early, and Mallory's Corner Chair",
+                                    "part_title": "Part 1: Turning Down the Trailer Downgrade and Seeing the Mask Crack Early",
                                     "file_path": "paths/refuse-trailer-downgrade/e001/c001/p001.md",
-                                    "url": "/waystation/paths/refuse-trailer-downgrade/era-1/chapter-1/turning-down-the-trailer-downgrade-seeing-the-mask-crack-early-and-mallory-s-corner-chair",
-                                    "word_count": 998,
-                                    "reading_minutes": 4,
+                                    "url": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-1-turning-down-the-trailer-downgrade-and-seeing-the-mask-crack-early",
+                                    "word_count": 673,
+                                    "reading_minutes": 3,
                                     "path_id": "refuse-trailer-downgrade",
                                     "date": "1999-11-18",
                                     "start_time": "18:52",
                                     "location": "Pinecrest Court Off Route 13 & Grandpa Walter's Adapted House Near Emerald Creek Mall, Chesapeake, Virginia",
                                     "excerpt": "Looking down at Tammy's yellow legal pad beside the completely blank Emerald Creek Mall Sunday column on my folded CVTA Route 15 pocket schedule, my literal brain refused to pretend bad engineering was an\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                    "image_alt": "Under golden November 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p005_walter_adapted_home_ramp.jpg",
+                                            "alt": "Under golden November 1999 autumn maple and oak trees in Chesapeake near Emerald Creek Mall, Grandpa Walter Lennox's clean two-story brick-and-siding family home features a sturdy gray-painted wooden 1:12 covered front-porch wheelchair ramp sloping smoothly down to the concrete driveway beside his silver-tan four-door sedan."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "refuse-trailer-downgrade"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Store Four-Twenty-One's New Supervisor, Ring-Protected Memory, and Mallory's Ethical Pin",
+                                    "file_path": "paths/refuse-trailer-downgrade/e001/c001/p002.md",
+                                    "url": "/waystation/paths/refuse-trailer-downgrade/chesapeake-choice-turning-down-the-trailer-lease-downgrade/chapter-1b-plain-math-across-the-dinette-and-store-four-twenty-one/part-2-store-four-twenty-one-s-new-supervisor-ring-protected-memory-and-mallory-s-ethical-pin",
+                                    "word_count": 558,
+                                    "reading_minutes": 3,
+                                    "path_id": "refuse-trailer-downgrade",
+                                    "date": "2001-05-15",
+                                    "start_time": "12:30",
+                                    "location": "Emerald Creek Blue Tech (Store #421) Employee Breakroom, Chesapeake, Virginia",
+                                    "excerpt": "In the quiet back corner of Store Four-Twenty-One's employee breakroom\u2014twelve feet clear of the loud countertop microwave and vending machines\u2014a chrome retractable key-reel gave a soft clink as Mallory Walsh\u2026",
                                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                    "image_alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
+                                    "image_alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest.",
                                     "images": [
                                         {
                                             "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p008_mallory_breakroom_quantum_os.jpg",
-                                            "alt": "Warm 2001 Emerald Creek Blue Tech employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
+                                            "alt": "Warm May 2001 Emerald Creek Blue Tech Store #421 employee breakroom scene at a quiet corner Formica table beside gray staff lockers, corkboard schedules, and a countertop microwave: twenty-three-year-old Computers and Software Shift Supervisor Mallory Walsh sits on the left with copper-auburn hair in a ponytail, a blue ballpoint pen tucked behind her right ear, thin silver wire-rimmed glasses, royal-blue supervisor polo, and tan khaki chinos with a retractable override key-reel, gesturing animatedly beside a silver Quantum OS 2000 Professional CD-ROM jewel case while Nolan Lennox sits across from her in his manual wheelchair with his two matte-silver single-tube Lofstrand forearm crutches stowed upright in the black canvas back pocket behind his backrest."
                                         }
                                     ],
                                     "image_count": 1,
@@ -21698,5 +21910,5 @@
             ]
         }
     },
-    "content_revision": "35c2aa70ede4"
+    "content_revision": "bf5ee576844e"
 }
