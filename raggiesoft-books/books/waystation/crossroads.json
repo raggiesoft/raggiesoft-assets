@@ -2,7 +2,7 @@
     "crossroads": [
         {
             "id": "emerald-creek-food-court-1999",
-            "trigger_part": "e001/c001/p001.md",
+            "trigger_part": "e001/c001/p002.md",
             "kicker": "Story Crossroads • Saturday, October 23, 1999, 12:58 PM — Emerald Creek Mall Food Court",
             "title": "\"Ready for Everything\" Over Mall Fries: Catch the Proposition or Take It Literally?",
             "prompt": "Thirty-five minutes after asking twenty-one-year-old Nolan Lennox about a nine-dollar rabbit-ear antenna in Aisle Four, Tammy sweeps her hair back, slides her baby-blue cardigan open off her shoulders, arches her spine across their food-court trays, and locks eyes with Nolan to say: \"Just so you know, Nolan... I'm ready for everything.\" Does Nolan catch what she is actually offering and panic, or miss the subtext completely?",
@@ -14,7 +14,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/food-court-hint-panic",
                     "entry_part": "paths/food-court-hint-panic/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Denise Carter",
                         "Norfolk Pathfinder Terminal",
@@ -31,7 +31,7 @@
                     "label": "Miss the Hint Completely — Think She Means Wheelchair Lifts & Take Her Number",
                     "subtitle": "Assume \"ready for everything\" means waiting thirty seconds on CVTA wheelchair lifts, sliding mall chairs out of the way, and accepting Gwen and Grandpa Walter—grinning earnestly and taking Tammy's phone number on a paper napkin.",
                     "source_type": "inline_continuation",
-                    "entry_part": "e001/c001/p002.md",
+                    "entry_part": "e001/c001/p003.md",
                     "forbidden_terms": [
                         "Puget Sound General Hospital",
                         "Pasco Intermodal Terminal",
@@ -42,7 +42,7 @@
         },
         {
             "id": "pinecrest-clinic-papers-1999",
-            "trigger_part": "e001/c001/p003.md",
+            "trigger_part": "e001/c001/p004.md",
             "kicker": "Story Crossroads • Saturday, October 30, 1999, 9:35 PM — Pinecrest Court Back Bedroom",
             "title": "Pre-Folded Birth-Control & STI Papers in the Top Drawer: Get Spooked or Stay?",
             "prompt": "One week after meeting at Blue Tech—having invited Nolan to stay over since CVTA Route 15 runs zero Sunday buses into Emerald Creek Mall—Tammy leads twenty-one-year-old Nolan into her warm back bedroom and pulls pre-folded Virginia Medicaid birth-control and clean STI lab papers straight out of her top dresser drawer.",
@@ -54,7 +54,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/clinic-papers-spooked-exit",
                     "entry_part": "paths/clinic-papers-spooked-exit/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Denise Carter",
                         "Norfolk Pathfinder Terminal",
@@ -71,7 +71,7 @@
                     "label": "Let the Printed Clinic Papers Calm Your Nerves & Stay the Night",
                     "subtitle": "Trust the verified black-and-white clinic documentation under the bedside lamp—letting Tammy prop your silver forearm crutches beside the dresser and click off the light for your first night away from family.",
                     "source_type": "inline_continuation",
-                    "entry_part": "e001/c001/p004.md",
+                    "entry_part": "e001/c001/p005.md",
                     "forbidden_terms": [
                         "Puget Sound General Hospital",
                         "Pasco Intermodal Terminal",
@@ -82,7 +82,7 @@
         },
         {
             "id": "sunday-morning-after-1999",
-            "trigger_part": "e001/c001/p004.md",
+            "trigger_part": "e001/c001/p005.md",
             "kicker": "Story Crossroads • Sunday, October 31, 1999, 4:00 PM — Grandpa Walter's Kitchen, Chesapeake",
             "title": "The Day After Nolan's First Time: Have Honest Second Thoughts or Keep Dating Tammy?",
             "prompt": "After Grandpa Walter and Gwen drive down Route 13 Sunday morning to pick Nolan up—and Nolan spends the afternoon back at their adapted home checking Gwen's straight-A freshman homework—Nolan turns last night's unfamiliar ceiling tiles and Tammy's Day-One confession over inside his head.",
@@ -94,7 +94,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/morning-after-second-thoughts",
                     "entry_part": "paths/morning-after-second-thoughts/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Denise Carter",
                         "Norfolk Pathfinder Terminal",
@@ -111,7 +111,7 @@
                     "label": "Stay Together Through November Toward Tammy's Lease Talk",
                     "subtitle": "Feel proud and flattered that a soft-spoken woman chose you—continuing to ride the weekday Route 15 cutback down to Pinecrest Court after shifts until Tammy pulls out a yellow legal pad three weeks later.",
                     "source_type": "inline_continuation",
-                    "entry_part": "e001/c001/p005.md",
+                    "entry_part": "e001/c001/p006.md",
                     "forbidden_terms": [
                         "Puget Sound General Hospital",
                         "Pasco Intermodal Terminal",
@@ -122,7 +122,7 @@
         },
         {
             "id": "pinecrest-trailer-downgrade-1999",
-            "trigger_part": "e001/c001/p005.md",
+            "trigger_part": "e001/c001/p006.md",
             "kicker": "Story Crossroads • Thursday, November 18, 1999, 6:50 PM — Pinecrest Court Dinette",
             "title": "Adapted Two-Story House vs. Un-Cooled Trailer & Blank Sunday Buses: Refuse or Sign?",
             "prompt": "Across her tiny Formica dinette, Tammy asks Nolan to move out of Grandpa Walter's nearly 3,000-square-foot adapted home—with its permitted 1:12 driveway ramp, curbless roll-in bath, and 8-minute roll to Blue Tech—to co-sign onto an un-air-conditioned 12-by-46-foot trailer with 90-minute weekday bus transfers and a completely blank Sunday Emerald Creek Mall schedule on CVTA Route 15.",
@@ -134,7 +134,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/refuse-trailer-downgrade",
                     "entry_part": "paths/refuse-trailer-downgrade/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Denise Carter",
                         "Norfolk Pathfinder Terminal",
@@ -150,7 +150,7 @@
                     "label": "Agree to Split Lot Rent & Meet Mr. Pruitt on Saturday Morning",
                     "subtitle": "Convince yourself that helping split Tammy's modest rent inside the park's fourteen-day guest rule is what grown-up boyfriends do—bringing two Blue Tech paystubs to Mr. Pruitt's office beside his scrap-plywood ramp.",
                     "source_type": "inline_continuation",
-                    "entry_part": "e001/c001/p006.md",
+                    "entry_part": "e001/c001/p007.md",
                     "forbidden_terms": [
                         "Puget Sound General Hospital",
                         "Pasco Intermodal Terminal",
@@ -161,7 +161,7 @@
         },
         {
             "id": "norfolk-pathfinder-terminal-2001",
-            "trigger_part": "e001/c001/p010.md",
+            "trigger_part": "e001/c001/p011.md",
             "kicker": "Story Crossroads • Tuesday, August 21, 2001, 9:50 AM — 1961 Norfolk Pathfinder Terminal",
             "title": "Inside the Monticello Locker Alcove: Does Nolan Reject Tammy Now or Wait While She Buys Tickets?",
             "prompt": "Wheeled six feet behind the thick concrete column into the recessed steel coin-locker alcove leading to the 1961 Monticello Avenue terminal's separate Men's and Women's restrooms—shielded from concourse security by the lockers, Tammy's back, and her open baby-blue cardigan wings—twenty-three-year-old Nolan Lennox faces Tammy's ultimate trump card: a silent two-second flash beneath her braless shelf-bra camisole and a soft Week-One promise of zero yelling in Seattle plus a payphone call to Blue Tech in Richmond. Every option opens a complete, coequal story route.",
@@ -171,7 +171,7 @@
                     "label": "Reject Tammy's Promise & Roll Out Before She Buys Tickets",
                     "subtitle": "Realize peaceful, yell-free hugs with Gwen beat empty promises every time—rolling straight out from behind the lockers into plain view of the waiting room to lock your wheelchair brakes, tell Tammy you're breaking up for good, and head back home to Gwen and Grandpa Walter in Emerald Creek.",
                     "source_type": "inline_continuation",
-                    "entry_part": "e001/c001/p011.md",
+                    "entry_part": "e001/c001/p012.md",
                     "forbidden_terms": [
                         "Federal Trade Corps",
                         "St. Louis Municipal Airport",
@@ -209,7 +209,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/ticket-snap-refuse-boarding",
                     "entry_part": "paths/ticket-snap-refuse-boarding/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Federal Trade Corps",
                         "St. Louis Municipal Airport",
@@ -247,7 +247,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/hampton-cvta-escape",
                     "entry_part": "paths/hampton-cvta-escape/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Federal Trade Corps",
                         "St. Louis Municipal Airport",
@@ -284,7 +284,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/newport-news-ft-eustis-escape",
                     "entry_part": "paths/newport-news-ft-eustis-escape/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Federal Trade Corps",
                         "St. Louis Municipal Airport",
@@ -321,7 +321,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/williamsburg-ctta-escape",
                     "entry_part": "paths/williamsburg-ctta-escape/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Federal Trade Corps",
                         "St. Louis Municipal Airport",
@@ -358,7 +358,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/richmond-call-escape",
                     "entry_part": "paths/richmond-call-escape/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Federal Trade Corps",
                         "St. Louis Municipal Airport",
@@ -395,7 +395,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/roanoke-call-escape",
                     "entry_part": "paths/roanoke-call-escape/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Federal Trade Corps",
                         "St. Louis Municipal Airport",
@@ -432,7 +432,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/bristol-state-line-escape",
                     "entry_part": "paths/bristol-state-line-escape/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "St. Louis Municipal Airport",
                         "Pasco Intermodal Terminal",
@@ -468,7 +468,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/nashville-payphone-escape",
                     "entry_part": "paths/nashville-payphone-escape/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "St. Louis Municipal Airport",
                         "Pasco Intermodal Terminal",
@@ -504,7 +504,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/st-louis-airport-escape",
                     "entry_part": "paths/st-louis-airport-escape/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Pasco Intermodal Terminal",
                         "Puget Sound General Hospital",
@@ -539,7 +539,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/colby-prairie-escape",
                     "entry_part": "paths/colby-prairie-escape/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Pasco Intermodal Terminal",
                         "Puget Sound General Hospital",
@@ -574,7 +574,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/denver-mile-high-escape",
                     "entry_part": "paths/denver-mile-high-escape/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p012.md",
+                    "rejoin_part": "e001/c001/p013.md",
                     "forbidden_terms": [
                         "Pasco Intermodal Terminal",
                         "Puget Sound General Hospital",
@@ -609,7 +609,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/salt-lake-ulcer-escape",
                     "entry_part": "paths/salt-lake-ulcer-escape/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p018.md",
+                    "rejoin_part": "e001/c001/p019.md",
                     "forbidden_terms": [
                         "Puget Sound General Hospital",
                         "Pasco Intermodal Terminal",
@@ -643,7 +643,7 @@
                     "source_type": "paths_dir",
                     "source_dir": "paths/pasco-early-intercept",
                     "entry_part": "paths/pasco-early-intercept/e001/c001/p001.md",
-                    "rejoin_part": "e001/c001/p018.md",
+                    "rejoin_part": "e001/c001/p019.md",
                     "forbidden_terms": [
                         "Puget Sound General Hospital",
                         "RCW 9A.44.050",
