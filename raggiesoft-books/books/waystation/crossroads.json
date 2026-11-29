@@ -40,13 +40,13 @@
             "id": "norfolk-bay-four-boarding-2001",
             "trigger_part": "paths/norfolk-ticket-counter/e001/c001/p001.md",
             "kicker": "Story Crossroads • Tuesday, August 21, 2001, 9:56 AM — Gate Four, Norfolk Pathfinder Terminal",
-            "title": "Paid Tickets and Four Steep Steps: Does Tammy Snap or Keep Her Week-One Voice?",
-            "prompt": "With two freshly printed ninety-nine-dollar Seattle ticket folders in Tammy's hand, the Gate Four driver shakes his head at Nolan's manual wheelchair: nobody called corporate forty-eight hours ahead for a hydraulic lift, meaning Nolan's chair must ride folded in the luggage bay while he climbs four steep aluminum steps on his forearm crutches. What Tammy says next decides whether Nolan steps aboard.",
+            "title": "Time to Put the Wheelchair Under the Bus: Does Nolan Board at Gate Four or Refuse From His Chair?",
+            "prompt": "With two freshly printed ninety-nine-dollar Seattle ticket folders in Tammy's hand, the Gate Four driver opens the underbelly luggage bay: nobody called corporate forty-eight hours ahead for a hydraulic lift, meaning it is time right now to fold Nolan's wheelchair underneath the bus while he climbs four steep aluminum steps. Still sitting in his manual wheelchair beside the open bay, Nolan hears Tammy's next words and decides whether to board.",
             "options": [
                 {
                     "id": "ticket-snap-refuse-boarding",
-                    "label": "Tammy Snaps at Gate Four — Refuse to Board & Go Home",
-                    "subtitle": "The instant Tammy drops her sweet voice and snaps at you in front of the boarding queue, wake up to the lie, ask the driver to pull your wheelchair back out of the luggage bay, and roll straight back inside the waiting room to break up for good and go home.",
+                    "label": "Tammy Snaps by the Luggage Bay — Stay in Your Chair & Go Home",
+                    "subtitle": "The instant Tammy drops her sweet voice and snaps at you to get out of your wheelchair so they can shove it under the bus, lock your brakes right where you sit, refuse to hand over your chair or board, and roll straight back inside the waiting room to break up for good and go home.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/ticket-snap-refuse-boarding",
                     "entry_part": "paths/ticket-snap-refuse-boarding/e001/c001/p001.md",
@@ -61,8 +61,8 @@
                 },
                 {
                     "id": "seattle-pathfinder-exodus",
-                    "label": "Tammy Keeps Her Sweet Week-One Voice — Board the Pathfinder",
-                    "subtitle": "Reassured by Tammy's warm, patient Week-One smile—apologizing to the driver, carrying your metal footrests, and promising to call Blue Tech together in Richmond and ask the desk for a lift coach—trust her word and climb the four steep aluminum steps onto Gate Four.",
+                    "label": "Tammy Keeps Her Sweet Week-One Voice — Let Them Load Your Chair & Board",
+                    "subtitle": "Reassured by Tammy's warm, patient Week-One smile beside your wheelchair—apologizing to the driver and promising to call Blue Tech together in Richmond and ask the desk for a lift coach—stand onto your crutches so your wheelchair goes under the bus and climb aboard Gate Four.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/seattle-pathfinder-exodus",
                     "entry_part": "paths/seattle-pathfinder-exodus/e001/c001/p001.md",
