@@ -2246,13 +2246,27 @@ function initOceanViewReader() {
         }
         const meta = getSavedOfflineBooksMeta();
         delete meta[slug];
+        if (window.__rsOfflineUpdatesMap) {
+            delete window.__rsOfflineUpdatesMap[slug];
+        }
         setSavedOfflineBooksMeta(meta);
         syncOfflineButtonsAndBadges();
         refreshOfflineStorageSummary();
+        if (typeof window.__rsRefreshSettingsOfflineRows === 'function') {
+            window.__rsRefreshSettingsOfflineRows();
+        }
     }
 
     window.rsSaveBookOffline = downloadBookForOffline;
     window.rsRemoveBookOffline = removeBookFromOffline;
+    window.rsCheckOfflineBookUpdates = checkForOfflineBookUpdates;
+
+    if (!window.__rsOnlineUpdateListenerBound) {
+        window.__rsOnlineUpdateListenerBound = true;
+        window.addEventListener('online', () => {
+            checkForOfflineBookUpdates();
+        });
+    }
 
     // Bind one-tap `[data-rs-save-offline]` buttons on `/<series>` and `/<series>/toc`
     document.querySelectorAll('[data-rs-save-offline]').forEach((btn) => {
@@ -2277,14 +2291,16 @@ function initOceanViewReader() {
 
     syncOfflineButtonsAndBadges();
     refreshOfflineStorageSummary();
+    checkForOfflineBookUpdates();
 
     if (libraryList && libraryList.children.length === 0) {
         const cdnBase = (document.body && document.body.dataset && document.body.dataset.cdnUrl) || 'https://assets.raggiesoft.com';
-        fetch(`${cdnBase}/raggiesoft-books/books/catalog.json`)
+        fetch(`${cdnBase}/raggiesoft-books/books/catalog.json`, { mode: 'cors', cache: 'no-cache' })
             .then((res) => res.json())
             .then((books) => {
                 let hiddenBooks = [];
                 try { hiddenBooks = JSON.parse(localStorage.getItem('rs-hidden-books') || '[]'); } catch (e) {}
+                const rowSyncCallbacks = [];
 
                 books.forEach((book) => {
                     const isHidden = hiddenBooks.includes(book.slug);
@@ -2306,21 +2322,50 @@ function initOceanViewReader() {
                     infoCol.appendChild(subDiv);
 
                     const controlsCol = document.createElement('div');
-                    controlsCol.style.cssText = 'display: inline-flex; align-items: center; gap: 0.65rem; flex-shrink: 0;';
+                    controlsCol.style.cssText = 'display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; flex-shrink: 0;';
+
+                    const updateCopyBtn = document.createElement('button');
+                    updateCopyBtn.type = 'button';
+                    updateCopyBtn.className = 'rs-btn rs-btn-update-ready';
+                    updateCopyBtn.style.cssText = 'padding: 0.35rem 0.7rem; font-size: 0.78rem; display: none;';
+                    updateCopyBtn.textContent = 'Update Copy';
 
                     const offlineBtn = document.createElement('button');
                     offlineBtn.type = 'button';
                     offlineBtn.className = 'rs-btn';
                     offlineBtn.style.cssText = 'padding: 0.35rem 0.7rem; font-size: 0.78rem; font-weight: 700;';
                     const syncRowOfflineBtn = () => {
-                        const savedNow = Boolean(getSavedOfflineBooksMeta()[book.slug]);
+                        const savedEntry = getSavedOfflineBooksMeta()[book.slug];
+                        const savedNow = Boolean(savedEntry);
+                        const upd = savedNow && window.__rsOfflineUpdatesMap ? window.__rsOfflineUpdatesMap[book.slug] : null;
                         offlineBtn.textContent = savedNow ? 'Remove Offline' : 'Save Offline';
-                        subDiv.textContent = savedNow ? 'Saved on this device for offline reading' : 'Streams online as you read';
+                        if (upd) {
+                            updateCopyBtn.style.display = 'inline-flex';
+                            updateCopyBtn.textContent = `Update (${upd.detailLabel})`;
+                            subDiv.textContent = `Update available (${upd.detailLabel}) • Your reading spot & notes stay safe`;
+                        } else {
+                            updateCopyBtn.style.display = 'none';
+                            subDiv.textContent = savedNow ? 'Saved on this device for offline reading' : 'Streams online as you read';
+                        }
                     };
+                    rowSyncCallbacks.push(syncRowOfflineBtn);
                     syncRowOfflineBtn();
+
+                    updateCopyBtn.addEventListener('click', async () => {
+                        updateCopyBtn.disabled = true;
+                        offlineBtn.disabled = true;
+                        await downloadBookForOffline(book.slug, book.title, (msg) => {
+                            subDiv.textContent = msg;
+                            updateCopyBtn.textContent = 'Updating…';
+                        });
+                        updateCopyBtn.disabled = false;
+                        offlineBtn.disabled = false;
+                        syncRowOfflineBtn();
+                    });
 
                     offlineBtn.addEventListener('click', async () => {
                         offlineBtn.disabled = true;
+                        updateCopyBtn.disabled = true;
                         const savedNow = Boolean(getSavedOfflineBooksMeta()[book.slug]);
                         if (savedNow) {
                             offlineBtn.textContent = 'Removing…';
@@ -2332,6 +2377,7 @@ function initOceanViewReader() {
                             });
                         }
                         offlineBtn.disabled = false;
+                        updateCopyBtn.disabled = false;
                         syncRowOfflineBtn();
                     });
 
@@ -2380,12 +2426,17 @@ function initOceanViewReader() {
                     label.appendChild(checkbox);
                     label.appendChild(slider);
 
+                    controlsCol.appendChild(updateCopyBtn);
                     controlsCol.appendChild(offlineBtn);
                     controlsCol.appendChild(label);
                     item.appendChild(infoCol);
                     item.appendChild(controlsCol);
                     libraryList.appendChild(item);
                 });
+
+                window.__rsRefreshSettingsOfflineRows = () => {
+                    rowSyncCallbacks.forEach((fn) => fn());
+                };
             })
             .catch((err) => console.error('Could not load catalog for management', err));
     }
