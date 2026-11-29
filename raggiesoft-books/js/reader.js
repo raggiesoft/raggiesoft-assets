@@ -527,11 +527,16 @@ function initOceanViewReader() {
             albumLink.title = 'Open album ' + (track.album || '') + ' in The Listening Room';
         }
 
-        // Update Lyrics Button & Dialog Footer Links
+        // Update Lyrics Button, Timed Lyric URL, & Dialog Footer Links
         if (lyricsBtn) {
             lyricsBtn.setAttribute('data-url', track.lyricsUrl || '');
             lyricsBtn.setAttribute('data-title', track.title || '');
         }
+        metaEl.setAttribute('data-vtt-url', track.vttUrl || '');
+        const liveLyricBarReset = document.getElementById('narrative-audio-live-lyric');
+        const liveLyricTextReset = document.getElementById('narrative-audio-live-lyric-text');
+        if (liveLyricTextReset) liveLyricTextReset.textContent = '';
+        if (liveLyricBarReset) liveLyricBarReset.style.display = 'none';
         const lyricsFooterMeta = document.getElementById('narrative-lyrics-footer-meta');
         if (lyricsFooterMeta) {
             lyricsFooterMeta.innerHTML = '';
@@ -709,11 +714,128 @@ function initOceanViewReader() {
             }
         }
         
-        // Sync scrubber UI with audio playback
+        // ====================================================================
+        // LIVE SYNCHRONIZED LYRICS (`vttUrl`) & OS MEDIASESSION POSITION SYNC
+        // ====================================================================
+        // Parses standard timestamped lyric cue files (`MM:SS.mmm --> MM:SS.mmm`)
+        // on demand when the reader presses Play, displaying the active sung line
+        // right inside `#narrative-audio-live-lyric` without any technical jargon!
+        const liveLyricBar = document.getElementById('narrative-audio-live-lyric');
+        const liveLyricText = document.getElementById('narrative-audio-live-lyric-text');
+        window.__rsVttCache = window.__rsVttCache || new Map();
+        let activeVttUrlLoaded = '';
+        let activeVttCues = [];
+
+        function parseTimedLyricSeconds(rawTs) {
+            const parts = String(rawTs || '').trim().split(':');
+            if (parts.length === 3) {
+                return (parseFloat(parts[0]) || 0) * 3600 + (parseFloat(parts[1]) || 0) * 60 + (parseFloat(parts[2]) || 0);
+            }
+            if (parts.length === 2) {
+                return (parseFloat(parts[0]) || 0) * 60 + (parseFloat(parts[1]) || 0);
+            }
+            return 0;
+        }
+
+        function parseTimedLyricFile(rawText) {
+            const cues = [];
+            const lines = String(rawText || '').replace(/\r\n/g, '\n').split('\n');
+            let i = 0;
+            while (i < lines.length) {
+                const line = lines[i].trim();
+                if (line.includes('-->')) {
+                    const arrowParts = line.split('-->');
+                    if (arrowParts.length === 2) {
+                        const startSec = parseTimedLyricSeconds(arrowParts[0]);
+                        const endSec = parseTimedLyricSeconds(arrowParts[1].trim().split(/\s+/)[0] || '');
+                        const bodyLines = [];
+                        i++;
+                        while (i < lines.length && lines[i].trim() !== '') {
+                            bodyLines.push(lines[i].trim().replace(/<[^>]+>/g, ''));
+                            i++;
+                        }
+                        const cueText = bodyLines.join(' ').trim();
+                        if (cueText) {
+                            cues.push({ start: startSec, end: endSec, text: cueText });
+                        }
+                        continue;
+                    }
+                }
+                i++;
+            }
+            return cues;
+        }
+
+        function resolveCurrentTrackVttUrl() {
+            if (audioQueue.length > 0 && audioQueue[activeQueueIndex] && audioQueue[activeQueueIndex].vttUrl) {
+                return audioQueue[activeQueueIndex].vttUrl;
+            }
+            return (metaEl && metaEl.getAttribute('data-vtt-url')) || '';
+        }
+
+        function ensureTimedLyricsLoaded() {
+            const vttUrl = resolveCurrentTrackVttUrl();
+            if (!vttUrl) {
+                activeVttUrlLoaded = '';
+                activeVttCues = [];
+                return;
+            }
+            if (activeVttUrlLoaded === vttUrl) return;
+            activeVttUrlLoaded = vttUrl;
+            if (window.__rsVttCache.has(vttUrl)) {
+                activeVttCues = window.__rsVttCache.get(vttUrl) || [];
+                return;
+            }
+            fetch(vttUrl, { mode: 'cors' })
+                .then((r) => (r.ok ? r.text() : ''))
+                .then((txt) => {
+                    const parsed = txt ? parseTimedLyricFile(txt) : [];
+                    window.__rsVttCache.set(vttUrl, parsed);
+                    if (resolveCurrentTrackVttUrl() === vttUrl) {
+                        activeVttCues = parsed;
+                    }
+                })
+                .catch(() => {
+                    window.__rsVttCache.set(vttUrl, []);
+                });
+        }
+
+        liveAudio.addEventListener('play', ensureTimedLyricsLoaded, { signal: audioSignal });
+        if (!liveAudio.paused) {
+            ensureTimedLyricsLoaded();
+        }
+
+        // Sync scrubber UI, live synchronized lyric line, & OS MediaSession scrubber position
         liveAudio.addEventListener('timeupdate', () => {
+            const nowSec = liveAudio.currentTime || 0;
             if (scrubber && !scrubber.matches(':active')) {
-                scrubber.value = liveAudio.currentTime;
-                if (currentTimeDisplay) currentTimeDisplay.textContent = formatTime(liveAudio.currentTime);
+                scrubber.value = nowSec;
+                if (currentTimeDisplay) currentTimeDisplay.textContent = formatTime(nowSec);
+            }
+            ensureTimedLyricsLoaded();
+            if (liveLyricBar && liveLyricText) {
+                if (activeVttCues.length > 0 && !liveAudio.paused) {
+                    const matchedCue = activeVttCues.find((c) => nowSec >= c.start && nowSec <= c.end);
+                    if (matchedCue && matchedCue.text) {
+                        if (liveLyricText.textContent !== matchedCue.text) {
+                            liveLyricText.textContent = matchedCue.text;
+                        }
+                        liveLyricBar.style.display = 'flex';
+                    } else if (nowSec === 0) {
+                        liveLyricBar.style.display = 'none';
+                    }
+                } else if (liveAudio.paused && !liveLyricText.textContent) {
+                    liveLyricBar.style.display = 'none';
+                }
+            }
+            if ('mediaSession' in navigator && typeof navigator.mediaSession.setPositionState === 'function' && isFinite(liveAudio.duration) && liveAudio.duration > 0) {
+                try {
+                    navigator.mediaSession.setPositionState({
+                        duration: liveAudio.duration,
+                        playbackRate: liveAudio.playbackRate || 1,
+                        position: Math.min(nowSec, liveAudio.duration)
+                    });
+                } catch (e) {}
             }
         }, { signal: audioSignal });
 
@@ -958,8 +1080,17 @@ function initOceanViewReader() {
                 bookmarkBtn.innerHTML = '<i class="ph ph-bookmark"></i> Bookmark';
                 bookmarkBtn.style.opacity = '1';
             } else {
-                // Add bookmark
-                bookmarks.push({ url: currentUrl, title: title, series: series, date: Date.now() });
+                // Add bookmark (including canonical `filePath` + ISO `savedAt` for cross-platform Reading Backups!)
+                const paneForBm = document.getElementById('stardust-reading-pane');
+                const bmFilePath = (paneForBm && paneForBm.getAttribute('data-file-path')) || '';
+                bookmarks.push({
+                    url: currentUrl,
+                    filePath: bmFilePath,
+                    title: title,
+                    series: series,
+                    date: Date.now(),
+                    savedAt: new Date().toISOString()
+                });
                 bookmarkBtn.innerHTML = '<i class="ph-fill ph-bookmark"></i> Bookmarked';
                 bookmarkBtn.style.opacity = '0.8';
             }
@@ -1499,23 +1630,45 @@ function initOceanViewReader() {
     }
 
     // ========================================================================
-    // 8. LIBRARY VISIBILITY & OFFLINE SERVICE WORKER CACHE MANAGER
+    // 8. LIBRARY VISIBILITY, ONE-TAP OFFLINE BOOK SAVER & PORTABLE BACKUPS
     // ========================================================================
-    // Lets readers hide series from their personal bookshelf (`rs-hidden-books`)
-    // AND proactively warm or evict entire novels inside the browser's offline
-    // `CacheStorage` (`caches.open('ova-dynamic-...')`) so books remain 100%
-    // readable on airplanes or subways with zero cell signal!
+    // 100-Level Cross-Platform Architecture Overview:
+    //   1. `rsSaveBookOffline(slug, bookTitle, onProgress)`:
+    //      Walks the book's `toc.json` (`eras`, `segments`, and `paths`), asks the
+    //      browser for persistent storage (`navigator.storage.persist()`), and saves
+    //      every HTML chapter route, cover plate, scene illustration, theme stylesheet,
+    //      and timed lyric file into the persistent `'ova-offline-books-v1'` Cache
+    //      Storage drawer (skipping `.mp3` streams per Safari CoreMedia HTTP 206 rules).
+    //   2. `rsExportReadingBackup()` & `rsImportReadingBackup(rawJsonText)`:
+    //      Implements the universal zero-account `raggiesoft-reading-backup.json`
+    //      format shared 1:1:1 with Windows (`BookReader.exe`) and macOS/iOS (`BookReader.app`)!
+    const OFFLINE_BOOKS_CACHE_NAME = 'ova-offline-books-v1';
     const libraryList = document.getElementById('library-management-list');
-    
+
+    function getSavedOfflineBooksMeta() {
+        try {
+            const parsed = JSON.parse(localStorage.getItem('rs-offline-books') || '{}');
+            return (parsed && typeof parsed === 'object') ? parsed : {};
+        } catch (e) {
+            return {};
+        }
+    }
+
+    function setSavedOfflineBooksMeta(mapObj) {
+        try {
+            localStorage.setItem('rs-offline-books', JSON.stringify(mapObj || {}));
+        } catch (e) {}
+    }
+
     // Hides any `.rs-book-card` whose `data-slug` is listed in `localStorage['rs-hidden-books']`.
     const applyHiddenBooks = () => {
         let hiddenBooks = [];
         try {
             hiddenBooks = JSON.parse(localStorage.getItem('rs-hidden-books') || '[]');
-        } catch(e) {}
-        
+        } catch (e) {}
+
         const cards = document.querySelectorAll('.rs-book-card');
-        cards.forEach(card => {
+        cards.forEach((card) => {
             if (hiddenBooks.includes(card.dataset.slug)) {
                 card.style.display = 'none';
             } else {
@@ -1523,148 +1676,600 @@ function initOceanViewReader() {
             }
         });
     };
-    
-    // Call it immediately so books hide on catalog load
     applyHiddenBooks();
 
-    // Walks a book's `toc.json` (`books -> chapters -> parts`) and issues background
-    // CORS `fetch()` requests so the active Service Worker intercepts and caches every part!
-    async function downloadBookForOffline(slug) {
-        const cdnBase = document.body.dataset.cdnUrl || 'https://assets.raggiesoft.com';
-        try {
-            console.log('Downloading book for offline: ' + slug);
-            const res = await fetch(`${cdnBase}/raggiesoft-books/books/${slug}/toc.json`);
-            if (!res.ok) return;
-            const toc = await res.json();
-            
-            let files = [
-                `${cdnBase}/raggiesoft-books/images/covers/2x3/${slug}.jpg`,
-                `${cdnBase}/raggiesoft-books/books/${slug}/__SERIES_LANDING__`,
-                `${cdnBase}/raggiesoft-books/books/${slug}/__TOC__`
-            ];
-            
-            if (toc.books) {
-                toc.books.forEach(b => {
-                    files.push(`${cdnBase}/raggiesoft-books/books/${slug}/${b.id}/__BOOK_TOC__|${b.id}`);
-                    if (b.chapters) {
-                        b.chapters.forEach(c => {
-                            files.push(`${cdnBase}/raggiesoft-books/books/${slug}/${b.id}/${c.id}/__CHAP_TOC__|${b.id}|${c.id}`);
-                            if (c.parts) {
-                                c.parts.forEach(p => {
-                                    files.push(`${cdnBase}/raggiesoft-books/books/${slug}/${b.id}/${c.id}/${p.file}`);
-                                });
-                            }
-                        });
-                    }
+    // Normalizes `toc.json` part URLs (`/raggiesoft-books/books/rachel/...` -> `/rachel/...`)
+    function normalizeBookRouteUrl(rawUrl) {
+        if (!rawUrl || typeof rawUrl !== 'string') return '';
+        let u = rawUrl.trim().replace(/^https?:\/\/books\.raggiesoft\.com/i, '');
+        u = u.replace(/^\/raggiesoft-books\/books\//, '/');
+        if (!u.startsWith('/')) u = '/' + u;
+        return u;
+    }
+
+    function normalizeCdnAssetUrl(rawImg, cdnBase) {
+        if (!rawImg || typeof rawImg !== 'string') return '';
+        let s = rawImg.trim()
+            .replace(/\{\{CDN\}\}/g, cdnBase)
+            .replace(/\{\{cms\}\}/g, cdnBase);
+        if (s.startsWith('http://') || s.startsWith('https://')) return s;
+        return cdnBase.replace(/\/+$/, '') + '/' + s.replace(/^\/+/, '');
+    }
+
+    // Collects every unique `BookPart` across `eras`, `segments`, and `paths` in `toc.json`
+    function collectAllPartsFromToc(toc) {
+        const seen = new Set();
+        const out = [];
+        const walkEras = (erasArr) => {
+            if (!Array.isArray(erasArr)) return;
+            erasArr.forEach((era) => {
+                if (!era || !Array.isArray(era.chapters)) return;
+                era.chapters.forEach((chap) => {
+                    if (!chap || !Array.isArray(chap.parts)) return;
+                    chap.parts.forEach((pt) => {
+                        const key = pt && (pt.file_path || pt.url);
+                        if (key && !seen.has(key)) {
+                            seen.add(key);
+                            out.push(pt);
+                        }
+                    });
                 });
+            });
+        };
+        walkEras(toc && toc.eras);
+        walkEras(toc && toc.trunk_eras);
+        if (toc && toc.segments && typeof toc.segments === 'object') {
+            Object.values(toc.segments).forEach((seg) => walkEras(seg && seg.eras));
+        }
+        if (toc && toc.paths && typeof toc.paths === 'object') {
+            Object.values(toc.paths).forEach((seg) => walkEras(seg && seg.eras));
+        }
+        return out;
+    }
+
+    // Updates human-friendly storage readout (`#rs-offline-storage-summary`) on `/settings`
+    async function refreshOfflineStorageSummary() {
+        const summaryEl = document.getElementById('rs-offline-storage-summary');
+        if (!summaryEl) return;
+        const offlineMeta = getSavedOfflineBooksMeta();
+        const savedCount = Object.keys(offlineMeta).length;
+        if (navigator.storage && typeof navigator.storage.estimate === 'function') {
+            try {
+                const est = await navigator.storage.estimate();
+                const usedBytes = (est && est.usage) ? est.usage : 0;
+                const usedMb = (usedBytes / (1024 * 1024)).toFixed(1);
+                summaryEl.textContent = savedCount > 0
+                    ? `${savedCount} ${savedCount === 1 ? 'book' : 'books'} saved offline (${usedMb} MB used)`
+                    : 'No books saved offline yet';
+                return;
+            } catch (e) {}
+        }
+        summaryEl.textContent = savedCount > 0
+            ? `${savedCount} ${savedCount === 1 ? 'book' : 'books'} saved offline`
+            : '';
+    }
+
+    // Updates all `[data-rs-save-offline]` buttons and `[data-offline-badge]` cover pills
+    function syncOfflineButtonsAndBadges() {
+        const offlineMeta = getSavedOfflineBooksMeta();
+        document.querySelectorAll('[data-offline-badge]').forEach((badge) => {
+            const slug = badge.getAttribute('data-offline-badge') || '';
+            badge.style.display = offlineMeta[slug] ? 'inline-flex' : 'none';
+        });
+        document.querySelectorAll('[data-rs-save-offline]').forEach((btn) => {
+            const slug = btn.getAttribute('data-rs-save-offline') || '';
+            const labelEl = btn.querySelector('[data-rs-offline-label]');
+            const iconEl = btn.querySelector('i');
+            if (offlineMeta[slug]) {
+                if (labelEl) labelEl.textContent = 'Saved Offline';
+                if (iconEl) iconEl.className = 'ph-fill ph-check-circle';
+            } else {
+                const isCompact = btn.textContent.trim().length <= 16;
+                if (labelEl) labelEl.textContent = isCompact ? 'Save Offline' : 'Save for Offline Reading';
+                if (iconEl) iconEl.className = 'ph ph-cloud-arrow-down';
             }
-            
-            // Prefetch each file, allowing SW to cache it
-            for (let url of files) {
-                fetch(url, { mode: 'cors' }).catch(e => console.log('Offline fetch error:', e));
+        });
+    }
+
+    async function downloadBookForOffline(slug, bookTitle, onProgress) {
+        if (!slug || !('caches' in window)) return false;
+        const cdnBase = (document.body && document.body.dataset && document.body.dataset.cdnUrl) || 'https://assets.raggiesoft.com';
+        try {
+            if (navigator.storage && typeof navigator.storage.persist === 'function') {
+                try { await navigator.storage.persist(); } catch (e) {}
             }
-        } catch(e) {
-            console.error('Failed to download book for offline:', e);
+            if (typeof onProgress === 'function') onProgress('Loading table of contents…');
+
+            const tocUrl = `${cdnBase}/raggiesoft-books/books/${slug}/toc.json`;
+            const tocRes = await fetch(tocUrl, { mode: 'cors' });
+            if (!tocRes.ok) throw new Error('Unable to load book manifest.');
+            const tocClone = tocRes.clone();
+            const toc = await tocRes.json();
+
+            const cache = await caches.open(OFFLINE_BOOKS_CACHE_NAME);
+            await cache.put(tocUrl, tocClone);
+
+            const urlsSet = new Set([
+                `/${slug}`,
+                `/${slug}/toc`,
+                `/${slug}/illustrations`,
+                `${cdnBase}/raggiesoft-books/images/covers/2x3/${slug}.jpg`,
+                `${cdnBase}/raggiesoft-books/images/covers/og/${slug}.jpg`
+            ]);
+            if (Array.isArray(toc.crossroads) && toc.crossroads.length > 0) {
+                urlsSet.add(`/${slug}/story-map`);
+            }
+            if (toc.theme || toc.series_theme) {
+                const tSlug = String(toc.theme || toc.series_theme).trim();
+                if (tSlug && tSlug !== 'light' && tSlug !== 'dark') {
+                    urlsSet.add(`${cdnBase}/raggiesoft-books/css/themes/${tSlug}.css?v=20261114a`);
+                }
+            }
+
+            const allParts = collectAllPartsFromToc(toc);
+            allParts.forEach((pt) => {
+                if (!pt) return;
+                const cleanUrl = normalizeBookRouteUrl(pt.url || '');
+                if (cleanUrl) {
+                    urlsSet.add(cleanUrl);
+                    // Also include single-part stripped URL variant if `/part-1-` appears
+                    if (cleanUrl.includes('/part-1-')) {
+                        urlsSet.add(cleanUrl.replace(/\/part-1-([^/]+)$/, '/$1'));
+                    }
+                }
+                if (pt.theme && pt.theme !== 'light' && pt.theme !== 'dark') {
+                    urlsSet.add(`${cdnBase}/raggiesoft-books/css/themes/${pt.theme}.css?v=20261114a`);
+                }
+                if (pt.image) {
+                    const u = normalizeCdnAssetUrl(pt.image, cdnBase);
+                    if (u) urlsSet.add(u);
+                }
+                if (Array.isArray(pt.images)) {
+                    pt.images.forEach((rawImg) => {
+                        const src = (rawImg && typeof rawImg === 'object') ? rawImg.src : rawImg;
+                        const u = normalizeCdnAssetUrl(src, cdnBase);
+                        if (u) urlsSet.add(u);
+                    });
+                }
+            });
+
+            const urlsList = Array.from(urlsSet).filter((u) => !/\.(mp3|wav|ogg|flac|m4a|epub|pdf|7z|zip)$/i.test(u));
+            let completed = 0;
+            const total = urlsList.length;
+            const batchSize = 4;
+
+            for (let i = 0; i < total; i += batchSize) {
+                const slice = urlsList.slice(i, i + batchSize);
+                await Promise.all(slice.map(async (targetUrl) => {
+                    try {
+                        const isCrossOrigin = targetUrl.startsWith('http') && !targetUrl.startsWith(window.location.origin);
+                        const resp = await fetch(targetUrl, isCrossOrigin ? { mode: 'cors' } : { credentials: 'same-origin' });
+                        if (resp && resp.status === 200) {
+                            await cache.put(targetUrl, resp.clone());
+                        }
+                    } catch (err) {}
+                    completed++;
+                }));
+                if (typeof onProgress === 'function') {
+                    onProgress(`Saving offline (${Math.min(completed, total)} of ${total} items)…`);
+                }
+            }
+
+            const meta = getSavedOfflineBooksMeta();
+            meta[slug] = {
+                title: bookTitle || toc.series_title || slug,
+                chapterCount: allParts.length,
+                savedAt: new Date().toISOString()
+            };
+            setSavedOfflineBooksMeta(meta);
+            syncOfflineButtonsAndBadges();
+            refreshOfflineStorageSummary();
+            if (typeof onProgress === 'function') {
+                onProgress(`Saved "${meta[slug].title}" (${allParts.length} chapters) for offline reading.`);
+            }
+            return true;
+        } catch (e) {
+            console.error('Failed to save book offline:', e);
+            if (typeof onProgress === 'function') {
+                onProgress('Could not finish saving offline. Please check your internet connection.');
+            }
+            return false;
         }
     }
 
-    // Connects to the Cache API directly to purge stored books across active cache versions
+    // Connects to the Cache API directly to purge stored books across all cache drawers
     async function removeBookFromOffline(slug) {
+        if (!slug) return;
         try {
-            console.log('Removing book from offline cache: ' + slug);
-            const allKeys = await caches.keys();
-            const cacheKeys = allKeys.filter(k => k.startsWith('ova-dynamic-') || k.startsWith('ova-images-'));
-            for (let cName of cacheKeys) {
-                const cache = await caches.open(cName);
-                const reqs = await cache.keys();
-                for (let req of reqs) {
-                    if (req.url.includes(`/books/${slug}/`) || req.url.includes(`covers/2x3/${slug}.jpg`)) {
-                        await cache.delete(req);
+            if ('caches' in window) {
+                const allKeys = await caches.keys();
+                const cacheKeys = allKeys.filter((k) =>
+                    k === OFFLINE_BOOKS_CACHE_NAME ||
+                    k.startsWith('ova-dynamic-') ||
+                    k.startsWith('ova-images-')
+                );
+                for (const cName of cacheKeys) {
+                    const cache = await caches.open(cName);
+                    const reqs = await cache.keys();
+                    for (const req of reqs) {
+                        if (
+                            req.url.includes(`/${slug}/`) ||
+                            req.url.endsWith(`/${slug}`) ||
+                            req.url.includes(`/books/${slug}/`) ||
+                            req.url.includes(`/covers/2x3/${slug}.jpg`) ||
+                            req.url.includes(`/covers/og/${slug}.jpg`)
+                        ) {
+                            await cache.delete(req);
+                        }
                     }
                 }
             }
-        } catch(e) {
+        } catch (e) {
             console.error('Failed to remove book from cache:', e);
         }
+        const meta = getSavedOfflineBooksMeta();
+        delete meta[slug];
+        setSavedOfflineBooksMeta(meta);
+        syncOfflineButtonsAndBadges();
+        refreshOfflineStorageSummary();
     }
 
-    if (libraryList) {
-        // Populate the Library Management list (only once)
-        if (libraryList.children.length === 0) {
-            const cdnBase = document.body.dataset.cdnUrl || 'https://assets.raggiesoft.com';
-            fetch(`${cdnBase}/raggiesoft-books/books/catalog.json`)
-                .then(res => res.json())
-                .then(books => {
-                    let hiddenBooks = [];
-                    try { hiddenBooks = JSON.parse(localStorage.getItem('rs-hidden-books') || '[]'); } catch(e) {}
-                    
-                    books.forEach(book => {
-                        const isHidden = hiddenBooks.includes(book.slug);
-                        
-                        // Construct the list item UI
-                        const item = document.createElement('div');
-                        item.style = 'display: flex; justify-content: space-between; align-items: center; padding: 0.75rem; background: var(--rs-surface); border: 1px solid var(--rs-border); border-radius: 8px;';
-                        
-                        const titleDiv = document.createElement('div');
-                        titleDiv.style = 'font-weight: 600; color: var(--rs-heading); font-size: 0.95rem;';
-                        titleDiv.textContent = book.title;
-                        
-                        // Create a custom toggle switch
-                        const label = document.createElement('label');
-                        label.style = 'position: relative; display: inline-block; width: 44px; height: 24px; cursor: pointer;';
-                        
-                        const checkbox = document.createElement('input');
-                        checkbox.type = 'checkbox';
-                        checkbox.checked = !isHidden;
-                        checkbox.style = 'opacity: 0; width: 0; height: 0;';
-                        
-                        const slider = document.createElement('span');
-                        slider.style = 'position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: var(--rs-border); transition: .4s; border-radius: 24px;';
-                        
-                        const knob = document.createElement('span');
-                        knob.style = 'position: absolute; content: ""; height: 18px; width: 18px; left: 3px; bottom: 3px; background-color: white; transition: .4s; border-radius: 50%;';
-                        
-                        const updateSwitchUI = () => {
-                            if (checkbox.checked) {
-                                slider.style.backgroundColor = 'var(--rs-primary)';
-                                knob.style.transform = 'translateX(20px)';
-                            } else {
-                                slider.style.backgroundColor = 'var(--rs-border)';
-                                knob.style.transform = 'translateX(0)';
-                            }
-                        };
-                        updateSwitchUI();
-                        
-                        // Handle toggling visibility and offline cache
-                        checkbox.addEventListener('change', async (e) => {
-                            updateSwitchUI();
-                            let currentHidden = [];
-                            try { currentHidden = JSON.parse(localStorage.getItem('rs-hidden-books') || '[]'); } catch(e) {}
-                            
-                            if (!e.target.checked) {
-                                // Book is being hidden
-                                if (!currentHidden.includes(book.slug)) currentHidden.push(book.slug);
-                                await removeBookFromOffline(book.slug);
-                            } else {
-                                // Book is being shown
-                                currentHidden = currentHidden.filter(s => s !== book.slug);
-                                await downloadBookForOffline(book.slug);
-                            }
-                            localStorage.setItem('rs-hidden-books', JSON.stringify(currentHidden));
-                            applyHiddenBooks();
-                        });
-                        
-                        slider.appendChild(knob);
-                        label.appendChild(checkbox);
-                        label.appendChild(slider);
-                        
-                        item.appendChild(titleDiv);
-                        item.appendChild(label);
-                        libraryList.appendChild(item);
+    window.rsSaveBookOffline = downloadBookForOffline;
+    window.rsRemoveBookOffline = removeBookFromOffline;
+
+    // Bind one-tap `[data-rs-save-offline]` buttons on `/<series>` and `/<series>/toc`
+    document.querySelectorAll('[data-rs-save-offline]').forEach((btn) => {
+        if (btn.dataset.offlineBound === 'true') return;
+        btn.dataset.offlineBound = 'true';
+        btn.addEventListener('click', async () => {
+            const slug = btn.getAttribute('data-rs-save-offline') || '';
+            const title = btn.getAttribute('data-rs-book-title') || slug;
+            if (!slug || btn.disabled) return;
+            const statusEl = document.querySelector(`[data-rs-offline-status="${slug}"]`);
+            const labelEl = btn.querySelector('[data-rs-offline-label]');
+            btn.disabled = true;
+            if (statusEl) statusEl.style.display = 'block';
+            await downloadBookForOffline(slug, title, (msg) => {
+                if (statusEl) statusEl.textContent = msg;
+                if (labelEl && msg.startsWith('Saving')) labelEl.textContent = 'Saving…';
+            });
+            btn.disabled = false;
+            syncOfflineButtonsAndBadges();
+        });
+    });
+
+    syncOfflineButtonsAndBadges();
+    refreshOfflineStorageSummary();
+
+    if (libraryList && libraryList.children.length === 0) {
+        const cdnBase = (document.body && document.body.dataset && document.body.dataset.cdnUrl) || 'https://assets.raggiesoft.com';
+        fetch(`${cdnBase}/raggiesoft-books/books/catalog.json`)
+            .then((res) => res.json())
+            .then((books) => {
+                let hiddenBooks = [];
+                try { hiddenBooks = JSON.parse(localStorage.getItem('rs-hidden-books') || '[]'); } catch (e) {}
+
+                books.forEach((book) => {
+                    const isHidden = hiddenBooks.includes(book.slug);
+                    const offlineMeta = getSavedOfflineBooksMeta();
+                    const isSavedOffline = Boolean(offlineMeta[book.slug]);
+
+                    const item = document.createElement('div');
+                    item.style.cssText = 'display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.75rem 0.9rem; background: var(--rs-bg); border: 1px solid var(--rs-border); border-radius: 10px;';
+
+                    const infoCol = document.createElement('div');
+                    infoCol.style.cssText = 'flex: 1 1 200px; min-width: 0;';
+                    const titleDiv = document.createElement('div');
+                    titleDiv.style.cssText = 'font-weight: 700; color: var(--rs-heading); font-size: 0.95rem;';
+                    titleDiv.textContent = book.title;
+                    const subDiv = document.createElement('div');
+                    subDiv.style.cssText = 'font-size: 0.78rem; color: var(--rs-text-muted); margin-top: 0.12rem;';
+                    subDiv.textContent = isSavedOffline ? 'Saved on this device for offline reading' : 'Streams online as you read';
+                    infoCol.appendChild(titleDiv);
+                    infoCol.appendChild(subDiv);
+
+                    const controlsCol = document.createElement('div');
+                    controlsCol.style.cssText = 'display: inline-flex; align-items: center; gap: 0.65rem; flex-shrink: 0;';
+
+                    const offlineBtn = document.createElement('button');
+                    offlineBtn.type = 'button';
+                    offlineBtn.className = 'rs-btn';
+                    offlineBtn.style.cssText = 'padding: 0.35rem 0.7rem; font-size: 0.78rem; font-weight: 700;';
+                    const syncRowOfflineBtn = () => {
+                        const savedNow = Boolean(getSavedOfflineBooksMeta()[book.slug]);
+                        offlineBtn.textContent = savedNow ? 'Remove Offline' : 'Save Offline';
+                        subDiv.textContent = savedNow ? 'Saved on this device for offline reading' : 'Streams online as you read';
+                    };
+                    syncRowOfflineBtn();
+
+                    offlineBtn.addEventListener('click', async () => {
+                        offlineBtn.disabled = true;
+                        const savedNow = Boolean(getSavedOfflineBooksMeta()[book.slug]);
+                        if (savedNow) {
+                            offlineBtn.textContent = 'Removing…';
+                            await removeBookFromOffline(book.slug);
+                        } else {
+                            await downloadBookForOffline(book.slug, book.title, (msg) => {
+                                subDiv.textContent = msg;
+                                offlineBtn.textContent = 'Saving…';
+                            });
+                        }
+                        offlineBtn.disabled = false;
+                        syncRowOfflineBtn();
                     });
-                })
-                .catch(err => console.error("Could not load catalog for management", err));
+
+                    // Shelf visibility toggle switch
+                    const label = document.createElement('label');
+                    label.title = 'Show or hide on your personal bookshelf';
+                    label.style.cssText = 'position: relative; display: inline-block; width: 44px; height: 24px; cursor: pointer;';
+
+                    const checkbox = document.createElement('input');
+                    checkbox.type = 'checkbox';
+                    checkbox.checked = !isHidden;
+                    checkbox.setAttribute('aria-label', 'Show ' + book.title + ' on bookshelf');
+                    checkbox.style.cssText = 'opacity: 0; width: 0; height: 0;';
+
+                    const slider = document.createElement('span');
+                    slider.style.cssText = 'position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: var(--rs-border); transition: .25s; border-radius: 24px;';
+
+                    const knob = document.createElement('span');
+                    knob.style.cssText = 'position: absolute; height: 18px; width: 18px; left: 3px; bottom: 3px; background-color: white; transition: .25s; border-radius: 50%;';
+
+                    const updateSwitchUI = () => {
+                        if (checkbox.checked) {
+                            slider.style.backgroundColor = 'var(--rs-primary)';
+                            knob.style.transform = 'translateX(20px)';
+                        } else {
+                            slider.style.backgroundColor = 'var(--rs-border)';
+                            knob.style.transform = 'translateX(0)';
+                        }
+                    };
+                    updateSwitchUI();
+
+                    checkbox.addEventListener('change', async (e) => {
+                        updateSwitchUI();
+                        let currentHidden = [];
+                        try { currentHidden = JSON.parse(localStorage.getItem('rs-hidden-books') || '[]'); } catch (err) {}
+                        if (!e.target.checked) {
+                            if (!currentHidden.includes(book.slug)) currentHidden.push(book.slug);
+                        } else {
+                            currentHidden = currentHidden.filter((s) => s !== book.slug);
+                        }
+                        localStorage.setItem('rs-hidden-books', JSON.stringify(currentHidden));
+                        applyHiddenBooks();
+                    });
+
+                    slider.appendChild(knob);
+                    label.appendChild(checkbox);
+                    label.appendChild(slider);
+
+                    controlsCol.appendChild(offlineBtn);
+                    controlsCol.appendChild(label);
+                    item.appendChild(infoCol);
+                    item.appendChild(controlsCol);
+                    libraryList.appendChild(item);
+                });
+            })
+            .catch((err) => console.error('Could not load catalog for management', err));
+    }
+
+    // ========================================================================
+    // 8B. ZERO-ACCOUNT PORTABLE READING BACKUP (`raggiesoft-reading-backup.json`)
+    // ========================================================================
+    function buildPortableReadingBackupObject() {
+        let rawSettings = {};
+        try { rawSettings = JSON.parse(localStorage.getItem('reader-settings') || '{}') || {}; } catch (e) {}
+        const fontRem = parseFloat(rawSettings.fontSize) || 1.15;
+        const fontScalePct = Math.round((fontRem / 1.15) * 100);
+        const lineSpacing = localStorage.getItem('rs-line-height') || '1.8';
+
+        let rawBookmarks = [];
+        try { rawBookmarks = JSON.parse(localStorage.getItem('rs-bookmarks') || '[]') || []; } catch (e) {}
+        const cleanBookmarks = Array.isArray(rawBookmarks) ? rawBookmarks.map((b) => ({
+            series: String((b && b.series) || ''),
+            filePath: String((b && b.filePath) || ''),
+            url: String((b && b.url) || ''),
+            title: String((b && b.title) || ''),
+            savedAt: (b && b.savedAt) ? String(b.savedAt) : new Date((b && b.date) || Date.now()).toISOString()
+        })) : [];
+
+        let readingProgress = {};
+        try { readingProgress = JSON.parse(localStorage.getItem('rs-reading-progress') || '{}') || {}; } catch (e) {}
+
+        // Gather all `rs-story-choices-<slug>` keys + `rs_cx_<slug>` cookies into `{ "<bookSlug>": { "<cxId>": "<optId>" } }`
+        const crossroadsChoices = {};
+        try {
+            for (let i = 0; i < localStorage.length; i++) {
+                const k = localStorage.key(i);
+                if (k && k.startsWith('rs-story-choices-')) {
+                    const slug = k.substring('rs-story-choices-'.length);
+                    const parsed = JSON.parse(localStorage.getItem(k) || '{}');
+                    if (slug && parsed && typeof parsed === 'object' && Object.keys(parsed).length > 0) {
+                        crossroadsChoices[slug] = parsed;
+                    }
+                }
+            }
+            document.cookie.split('; ').forEach((row) => {
+                if (row.startsWith('rs_cx_')) {
+                    const eq = row.indexOf('=');
+                    if (eq > 6) {
+                        const slug = row.substring(6, eq);
+                        const parsed = JSON.parse(decodeURIComponent(row.substring(eq + 1)));
+                        if (slug && parsed && typeof parsed === 'object' && Object.keys(parsed).length > 0) {
+                            crossroadsChoices[slug] = Object.assign({}, crossroadsChoices[slug] || {}, parsed);
+                        }
+                    }
+                }
+            });
+        } catch (e) {}
+
+        let hiddenBooks = [];
+        try { hiddenBooks = JSON.parse(localStorage.getItem('rs-hidden-books') || '[]') || []; } catch (e) {}
+
+        return {
+            format: 'raggiesoft-reading-backup',
+            version: 1,
+            exportedAt: new Date().toISOString(),
+            preferences: {
+                theme: String(rawSettings.theme || 'auto'),
+                fontFamily: normalizeFontKey(rawSettings.fontFamily || 'system'),
+                fontScalePercent: fontScalePct,
+                lineSpacing: String(lineSpacing),
+                pageWidth: String(rawSettings.width || 'default'),
+                translationMode: String(rawSettings.translationMode || 'original'),
+                customThemeEnabled: rawSettings.customThemeEnabled !== false
+            },
+            bookmarks: cleanBookmarks,
+            readingProgress: (readingProgress && typeof readingProgress === 'object') ? readingProgress : {},
+            crossroadsChoices: crossroadsChoices,
+            hiddenBooks: Array.isArray(hiddenBooks) ? hiddenBooks : []
+        };
+    }
+
+    function exportPortableReadingBackup() {
+        const payload = buildPortableReadingBackupObject();
+        const jsonStr = JSON.stringify(payload, null, 2);
+        const blob = new Blob([jsonStr], { type: 'application/json;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'raggiesoft-reading-backup.json';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+        return payload;
+    }
+
+    function importPortableReadingBackup(rawJsonText) {
+        const parsed = JSON.parse(rawJsonText);
+        if (!parsed || typeof parsed !== 'object' || parsed.format !== 'raggiesoft-reading-backup') {
+            throw new Error('This file is not a valid RaggieSoft Reading Backup.');
         }
+
+        if (parsed.preferences && typeof parsed.preferences === 'object') {
+            const p = parsed.preferences;
+            let existing = {};
+            try { existing = JSON.parse(localStorage.getItem('reader-settings') || '{}') || {}; } catch (e) {}
+            const scalePct = Number(p.fontScalePercent) || 100;
+            const remSize = Math.min(2.5, Math.max(0.85, Math.round(((scalePct / 100) * 1.15) * 100) / 100));
+            const merged = Object.assign({}, existing, {
+                theme: String(p.theme || existing.theme || 'auto'),
+                fontFamily: normalizeFontKey(p.fontFamily || existing.fontFamily || 'system'),
+                fontSize: remSize,
+                width: String(p.pageWidth || existing.width || 'default'),
+                translationMode: String(p.translationMode || existing.translationMode || 'original'),
+                customThemeEnabled: p.customThemeEnabled !== false
+            });
+            localStorage.setItem('reader-settings', JSON.stringify(merged));
+            if (p.lineSpacing) {
+                localStorage.setItem('rs-line-height', String(p.lineSpacing));
+                applyLineHeight(String(p.lineSpacing), false);
+            }
+            applyTheme(merged.theme, merged.customThemeEnabled, false);
+            applyFontFamily(merged.fontFamily, false);
+            applyFontSize(merged.fontSize, false);
+            applyWidth(merged.width, false);
+        }
+
+        if (Array.isArray(parsed.bookmarks)) {
+            const normBm = parsed.bookmarks.map((b) => ({
+                series: String((b && b.series) || ''),
+                filePath: String((b && b.filePath) || ''),
+                url: String((b && b.url) || ((b && b.series) ? ('/' + b.series) : '/library')),
+                title: String((b && b.title) || 'Saved Chapter'),
+                date: (b && b.savedAt) ? (Date.parse(b.savedAt) || Date.now()) : Date.now(),
+                savedAt: String((b && b.savedAt) || new Date().toISOString())
+            }));
+            localStorage.setItem('rs-bookmarks', JSON.stringify(normBm));
+        }
+
+        if (parsed.readingProgress && typeof parsed.readingProgress === 'object') {
+            let currentProg = {};
+            try { currentProg = JSON.parse(localStorage.getItem('rs-reading-progress') || '{}') || {}; } catch (e) {}
+            const mergedProg = Object.assign({}, currentProg, parsed.readingProgress);
+            localStorage.setItem('rs-reading-progress', JSON.stringify(mergedProg));
+
+            // Update `rs-last-read` to the most recently updated book in the backup if available
+            let newestUrl = '';
+            let newestTs = 0;
+            Object.keys(mergedProg).forEach((slug) => {
+                const entry = mergedProg[slug];
+                if (!entry || typeof entry !== 'object') return;
+                const ts = entry.updatedAt ? (Date.parse(entry.updatedAt) || 0) : 0;
+                const candidateUrl = entry.url || ('/' + slug);
+                if (ts >= newestTs && candidateUrl) {
+                    newestTs = ts;
+                    newestUrl = candidateUrl;
+                }
+            });
+            if (newestUrl) {
+                localStorage.setItem('rs-last-read', newestUrl);
+            }
+        }
+
+        if (parsed.crossroadsChoices && typeof parsed.crossroadsChoices === 'object') {
+            Object.keys(parsed.crossroadsChoices).forEach((slug) => {
+                const safeSlug = String(slug).replace(/[^a-z0-9_-]/gi, '_');
+                const mapObj = parsed.crossroadsChoices[slug];
+                if (safeSlug && mapObj && typeof mapObj === 'object' && Object.keys(mapObj).length > 0) {
+                    localStorage.setItem('rs-story-choices-' + safeSlug, JSON.stringify(mapObj));
+                    document.cookie = 'rs_cx_' + safeSlug + '=' + encodeURIComponent(JSON.stringify(mapObj)) + '; path=/; max-age=31536000; SameSite=Lax';
+                }
+            });
+        }
+
+        if (Array.isArray(parsed.hiddenBooks)) {
+            localStorage.setItem('rs-hidden-books', JSON.stringify(parsed.hiddenBooks));
+            applyHiddenBooks();
+        }
+
+        return parsed;
+    }
+
+    window.rsExportReadingBackup = exportPortableReadingBackup;
+    window.rsImportReadingBackup = importPortableReadingBackup;
+
+    const exportBackupBtn = document.getElementById('rs-export-backup-btn');
+    const importBackupBtn = document.getElementById('rs-import-backup-btn');
+    const importBackupInput = document.getElementById('rs-import-backup-input');
+    const backupStatusEl = document.getElementById('rs-backup-status');
+
+    if (exportBackupBtn && !exportBackupBtn.dataset.backupBound) {
+        exportBackupBtn.dataset.backupBound = 'true';
+        exportBackupBtn.addEventListener('click', () => {
+            exportPortableReadingBackup();
+            if (backupStatusEl) {
+                backupStatusEl.style.display = 'block';
+                backupStatusEl.textContent = 'Reading Backup downloaded (raggiesoft-reading-backup.json).';
+            }
+        });
+    }
+    if (importBackupBtn && importBackupInput && !importBackupBtn.dataset.backupBound) {
+        importBackupBtn.dataset.backupBound = 'true';
+        importBackupBtn.addEventListener('click', () => importBackupInput.click());
+        importBackupInput.addEventListener('change', (ev) => {
+            const file = ev.target && ev.target.files && ev.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = () => {
+                try {
+                    importPortableReadingBackup(String(reader.result || ''));
+                    if (backupStatusEl) {
+                        backupStatusEl.style.display = 'block';
+                        backupStatusEl.textContent = 'Reading Backup restored! Reloading your preferences…';
+                    }
+                    setTimeout(() => window.location.reload(), 700);
+                } catch (err) {
+                    if (backupStatusEl) {
+                        backupStatusEl.style.display = 'block';
+                        backupStatusEl.textContent = (err && err.message) ? err.message : 'Unable to read backup file.';
+                    }
+                }
+            };
+            reader.readAsText(file);
+            importBackupInput.value = '';
+        });
     }
 
     // ==========================================
@@ -1939,10 +2544,349 @@ function initOceanViewReader() {
     }
     if (!SYSTEM_ROUTES.has(cleanPath) && document.getElementById('stardust-reading-pane')) {
         // Preserve active `?arc=<slug>` query string so Resume Reading restores Story Arc Playlist Mode
-        localStorage.setItem('rs-last-read', window.location.pathname + (window.location.search || ''));
+        const activeParams = new URLSearchParams(window.location.search || '');
+        activeParams.delete('highlight');
+        activeParams.delete('p');
+        const cleanQuery = activeParams.toString();
+        localStorage.setItem('rs-last-read', window.location.pathname + (cleanQuery ? ('?' + cleanQuery) : ''));
         if (document.title) {
             localStorage.setItem('rs-last-read-title', document.title);
         }
+    }
+
+    // ========================================================================
+    // 10C. EXACT PARAGRAPH SCROLL RESUME & PER-BOOK PROGRESS BADGES (`Continue • X%`)
+    // ========================================================================
+    // 1. On `/library` and `/<series>`, hydrates `Continue • X%` cover badges,
+    //    bottom cover progress bars, and Series Overview "Continue Reading • X%" buttons!
+    // 2. Inside a story chapter (`data-file-path !== ''`), restores exact paragraph
+    //    scroll position (or jumps straight to `?highlight=<term>` from In-Book Search!)
+    //    and records `{ filePath, url, title, paragraphIndex, scrollRatio, percentComplete, updatedAt }`
+    //    in `localStorage['rs-reading-progress']` as the reader scrolls.
+    function loadReadingProgressMap() {
+        try {
+            const raw = JSON.parse(localStorage.getItem('rs-reading-progress') || '{}');
+            return (raw && typeof raw === 'object') ? raw : {};
+        } catch (e) {
+            return {};
+        }
+    }
+
+    function hydrateProgressBadgesOnPage() {
+        const progMap = loadReadingProgressMap();
+        document.querySelectorAll('[data-progress-badge]').forEach((badge) => {
+            const slug = badge.getAttribute('data-progress-badge') || '';
+            const entry = progMap[slug];
+            if (entry && typeof entry.percentComplete === 'number' && entry.percentComplete > 0) {
+                const pct = Math.max(1, Math.min(100, Math.round(entry.percentComplete)));
+                badge.textContent = pct >= 100 ? 'Completed' : (`Continue • ${pct}%`);
+                badge.style.display = 'inline-block';
+            } else {
+                badge.style.display = 'none';
+            }
+        });
+        document.querySelectorAll('[data-progress-bar]').forEach((bar) => {
+            const slug = bar.getAttribute('data-progress-bar') || '';
+            const entry = progMap[slug];
+            const fill = bar.querySelector('.rs-card-progress-fill');
+            if (entry && typeof entry.percentComplete === 'number' && entry.percentComplete > 0 && fill) {
+                const pct = Math.max(2, Math.min(100, Math.round(entry.percentComplete)));
+                fill.style.width = pct + '%';
+                bar.style.display = 'block';
+            } else {
+                bar.style.display = 'none';
+            }
+        });
+
+        const landingBtn = document.getElementById('rs-landing-start-btn');
+        const landingLabel = document.getElementById('rs-landing-start-label');
+        if (landingBtn && landingLabel) {
+            const slug = landingBtn.getAttribute('data-book-slug') || '';
+            const entry = progMap[slug];
+            if (entry && entry.url && typeof entry.percentComplete === 'number' && entry.percentComplete > 0) {
+                const pct = Math.max(1, Math.min(100, Math.round(entry.percentComplete)));
+                landingBtn.href = entry.url;
+                landingLabel.textContent = `Continue Reading • ${pct}%`;
+            }
+        }
+    }
+    hydrateProgressBadgesOnPage();
+
+    const readingPaneEl = document.getElementById('stardust-reading-pane');
+    const activeBookSlug = readingPaneEl ? (readingPaneEl.getAttribute('data-book-slug') || '') : '';
+    const activeFilePath = readingPaneEl ? (readingPaneEl.getAttribute('data-file-path') || '') : '';
+    const activePartTitle = readingPaneEl ? (readingPaneEl.getAttribute('data-part-title') || '') : '';
+    const activePartIndex = readingPaneEl ? (parseInt(readingPaneEl.getAttribute('data-part-index') || '0', 10) || 0) : 0;
+    const activePartTotal = readingPaneEl ? (parseInt(readingPaneEl.getAttribute('data-part-total') || '0', 10) || 0) : 0;
+
+    if (readingPaneEl && activeBookSlug && activeFilePath && contentBody) {
+        const proseBlocks = Array.from(contentBody.querySelectorAll('p, blockquote, pre, ul, ol, h2, h3, .zoe-kernel-log'));
+        const urlParams = new URLSearchParams(window.location.search || '');
+        const highlightQuery = (urlParams.get('highlight') || '').trim();
+        const explicitParaParam = urlParams.has('p') ? parseInt(urlParams.get('p') || '0', 10) : null;
+        const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // Restore scroll position OR jump to In-Book Search match when no `#hash` anchor is present
+        if (!window.location.hash) {
+            if (highlightQuery.length >= 2 && proseBlocks.length > 0) {
+                const needle = highlightQuery.toLowerCase();
+                const matchedBlock = proseBlocks.find((el) => (el.textContent || '').toLowerCase().includes(needle));
+                if (matchedBlock) {
+                    requestAnimationFrame(() => {
+                        matchedBlock.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+                        matchedBlock.classList.add('rs-search-highlight-flash');
+                        setTimeout(() => matchedBlock.classList.remove('rs-search-highlight-flash'), 2600);
+                    });
+                }
+            } else if (explicitParaParam !== null && !isNaN(explicitParaParam) && proseBlocks[explicitParaParam]) {
+                requestAnimationFrame(() => {
+                    proseBlocks[explicitParaParam].scrollIntoView({ behavior: 'auto', block: 'start' });
+                });
+            } else {
+                const savedProgMap = loadReadingProgressMap();
+                const savedBookProg = savedProgMap[activeBookSlug];
+                if (
+                    savedBookProg &&
+                    (savedBookProg.filePath === activeFilePath || savedBookProg.url === window.location.pathname) &&
+                    typeof savedBookProg.paragraphIndex === 'number' &&
+                    savedBookProg.paragraphIndex > 0 &&
+                    proseBlocks[savedBookProg.paragraphIndex]
+                ) {
+                    requestAnimationFrame(() => {
+                        proseBlocks[savedBookProg.paragraphIndex].scrollIntoView({ behavior: 'auto', block: 'start' });
+                    });
+                }
+            }
+        }
+
+        // Save initial chapter visit immediately, then debounce paragraph scroll updates
+        const recordCurrentChapterProgress = () => {
+            const paneRect = readingPaneEl.getBoundingClientRect();
+            const scrollTop = readingPaneEl.scrollTop || window.scrollY || 0;
+            const maxScroll = Math.max(1, (readingPaneEl.scrollHeight - readingPaneEl.clientHeight) || (document.documentElement.scrollHeight - window.innerHeight) || 1);
+            const scrollRatio = Math.max(0, Math.min(1, Math.round((scrollTop / maxScroll) * 1000) / 1000));
+
+            let paraIdx = 0;
+            if (scrollTop > 24 && proseBlocks.length > 0) {
+                const targetY = paneRect.top + 96;
+                for (let i = 0; i < proseBlocks.length; i++) {
+                    const r = proseBlocks[i].getBoundingClientRect();
+                    if (r.bottom >= targetY) {
+                        paraIdx = i;
+                        break;
+                    }
+                }
+            }
+
+            let pctComplete = 1;
+            if (activePartTotal > 0 && activePartIndex > 0) {
+                pctComplete = Math.max(1, Math.min(100, Math.round((((activePartIndex - 1) + scrollRatio) / activePartTotal) * 100)));
+            } else {
+                pctComplete = Math.max(1, Math.min(100, Math.round(scrollRatio * 100)));
+            }
+
+            const progMap = loadReadingProgressMap();
+            progMap[activeBookSlug] = {
+                filePath: activeFilePath,
+                url: window.location.pathname,
+                title: activePartTitle || document.title.split('|')[0].trim(),
+                paragraphIndex: paraIdx,
+                scrollRatio: scrollRatio,
+                percentComplete: pctComplete,
+                updatedAt: new Date().toISOString()
+            };
+            try {
+                localStorage.setItem('rs-reading-progress', JSON.stringify(progMap));
+            } catch (e) {}
+        };
+
+        recordCurrentChapterProgress();
+        let scrollSaveTimer = null;
+        const onReaderScroll = () => {
+            if (scrollSaveTimer) clearTimeout(scrollSaveTimer);
+            scrollSaveTimer = setTimeout(recordCurrentChapterProgress, 240);
+        };
+        readingPaneEl.addEventListener('scroll', onReaderScroll, { passive: true, signal: audioSignal });
+        window.addEventListener('scroll', onReaderScroll, { passive: true, signal: audioSignal });
+    }
+
+    // ========================================================================
+    // 10D. SPOILER-SAFE IN-BOOK FULL-TEXT SEARCH (`#rs-inbook-search-dialog`)
+    // ========================================================================
+    const inBookDialog = document.getElementById('rs-inbook-search-dialog');
+    const inBookInput = document.getElementById('rs-inbook-search-input');
+    const inBookShield = document.getElementById('rs-inbook-spoiler-shield');
+    const inBookNote = document.getElementById('rs-inbook-spoiler-note');
+    const inBookResults = document.getElementById('rs-inbook-search-results');
+    const inBookClose = document.getElementById('rs-inbook-search-close');
+
+    function escapeHtmlSafe(str) {
+        return String(str || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+    }
+
+    function buildHighlightedExcerpt(fullText, query) {
+        const clean = String(fullText || '').replace(/\s+/g, ' ').trim();
+        if (!clean) return '';
+        const lower = clean.toLowerCase();
+        const idx = lower.indexOf(query.toLowerCase());
+        if (idx === -1) {
+            return escapeHtmlSafe(clean.slice(0, 170)) + (clean.length > 170 ? '…' : '');
+        }
+        const start = Math.max(0, idx - 65);
+        const end = Math.min(clean.length, idx + query.length + 95);
+        const prefix = (start > 0 ? '…' : '') + escapeHtmlSafe(clean.slice(start, idx));
+        const matchStr = escapeHtmlSafe(clean.slice(idx, idx + query.length));
+        const suffix = escapeHtmlSafe(clean.slice(idx + query.length, end)) + (end < clean.length ? '…' : '');
+        return `${prefix}<mark>${matchStr}</mark>${suffix}`;
+    }
+
+    async function ensureGlobalSearchIndexLoaded() {
+        if (Array.isArray(window.__rsGlobalSearchIndex)) return window.__rsGlobalSearchIndex;
+        if (window.__rsGlobalSearchPromise) return window.__rsGlobalSearchPromise;
+        const cdnBase = (document.body && document.body.dataset && document.body.dataset.cdnUrl) || 'https://assets.raggiesoft.com';
+        window.__rsGlobalSearchPromise = fetch(`${cdnBase}/raggiesoft-books/json/search-index.json`, { mode: 'cors' })
+            .then((r) => r.json())
+            .then((arr) => {
+                window.__rsGlobalSearchIndex = Array.isArray(arr) ? arr : [];
+                return window.__rsGlobalSearchIndex;
+            })
+            .catch(() => []);
+        return window.__rsGlobalSearchPromise;
+    }
+
+    if (inBookDialog && !inBookDialog.dataset.inbookBound) {
+        inBookDialog.dataset.inbookBound = 'true';
+        const dlgBookSlug = inBookDialog.getAttribute('data-book-slug') || '';
+        const dlgBookTitle = inBookDialog.getAttribute('data-book-title') || 'this book';
+        let orderedRouteUrls = [];
+        try {
+            orderedRouteUrls = JSON.parse(inBookDialog.getAttribute('data-ordered-urls') || '[]') || [];
+        } catch (e) {}
+
+        const resolveSpoilerCutoffIndex = () => {
+            if (!orderedRouteUrls.length) return -1;
+            const herePath = window.location.pathname.replace(/\/+$/, '');
+            const liveIdx = orderedRouteUrls.indexOf(herePath);
+            if (liveIdx !== -1) return liveIdx;
+            const prog = loadReadingProgressMap()[dlgBookSlug];
+            if (prog && prog.url) {
+                const progIdx = orderedRouteUrls.indexOf(String(prog.url).replace(/\/+$/, ''));
+                if (progIdx !== -1) return progIdx;
+            }
+            return -1;
+        };
+
+        const runInBookSearch = async () => {
+            if (!inBookInput || !inBookResults) return;
+            const q = inBookInput.value.trim();
+            const cutoffIdx = resolveSpoilerCutoffIndex();
+            const shieldActive = Boolean(inBookShield && inBookShield.checked && cutoffIdx >= 0);
+
+            if (inBookNote) {
+                if (cutoffIdx >= 0) {
+                    inBookNote.textContent = shieldActive
+                        ? `Searching chapters 1 to ${cutoffIdx + 1} of ${orderedRouteUrls.length} along your active route.`
+                        : `Spoiler shield off — searching all ${orderedRouteUrls.length} chapters along your active route.`;
+                } else {
+                    inBookNote.textContent = orderedRouteUrls.length > 0
+                        ? `Searching all ${orderedRouteUrls.length} chapters along your active route.`
+                        : '';
+                }
+            }
+
+            if (q.length < 2) {
+                inBookResults.innerHTML = `<div style="padding: 1.5rem 1rem; text-align: center; color: var(--rs-text-muted); font-size: 0.9rem;">Enter at least 2 characters above to search inside <strong>${escapeHtmlSafe(dlgBookTitle)}</strong>.</div>`;
+                return;
+            }
+
+            inBookResults.innerHTML = '<div style="padding: 1.25rem; text-align: center; color: var(--rs-text-muted); font-size: 0.9rem;">Searching chapters…</div>';
+            const indexArr = await ensureGlobalSearchIndexLoaded();
+            const allowedSet = orderedRouteUrls.length > 0
+                ? new Set(shieldActive ? orderedRouteUrls.slice(0, cutoffIdx + 1) : orderedRouteUrls)
+                : null;
+            const qLower = q.toLowerCase();
+
+            const hits = indexArr.filter((item) => {
+                if (!item || !item.url) return false;
+                const itemUrl = normalizeBookRouteUrl(item.url).replace(/\/+$/, '');
+                if (!itemUrl.startsWith('/' + dlgBookSlug + '/') && itemUrl !== '/' + dlgBookSlug) return false;
+                if (allowedSet && !allowedSet.has(itemUrl)) {
+                    const stripped = itemUrl.replace(/\/part-1-([^/]+)$/, '/$1');
+                    if (!allowedSet.has(stripped)) return false;
+                }
+                return (
+                    (item.title && item.title.toLowerCase().includes(qLower)) ||
+                    (item.content && item.content.toLowerCase().includes(qLower)) ||
+                    (item.chapter && item.chapter.toLowerCase().includes(qLower))
+                );
+            }).slice(0, 30);
+
+            if (hits.length === 0) {
+                inBookResults.innerHTML = `<div style="padding: 1.5rem 1rem; text-align: center; color: var(--rs-text-muted); font-size: 0.9rem;">No matches found${shieldActive ? ' up to your current chapter (uncheck the spoiler box above to search later chapters)' : ''}.</div>`;
+                return;
+            }
+
+            inBookResults.innerHTML = '';
+            hits.forEach((hit) => {
+                const cleanHitUrl = normalizeBookRouteUrl(hit.url).replace(/\/+$/, '');
+                const a = document.createElement('a');
+                a.className = 'rs-inbook-hit';
+                a.href = cleanHitUrl + '?highlight=' + encodeURIComponent(q);
+                const crumb = [hit.book, hit.chapter].filter(Boolean).join(' • ');
+                const snippetHtml = buildHighlightedExcerpt(hit.content || '', q);
+                a.innerHTML = `
+                    <div style="font-size: 0.74rem; font-weight: 700; color: var(--rs-primary); margin-bottom: 0.18rem;">${escapeHtmlSafe(crumb || dlgBookTitle)}</div>
+                    <div style="font-size: 0.98rem; font-weight: 800; color: var(--rs-heading); margin-bottom: 0.3rem;">${escapeHtmlSafe(hit.title || 'Chapter')}</div>
+                    <div style="font-size: 0.86rem; line-height: 1.5; color: var(--rs-text-muted);">${snippetHtml}</div>
+                `;
+                a.addEventListener('click', () => {
+                    if (inBookDialog.open) inBookDialog.close();
+                });
+                inBookResults.appendChild(a);
+            });
+        };
+
+        if (inBookClose) {
+            inBookClose.addEventListener('click', () => inBookDialog.close());
+        }
+        inBookDialog.addEventListener('click', (ev) => {
+            if (ev.target === inBookDialog) inBookDialog.close();
+        });
+        if (inBookInput) {
+            inBookInput.addEventListener('input', runInBookSearch);
+        }
+        if (inBookShield) {
+            inBookShield.addEventListener('change', runInBookSearch);
+        }
+
+        document.querySelectorAll('[data-rs-open-inbook-search]').forEach((btn) => {
+            if (btn.dataset.searchOpenBound === 'true') return;
+            btn.dataset.searchOpenBound = 'true';
+            btn.addEventListener('click', () => {
+                inBookDialog.showModal();
+                runInBookSearch();
+                if (inBookInput) setTimeout(() => inBookInput.focus(), 20);
+            });
+        });
+    }
+
+    if (!window.__rsInBookSearchHotkeyBound) {
+        window.__rsInBookSearchHotkeyBound = true;
+        document.addEventListener('keydown', (ev) => {
+            if ((ev.ctrlKey || ev.metaKey) && ev.key.toLowerCase() === 'k') {
+                const dlg = document.getElementById('rs-inbook-search-dialog');
+                if (dlg && typeof dlg.showModal === 'function') {
+                    ev.preventDefault();
+                    dlg.showModal();
+                    const inp = document.getElementById('rs-inbook-search-input');
+                    if (inp) setTimeout(() => inp.focus(), 20);
+                }
+            }
+        });
     }
 
     // ========================================================================

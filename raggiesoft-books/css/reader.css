@@ -1652,5 +1652,156 @@ em.pa-announcement, .pa-announcement {
     }
 }
 
+/* ============================================================================
+ * 14. LOCKSTEP READER UPGRADES: LIVE TIMED LYRICS, PROGRESS BADGES & BOOK SEARCH
+ * ============================================================================
+ * Styles shared across:
+ *   1. `.rs-live-lyric-bar`: Synchronized lyric caption beneath the chapter soundtrack bar.
+ *   2. `.rs-card-progress-*` & `.rs-card-offline-badge`: Per-book `Continue • X%` and
+ *      `Offline` badges + progress bars on `/library` book covers.
+ *   3. `.rs-inbook-search-dialog`: Accessible Spoiler-Safe In-Book Search modal (`<dialog>`).
+ *   4. `.rs-search-highlight-flash`: Gentle focus ring when jumping straight to a matched paragraph.
+ * ============================================================================ */
+.rs-live-lyric-bar {
+    margin-top: 0.65rem;
+    padding: 0.45rem 0.75rem;
+    border-radius: 8px;
+    background: color-mix(in srgb, var(--rs-primary, #0F4C5C) 10%, var(--rs-bg, #ffffff));
+    border: 1px solid color-mix(in srgb, var(--rs-primary, #0F4C5C) 28%, var(--rs-border, #cbd5e1));
+    color: var(--rs-heading, var(--rs-text));
+    font-size: 0.88rem;
+    font-weight: 600;
+    line-height: 1.4;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.rs-live-lyric-bar i {
+    color: var(--rs-primary, #0F4C5C);
+    flex-shrink: 0;
+}
+
+.rs-card-progress-badge {
+    position: absolute;
+    top: 0.45rem;
+    left: 0.45rem;
+    background: rgba(9, 20, 32, 0.9);
+    color: #f8fafc;
+    border: 1px solid rgba(227, 178, 124, 0.72);
+    border-radius: 999px;
+    padding: 0.18rem 0.52rem;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    font-variant-numeric: tabular-nums;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    pointer-events: none;
+    z-index: 2;
+}
+
+.rs-card-offline-badge {
+    position: absolute;
+    top: 0.45rem;
+    right: 0.45rem;
+    background: rgba(6, 78, 59, 0.92);
+    color: #ecfdf5;
+    border: 1px solid rgba(110, 231, 183, 0.55);
+    border-radius: 999px;
+    padding: 0.16rem 0.48rem;
+    font-size: 0.66rem;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.22rem;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.rs-card-progress-bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 5px;
+    background: rgba(15, 23, 42, 0.65);
+    pointer-events: none;
+    z-index: 2;
+}
+.rs-card-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #E3B27C;
+    transition: width 0.25s ease;
+}
+
+.rs-inbook-search-dialog {
+    padding: 0;
+    border: 1px solid var(--rs-border);
+    border-radius: 14px;
+    background: var(--rs-surface);
+    color: var(--rs-text);
+    width: min(680px, 94vw);
+    max-height: 85vh;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+.rs-inbook-search-dialog::backdrop {
+    background: rgba(9, 15, 26, 0.62);
+    backdrop-filter: blur(3px);
+}
+.rs-inbook-search-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid var(--rs-border);
+    background: var(--rs-bg);
+}
+.rs-inbook-search-controls {
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid var(--rs-border);
+    background: var(--rs-surface);
+}
+.rs-inbook-search-results {
+    max-height: calc(85vh - 195px);
+    overflow-y: auto;
+    padding: 0.5rem 0.75rem 0.85rem;
+    background: var(--rs-bg);
+}
+.rs-inbook-hit {
+    display: block;
+    padding: 0.85rem 0.95rem;
+    margin-bottom: 0.45rem;
+    border-radius: 10px;
+    border: 1px solid var(--rs-border);
+    background: var(--rs-surface);
+    color: var(--rs-text);
+    text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.12s ease;
+}
+.rs-inbook-hit:hover,
+.rs-inbook-hit:focus-visible {
+    border-color: var(--rs-primary);
+    transform: translateY(-1px);
+}
+.rs-inbook-hit mark {
+    background: color-mix(in srgb, var(--rs-primary, #0F4C5C) 22%, transparent);
+    color: inherit;
+    font-weight: 700;
+    padding: 0.05rem 0.2rem;
+    border-radius: 3px;
+}
+
+.rs-search-highlight-flash {
+    outline: 2px solid var(--rs-primary);
+    outline-offset: 6px;
+    border-radius: 6px;
+    background: color-mix(in srgb, var(--rs-primary, #0F4C5C) 10%, transparent);
+    transition: background-color 0.6s ease, outline-color 0.6s ease;
+}
+
+
 
 
