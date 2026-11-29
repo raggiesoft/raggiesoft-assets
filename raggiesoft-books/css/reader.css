@@ -1802,6 +1802,436 @@ em.pa-announcement, .pa-announcement {
     transition: background-color 0.6s ease, outline-color 0.6s ease;
 }
 
+/* ============================================================================
+ * 15. LOCKSTEP WAVE 2: HIGHLIGHTS, MARGIN NOTES, READ ALOUD, SCENE GUIDE,
+ *     SOUNDTRACK MOMENT CUES, QUOTE POSTCARDS & CALM READING JOURNAL
+ * ============================================================================
+ * 100-Level CSS & WCAG 2.2 AA Contrast Overview:
+ *   - Highlight tints use translucent `color-mix()` / `rgba()` overlays paired
+ *     with `color: inherit` so body text contrast remains >= 4.5:1 across
+ *     Daylight, Sepia, Night, and Warm Night palettes.
+ *   - `@media (forced-colors: active)` adapts highlights, cue cards, and
+ *     narration focus rings cleanly to Windows High Contrast system colors!
+ * ============================================================================ */
+.rs-chapter-companion-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1.15rem;
+}
+
+.rs-companion-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
+    min-height: 36px;
+    padding: 0.36rem 0.8rem;
+    border-radius: 999px;
+    border: 1px solid var(--rs-border);
+    background: var(--rs-surface);
+    color: var(--rs-heading, var(--rs-text));
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.12s ease;
+}
+.rs-companion-pill i {
+    color: var(--rs-primary);
+    font-size: 1rem;
+}
+.rs-companion-pill:hover,
+.rs-companion-pill:focus-visible {
+    border-color: var(--rs-primary);
+    transform: translateY(-1px);
+}
+
+/* Floating Text-Selection Popover */
+.rs-selection-popover {
+    position: fixed;
+    z-index: 9850;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.38rem;
+    padding: 0.42rem 0.58rem;
+    border-radius: 999px;
+    background: var(--rs-surface);
+    color: var(--rs-text);
+    border: 1px solid var(--rs-primary);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+    max-width: min(94vw, 520px);
+    flex-wrap: wrap;
+}
+.rs-selection-popover[hidden] {
+    display: none !important;
+}
+.rs-selection-swatches {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+.rs-swatch-btn {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 2px solid rgba(15, 23, 42, 0.35);
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.rs-swatch-btn:hover,
+.rs-swatch-btn:focus-visible,
+.rs-swatch-btn.is-selected {
+    transform: scale(1.14);
+    box-shadow: 0 0 0 2px var(--rs-bg), 0 0 0 4px var(--rs-primary);
+}
+.rs-swatch-amber { background: #f59e0b; }
+.rs-swatch-sage  { background: #10b981; }
+.rs-swatch-ocean { background: #0ea5e9; }
+.rs-swatch-rose  { background: #f43f5e; }
+
+.rs-selection-sep {
+    width: 1px;
+    height: 18px;
+    background: var(--rs-border);
+    margin: 0 0.15rem;
+}
+.rs-selection-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.28rem;
+    padding: 0.26rem 0.55rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--rs-heading, var(--rs-text));
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.rs-selection-action-btn:hover,
+.rs-selection-action-btn:focus-visible {
+    background: var(--rs-bg-alt, rgba(148, 163, 184, 0.15));
+    border-color: var(--rs-border);
+}
+
+/* Highlighted Paragraphs & Inline Margin Notes */
+.rs-highlighted-block {
+    position: relative;
+    border-radius: 8px;
+    padding: 0.35rem 0.65rem;
+    margin-left: -0.65rem;
+    margin-right: -0.65rem;
+    border-left: 4px solid #f59e0b;
+    transition: background-color 0.2s ease;
+}
+.rs-highlighted-block[data-hl-color="amber"] {
+    background: rgba(245, 158, 11, 0.14);
+    border-left-color: #d97706;
+}
+.rs-highlighted-block[data-hl-color="sage"] {
+    background: rgba(16, 185, 129, 0.14);
+    border-left-color: #059669;
+}
+.rs-highlighted-block[data-hl-color="ocean"] {
+    background: rgba(14, 165, 233, 0.14);
+    border-left-color: #0284c7;
+}
+.rs-highlighted-block[data-hl-color="rose"] {
+    background: rgba(244, 63, 94, 0.14);
+    border-left-color: #e11d48;
+}
+
+.rs-margin-note-chip {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.65rem;
+    margin: 0.45rem 0 1rem 0;
+    padding: 0.6rem 0.85rem;
+    border-radius: 10px;
+    background: var(--rs-surface);
+    border: 1px dashed var(--rs-primary);
+    color: var(--rs-text);
+    font-size: 0.86rem;
+    line-height: 1.5;
+    text-indent: 0 !important;
+}
+.rs-margin-note-chip-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    min-width: 0;
+    flex: 1;
+}
+.rs-margin-note-chip-main i {
+    color: var(--rs-primary);
+    margin-top: 0.18rem;
+    flex-shrink: 0;
+}
+
+/* Read-Aloud Narration Bar & Active Spoken Paragraph Ring */
+.rs-read-aloud-bar {
+    position: fixed;
+    left: 50%;
+    bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+    transform: translateX(-50%);
+    z-index: 9700;
+    width: min(860px, 95vw);
+    background: var(--rs-surface);
+    color: var(--rs-text);
+    border: 1px solid var(--rs-primary);
+    border-radius: 14px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.34);
+    padding: 0.65rem 0.9rem;
+}
+.rs-read-aloud-bar[hidden] {
+    display: none !important;
+}
+@media (max-width: 767px) {
+    .rs-read-aloud-bar {
+        bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+    }
+}
+.rs-read-aloud-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+}
+.rs-read-aloud-transport {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-shrink: 0;
+}
+.rs-tts-icon-btn {
+    width: 36px;
+    height: 36px;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+}
+.rs-tts-play-btn {
+    width: 40px;
+    height: 40px;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+}
+.rs-read-aloud-status {
+    flex: 1 1 200px;
+    min-width: 0;
+}
+.rs-read-aloud-kicker {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--rs-primary);
+}
+.rs-read-aloud-pill {
+    font-size: 0.68rem;
+    padding: 0.06rem 0.42rem;
+    border-radius: 999px;
+    background: var(--rs-bg);
+    border: 1px solid var(--rs-border);
+    color: var(--rs-text-muted);
+    text-transform: none;
+    letter-spacing: 0;
+}
+.rs-read-aloud-preview {
+    font-size: 0.84rem;
+    color: var(--rs-text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-top: 0.12rem;
+}
+.rs-read-aloud-options {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+}
+.rs-tts-select {
+    padding: 0.32rem 0.5rem !important;
+    font-size: 0.78rem !important;
+    border-radius: 8px !important;
+    max-width: 155px;
+}
+
+.rs-read-aloud-active {
+    outline: 2px solid var(--rs-primary);
+    outline-offset: 5px;
+    border-radius: 8px;
+    background: color-mix(in srgb, var(--rs-primary, #0F4C5C) 11%, transparent);
+    transition: background-color 0.2s ease;
+}
+
+/* Synchronized "Soundtrack Moment" Inline / Margin Cue Card (`autoplay` strictly `false`!) */
+.rs-soundtrack-cue-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin: 1.15rem 0;
+    padding: 0.65rem 0.95rem;
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--rs-primary, #0F4C5C) 8%, var(--rs-surface, #f8fafc));
+    border: 1px solid color-mix(in srgb, var(--rs-primary, #0F4C5C) 32%, var(--rs-border, #cbd5e1));
+    text-indent: 0 !important;
+}
+.rs-soundtrack-cue-info {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-width: 0;
+    flex: 1;
+}
+.rs-soundtrack-cue-info i {
+    font-size: 1.2rem;
+    color: var(--rs-primary);
+    flex-shrink: 0;
+}
+.rs-soundtrack-cue-title {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--rs-heading, var(--rs-text));
+    line-height: 1.35;
+}
+.rs-soundtrack-cue-sub {
+    font-size: 0.76rem;
+    color: var(--rs-text-muted);
+}
+
+/* Scene Guide & Reading Journal Cards */
+.rs-journal-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+    gap: 0.65rem;
+    margin-bottom: 1.1rem;
+}
+.rs-journal-stat-card {
+    padding: 0.85rem;
+    border-radius: 10px;
+    background: var(--rs-surface);
+    border: 1px solid var(--rs-border);
+    text-align: center;
+}
+.rs-journal-stat-num {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--rs-primary);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.15;
+}
+.rs-journal-stat-label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--rs-text-muted);
+    margin-top: 0.22rem;
+}
+
+/* Offline Book "Update Available" Cover Badge, Offer Banner & Primary Action */
+.rs-card-offline-badge.has-update {
+    background: rgba(120, 53, 15, 0.96);
+    color: #fef3c7;
+    border: 1px solid rgba(251, 191, 36, 0.85);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+}
+
+.rs-offline-updates-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.9rem 1.25rem;
+    padding: 0.95rem 1.15rem;
+    margin-bottom: 1.5rem;
+    border-radius: 12px;
+    background: color-mix(in srgb, #d97706 11%, var(--rs-surface, #ffffff));
+    border: 1px solid color-mix(in srgb, #d97706 42%, var(--rs-border, #cbd5e1));
+    color: var(--rs-text);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+.rs-offline-updates-banner[hidden] {
+    display: none !important;
+}
+.rs-offline-updates-info {
+    flex: 1 1 280px;
+    min-width: 0;
+}
+.rs-offline-updates-title {
+    font-size: 0.96rem;
+    font-weight: 800;
+    color: var(--rs-heading, var(--rs-text));
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-bottom: 0.22rem;
+}
+.rs-offline-updates-title i {
+    color: #b45309;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+}
+.theme-dark .rs-offline-updates-title i,
+.theme-dark-sepia .rs-offline-updates-title i {
+    color: #fbbf24;
+}
+.rs-offline-updates-sub {
+    font-size: 0.84rem;
+    line-height: 1.45;
+    color: var(--rs-text-muted);
+}
+.rs-offline-updates-actions {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+.rs-btn.rs-btn-update-ready {
+    background: #92400e;
+    color: #fef3c7;
+    border: 1px solid #d97706;
+    font-weight: 800;
+}
+.theme-dark .rs-btn.rs-btn-update-ready,
+.theme-dark-sepia .rs-btn.rs-btn-update-ready {
+    background: #b45309;
+    color: #fffbeb;
+    border-color: #fbbf24;
+}
+
+@media (forced-colors: active) {
+    .rs-highlighted-block,
+    .rs-read-aloud-active,
+    .rs-soundtrack-cue-card,
+    .rs-selection-popover,
+    .rs-read-aloud-bar,
+    .rs-offline-updates-banner,
+    .rs-card-offline-badge.has-update,
+    .rs-btn.rs-btn-update-ready {
+        background: Canvas;
+        color: CanvasText;
+        border: 2px solid Highlight;
+    }
+}
+
+
 
 
 

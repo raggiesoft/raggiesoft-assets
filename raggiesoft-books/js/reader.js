@@ -648,6 +648,33 @@ function initOceanViewReader() {
             }
         });
 
+        // Expose `window.rsTriggerSoundtrackCue(trackIdx, seekSec)` so user-tapped
+        // "Soundtrack Moment" cues in prose can start or jump the chapter soundtrack
+        // cleanly (`autoplay` remains strictly `false` until the reader taps!).
+        window.rsTriggerSoundtrackCue = function(trackIdx, seekSec) {
+            const safeIdx = (!isNaN(trackIdx) && trackIdx >= 0 && trackIdx < audioQueue.length) ? trackIdx : activeQueueIndex;
+            const safeSeek = (!isNaN(seekSec) && seekSec >= 0) ? seekSec : (startTime > 0 ? startTime : 0);
+            if (audioQueue.length > 1 && safeIdx !== activeQueueIndex) {
+                pendingSeekTime = safeSeek > 0 ? safeSeek : null;
+                loadQueueTrack(safeIdx, true, false);
+                if (safeSeek > 0 && liveAudio.readyState >= 1) {
+                    try { liveAudio.currentTime = safeSeek; } catch (e) {}
+                }
+                return;
+            }
+            const targetUrl = getActiveTrackAudioUrl();
+            if (!targetUrl) return;
+            if ((liveAudio.currentSrc || liveAudio.getAttribute('src') || '') !== targetUrl) {
+                pendingSeekTime = safeSeek > 0 ? safeSeek : null;
+                playLiveTrackUrl(targetUrl);
+            } else {
+                try { liveAudio.currentTime = safeSeek; } catch (e) {}
+                if (liveAudio.paused) {
+                    playLiveTrackUrl(targetUrl);
+                }
+            }
+        };
+
         if (prevBtn && audioQueue.length > 1) {
             prevBtn.addEventListener('click', () => {
                 // If more than 3 seconds into the track, restart current track; otherwise go to previous track
@@ -1226,10 +1253,23 @@ function initOceanViewReader() {
         const wizThemeEl = document.getElementById('wizard-theme-select');
         if (wizThemeEl) wizThemeEl.value = currentTheme;
 
+        // Check Gentle Evening Wind-Down (7:30 PM – 6:30 AM local time -> Warm Night `dark-sepia`)
+        let effectiveDomTheme = currentTheme;
+        try {
+            const rawStored = JSON.parse(localStorage.getItem('reader-settings') || '{}') || {};
+            if (rawStored.eveningWindDown && currentTheme !== 'dark' && currentTheme !== 'dark-sepia') {
+                const now = new Date();
+                const mins = now.getHours() * 60 + now.getMinutes();
+                if (mins >= (19 * 60 + 30) || mins < (6 * 60 + 30)) {
+                    effectiveDomTheme = 'dark-sepia';
+                }
+            }
+        } catch (err) {}
+
         // Sync native UA form controls, scrollbars, and system surfaces via root color-scheme
-        if (currentTheme === 'light' || currentTheme === 'sepia') {
+        if (effectiveDomTheme === 'light' || effectiveDomTheme === 'sepia') {
             document.documentElement.style.colorScheme = 'light';
-        } else if (currentTheme === 'dark' || currentTheme === 'dark-sepia') {
+        } else if (effectiveDomTheme === 'dark' || effectiveDomTheme === 'dark-sepia') {
             document.documentElement.style.colorScheme = 'dark';
         } else {
             document.documentElement.style.colorScheme = 'light dark';
@@ -1247,8 +1287,8 @@ function initOceanViewReader() {
         const narrativeTheme = customThemeMeta ? customThemeMeta.getAttribute('content') : null;
         const customThemeLink = document.getElementById('narrative-theme-css');
 
-        // ALWAYS apply the base theme class (e.g. theme-auto, theme-light, theme-dark)
-        document.body.classList.add(`theme-${currentTheme}`);
+        // ALWAYS apply the resolved base theme class (e.g. theme-auto, theme-light, theme-dark-sepia)
+        document.body.classList.add(`theme-${effectiveDomTheme}`);
 
         // Re-apply custom narrative theme if author defined it AND user wants it
         if (currentCustomThemeEnabled && narrativeTheme && narrativeTheme.trim() !== '') {
@@ -1727,47 +1767,202 @@ function initOceanViewReader() {
         return out;
     }
 
+    // Computes a deterministic edition fingerprint from either a `catalog.json` item OR a `toc.json` manifest
+    // so RaggieSoft Book Reader can detect newly added chapters or prose edits in books saved offline!
+    function computeBookRevisionStats(itemOrToc) {
+        const ws = (itemOrToc && itemOrToc.word_stats) || {};
+        const partCount = Number(ws.part_count) || (itemOrToc ? collectAllPartsFromToc(itemOrToc).length : 0);
+        const wordCount = Number(ws.story_word_count) || 0;
+        const illustrationCount = Number(itemOrToc && itemOrToc.illustration_count) || 0;
+        const pkgBytes = Number(itemOrToc && itemOrToc.ebook_sizes && itemOrToc.ebook_sizes.package_7z_bytes) || 0;
+        const contentRev = String((itemOrToc && itemOrToc.content_revision) || '');
+        return {
+            partCount,
+            wordCount,
+            illustrationCount,
+            pkgBytes,
+            contentRev,
+            revision: `${contentRev}:${partCount}:${wordCount}:${illustrationCount}:${pkgBytes}`
+        };
+    }
+
+    // Session-scoped map of offline books that have newer editions on the cloud (`{ [slug]: { slug, title, detailLabel, cloudStats } }`)
+    window.__rsOfflineUpdatesMap = window.__rsOfflineUpdatesMap || {};
+
     // Updates human-friendly storage readout (`#rs-offline-storage-summary`) on `/settings`
     async function refreshOfflineStorageSummary() {
         const summaryEl = document.getElementById('rs-offline-storage-summary');
         if (!summaryEl) return;
         const offlineMeta = getSavedOfflineBooksMeta();
         const savedCount = Object.keys(offlineMeta).length;
+        const updateCount = Object.keys(window.__rsOfflineUpdatesMap || {}).filter((s) => Boolean(offlineMeta[s])).length;
+        const updateSuffix = updateCount > 0 ? ` • ${updateCount} ${updateCount === 1 ? 'update' : 'updates'} available` : '';
         if (navigator.storage && typeof navigator.storage.estimate === 'function') {
             try {
                 const est = await navigator.storage.estimate();
                 const usedBytes = (est && est.usage) ? est.usage : 0;
                 const usedMb = (usedBytes / (1024 * 1024)).toFixed(1);
                 summaryEl.textContent = savedCount > 0
-                    ? `${savedCount} ${savedCount === 1 ? 'book' : 'books'} saved offline (${usedMb} MB used)`
+                    ? `${savedCount} ${savedCount === 1 ? 'book' : 'books'} saved offline (${usedMb} MB used)${updateSuffix}`
                     : 'No books saved offline yet';
                 return;
             } catch (e) {}
         }
         summaryEl.textContent = savedCount > 0
-            ? `${savedCount} ${savedCount === 1 ? 'book' : 'books'} saved offline`
+            ? `${savedCount} ${savedCount === 1 ? 'book' : 'books'} saved offline${updateSuffix}`
             : '';
     }
 
     // Updates all `[data-rs-save-offline]` buttons and `[data-offline-badge]` cover pills
+    // (including warm amber "Update Available" badges when a saved book has new chapters or revisions!)
     function syncOfflineButtonsAndBadges() {
         const offlineMeta = getSavedOfflineBooksMeta();
+        const updatesMap = window.__rsOfflineUpdatesMap || {};
+
         document.querySelectorAll('[data-offline-badge]').forEach((badge) => {
             const slug = badge.getAttribute('data-offline-badge') || '';
-            badge.style.display = offlineMeta[slug] ? 'inline-flex' : 'none';
+            if (!offlineMeta[slug]) {
+                badge.style.display = 'none';
+                badge.classList.remove('has-update');
+                return;
+            }
+            const upd = updatesMap[slug];
+            badge.style.display = 'inline-flex';
+            if (upd) {
+                badge.classList.add('has-update');
+                badge.title = `Update available (${upd.detailLabel}) — open to refresh your offline copy`;
+                badge.innerHTML = '<i class="ph-fill ph-arrows-clockwise" aria-hidden="true"></i> Update';
+            } else {
+                badge.classList.remove('has-update');
+                badge.title = 'Saved for offline reading';
+                badge.innerHTML = '<i class="ph-fill ph-check-circle" aria-hidden="true"></i> Offline';
+            }
         });
+
         document.querySelectorAll('[data-rs-save-offline]').forEach((btn) => {
             const slug = btn.getAttribute('data-rs-save-offline') || '';
             const labelEl = btn.querySelector('[data-rs-offline-label]');
             const iconEl = btn.querySelector('i');
+            const statusEl = slug ? document.querySelector(`[data-rs-offline-status="${slug}"]`) : null;
             if (offlineMeta[slug]) {
-                if (labelEl) labelEl.textContent = 'Saved Offline';
-                if (iconEl) iconEl.className = 'ph-fill ph-check-circle';
+                const upd = updatesMap[slug];
+                if (upd) {
+                    btn.classList.add('rs-btn-update-ready');
+                    if (labelEl) labelEl.textContent = `Update Offline Copy (${upd.detailLabel})`;
+                    if (iconEl) iconEl.className = 'ph-fill ph-arrows-clockwise';
+                    if (statusEl && !btn.disabled) {
+                        statusEl.style.display = 'block';
+                        statusEl.textContent = `Update available (${upd.detailLabel}). Your reading spot, bookmarks, margin notes, and Story Crossroads choices stay right where you left them.`;
+                    }
+                } else {
+                    btn.classList.remove('rs-btn-update-ready');
+                    if (labelEl) labelEl.textContent = 'Saved Offline';
+                    if (iconEl) iconEl.className = 'ph-fill ph-check-circle';
+                }
             } else {
+                btn.classList.remove('rs-btn-update-ready');
                 const isCompact = btn.textContent.trim().length <= 16;
                 if (labelEl) labelEl.textContent = isCompact ? 'Save Offline' : 'Save for Offline Reading';
                 if (iconEl) iconEl.className = 'ph ph-cloud-arrow-down';
             }
+        });
+
+        renderOfflineUpdatesOfferBanner();
+    }
+
+    // Renders the polite, dismissible "Update Available" offer banner on `/library` and `/settings`
+    function renderOfflineUpdatesOfferBanner() {
+        const banners = [
+            document.getElementById('rs-offline-updates-banner'),
+            document.getElementById('rs-settings-offline-updates-banner')
+        ].filter(Boolean);
+        if (!banners.length) return;
+
+        const offlineMeta = getSavedOfflineBooksMeta();
+        const updatesList = Object.values(window.__rsOfflineUpdatesMap || {}).filter((u) => u && offlineMeta[u.slug]);
+        const dismissedKey = updatesList.map((u) => `${u.slug}:${u.cloudStats && u.cloudStats.revision}`).sort().join('|');
+
+        let dismissedSig = '';
+        try { dismissedSig = sessionStorage.getItem('rs-dismissed-offline-updates') || ''; } catch (e) {}
+
+        banners.forEach((bannerEl) => {
+            const isSettingsBanner = bannerEl.id === 'rs-settings-offline-updates-banner';
+            if (updatesList.length === 0 || (!isSettingsBanner && dismissedSig && dismissedSig === dismissedKey)) {
+                bannerEl.hidden = true;
+                bannerEl.innerHTML = '';
+                return;
+            }
+
+            bannerEl.hidden = false;
+            const headingText = updatesList.length === 1
+                ? `Update Available: ${updatesList[0].title} (${updatesList[0].detailLabel})`
+                : `Updates Available for ${updatesList.length} Saved Offline Books`;
+            const summaryNames = updatesList.length > 1
+                ? updatesList.map((u) => `${u.title} (${u.detailLabel})`).join(' • ') + ' — '
+                : '';
+
+            bannerEl.innerHTML = '';
+            const infoDiv = document.createElement('div');
+            infoDiv.className = 'rs-offline-updates-info';
+
+            const titleDiv = document.createElement('div');
+            titleDiv.className = 'rs-offline-updates-title';
+            titleDiv.innerHTML = '<i class="ph-fill ph-arrows-clockwise" aria-hidden="true"></i> ';
+            const titleSpan = document.createElement('span');
+            titleSpan.textContent = headingText;
+            titleDiv.appendChild(titleSpan);
+
+            const subDiv = document.createElement('div');
+            subDiv.className = 'rs-offline-updates-sub';
+            subDiv.textContent = `${summaryNames}Refresh your offline copy whenever you are ready. Your reading spot, bookmarks, margin notes, and Story Crossroads choices stay untouched.`;
+
+            infoDiv.appendChild(titleDiv);
+            infoDiv.appendChild(subDiv);
+
+            const actionsDiv = document.createElement('div');
+            actionsDiv.className = 'rs-offline-updates-actions';
+
+            const updateBtn = document.createElement('button');
+            updateBtn.type = 'button';
+            updateBtn.className = 'rs-btn rs-btn-update-ready';
+            updateBtn.style.cssText = 'padding: 0.45rem 0.95rem; font-size: 0.84rem;';
+            updateBtn.textContent = updatesList.length === 1 ? 'Update Now' : `Update All (${updatesList.length})`;
+
+            updateBtn.addEventListener('click', async () => {
+                updateBtn.disabled = true;
+                for (let i = 0; i < updatesList.length; i++) {
+                    const item = updatesList[i];
+                    updateBtn.textContent = updatesList.length > 1
+                        ? `Updating ${i + 1} of ${updatesList.length}…`
+                        : 'Updating…';
+                    await downloadBookForOffline(item.slug, item.title, (msg) => {
+                        subDiv.textContent = msg;
+                    });
+                }
+                updateBtn.disabled = false;
+                syncOfflineButtonsAndBadges();
+                refreshOfflineStorageSummary();
+                if (typeof window.__rsRefreshSettingsOfflineRows === 'function') {
+                    window.__rsRefreshSettingsOfflineRows();
+                }
+            });
+            actionsDiv.appendChild(updateBtn);
+
+            if (!isSettingsBanner) {
+                const laterBtn = document.createElement('button');
+                laterBtn.type = 'button';
+                laterBtn.className = 'rs-btn';
+                laterBtn.style.cssText = 'padding: 0.45rem 0.8rem; font-size: 0.82rem;';
+                laterBtn.textContent = 'Later';
+                laterBtn.addEventListener('click', () => {
+                    try { sessionStorage.setItem('rs-dismissed-offline-updates', dismissedKey); } catch (e) {}
+                    bannerEl.hidden = true;
+                });
+                actionsDiv.appendChild(laterBtn);
+            }
+
+            bannerEl.appendChild(infoDiv);
+            bannerEl.appendChild(actionsDiv);
         });
     }
 
@@ -1778,13 +1973,27 @@ function initOceanViewReader() {
             if (navigator.storage && typeof navigator.storage.persist === 'function') {
                 try { await navigator.storage.persist(); } catch (e) {}
             }
-            if (typeof onProgress === 'function') onProgress('Loading table of contents…');
+            if (typeof onProgress === 'function') onProgress('Loading latest table of contents…');
 
+            // Fetch `toc.json` with `cache: 'reload'` so updating an offline book ALWAYS grabs
+            // the newest published chapters and prose revisions rather than stale HTTP disk cache!
             const tocUrl = `${cdnBase}/raggiesoft-books/books/${slug}/toc.json`;
-            const tocRes = await fetch(tocUrl, { mode: 'cors' });
+            const tocRes = await fetch(tocUrl, { mode: 'cors', cache: 'reload' });
             if (!tocRes.ok) throw new Error('Unable to load book manifest.');
             const tocClone = tocRes.clone();
             const toc = await tocRes.json();
+
+            // Also inspect live `catalog.json` if reachable so `pkgBytes` & `content_revision` match 1:1
+            let catalogEntry = null;
+            try {
+                const catRes = await fetch(`${cdnBase}/raggiesoft-books/books/catalog.json`, { mode: 'cors', cache: 'no-cache' });
+                if (catRes.ok) {
+                    const catArr = await catRes.json();
+                    if (Array.isArray(catArr)) {
+                        catalogEntry = catArr.find((b) => b && b.slug === slug) || null;
+                    }
+                }
+            } catch (e) {}
 
             const cache = await caches.open(OFFLINE_BOOKS_CACHE_NAME);
             await cache.put(tocUrl, tocClone);
@@ -1843,7 +2052,12 @@ function initOceanViewReader() {
                 await Promise.all(slice.map(async (targetUrl) => {
                     try {
                         const isCrossOrigin = targetUrl.startsWith('http') && !targetUrl.startsWith(window.location.origin);
-                        const resp = await fetch(targetUrl, isCrossOrigin ? { mode: 'cors' } : { credentials: 'same-origin' });
+                        const resp = await fetch(
+                            targetUrl,
+                            isCrossOrigin
+                                ? { mode: 'cors', cache: 'reload' }
+                                : { credentials: 'same-origin', cache: 'reload' }
+                        );
                         if (resp && resp.status === 200) {
                             await cache.put(targetUrl, resp.clone());
                         }
@@ -1855,17 +2069,50 @@ function initOceanViewReader() {
                 }
             }
 
+            // Purge any stale older copies of this book's routes/images in `ova-dynamic-*` or `ova-images-*`
+            // so `caches.match()` always serves the newly refreshed edition in `OFFLINE_BOOKS_CACHE_NAME`!
+            try {
+                const allCacheNames = await caches.keys();
+                const transientNames = allCacheNames.filter((k) => k.startsWith('ova-dynamic-') || k.startsWith('ova-images-'));
+                for (const cName of transientNames) {
+                    const cBin = await caches.open(cName);
+                    const reqs = await cBin.keys();
+                    for (const req of reqs) {
+                        if (
+                            req.url.includes(`/${slug}/`) ||
+                            req.url.endsWith(`/${slug}`) ||
+                            req.url.includes(`/books/${slug}/`) ||
+                            req.url.includes(`/covers/2x3/${slug}.jpg`) ||
+                            req.url.includes(`/covers/og/${slug}.jpg`)
+                        ) {
+                            await cBin.delete(req);
+                        }
+                    }
+                }
+            } catch (e) {}
+
+            const revStats = computeBookRevisionStats(catalogEntry || toc);
             const meta = getSavedOfflineBooksMeta();
             meta[slug] = {
                 title: bookTitle || toc.series_title || slug,
-                chapterCount: allParts.length,
+                chapterCount: revStats.partCount || allParts.length,
+                wordCount: revStats.wordCount,
+                illustrationCount: revStats.illustrationCount,
+                pkgBytes: revStats.pkgBytes,
+                revision: revStats.revision,
                 savedAt: new Date().toISOString()
             };
+            if (window.__rsOfflineUpdatesMap) {
+                delete window.__rsOfflineUpdatesMap[slug];
+            }
             setSavedOfflineBooksMeta(meta);
             syncOfflineButtonsAndBadges();
             refreshOfflineStorageSummary();
+            if (typeof window.__rsRefreshSettingsOfflineRows === 'function') {
+                window.__rsRefreshSettingsOfflineRows();
+            }
             if (typeof onProgress === 'function') {
-                onProgress(`Saved "${meta[slug].title}" (${allParts.length} chapters) for offline reading.`);
+                onProgress(`Saved latest edition of "${meta[slug].title}" (${meta[slug].chapterCount} chapters) for offline reading.`);
             }
             return true;
         } catch (e) {
@@ -1874,6 +2121,96 @@ function initOceanViewReader() {
                 onProgress('Could not finish saving offline. Please check your internet connection.');
             }
             return false;
+        }
+    }
+
+    // Checks live `catalog.json` against `localStorage['rs-offline-books']` (and cached `toc.json`
+    // for books saved before v2.2.0) to offer gentle one-click updates when new chapters or edits arrive!
+    async function checkForOfflineBookUpdates() {
+        if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+        const offlineMeta = getSavedOfflineBooksMeta();
+        const savedSlugs = Object.keys(offlineMeta);
+        if (savedSlugs.length === 0) return;
+
+        const cdnBase = (document.body && document.body.dataset && document.body.dataset.cdnUrl) || 'https://assets.raggiesoft.com';
+        try {
+            const res = await fetch(`${cdnBase}/raggiesoft-books/books/catalog.json`, { mode: 'cors', cache: 'no-cache' });
+            if (!res.ok) return;
+            const catalogArr = await res.json();
+            if (!Array.isArray(catalogArr)) return;
+
+            const bySlug = {};
+            catalogArr.forEach((b) => {
+                if (b && b.slug) bySlug[b.slug] = b;
+            });
+
+            let metaMutated = false;
+            const nextUpdates = {};
+
+            for (const slug of savedSlugs) {
+                const cloudBook = bySlug[slug];
+                const savedEntry = offlineMeta[slug];
+                if (!cloudBook || !savedEntry) continue;
+
+                const cloudStats = computeBookRevisionStats(cloudBook);
+                let savedRevision = savedEntry.revision || '';
+                let baselineChapters = Number(savedEntry.chapterCount) || 0;
+                let baselineWords = Number(savedEntry.wordCount) || 0;
+
+                // Backwards-compatible migration for books saved offline before `revision` existed:
+                // inspect the locally cached `toc.json` in `ova-offline-books-v1` to compare chapter & word counts!
+                if (!savedRevision && 'caches' in window) {
+                    try {
+                        const cache = await caches.open(OFFLINE_BOOKS_CACHE_NAME);
+                        const cachedTocResp = await cache.match(`${cdnBase}/raggiesoft-books/books/${slug}/toc.json`);
+                        if (cachedTocResp) {
+                            const cachedToc = await cachedTocResp.json();
+                            const cachedStats = computeBookRevisionStats(cachedToc);
+                            baselineChapters = cachedStats.partCount || baselineChapters;
+                            baselineWords = cachedStats.wordCount || baselineWords;
+                            if (baselineChapters === cloudStats.partCount && baselineWords === cloudStats.wordCount) {
+                                // Already up to date with current cloud edition — stamp `revision` silently!
+                                savedEntry.chapterCount = cloudStats.partCount;
+                                savedEntry.wordCount = cloudStats.wordCount;
+                                savedEntry.illustrationCount = cloudStats.illustrationCount;
+                                savedEntry.pkgBytes = cloudStats.pkgBytes;
+                                savedEntry.revision = cloudStats.revision;
+                                savedRevision = cloudStats.revision;
+                                metaMutated = true;
+                            }
+                        }
+                    } catch (e) {}
+                }
+
+                const hasUpdate = savedRevision
+                    ? (savedRevision !== cloudStats.revision)
+                    : (baselineChapters > 0 && baselineChapters !== cloudStats.partCount);
+
+                if (hasUpdate) {
+                    const diffChapters = cloudStats.partCount - baselineChapters;
+                    const detailLabel = diffChapters > 0
+                        ? `+${diffChapters} new ${diffChapters === 1 ? 'chapter' : 'chapters'}`
+                        : 'Revised edition';
+                    nextUpdates[slug] = {
+                        slug,
+                        title: cloudBook.title || savedEntry.title || slug,
+                        detailLabel,
+                        cloudStats
+                    };
+                }
+            }
+
+            if (metaMutated) {
+                setSavedOfflineBooksMeta(offlineMeta);
+            }
+            window.__rsOfflineUpdatesMap = nextUpdates;
+            syncOfflineButtonsAndBadges();
+            refreshOfflineStorageSummary();
+            if (typeof window.__rsRefreshSettingsOfflineRows === 'function') {
+                window.__rsRefreshSettingsOfflineRows();
+            }
+        } catch (e) {
+            // Silently ignore when offline or on captive portal Wi-Fi
         }
     }
 
@@ -2106,9 +2443,15 @@ function initOceanViewReader() {
         let hiddenBooks = [];
         try { hiddenBooks = JSON.parse(localStorage.getItem('rs-hidden-books') || '[]') || []; } catch (e) {}
 
+        let highlights = [];
+        try { highlights = JSON.parse(localStorage.getItem('rs-highlights') || '[]') || []; } catch (e) {}
+
+        let readingJournal = {};
+        try { readingJournal = JSON.parse(localStorage.getItem('rs-reading-journal') || '{}') || {}; } catch (e) {}
+
         return {
             format: 'raggiesoft-reading-backup',
-            version: 1,
+            version: 2,
             exportedAt: new Date().toISOString(),
             preferences: {
                 theme: String(rawSettings.theme || 'auto'),
@@ -2117,10 +2460,14 @@ function initOceanViewReader() {
                 lineSpacing: String(lineSpacing),
                 pageWidth: String(rawSettings.width || 'default'),
                 translationMode: String(rawSettings.translationMode || 'original'),
-                customThemeEnabled: rawSettings.customThemeEnabled !== false
+                customThemeEnabled: rawSettings.customThemeEnabled !== false,
+                eveningWindDown: Boolean(rawSettings.eveningWindDown),
+                readAloudRate: parseFloat(rawSettings.readAloudRate) || 1.0
             },
             bookmarks: cleanBookmarks,
+            highlights: Array.isArray(highlights) ? highlights : [],
             readingProgress: (readingProgress && typeof readingProgress === 'object') ? readingProgress : {},
+            readingJournal: (readingJournal && typeof readingJournal === 'object') ? readingJournal : {},
             crossroadsChoices: crossroadsChoices,
             hiddenBooks: Array.isArray(hiddenBooks) ? hiddenBooks : []
         };
@@ -2159,7 +2506,9 @@ function initOceanViewReader() {
                 fontSize: remSize,
                 width: String(p.pageWidth || existing.width || 'default'),
                 translationMode: String(p.translationMode || existing.translationMode || 'original'),
-                customThemeEnabled: p.customThemeEnabled !== false
+                customThemeEnabled: p.customThemeEnabled !== false,
+                eveningWindDown: p.eveningWindDown !== undefined ? Boolean(p.eveningWindDown) : Boolean(existing.eveningWindDown),
+                readAloudRate: p.readAloudRate ? (parseFloat(p.readAloudRate) || 1.0) : (parseFloat(existing.readAloudRate) || 1.0)
             });
             localStorage.setItem('reader-settings', JSON.stringify(merged));
             if (p.lineSpacing) {
@@ -2170,6 +2519,60 @@ function initOceanViewReader() {
             applyFontFamily(merged.fontFamily, false);
             applyFontSize(merged.fontSize, false);
             applyWidth(merged.width, false);
+        }
+
+        if (Array.isArray(parsed.highlights)) {
+            let existingHl = [];
+            try { existingHl = JSON.parse(localStorage.getItem('rs-highlights') || '[]') || []; } catch (e) {}
+            const seenIds = new Set(existingHl.map((h) => h && h.id).filter(Boolean));
+            parsed.highlights.forEach((h) => {
+                if (!h || typeof h !== 'object' || !h.quoteText) return;
+                const hid = String(h.id || ('hl-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7)));
+                if (!seenIds.has(hid)) {
+                    seenIds.add(hid);
+                    existingHl.push({
+                        id: hid,
+                        bookSlug: String(h.bookSlug || h.series || ''),
+                        seriesTitle: String(h.seriesTitle || h.bookSlug || ''),
+                        filePath: String(h.filePath || ''),
+                        url: String(h.url || ''),
+                        partTitle: String(h.partTitle || 'Chapter'),
+                        paragraphIndex: Number(h.paragraphIndex) || 0,
+                        quoteText: String(h.quoteText || ''),
+                        note: String(h.note || ''),
+                        color: String(h.color || 'amber'),
+                        createdAt: String(h.createdAt || new Date().toISOString())
+                    });
+                }
+            });
+            localStorage.setItem('rs-highlights', JSON.stringify(existingHl));
+        }
+
+        if (parsed.readingJournal && typeof parsed.readingJournal === 'object') {
+            let curJ = {};
+            try { curJ = JSON.parse(localStorage.getItem('rs-reading-journal') || '{}') || {}; } catch (e) {}
+            const incJ = parsed.readingJournal;
+            const mergedCompleted = Object.assign({}, curJ.completedParts || {});
+            if (incJ.completedParts && typeof incJ.completedParts === 'object') {
+                Object.keys(incJ.completedParts).forEach((b) => {
+                    const arr = Array.from(new Set([...(mergedCompleted[b] || []), ...(Array.isArray(incJ.completedParts[b]) ? incJ.completedParts[b] : [])]));
+                    mergedCompleted[b] = arr;
+                });
+            }
+            const mergedRoutes = Object.assign({}, curJ.exploredRoutes || {});
+            if (incJ.exploredRoutes && typeof incJ.exploredRoutes === 'object') {
+                Object.keys(incJ.exploredRoutes).forEach((b) => {
+                    const arr = Array.from(new Set([...(mergedRoutes[b] || []), ...(Array.isArray(incJ.exploredRoutes[b]) ? incJ.exploredRoutes[b] : [])]));
+                    mergedRoutes[b] = arr;
+                });
+            }
+            const mergedJournal = {
+                totalReadingMinutes: Math.max(Number(curJ.totalReadingMinutes) || 0, Number(incJ.totalReadingMinutes) || 0),
+                completedParts: mergedCompleted,
+                exploredRoutes: mergedRoutes,
+                sessionsByDate: Object.assign({}, curJ.sessionsByDate || {}, incJ.sessionsByDate || {})
+            };
+            localStorage.setItem('rs-reading-journal', JSON.stringify(mergedJournal));
         }
 
         if (Array.isArray(parsed.bookmarks)) {
@@ -3004,6 +3407,1310 @@ function initOceanViewReader() {
                         bodyEl.innerHTML = '<p style="text-indent: 0;">Click below to open this dossier directly on <strong>RaggieSoft Backstage</strong>.</p>';
                     }
                 });
+        });
+    }
+
+    // ========================================================================
+    // 10E–10I. LOCKSTEP WAVE 2: HIGHLIGHTS & MARGIN NOTES, SPOILER-SAFE SCENE
+    //          GUIDE, READ-ALOUD NARRATION, SOUNDTRACK MOMENT CUES, QUOTE
+    //          POSTCARDS & CALM READING JOURNAL
+    // ========================================================================
+    function loadHighlightsList() {
+        try {
+            const raw = JSON.parse(localStorage.getItem('rs-highlights') || '[]');
+            return Array.isArray(raw) ? raw : [];
+        } catch (e) {
+            return [];
+        }
+    }
+
+    function saveHighlightsList(list) {
+        try {
+            localStorage.setItem('rs-highlights', JSON.stringify(list));
+        } catch (e) {}
+        syncHighlightCountBadges();
+    }
+
+    function syncHighlightCountBadges() {
+        const list = loadHighlightsList();
+        const pane = document.getElementById('stardust-reading-pane');
+        const curSlug = pane ? (pane.getAttribute('data-book-slug') || '') : '';
+        const count = curSlug ? list.filter((h) => h && h.bookSlug === curSlug).length : list.length;
+        document.querySelectorAll('[data-rs-highlights-count]').forEach((el) => {
+            if (count > 0) {
+                el.textContent = String(count);
+                el.style.display = 'inline-block';
+            } else {
+                el.style.display = 'none';
+            }
+        });
+    }
+
+    function loadReadingJournalObj() {
+        const fallback = { totalReadingMinutes: 0, completedParts: {}, exploredRoutes: {}, sessionsByDate: {} };
+        try {
+            const raw = JSON.parse(localStorage.getItem('rs-reading-journal') || '{}');
+            if (!raw || typeof raw !== 'object') return fallback;
+            return {
+                totalReadingMinutes: Number(raw.totalReadingMinutes) || 0,
+                completedParts: (raw.completedParts && typeof raw.completedParts === 'object') ? raw.completedParts : {},
+                exploredRoutes: (raw.exploredRoutes && typeof raw.exploredRoutes === 'object') ? raw.exploredRoutes : {},
+                sessionsByDate: (raw.sessionsByDate && typeof raw.sessionsByDate === 'object') ? raw.sessionsByDate : {}
+            };
+        } catch (e) {
+            return fallback;
+        }
+    }
+
+    function saveReadingJournalObj(j) {
+        try {
+            localStorage.setItem('rs-reading-journal', JSON.stringify(j));
+        } catch (e) {}
+    }
+
+    function getActiveChapterProseBlocks() {
+        const pane = document.getElementById('stardust-reading-pane');
+        const body = pane ? pane.querySelector('.story-content') : null;
+        if (!body) return [];
+        return Array.from(body.querySelectorAll('p, blockquote, pre, ul, ol, h2, h3, .zoe-kernel-log'));
+    }
+
+    function hydrateCurrentChapterHighlights() {
+        const pane = document.getElementById('stardust-reading-pane');
+        if (!pane) return;
+        const bSlug = pane.getAttribute('data-book-slug') || '';
+        const fPath = pane.getAttribute('data-file-path') || '';
+        if (!bSlug || !fPath) return;
+
+        const blocks = getActiveChapterProseBlocks();
+        blocks.forEach((b) => {
+            b.classList.remove('rs-highlighted-block');
+            b.removeAttribute('data-hl-color');
+            b.removeAttribute('data-hl-id');
+        });
+        pane.querySelectorAll('.rs-margin-note-chip').forEach((n) => n.remove());
+
+        const chapterHighlights = loadHighlightsList().filter((h) =>
+            h && h.bookSlug === bSlug && (h.filePath === fPath || h.url === window.location.pathname)
+        );
+        chapterHighlights.forEach((hl) => {
+            let targetBlock = blocks[Number(hl.paragraphIndex) || 0];
+            const snippet = String(hl.quoteText || '').slice(0, 48).toLowerCase();
+            if ((!targetBlock || !(targetBlock.textContent || '').toLowerCase().includes(snippet)) && snippet.length >= 6) {
+                const found = blocks.find((el) => (el.textContent || '').toLowerCase().includes(snippet));
+                if (found) targetBlock = found;
+            }
+            if (!targetBlock) return;
+            targetBlock.classList.add('rs-highlighted-block');
+            targetBlock.setAttribute('data-hl-color', hl.color || 'amber');
+            targetBlock.setAttribute('data-hl-id', hl.id || '');
+
+            if (hl.note && String(hl.note).trim() !== '') {
+                const chip = document.createElement('aside');
+                chip.className = 'rs-margin-note-chip';
+                chip.setAttribute('aria-label', 'Personal margin note');
+                chip.innerHTML = `
+                    <div class="rs-margin-note-chip-main">
+                        <i class="ph-fill ph-note-pencil" aria-hidden="true"></i>
+                        <div>
+                            <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--rs-primary); margin-bottom: 0.1rem;">My Margin Note</div>
+                            <div>${escapeHtmlSafe(hl.note)}</div>
+                        </div>
+                    </div>
+                    <button type="button" class="rs-btn" data-rs-edit-hl="${escapeHtmlSafe(hl.id)}" style="padding: 0.25rem 0.55rem; font-size: 0.75rem; flex-shrink: 0;">Edit</button>
+                `;
+                targetBlock.insertAdjacentElement('afterend', chip);
+            }
+        });
+    }
+
+    // 10H. Hydrate Synchronized "Soundtrack Moment" Cues (`autoplay` strictly `false`!)
+    function hydrateSoundtrackMomentCues() {
+        const pane = document.getElementById('stardust-reading-pane');
+        const body = pane ? pane.querySelector('.story-content') : null;
+        if (!pane || !body || !metaEl) return;
+
+        const firstTitle = (audioQueue[0] && audioQueue[0].title) || metaEl.getAttribute('data-title') || 'Chapter Song';
+        const firstArtist = (audioQueue[0] && audioQueue[0].artist) || metaEl.getAttribute('data-artist') || 'Engine Room Records';
+        const defaultStart = parseFloat(metaEl.getAttribute('data-start-time') || '0') || 0;
+
+        const parseTimeSpec = (raw) => {
+            if (!raw) return defaultStart;
+            const s = String(raw).trim();
+            if (s.includes(':')) {
+                const p = s.split(':').map(Number);
+                if (p.length === 2 && !isNaN(p[0]) && !isNaN(p[1])) return p[0] * 60 + p[1];
+            }
+            const n = parseFloat(s);
+            return !isNaN(n) ? n : defaultStart;
+        };
+
+        const formatSec = (secs) => {
+            const m = Math.floor(Math.max(0, secs) / 60);
+            const s = Math.floor(Math.max(0, secs) % 60);
+            return m + ':' + (s < 10 ? '0' : '') + s;
+        };
+
+        const buildCueCard = (trackIdx, seekSec, customLabel) => {
+            const trk = audioQueue[trackIdx] || audioQueue[0] || null;
+            const songTitle = (trk && trk.title) || firstTitle;
+            const songArtist = (trk && trk.artist) || firstArtist;
+            const card = document.createElement('div');
+            card.className = 'rs-soundtrack-cue-card';
+            const subText = seekSec > 0
+                ? `${songArtist} • Starts at ${formatSec(seekSec)} with synchronized lyrics`
+                : `${songArtist} • Plays alongside your reading with synchronized lyrics`;
+            card.innerHTML = `
+                <div class="rs-soundtrack-cue-info">
+                    <i class="ph-fill ph-music-notes" aria-hidden="true"></i>
+                    <div>
+                        <div class="rs-soundtrack-cue-title">${escapeHtmlSafe(customLabel || ('Soundtrack Moment: “' + songTitle + '”'))}</div>
+                        <div class="rs-soundtrack-cue-sub">${escapeHtmlSafe(subText)}</div>
+                    </div>
+                </div>
+                <button type="button" class="rs-btn rs-btn-primary" style="padding: 0.35rem 0.8rem; font-size: 0.8rem; font-weight: 700; flex-shrink: 0;">
+                    <i class="ph-fill ph-play" aria-hidden="true"></i> Cue Song
+                </button>
+            `;
+            const btn = card.querySelector('button');
+            if (btn) {
+                btn.addEventListener('click', () => {
+                    if (typeof window.rsTriggerSoundtrackCue === 'function') {
+                        window.rsTriggerSoundtrackCue(trackIdx, seekSec);
+                        btn.innerHTML = '<i class="ph-fill ph-speaker-high" aria-hidden="true"></i> Playing';
+                    }
+                });
+            }
+            return card;
+        };
+
+        const explicitSlots = Array.from(body.querySelectorAll('.rs-soundtrack-cue-slot'));
+        if (explicitSlots.length > 0) {
+            explicitSlots.forEach((slot) => {
+                const spec = slot.getAttribute('data-cue-spec') || '';
+                let trackIdx = 0;
+                let seekSec = defaultStart;
+                let label = '';
+                const trackMatch = spec.match(/track\s*=\s*(\d+)/i);
+                if (trackMatch) trackIdx = Math.max(0, parseInt(trackMatch[1], 10) - 1);
+                const timeMatch = spec.match(/time\s*=\s*([0-9:.]+)/i);
+                if (timeMatch) seekSec = parseTimeSpec(timeMatch[1]);
+                else if (/^\d+(?::\d+)?$/.test(spec.trim())) seekSec = parseTimeSpec(spec.trim());
+                const labelMatch = spec.match(/label\s*=\s*"([^"]+)"/i);
+                if (labelMatch) label = labelMatch[1];
+                slot.replaceWith(buildCueCard(trackIdx, seekSec, label));
+            });
+            return;
+        }
+
+        // Smart automatic musical beat anchor when a chapter has a soundtrack and no explicit slot yet
+        if (!body.querySelector('.rs-soundtrack-cue-card')) {
+            const paras = Array.from(body.querySelectorAll('p'));
+            if (paras.length >= 2) {
+                const anchorHint = (pane.getAttribute('data-audio-anchor') || firstTitle || '').toLowerCase().trim();
+                let anchorPara = null;
+                if (anchorHint.length >= 4) {
+                    anchorPara = paras.find((p, idx) => idx > 0 && (p.textContent || '').toLowerCase().includes(anchorHint));
+                }
+                if (!anchorPara) {
+                    anchorPara = paras[Math.min(1, paras.length - 1)];
+                }
+                if (anchorPara) {
+                    anchorPara.insertAdjacentElement('beforebegin', buildCueCard(0, defaultStart, ''));
+                }
+            }
+        }
+    }
+
+    syncHighlightCountBadges();
+    hydrateCurrentChapterHighlights();
+    hydrateSoundtrackMomentCues();
+
+    // Calm Reading Journal active session & Crossroads route tracker (runs cleanly per chapter load)
+    if (readingPaneEl && activeBookSlug && activeFilePath) {
+        // Record any active Story Crossroads choices for this book into `exploredRoutes`
+        try {
+            const rawChoices = JSON.parse(localStorage.getItem('rs-story-choices-' + activeBookSlug) || '{}');
+            if (rawChoices && typeof rawChoices === 'object') {
+                const chosenVals = Object.values(rawChoices).filter((v) => typeof v === 'string' && v.length > 0);
+                if (chosenVals.length > 0) {
+                    const j = loadReadingJournalObj();
+                    const set = new Set([...(j.exploredRoutes[activeBookSlug] || []), ...chosenVals]);
+                    j.exploredRoutes[activeBookSlug] = Array.from(set);
+                    saveReadingJournalObj(j);
+                }
+            }
+        } catch (e) {}
+
+        // Mark chapter completed when reader reaches >= 85% scroll depth or clicks Next Chapter
+        const markChapterCompletedInJournal = () => {
+            const j = loadReadingJournalObj();
+            const existing = Array.isArray(j.completedParts[activeBookSlug]) ? j.completedParts[activeBookSlug] : [];
+            if (!existing.includes(activeFilePath)) {
+                existing.push(activeFilePath);
+                j.completedParts[activeBookSlug] = existing;
+                saveReadingJournalObj(j);
+            }
+        };
+
+        const onCompletionCheck = () => {
+            const scrollTop = readingPaneEl.scrollTop || window.scrollY || 0;
+            const maxScroll = Math.max(1, (readingPaneEl.scrollHeight - readingPaneEl.clientHeight) || (document.documentElement.scrollHeight - window.innerHeight) || 1);
+            if ((scrollTop / maxScroll) >= 0.85) {
+                markChapterCompletedInJournal();
+            }
+        };
+        readingPaneEl.addEventListener('scroll', onCompletionCheck, { passive: true, signal: audioSignal });
+        const nextBtnEl = document.getElementById('reader-btn-next');
+        if (nextBtnEl) {
+            nextBtnEl.addEventListener('click', markChapterCompletedInJournal, { signal: audioSignal });
+        }
+
+        // Gentle 60-second active reading timer (only ticks while tab is visible; torn down via `audioSignal`)
+        const journalTimerId = setInterval(() => {
+            if (document.hidden) return;
+            const j = loadReadingJournalObj();
+            j.totalReadingMinutes = (Number(j.totalReadingMinutes) || 0) + 1;
+            const todayKey = new Date().toISOString().slice(0, 10);
+            j.sessionsByDate[todayKey] = (Number(j.sessionsByDate[todayKey]) || 0) + 1;
+            saveReadingJournalObj(j);
+        }, 60000);
+        audioSignal.addEventListener('abort', () => clearInterval(journalTimerId));
+    }
+
+    // Bind persistent global companion dialogs, selection popover & Read Aloud ONCE
+    if (!window.__rsWave2GlobalBound) {
+        window.__rsWave2GlobalBound = true;
+
+        const selPopover = document.getElementById('rs-selection-popover');
+        const hlDialog = document.getElementById('rs-highlights-dialog');
+        const hlListEl = document.getElementById('rs-highlights-list');
+        const hlFilterInput = document.getElementById('rs-highlights-filter');
+        const hlScopeBookBtn = document.getElementById('rs-hl-scope-book');
+        const hlScopeAllBtn = document.getElementById('rs-hl-scope-all');
+        const composerWrap = document.getElementById('rs-note-composer');
+        const composerQuote = document.getElementById('rs-note-composer-quote');
+        const composerInput = document.getElementById('rs-note-composer-input');
+
+        let hlScope = 'book';
+        let pendingSelection = null;
+        let editingHighlightId = null;
+        let composerColor = 'amber';
+
+        const resolveParagraphContextForNode = (node) => {
+            const el = (node && node.nodeType === 1) ? node : (node ? node.parentElement : null);
+            if (!el) return { index: 0, block: null };
+            const pane = document.getElementById('stardust-reading-pane');
+            const body = pane ? pane.querySelector('.story-content') : null;
+            if (!body || !body.contains(el)) return { index: 0, block: null };
+            const blocks = getActiveChapterProseBlocks();
+            const closestBlock = el.closest('p, blockquote, pre, ul, ol, h2, h3, .zoe-kernel-log');
+            const idx = closestBlock ? Math.max(0, blocks.indexOf(closestBlock)) : 0;
+            return { index: idx, block: closestBlock };
+        };
+
+        const captureCurrentSelectionContext = () => {
+            const sel = window.getSelection ? window.getSelection() : null;
+            if (!sel || sel.isCollapsed || sel.rangeCount === 0) return null;
+            const text = sel.toString().replace(/\s+/g, ' ').trim();
+            if (text.length < 4) return null;
+            const range = sel.getRangeAt(0);
+            const ctx = resolveParagraphContextForNode(range.commonAncestorContainer);
+            if (!ctx.block) return null;
+            const pane = document.getElementById('stardust-reading-pane');
+            if (!pane) return null;
+            const bSlug = pane.getAttribute('data-book-slug') || '';
+            const fPath = pane.getAttribute('data-file-path') || '';
+            if (!bSlug || !fPath) return null;
+            return {
+                bookSlug: bSlug,
+                seriesTitle: pane.getAttribute('data-book-title') || bSlug,
+                bookAuthor: pane.getAttribute('data-book-author') || 'Michael P. Ragsdale',
+                filePath: fPath,
+                url: window.location.pathname,
+                partTitle: pane.getAttribute('data-part-title') || document.title,
+                paragraphIndex: ctx.index,
+                quoteText: text.slice(0, 600),
+                rect: range.getBoundingClientRect()
+            };
+        };
+
+        const hideSelectionPopover = () => {
+            if (selPopover) selPopover.hidden = true;
+        };
+
+        const updateSelectionPopover = () => {
+            const ctx = captureCurrentSelectionContext();
+            if (!ctx || !selPopover) {
+                hideSelectionPopover();
+                return;
+            }
+            pendingSelection = ctx;
+            selPopover.hidden = false;
+            const popRect = selPopover.getBoundingClientRect();
+            const top = Math.max(12, ctx.rect.top - (popRect.height || 44) - 10);
+            const left = Math.max(12, Math.min(window.innerWidth - (popRect.width || 320) - 12, ctx.rect.left + (ctx.rect.width / 2) - ((popRect.width || 320) / 2)));
+            selPopover.style.top = top + 'px';
+            selPopover.style.left = left + 'px';
+        };
+
+        document.addEventListener('mouseup', () => setTimeout(updateSelectionPopover, 20));
+        document.addEventListener('keyup', (ev) => {
+            if (ev.key && ev.key.startsWith('Arrow') && ev.shiftKey) setTimeout(updateSelectionPopover, 20);
+        });
+        document.addEventListener('touchend', () => setTimeout(updateSelectionPopover, 60), { passive: true });
+        document.addEventListener('scroll', hideSelectionPopover, { passive: true, capture: true });
+
+        const addOrUpdateHighlight = (ctx, color, noteText, existingId) => {
+            const list = loadHighlightsList();
+            if (existingId) {
+                const target = list.find((h) => h && h.id === existingId);
+                if (target) {
+                    target.color = color || target.color || 'amber';
+                    target.note = String(noteText || '').trim();
+                }
+            } else if (ctx) {
+                list.unshift({
+                    id: 'hl-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7),
+                    bookSlug: ctx.bookSlug,
+                    seriesTitle: ctx.seriesTitle,
+                    filePath: ctx.filePath,
+                    url: ctx.url,
+                    partTitle: ctx.partTitle,
+                    paragraphIndex: ctx.paragraphIndex,
+                    quoteText: ctx.quoteText,
+                    note: String(noteText || '').trim(),
+                    color: color || 'amber',
+                    createdAt: new Date().toISOString()
+                });
+            }
+            saveHighlightsList(list);
+            hydrateCurrentChapterHighlights();
+            renderHighlightsDialogList();
+        };
+
+        const renderHighlightsDialogList = () => {
+            if (!hlListEl) return;
+            const pane = document.getElementById('stardust-reading-pane');
+            const curSlug = pane ? (pane.getAttribute('data-book-slug') || '') : '';
+            const q = hlFilterInput ? hlFilterInput.value.trim().toLowerCase() : '';
+            const all = loadHighlightsList();
+            const filtered = all.filter((h) => {
+                if (!h) return false;
+                if (hlScope === 'book' && curSlug && h.bookSlug !== curSlug) return false;
+                if (q && !(String(h.quoteText || '').toLowerCase().includes(q) || String(h.note || '').toLowerCase().includes(q) || String(h.partTitle || '').toLowerCase().includes(q))) {
+                    return false;
+                }
+                return true;
+            });
+
+            if (filtered.length === 0) {
+                hlListEl.innerHTML = '<div style="padding: 1.75rem 1rem; text-align: center; color: var(--rs-text-muted); font-size: 0.92rem;">Select any sentence or paragraph while reading a chapter to highlight it or attach a personal margin note. Everything stays privately on your device and inside your Reading Backup file.</div>';
+                return;
+            }
+
+            hlListEl.innerHTML = '';
+            filtered.forEach((h) => {
+                const card = document.createElement('div');
+                card.className = 'rs-inbook-hit';
+                const targetHref = (h.url || ('/' + h.bookSlug)) + '?p=' + (Number(h.paragraphIndex) || 0);
+                card.innerHTML = `
+                    <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem;">
+                        <span style="font-size: 0.74rem; font-weight: 800; color: var(--rs-primary);">${escapeHtmlSafe((h.seriesTitle || h.bookSlug) + ' • ' + (h.partTitle || 'Chapter'))}</span>
+                        <span style="font-size: 0.7rem; color: var(--rs-text-muted); text-transform: capitalize;">${escapeHtmlSafe(h.color || 'amber')}</span>
+                    </div>
+                    <blockquote style="margin: 0 0 0.45rem 0; padding-left: 0.7rem; border-left: 3px solid var(--rs-primary); font-style: italic; font-size: 0.92rem; color: var(--rs-text);">${escapeHtmlSafe(h.quoteText || '')}</blockquote>
+                    ${h.note ? `<div style="font-size: 0.86rem; padding: 0.45rem 0.65rem; border-radius: 7px; background: var(--rs-bg); border: 1px solid var(--rs-border); margin-bottom: 0.5rem;"><strong>Note:</strong> ${escapeHtmlSafe(h.note)}</div>` : ''}
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.4rem;">
+                        <a href="${escapeHtmlSafe(targetHref)}" class="rs-btn rs-btn-primary" data-rs-hl-jump="true" style="padding: 0.25rem 0.6rem; font-size: 0.76rem; text-decoration: none;">Jump to Scene</a>
+                        <button type="button" class="rs-btn" data-rs-edit-hl="${escapeHtmlSafe(h.id)}" style="padding: 0.25rem 0.6rem; font-size: 0.76rem;">Edit Note</button>
+                        <button type="button" class="rs-btn" data-rs-quote-hl="${escapeHtmlSafe(h.id)}" style="padding: 0.25rem 0.6rem; font-size: 0.76rem;">Quote Card</button>
+                        <button type="button" class="rs-btn rs-btn-danger" data-rs-del-hl="${escapeHtmlSafe(h.id)}" style="padding: 0.25rem 0.6rem; font-size: 0.76rem;">Delete</button>
+                    </div>
+                `;
+                hlListEl.appendChild(card);
+            });
+        };
+
+        const openHighlightsModal = (composerCtx, existingHl) => {
+            if (!hlDialog) return;
+            const pane = document.getElementById('stardust-reading-pane');
+            const hasBook = Boolean(pane && pane.getAttribute('data-book-slug'));
+            hlScope = hasBook ? 'book' : 'all';
+            if (hlScopeBookBtn) {
+                hlScopeBookBtn.style.display = hasBook ? 'inline-flex' : 'none';
+                hlScopeBookBtn.classList.toggle('rs-btn-primary', hlScope === 'book');
+            }
+            if (hlScopeAllBtn) {
+                hlScopeAllBtn.classList.toggle('rs-btn-primary', hlScope === 'all');
+            }
+            if (composerWrap && (composerCtx || existingHl)) {
+                pendingSelection = composerCtx || null;
+                editingHighlightId = existingHl ? existingHl.id : null;
+                composerColor = (existingHl && existingHl.color) || 'amber';
+                if (composerQuote) composerQuote.textContent = '“' + ((existingHl && existingHl.quoteText) || (composerCtx && composerCtx.quoteText) || '') + '”';
+                if (composerInput) composerInput.value = (existingHl && existingHl.note) || '';
+                composerWrap.style.display = 'block';
+            } else if (composerWrap) {
+                composerWrap.style.display = 'none';
+                editingHighlightId = null;
+            }
+            renderHighlightsDialogList();
+            if (!hlDialog.open) hlDialog.showModal();
+            if (composerWrap && composerWrap.style.display === 'block' && composerInput) {
+                setTimeout(() => composerInput.focus(), 30);
+            }
+        };
+
+        if (selPopover) {
+            selPopover.addEventListener('mousedown', (e) => e.preventDefault());
+            selPopover.addEventListener('click', (e) => {
+                const swatch = e.target.closest('[data-rs-hl-color]');
+                if (swatch && pendingSelection) {
+                    const color = swatch.getAttribute('data-rs-hl-color') || 'amber';
+                    addOrUpdateHighlight(pendingSelection, color, '', null);
+                    hideSelectionPopover();
+                    if (window.getSelection) window.getSelection().removeAllRanges();
+                    showShortcutToast('Passage highlighted');
+                    return;
+                }
+                const actBtn = e.target.closest('[data-rs-sel-action]');
+                if (!actBtn || !pendingSelection) return;
+                const act = actBtn.getAttribute('data-rs-sel-action');
+                const snap = Object.assign({}, pendingSelection);
+                hideSelectionPopover();
+                if (window.getSelection) window.getSelection().removeAllRanges();
+                if (act === 'note') {
+                    openHighlightsModal(snap, null);
+                } else if (act === 'quote') {
+                    openQuotePostcardStudio(snap.quoteText, snap.partTitle, snap.seriesTitle, snap.bookAuthor);
+                } else if (act === 'speak') {
+                    startReadAloudAtParagraph(snap.paragraphIndex);
+                }
+            });
+        }
+
+        if (hlScopeBookBtn) {
+            hlScopeBookBtn.addEventListener('click', () => {
+                hlScope = 'book';
+                hlScopeBookBtn.classList.add('rs-btn-primary');
+                if (hlScopeAllBtn) hlScopeAllBtn.classList.remove('rs-btn-primary');
+                renderHighlightsDialogList();
+            });
+        }
+        if (hlScopeAllBtn) {
+            hlScopeAllBtn.addEventListener('click', () => {
+                hlScope = 'all';
+                hlScopeAllBtn.classList.add('rs-btn-primary');
+                if (hlScopeBookBtn) hlScopeBookBtn.classList.remove('rs-btn-primary');
+                renderHighlightsDialogList();
+            });
+        }
+        if (hlFilterInput) hlFilterInput.addEventListener('input', renderHighlightsDialogList);
+
+        document.querySelectorAll('[data-rs-composer-color]').forEach((b) => {
+            b.addEventListener('click', () => {
+                composerColor = b.getAttribute('data-rs-composer-color') || 'amber';
+                document.querySelectorAll('[data-rs-composer-color]').forEach((s) => s.classList.toggle('is-selected', s === b));
+            });
+        });
+        const compCancel = document.getElementById('rs-note-composer-cancel');
+        if (compCancel) compCancel.addEventListener('click', () => { if (composerWrap) composerWrap.style.display = 'none'; });
+        const compSave = document.getElementById('rs-note-composer-save');
+        if (compSave) {
+            compSave.addEventListener('click', () => {
+                addOrUpdateHighlight(pendingSelection, composerColor, composerInput ? composerInput.value : '', editingHighlightId);
+                if (composerWrap) composerWrap.style.display = 'none';
+                editingHighlightId = null;
+                showShortcutToast('Saved highlight & margin note');
+            });
+        }
+        const hlClose = document.getElementById('rs-highlights-close');
+        if (hlClose && hlDialog) hlClose.addEventListener('click', () => hlDialog.close());
+        const hlExportBtn = document.getElementById('rs-highlights-export-md');
+        if (hlExportBtn) {
+            hlExportBtn.addEventListener('click', () => {
+                const list = loadHighlightsList();
+                if (!list.length) {
+                    showShortcutToast('No highlights saved yet');
+                    return;
+                }
+                const lines = ['# RaggieSoft Book Reader — Notes & Highlights', ''];
+                list.forEach((h) => {
+                    lines.push(`## ${h.seriesTitle || h.bookSlug} — ${h.partTitle || 'Chapter'}`);
+                    lines.push(`> ${h.quoteText || ''}`);
+                    if (h.note) lines.push('', `**Margin Note:** ${h.note}`);
+                    lines.push('');
+                });
+                const blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
+                const u = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = u;
+                a.download = 'raggiesoft-notes-and-highlights.md';
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                setTimeout(() => URL.revokeObjectURL(u), 1500);
+            });
+        }
+
+        // 10F. Spoiler-Shielded "In This Scene" Cast & Place Guide
+        const sceneDialog = document.getElementById('rs-scene-cast-dialog');
+        const sceneBody = document.getElementById('rs-scene-cast-body');
+        const sceneShieldNote = document.getElementById('rs-scene-cast-shield-note');
+        const sceneClose = document.getElementById('rs-scene-cast-close');
+        if (sceneClose && sceneDialog) sceneClose.addEventListener('click', () => sceneDialog.close());
+
+        const openInThisSceneGuide = async () => {
+            const pane = document.getElementById('stardust-reading-pane');
+            if (!pane || !sceneDialog || !sceneBody) return;
+            const bSlug = pane.getAttribute('data-book-slug') || '';
+            const bTitle = pane.getAttribute('data-book-title') || bSlug;
+            const curPartTitle = pane.getAttribute('data-part-title') || 'Current Scene';
+            const pov = (pane.getAttribute('data-pov') || '').trim();
+            const loc = (pane.getAttribute('data-location') || '').trim();
+            const sDate = (pane.getAttribute('data-scene-date') || '').trim();
+            let chars = [];
+            try { chars = JSON.parse(pane.getAttribute('data-characters') || '[]') || []; } catch (e) {}
+
+            // If `characters:` wasn't explicitly listed in YAML, gently detect capitalized names recurring >= 2 times in this scene!
+            if (chars.length === 0) {
+                const bodyEl = pane.querySelector('.story-content');
+                const txt = bodyEl ? (bodyEl.textContent || '') : '';
+                const stopWords = new Set(['The', 'And', 'But', 'She', 'Her', 'His', 'Him', 'You', 'For', 'Not', 'With', 'From', 'That', 'This', 'When', 'What', 'Where', 'Chapter', 'Part', 'Book', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December', 'Virginia', 'California', 'Blacksburg', 'Commonwealth', 'Institute']);
+                const counts = new Map();
+                const rx = /\b([A-Z][a-z]{2,15}(?:\s+[A-Z][a-z]{2,15})?)\b/g;
+                let m;
+                while ((m = rx.exec(txt)) !== null) {
+                    const cand = m[1].trim();
+                    const firstWord = cand.split(/\s+/)[0];
+                    if (stopWords.has(firstWord) || stopWords.has(cand)) continue;
+                    counts.set(cand, (counts.get(cand) || 0) + 1);
+                }
+                chars = Array.from(counts.entries())
+                    .filter(([name, cnt]) => cnt >= 3 && name !== pov)
+                    .sort((a, b) => b[1] - a[1])
+                    .slice(0, 6)
+                    .map(([name]) => name);
+            }
+
+            sceneBody.innerHTML = '<div style="padding: 1.25rem; text-align: center; color: var(--rs-text-muted);">Building spoiler-shielded scene refresher…</div>';
+            if (!sceneDialog.open) sceneDialog.showModal();
+
+            const searchDlg = document.getElementById('rs-inbook-search-dialog');
+            let orderedUrls = [];
+            try { orderedUrls = searchDlg ? (JSON.parse(searchDlg.getAttribute('data-ordered-urls') || '[]') || []) : []; } catch (e) {}
+            const herePath = window.location.pathname.replace(/\/+$/, '');
+            const cutoffIdx = orderedUrls.indexOf(herePath);
+            const allowedPriorUrls = (cutoffIdx > 0) ? new Set(orderedUrls.slice(0, cutoffIdx)) : new Set();
+
+            if (sceneShieldNote) {
+                sceneShieldNote.textContent = cutoffIdx >= 0
+                    ? `Spoiler Shield Active — scanning only chapters 1 to ${cutoffIdx + 1} of ${orderedUrls.length} along your active route.`
+                    : `Spoiler Shield Active — showing details strictly up through "${curPartTitle}".`;
+            }
+
+            const idxArr = await ensureGlobalSearchIndexLoaded();
+            const priorChapters = idxArr.filter((it) => {
+                if (!it || !it.url) return false;
+                const u = normalizeBookRouteUrl(it.url).replace(/\/+$/, '');
+                if (allowedPriorUrls.has(u)) return true;
+                const stripped = u.replace(/\/part-1-([^/]+)$/, '/$1');
+                return allowedPriorUrls.has(stripped);
+            });
+
+            const buildEntityCardHtml = (name, roleLabel, iconClass) => {
+                const needle = name.toLowerCase();
+                const matches = priorChapters.filter((ch) =>
+                    (ch.content && ch.content.toLowerCase().includes(needle)) ||
+                    (ch.title && ch.title.toLowerCase().includes(needle))
+                );
+                const firstHit = matches.length > 0 ? matches[0] : null;
+                const lastHit = matches.length > 0 ? matches[matches.length - 1] : null;
+                const totalSoFar = matches.length + 1;
+                let historyHtml = `<div style="font-size: 0.84rem; color: var(--rs-text-muted);">First introduced along your active route right here in <strong>${escapeHtmlSafe(curPartTitle)}</strong>.</div>`;
+                if (firstHit && lastHit) {
+                    const firstUrl = normalizeBookRouteUrl(firstHit.url).replace(/\/+$/, '') + '?highlight=' + encodeURIComponent(name);
+                    const lastUrl = normalizeBookRouteUrl(lastHit.url).replace(/\/+$/, '') + '?highlight=' + encodeURIComponent(name);
+                    const snippet = buildHighlightedExcerpt(lastHit.content || '', name);
+                    historyHtml = `
+                        <div style="font-size: 0.82rem; color: var(--rs-text-muted); margin-bottom: 0.35rem;">
+                            Seen in <strong>${totalSoFar}</strong> ${totalSoFar === 1 ? 'chapter' : 'chapters'} so far &bull;
+                            First met in <a href="${escapeHtmlSafe(firstUrl)}" data-rs-scene-jump="true" style="color: var(--rs-primary); font-weight: 700;">${escapeHtmlSafe(firstHit.title || 'Earlier Chapter')}</a>
+                        </div>
+                        <div style="font-size: 0.84rem; line-height: 1.5; padding: 0.5rem 0.7rem; border-radius: 8px; background: var(--rs-bg); border: 1px solid var(--rs-border);">
+                            <div style="font-size: 0.74rem; font-weight: 700; color: var(--rs-primary); margin-bottom: 0.15rem;">Most Recent Prior Appearance — <a href="${escapeHtmlSafe(lastUrl)}" data-rs-scene-jump="true" style="color: inherit;">${escapeHtmlSafe(lastHit.title || 'Previous Scene')}</a></div>
+                            <div>${snippet}</div>
+                        </div>
+                    `;
+                }
+                return `
+                    <div class="rs-inbook-hit" style="cursor: default; transform: none;">
+                        <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.35rem;">
+                            <div style="display: flex; align-items: center; gap: 0.45rem; font-size: 1rem; font-weight: 800; color: var(--rs-heading);">
+                                <i class="ph-fill ${iconClass}" style="color: var(--rs-primary);" aria-hidden="true"></i>
+                                <span>${escapeHtmlSafe(name)}</span>
+                            </div>
+                            <span style="font-size: 0.7rem; font-weight: 700; padding: 0.1rem 0.48rem; border-radius: 999px; background: var(--rs-bg); border: 1px solid var(--rs-border); color: var(--rs-primary);">${escapeHtmlSafe(roleLabel)}</span>
+                        </div>
+                        ${historyHtml}
+                    </div>
+                `;
+            };
+
+            const cards = [];
+            const seenNames = new Set();
+            if (pov) {
+                seenNames.add(pov.toLowerCase());
+                cards.push(buildEntityCardHtml(pov, 'Point-of-View Narrator', 'ph-eye'));
+            }
+            chars.forEach((c) => {
+                const cl = String(c || '').trim();
+                if (!cl || seenNames.has(cl.toLowerCase())) return;
+                seenNames.add(cl.toLowerCase());
+                cards.push(buildEntityCardHtml(cl, 'In This Scene', 'ph-user'));
+            });
+            if (loc) {
+                const primaryLoc = loc.split(/[•&]/)[0].trim() || loc;
+                cards.push(buildEntityCardHtml(primaryLoc, sDate ? ('Setting • ' + sDate) : 'Current Setting', 'ph-map-pin'));
+            }
+            if (cards.length === 0) {
+                sceneBody.innerHTML = `<div style="padding: 1.5rem 1rem; text-align: center; color: var(--rs-text-muted);">Reading <strong>${escapeHtmlSafe(curPartTitle)}</strong> in <strong>${escapeHtmlSafe(bTitle)}</strong>.</div>`;
+            } else {
+                sceneBody.innerHTML = cards.join('');
+            }
+        };
+
+        // 10G. Read-Aloud Narration Mode with Live Highlighting & Sleep Timer
+        const ttsBar = document.getElementById('rs-read-aloud-bar');
+        const ttsPlayBtn = document.getElementById('rs-tts-play');
+        const ttsPlayIcon = document.getElementById('rs-tts-play-icon');
+        const ttsPrevBtn = document.getElementById('rs-tts-prev');
+        const ttsNextBtn = document.getElementById('rs-tts-next');
+        const ttsCloseBtn = document.getElementById('rs-tts-close');
+        const ttsVoiceSel = document.getElementById('rs-tts-voice');
+        const ttsRateSel = document.getElementById('rs-tts-rate');
+        const ttsSleepSel = document.getElementById('rs-tts-sleep');
+        const ttsPosEl = document.getElementById('rs-tts-pos');
+        const ttsPreviewEl = document.getElementById('rs-tts-preview');
+        const ttsSleepBadge = document.getElementById('rs-tts-sleep-badge');
+
+        const ttsState = {
+            active: false,
+            paused: false,
+            index: 0,
+            sleepEndAtMs: 0,
+            stopAtChapterEnd: false,
+            sleepInterval: null,
+            savedMusicVol: null
+        };
+
+        const populateTtsVoices = () => {
+            if (!('speechSynthesis' in window) || !ttsVoiceSel) return;
+            const voices = window.speechSynthesis.getVoices() || [];
+            if (!voices.length) return;
+            const prevVal = ttsVoiceSel.value;
+            ttsVoiceSel.innerHTML = '';
+            const sorted = voices.slice().sort((a, b) => {
+                const aEn = (a.lang || '').toLowerCase().startsWith('en') ? 0 : 1;
+                const bEn = (b.lang || '').toLowerCase().startsWith('en') ? 0 : 1;
+                if (aEn !== bEn) return aEn - bEn;
+                const aNat = /natural|neural|premium|enhanced|siri/i.test(a.name) ? 0 : 1;
+                const bNat = /natural|neural|premium|enhanced|siri/i.test(b.name) ? 0 : 1;
+                return aNat - bNat || a.name.localeCompare(b.name);
+            });
+            sorted.forEach((v) => {
+                const opt = document.createElement('option');
+                opt.value = v.voiceURI;
+                opt.textContent = `${v.name.replace(/^Microsoft\s+|Online\s*\(Natural\)\s*/gi, '').trim()} (${v.lang})`;
+                ttsVoiceSel.appendChild(opt);
+            });
+            if (prevVal && Array.from(ttsVoiceSel.options).some((o) => o.value === prevVal)) {
+                ttsVoiceSel.value = prevVal;
+            }
+        };
+        if ('speechSynthesis' in window) {
+            populateTtsVoices();
+            if (typeof window.speechSynthesis.addEventListener === 'function') {
+                window.speechSynthesis.addEventListener('voiceschanged', populateTtsVoices);
+            }
+        }
+        try {
+            const st = JSON.parse(localStorage.getItem('reader-settings') || '{}') || {};
+            if (ttsRateSel && st.readAloudRate) ttsRateSel.value = String(st.readAloudRate);
+        } catch (e) {}
+
+        const buildSemanticNarrationText = (blockEl) => {
+            if (!blockEl) return { text: '', lang: 'en-US' };
+            const clone = blockEl.cloneNode(true);
+            clone.querySelectorAll('.visually-hidden').forEach((n) => n.remove());
+            clone.querySelectorAll('.aac-device').forEach((n) => { n.textContent = 'On tablet: ' + n.textContent; });
+            clone.querySelectorAll('.asl-sign, .generic-sign').forEach((n) => { n.textContent = 'Signing: ' + n.textContent; });
+            clone.querySelectorAll('.sms-message').forEach((n) => { n.textContent = 'Text message: ' + n.textContent; });
+            clone.querySelectorAll('.pa-announcement').forEach((n) => { n.textContent = 'Over intercom: ' + n.textContent; });
+            clone.querySelectorAll('.led-sign').forEach((n) => { n.textContent = 'Destination sign: ' + n.textContent; });
+            const foreignSpan = blockEl.querySelector('.foreign-language[lang]');
+            const detectedLang = (foreignSpan && foreignSpan.dataset.currentMode !== 'translated')
+                ? (foreignSpan.getAttribute('lang') || 'en-US')
+                : 'en-US';
+            return {
+                text: (clone.textContent || '').replace(/\s+/g, ' ').trim(),
+                lang: detectedLang
+            };
+        };
+
+        const clearTtsHighlights = () => {
+            document.querySelectorAll('.rs-read-aloud-active').forEach((el) => el.classList.remove('rs-read-aloud-active'));
+        };
+
+        const syncTtsPlayIcon = () => {
+            if (!ttsPlayIcon) return;
+            const showPause = ttsState.active && !ttsState.paused;
+            ttsPlayIcon.className = showPause ? 'ph-fill ph-pause' : 'ph-fill ph-play';
+        };
+
+        const stopReadAloud = (hideBar = true) => {
+            ttsState.active = false;
+            ttsState.paused = false;
+            if ('speechSynthesis' in window) {
+                try { window.speechSynthesis.cancel(); } catch (e) {}
+            }
+            clearTtsHighlights();
+            syncTtsPlayIcon();
+            const bgm = document.getElementById('stardust-bgm');
+            if (bgm && ttsState.savedMusicVol !== null) {
+                bgm.volume = ttsState.savedMusicVol;
+                ttsState.savedMusicVol = null;
+            }
+            if (ttsState.sleepInterval) {
+                clearInterval(ttsState.sleepInterval);
+                ttsState.sleepInterval = null;
+            }
+            if (hideBar && ttsBar) ttsBar.hidden = true;
+        };
+
+        const speakCurrentTtsIndex = () => {
+            if (!('speechSynthesis' in window)) {
+                showShortcutToast('Read Aloud is not supported in this browser');
+                return;
+            }
+            const blocks = getActiveChapterProseBlocks();
+            if (!blocks.length) return;
+            if (ttsState.index >= blocks.length) {
+                stopReadAloud(false);
+                if (ttsPosEl) ttsPosEl.textContent = 'Finished Chapter';
+                if (ttsPreviewEl) ttsPreviewEl.textContent = 'Reached the end of this chapter.';
+                return;
+            }
+
+            const block = blocks[ttsState.index];
+            const payload = buildSemanticNarrationText(block);
+            if (!payload.text) {
+                ttsState.index++;
+                speakCurrentTtsIndex();
+                return;
+            }
+
+            clearTtsHighlights();
+            block.classList.add('rs-read-aloud-active');
+            const reduceM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            block.scrollIntoView({ behavior: reduceM ? 'auto' : 'smooth', block: 'center' });
+
+            if (ttsPosEl) ttsPosEl.textContent = `Paragraph ${ttsState.index + 1} of ${blocks.length}`;
+            if (ttsPreviewEl) ttsPreviewEl.textContent = payload.text;
+
+            const bgm = document.getElementById('stardust-bgm');
+            if (bgm && !bgm.paused && ttsState.savedMusicVol === null) {
+                ttsState.savedMusicVol = bgm.volume;
+                bgm.volume = Math.min(bgm.volume, 0.22);
+            }
+
+            try { window.speechSynthesis.cancel(); } catch (e) {}
+            const utter = new SpeechSynthesisUtterance(payload.text);
+            const rate = ttsRateSel ? (parseFloat(ttsRateSel.value) || 1.0) : 1.0;
+            utter.rate = rate;
+            const voices = window.speechSynthesis.getVoices() || [];
+            if (payload.lang && !payload.lang.toLowerCase().startsWith('en')) {
+                const langVoice = voices.find((v) => (v.lang || '').toLowerCase().startsWith(payload.lang.toLowerCase().slice(0, 2)));
+                if (langVoice) utter.voice = langVoice;
+                utter.lang = payload.lang;
+            } else if (ttsVoiceSel && ttsVoiceSel.value) {
+                const chosen = voices.find((v) => v.voiceURI === ttsVoiceSel.value);
+                if (chosen) utter.voice = chosen;
+            }
+
+            utter.onend = () => {
+                if (!ttsState.active || ttsState.paused) return;
+                if (ttsState.sleepEndAtMs > 0 && Date.now() >= ttsState.sleepEndAtMs) {
+                    stopReadAloud(false);
+                    if (ttsPreviewEl) ttsPreviewEl.textContent = 'Sleep timer finished — goodnight!';
+                    return;
+                }
+                ttsState.index++;
+                speakCurrentTtsIndex();
+            };
+            utter.onerror = () => {
+                if (!ttsState.active || ttsState.paused) return;
+                ttsState.index++;
+                speakCurrentTtsIndex();
+            };
+
+            ttsState.active = true;
+            ttsState.paused = false;
+            syncTtsPlayIcon();
+            window.speechSynthesis.speak(utter);
+        };
+
+        const startReadAloudAtParagraph = (startIdx) => {
+            const blocks = getActiveChapterProseBlocks();
+            if (!blocks.length) {
+                showShortcutToast('Open a story chapter first to use Read Aloud');
+                return;
+            }
+            populateTtsVoices();
+            if (ttsBar) ttsBar.hidden = false;
+            ttsState.index = Math.max(0, Math.min(blocks.length - 1, Number(startIdx) || 0));
+            speakCurrentTtsIndex();
+        };
+
+        if (ttsPlayBtn) {
+            ttsPlayBtn.addEventListener('click', () => {
+                if (!ttsState.active) {
+                    const pane = document.getElementById('stardust-reading-pane');
+                    const slug = pane ? (pane.getAttribute('data-book-slug') || '') : '';
+                    const prog = loadReadingProgressMap()[slug];
+                    startReadAloudAtParagraph((prog && prog.paragraphIndex) || 0);
+                } else if (!ttsState.paused) {
+                    ttsState.paused = true;
+                    if ('speechSynthesis' in window) window.speechSynthesis.pause();
+                    syncTtsPlayIcon();
+                } else {
+                    ttsState.paused = false;
+                    if ('speechSynthesis' in window) window.speechSynthesis.resume();
+                    syncTtsPlayIcon();
+                }
+            });
+        }
+        if (ttsPrevBtn) {
+            ttsPrevBtn.addEventListener('click', () => {
+                ttsState.index = Math.max(0, ttsState.index - 1);
+                speakCurrentTtsIndex();
+            });
+        }
+        if (ttsNextBtn) {
+            ttsNextBtn.addEventListener('click', () => {
+                ttsState.index = ttsState.index + 1;
+                speakCurrentTtsIndex();
+            });
+        }
+        if (ttsCloseBtn) ttsCloseBtn.addEventListener('click', () => stopReadAloud(true));
+        if (ttsRateSel) {
+            ttsRateSel.addEventListener('change', () => {
+                try {
+                    const s = JSON.parse(localStorage.getItem('reader-settings') || '{}') || {};
+                    s.readAloudRate = parseFloat(ttsRateSel.value) || 1.0;
+                    localStorage.setItem('reader-settings', JSON.stringify(s));
+                } catch (e) {}
+                if (ttsState.active && !ttsState.paused) speakCurrentTtsIndex();
+            });
+        }
+        if (ttsVoiceSel) {
+            ttsVoiceSel.addEventListener('change', () => {
+                if (ttsState.active && !ttsState.paused) speakCurrentTtsIndex();
+            });
+        }
+        if (ttsSleepSel) {
+            ttsSleepSel.addEventListener('change', () => {
+                const val = ttsSleepSel.value;
+                if (ttsState.sleepInterval) {
+                    clearInterval(ttsState.sleepInterval);
+                    ttsState.sleepInterval = null;
+                }
+                if (val === 'off') {
+                    ttsState.sleepEndAtMs = 0;
+                    ttsState.stopAtChapterEnd = false;
+                    if (ttsSleepBadge) ttsSleepBadge.hidden = true;
+                } else if (val === 'chapter') {
+                    ttsState.sleepEndAtMs = 0;
+                    ttsState.stopAtChapterEnd = true;
+                    if (ttsSleepBadge) {
+                        ttsSleepBadge.hidden = false;
+                        ttsSleepBadge.textContent = 'Stops at chapter end';
+                    }
+                } else {
+                    const mins = parseInt(val, 10) || 15;
+                    ttsState.sleepEndAtMs = Date.now() + mins * 60000;
+                    ttsState.stopAtChapterEnd = false;
+                    const updateBadge = () => {
+                        const remSec = Math.max(0, Math.round((ttsState.sleepEndAtMs - Date.now()) / 1000));
+                        if (remSec <= 0) {
+                            stopReadAloud(false);
+                            if (ttsSleepBadge) ttsSleepBadge.textContent = 'Sleep timer complete';
+                            return;
+                        }
+                        const m = Math.floor(remSec / 60);
+                        const s = remSec % 60;
+                        if (ttsSleepBadge) {
+                            ttsSleepBadge.hidden = false;
+                            ttsSleepBadge.textContent = `Sleep ${m}:${s < 10 ? '0' : ''}${s}`;
+                        }
+                    };
+                    updateBadge();
+                    ttsState.sleepInterval = setInterval(updateBadge, 1000);
+                }
+            });
+        }
+        document.addEventListener('stardust:loaded', () => {
+            if (ttsState.active) stopReadAloud(true);
+        });
+
+        // 10I-A. Shareable Quote Postcard Studio (`1080x1080` & `1600x900` High-Contrast Canvas)
+        const quoteDialog = document.getElementById('rs-quote-studio-dialog');
+        const quoteAspectSel = document.getElementById('rs-quote-aspect');
+        const quotePaletteSel = document.getElementById('rs-quote-palette');
+        const quoteTextInp = document.getElementById('rs-quote-text-input');
+        const quoteCanvas = document.getElementById('rs-quote-canvas');
+        const quoteStatus = document.getElementById('rs-quote-status');
+        const quoteClose = document.getElementById('rs-quote-studio-close');
+        let quoteMeta = { partTitle: '', seriesTitle: 'Ocean View Archives', author: 'Michael P. Ragsdale' };
+
+        if (quoteClose && quoteDialog) quoteClose.addEventListener('click', () => quoteDialog.close());
+
+        const renderQuotePostcardCanvas = () => {
+            if (!quoteCanvas) return;
+            const isWide = quoteAspectSel && quoteAspectSel.value === 'wide';
+            const W = isWide ? 1600 : 1080;
+            const H = isWide ? 900 : 1080;
+            quoteCanvas.width = W;
+            quoteCanvas.height = H;
+            const ctx = quoteCanvas.getContext('2d');
+            if (!ctx) return;
+
+            const palKey = quotePaletteSel ? quotePaletteSel.value : 'oceanview';
+            let bgTop = '#092c36', bgBot = '#0f4c5c', textHex = '#f8fafc', accentHex = '#e3b27c', mutedHex = '#cbd5e1';
+            if (palKey === 'parchment') {
+                bgTop = '#fcf8ee'; bgBot = '#f1e7d0'; textHex = '#231c14'; accentHex = '#9a5b13'; mutedHex = '#5c4d3c';
+            } else if (palKey === 'starlight') {
+                bgTop = '#090d16'; bgBot = '#162038'; textHex = '#f1f5f9'; accentHex = '#fbbf24'; mutedHex = '#94a3b8';
+            } else if (palKey === 'chapter') {
+                const cs = getComputedStyle(document.body);
+                const liveBg = (cs.getPropertyValue('--rs-bg') || '').trim();
+                const liveTxt = (cs.getPropertyValue('--rs-text') || '').trim();
+                const livePri = (cs.getPropertyValue('--rs-primary') || '').trim();
+                if (liveBg && liveTxt) {
+                    bgTop = liveBg; bgBot = liveBg; textHex = liveTxt;
+                    accentHex = livePri || '#0f4c5c'; mutedHex = liveTxt;
+                }
+            }
+
+            const grad = ctx.createLinearGradient(0, 0, W, H);
+            grad.addColorStop(0, bgTop);
+            grad.addColorStop(1, bgBot);
+            ctx.fillStyle = grad;
+            ctx.fillRect(0, 0, W, H);
+
+            // Subtle double archival frame
+            const pad = isWide ? 74 : 68;
+            ctx.strokeStyle = accentHex;
+            ctx.globalAlpha = 0.55;
+            ctx.lineWidth = 3;
+            ctx.strokeRect(pad, pad, W - pad * 2, H - pad * 2);
+            ctx.globalAlpha = 1;
+
+            // Decorative opening quotation mark
+            ctx.fillStyle = accentHex;
+            ctx.font = `bold ${isWide ? 110 : 124}px Georgia, serif`;
+            ctx.fillText('“', pad + 44, pad + (isWide ? 124 : 138));
+
+            // Word-wrap passage text cleanly
+            const rawQuote = ((quoteTextInp && quoteTextInp.value) || '').replace(/\s+/g, ' ').trim() || 'Every story leaves a light burning in the window.';
+            const maxTextW = W - (pad + 54) * 2;
+            const fontSize = rawQuote.length > 260 ? (isWide ? 36 : 38) : (rawQuote.length > 140 ? (isWide ? 42 : 44) : (isWide ? 48 : 52));
+            ctx.font = `italic ${fontSize}px Georgia, "Lora", serif`;
+            ctx.fillStyle = textHex;
+
+            const words = rawQuote.split(' ');
+            const lines = [];
+            let curLine = '';
+            words.forEach((w) => {
+                const test = curLine ? (curLine + ' ' + w) : w;
+                if (ctx.measureText(test).width > maxTextW && curLine) {
+                    lines.push(curLine);
+                    curLine = w;
+                } else {
+                    curLine = test;
+                }
+            });
+            if (curLine) lines.push(curLine);
+
+            const lineH = Math.round(fontSize * 1.44);
+            let y = pad + (isWide ? 190 : 220);
+            lines.slice(0, isWide ? 7 : 10).forEach((ln) => {
+                ctx.fillText(ln, pad + 52, y);
+                y += lineH;
+            });
+
+            // Attribution & CC BY-SA 4.0 + Work of Fiction footer
+            const footY = H - pad - 54;
+            ctx.fillStyle = accentHex;
+            ctx.fillRect(pad + 52, footY - 92, 88, 4);
+
+            ctx.fillStyle = textHex;
+            ctx.font = `bold ${isWide ? 28 : 30}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+            ctx.fillText(quoteMeta.seriesTitle || 'Ocean View Archives', pad + 52, footY - 48);
+
+            ctx.fillStyle = mutedHex;
+            ctx.globalAlpha = 0.88;
+            ctx.font = `600 ${isWide ? 21 : 22}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+            const subLine = [quoteMeta.partTitle, quoteMeta.author].filter(Boolean).join(' • ');
+            ctx.fillText(subLine.slice(0, 78), pad + 52, footY - 16);
+
+            ctx.font = `500 ${isWide ? 17 : 18}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+            ctx.fillText('CC BY-SA 4.0 • books.raggiesoft.com • Work of Fiction', pad + 52, footY + 18);
+            ctx.globalAlpha = 1;
+        };
+
+        const openQuotePostcardStudio = (initialQuote, partTitle, seriesTitle, authorName) => {
+            if (!quoteDialog) return;
+            const pane = document.getElementById('stardust-reading-pane');
+            let quoteStr = String(initialQuote || '').trim();
+            if (!quoteStr && pane) {
+                const blocks = getActiveChapterProseBlocks();
+                const firstGood = blocks.find((b) => b.tagName === 'P' && (b.textContent || '').trim().length >= 40);
+                if (firstGood) quoteStr = (firstGood.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 320);
+            }
+            quoteMeta = {
+                partTitle: partTitle || (pane ? (pane.getAttribute('data-part-title') || '') : ''),
+                seriesTitle: seriesTitle || (pane ? (pane.getAttribute('data-book-title') || 'Ocean View Archives') : 'Ocean View Archives'),
+                author: authorName || (pane ? (pane.getAttribute('data-book-author') || 'Michael P. Ragsdale') : 'Michael P. Ragsdale')
+            };
+            if (quoteTextInp) quoteTextInp.value = quoteStr;
+            if (quoteStatus) quoteStatus.textContent = '';
+            renderQuotePostcardCanvas();
+            if (!quoteDialog.open) quoteDialog.showModal();
+        };
+
+        if (quoteAspectSel) quoteAspectSel.addEventListener('change', renderQuotePostcardCanvas);
+        if (quotePaletteSel) quotePaletteSel.addEventListener('change', renderQuotePostcardCanvas);
+        if (quoteTextInp) quoteTextInp.addEventListener('input', renderQuotePostcardCanvas);
+
+        const quoteSaveBtn = document.getElementById('rs-quote-download');
+        if (quoteSaveBtn && quoteCanvas) {
+            quoteSaveBtn.addEventListener('click', () => {
+                renderQuotePostcardCanvas();
+                quoteCanvas.toBlob((blob) => {
+                    if (!blob) return;
+                    const u = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = u;
+                    a.download = 'raggiesoft-quote-postcard.png';
+                    document.body.appendChild(a);
+                    a.click();
+                    a.remove();
+                    setTimeout(() => URL.revokeObjectURL(u), 1500);
+                    if (quoteStatus) quoteStatus.textContent = 'Saved quote postcard (.png).';
+                }, 'image/png');
+            });
+        }
+        const quoteCopyImgBtn = document.getElementById('rs-quote-copy-img');
+        if (quoteCopyImgBtn && quoteCanvas) {
+            quoteCopyImgBtn.addEventListener('click', () => {
+                renderQuotePostcardCanvas();
+                if (!navigator.clipboard || typeof window.ClipboardItem === 'undefined') {
+                    if (quoteStatus) quoteStatus.textContent = 'Use Save Postcard (.png) in this browser.';
+                    return;
+                }
+                quoteCanvas.toBlob(async (blob) => {
+                    if (!blob) return;
+                    try {
+                        await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
+                        if (quoteStatus) quoteStatus.textContent = 'Copied postcard image to clipboard!';
+                    } catch (e) {
+                        if (quoteStatus) quoteStatus.textContent = 'Could not copy image directly — use Save Postcard (.png).';
+                    }
+                }, 'image/png');
+            });
+        }
+        const quoteCopyTxtBtn = document.getElementById('rs-quote-copy-text');
+        if (quoteCopyTxtBtn) {
+            quoteCopyTxtBtn.addEventListener('click', () => {
+                const q = (quoteTextInp && quoteTextInp.value.trim()) || '';
+                const formatted = `“${q}” — ${quoteMeta.seriesTitle}${quoteMeta.partTitle ? (' (' + quoteMeta.partTitle + ')') : ''} • https://books.raggiesoft.com`;
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(formatted).then(() => {
+                        if (quoteStatus) quoteStatus.textContent = 'Copied formatted quote text!';
+                    });
+                }
+            });
+        }
+
+        // 10I-B. Calm Reading Journal & Evening Wind-Down Modal
+        const journalDialog = document.getElementById('rs-reading-journal-dialog');
+        const journalBody = document.getElementById('rs-reading-journal-body');
+        const journalClose = document.getElementById('rs-reading-journal-close');
+        if (journalClose && journalDialog) journalClose.addEventListener('click', () => journalDialog.close());
+
+        const openReadingJournalModal = () => {
+            if (!journalDialog || !journalBody) return;
+            const j = loadReadingJournalObj();
+            const progMap = loadReadingProgressMap();
+            const highlights = loadHighlightsList();
+            let bookmarks = [];
+            try { bookmarks = JSON.parse(localStorage.getItem('rs-bookmarks') || '[]') || []; } catch (e) {}
+            let settingsObj = {};
+            try { settingsObj = JSON.parse(localStorage.getItem('reader-settings') || '{}') || {}; } catch (e) {}
+
+            const booksStarted = Object.keys(progMap).length;
+            const totalCompletedParts = Object.values(j.completedParts || {}).reduce((acc, arr) => acc + (Array.isArray(arr) ? arr.length : 0), 0);
+            const totalRoutesExplored = Object.values(j.exploredRoutes || {}).reduce((acc, arr) => acc + (Array.isArray(arr) ? arr.length : 0), 0);
+            const mins = Number(j.totalReadingMinutes) || 0;
+            const timeLabel = mins >= 60 ? `${Math.floor(mins / 60)}h ${mins % 60}m` : `${mins} min`;
+
+            const activeBooksHtml = Object.entries(progMap).map(([slug, entry]) => {
+                if (!entry || typeof entry !== 'object') return '';
+                const pct = Math.max(1, Math.min(100, Math.round(Number(entry.percentComplete) || 1)));
+                const routesForBook = Array.isArray(j.exploredRoutes[slug]) ? j.exploredRoutes[slug].length : 0;
+                return `
+                    <a href="${escapeHtmlSafe(entry.url || ('/' + slug))}" data-rs-journal-jump="true" class="rs-inbook-hit" style="display: flex; justify-content: space-between; align-items: center; gap: 0.75rem;">
+                        <div>
+                            <div style="font-weight: 800; color: var(--rs-heading); font-size: 0.95rem;">${escapeHtmlSafe(slug.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()))}</div>
+                            <div style="font-size: 0.8rem; color: var(--rs-text-muted);">${escapeHtmlSafe(entry.title || 'Continue reading')}${routesForBook > 0 ? ` • ${routesForBook} Crossroads ${routesForBook === 1 ? 'route' : 'routes'} explored` : ''}</div>
+                        </div>
+                        <span style="font-size: 0.8rem; font-weight: 800; color: var(--rs-primary); flex-shrink: 0;">${pct}%</span>
+                    </a>
+                `;
+            }).filter(Boolean).join('');
+
+            journalBody.innerHTML = `
+                <div class="rs-journal-stat-grid">
+                    <div class="rs-journal-stat-card">
+                        <div class="rs-journal-stat-num">${booksStarted}</div>
+                        <div class="rs-journal-stat-label">Books in Progress</div>
+                    </div>
+                    <div class="rs-journal-stat-card">
+                        <div class="rs-journal-stat-num">${totalCompletedParts}</div>
+                        <div class="rs-journal-stat-label">Chapters Finished</div>
+                    </div>
+                    <div class="rs-journal-stat-card">
+                        <div class="rs-journal-stat-num">${timeLabel}</div>
+                        <div class="rs-journal-stat-label">Time Enjoyed Reading</div>
+                    </div>
+                    <div class="rs-journal-stat-card">
+                        <div class="rs-journal-stat-num">${highlights.length + bookmarks.length}</div>
+                        <div class="rs-journal-stat-label">Notes &amp; Bookmarks</div>
+                    </div>
+                    <div class="rs-journal-stat-card">
+                        <div class="rs-journal-stat-num">${totalRoutesExplored}</div>
+                        <div class="rs-journal-stat-label">Story Routes Explored</div>
+                    </div>
+                </div>
+                <div style="padding: 0.85rem 1rem; border-radius: 10px; background: var(--rs-surface); border: 1px solid var(--rs-border); display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem;">
+                    <div>
+                        <div style="font-weight: 800; font-size: 0.92rem; color: var(--rs-heading);">Evening Wind-Down</div>
+                        <div style="font-size: 0.8rem; color: var(--rs-text-muted);">Gently shift daytime palettes to Warm Night between 7:30 PM and 6:30 AM</div>
+                    </div>
+                    <input type="checkbox" id="rs-journal-winddown-toggle" ${settingsObj.eveningWindDown ? 'checked' : ''} aria-label="Toggle Evening Wind-Down" style="width: 1.35rem; height: 1.35rem; cursor: pointer; flex-shrink: 0;">
+                </div>
+                <h3 style="font-size: 0.92rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--rs-text-muted); margin: 0 0 0.55rem 0;">Recent Reading Shelf</h3>
+                ${activeBooksHtml || '<div style="padding: 1rem; text-align: center; color: var(--rs-text-muted); font-size: 0.88rem;">Open any novel in the Library to begin your personal Reading Journal.</div>'}
+            `;
+
+            const wdToggle = document.getElementById('rs-journal-winddown-toggle');
+            if (wdToggle) {
+                wdToggle.addEventListener('change', () => {
+                    let s = {};
+                    try { s = JSON.parse(localStorage.getItem('reader-settings') || '{}') || {}; } catch (e) {}
+                    s.eveningWindDown = wdToggle.checked;
+                    localStorage.setItem('reader-settings', JSON.stringify(s));
+                    const settingsCheckbox = document.getElementById('rs-settings-evening-winddown');
+                    if (settingsCheckbox) settingsCheckbox.checked = wdToggle.checked;
+                    if (typeof window.applyReaderTheme === 'function') {
+                        window.applyReaderTheme(s.theme || 'auto', s.customThemeEnabled !== false, false);
+                    }
+                });
+            }
+            if (!journalDialog.open) journalDialog.showModal();
+        };
+
+        // Delegated click router for all companion buttons & dialog backdrop dismissal
+        document.addEventListener('click', (e) => {
+            if (e.target.closest('[data-rs-open-highlights]')) {
+                e.preventDefault();
+                openHighlightsModal(null, null);
+                return;
+            }
+            if (e.target.closest('[data-rs-open-scene-cast]')) {
+                e.preventDefault();
+                openInThisSceneGuide();
+                return;
+            }
+            if (e.target.closest('[data-rs-toggle-read-aloud]')) {
+                e.preventDefault();
+                if (ttsBar && !ttsBar.hidden) {
+                    stopReadAloud(true);
+                } else {
+                    const pane = document.getElementById('stardust-reading-pane');
+                    const slug = pane ? (pane.getAttribute('data-book-slug') || '') : '';
+                    const prog = loadReadingProgressMap()[slug];
+                    startReadAloudAtParagraph((prog && prog.paragraphIndex) || 0);
+                }
+                return;
+            }
+            if (e.target.closest('[data-rs-open-quote-studio]')) {
+                e.preventDefault();
+                const sel = captureCurrentSelectionContext();
+                openQuotePostcardStudio(sel ? sel.quoteText : '', '', '', '');
+                return;
+            }
+            if (e.target.closest('[data-rs-open-journal]')) {
+                e.preventDefault();
+                openReadingJournalModal();
+                return;
+            }
+
+            const editBtn = e.target.closest('[data-rs-edit-hl]');
+            if (editBtn) {
+                e.preventDefault();
+                const id = editBtn.getAttribute('data-rs-edit-hl');
+                const found = loadHighlightsList().find((h) => h && h.id === id);
+                if (found) openHighlightsModal(null, found);
+                return;
+            }
+            const delBtn = e.target.closest('[data-rs-del-hl]');
+            if (delBtn) {
+                e.preventDefault();
+                const id = delBtn.getAttribute('data-rs-del-hl');
+                const next = loadHighlightsList().filter((h) => h && h.id !== id);
+                saveHighlightsList(next);
+                hydrateCurrentChapterHighlights();
+                renderHighlightsDialogList();
+                return;
+            }
+            const quoteHlBtn = e.target.closest('[data-rs-quote-hl]');
+            if (quoteHlBtn) {
+                e.preventDefault();
+                const id = quoteHlBtn.getAttribute('data-rs-quote-hl');
+                const found = loadHighlightsList().find((h) => h && h.id === id);
+                if (found) {
+                    if (hlDialog && hlDialog.open) hlDialog.close();
+                    openQuotePostcardStudio(found.quoteText, found.partTitle, found.seriesTitle, '');
+                }
+                return;
+            }
+            if (e.target.closest('[data-rs-hl-jump]') && hlDialog && hlDialog.open) {
+                hlDialog.close();
+            }
+            if (e.target.closest('[data-rs-scene-jump]') && sceneDialog && sceneDialog.open) {
+                sceneDialog.close();
+            }
+            if (e.target.closest('[data-rs-journal-jump]') && journalDialog && journalDialog.open) {
+                journalDialog.close();
+            }
+
+            // Light-dismiss on `<dialog>` backdrop click
+            [hlDialog, sceneDialog, quoteDialog, journalDialog].forEach((dlg) => {
+                if (dlg && e.target === dlg && dlg.open) dlg.close();
+            });
         });
     }
 } // end initOceanViewReader()
