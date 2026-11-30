@@ -10,24 +10,24 @@
     "ebook_sizes": {
         "epub": "23.8 MB",
         "pdf": "22.1 MB",
-        "text_epub": "404 KB",
-        "text_pdf": "936 KB",
-        "package_7z": "234 KB",
-        "epub_bytes": 25002421,
-        "pdf_bytes": 23126528,
-        "text_epub_bytes": 413963,
-        "text_pdf_bytes": 958158,
-        "package_7z_bytes": 239920
+        "text_epub": "406 KB",
+        "text_pdf": "940 KB",
+        "package_7z": "235 KB",
+        "epub_bytes": 25004403,
+        "pdf_bytes": 23131860,
+        "text_epub_bytes": 415957,
+        "text_pdf_bytes": 962340,
+        "package_7z_bytes": 240291
     },
     "illustration_count": 82,
     "word_stats": {
-        "story_word_count": 111503,
+        "story_word_count": 112181,
         "lore_word_count": 14096,
-        "combined_word_count": 125599,
-        "story_page_count": 405,
-        "combined_page_count": 457,
-        "reading_hours": 7.4,
-        "reading_minutes": 446,
+        "combined_word_count": 126277,
+        "story_page_count": 408,
+        "combined_page_count": 459,
+        "reading_hours": 7.5,
+        "reading_minutes": 449,
         "novel_equivalent": 1.2,
         "scale_category": "Epic Full-Length Novel",
         "scale_badge": "Epic Novel",
@@ -45,14 +45,14 @@
             "era_title": "Book One: Tidewater and Studio 205",
             "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205",
             "illustration_count": 17,
-            "word_count": 37635,
+            "word_count": 37634,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Two Names on One Studio Lease",
                     "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                     "illustration_count": 17,
-                    "word_count": 37635,
+                    "word_count": 37634,
                     "parts": [
                         {
                             "part_num": 1,
@@ -388,7 +388,7 @@
                             "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                             "file_path": "e001/c001/p018.md",
                             "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                            "word_count": 1458,
+                            "word_count": 1457,
                             "reading_minutes": 6,
                             "date": "2002-03-02",
                             "start_time": "14:20",
@@ -988,7 +988,7 @@
                         "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
                     },
                     "part_count": 12,
-                    "word_count": 23234,
+                    "word_count": 23233,
                     "reading_minutes": 93,
                     "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_safe_home_emerald_creek_porch.jpg"
                 },
@@ -1044,7 +1044,7 @@
                         "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
                     },
                     "part_count": 1,
-                    "word_count": 2170,
+                    "word_count": 2223,
                     "reading_minutes": 9,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p001_norfolk_bay4_boarding.jpg"
                 },
@@ -1103,7 +1103,7 @@
                         "hampton-transit-center-2001": "hampton-cvta-escape"
                     },
                     "part_count": 1,
-                    "word_count": 783,
+                    "word_count": 852,
                     "reading_minutes": 4,
                     "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 },
@@ -1165,7 +1165,7 @@
                         "newport-news-ft-eustis-2001": "newport-news-ft-eustis-escape"
                     },
                     "part_count": 1,
-                    "word_count": 696,
+                    "word_count": 750,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 },
@@ -1230,7 +1230,7 @@
                         "williamsburg-station-2001": "williamsburg-ctta-escape"
                     },
                     "part_count": 1,
-                    "word_count": 629,
+                    "word_count": 683,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 },
@@ -1298,7 +1298,7 @@
                         "richmond-terminal-2001": "richmond-call-escape"
                     },
                     "part_count": 1,
-                    "word_count": 648,
+                    "word_count": 715,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 },
@@ -1369,7 +1369,7 @@
                         "roanoke-blue-ridge-2001": "roanoke-call-escape"
                     },
                     "part_count": 1,
-                    "word_count": 614,
+                    "word_count": 675,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 },
@@ -1443,7 +1443,7 @@
                         "bristol-state-line-2001": "bristol-state-line-escape"
                     },
                     "part_count": 1,
-                    "word_count": 520,
+                    "word_count": 586,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 },
@@ -1520,7 +1520,7 @@
                         "nashville-terminal-2001": "nashville-payphone-escape"
                     },
                     "part_count": 1,
-                    "word_count": 529,
+                    "word_count": 591,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 },
@@ -1600,7 +1600,7 @@
                         "st-louis-airport-2001": "st-louis-airport-escape"
                     },
                     "part_count": 1,
-                    "word_count": 544,
+                    "word_count": 606,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 },
@@ -1683,7 +1683,7 @@
                         "colby-kansas-plaza-2001": "colby-prairie-escape"
                     },
                     "part_count": 1,
-                    "word_count": 564,
+                    "word_count": 626,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 },
@@ -1769,7 +1769,7 @@
                         "denver-terminal-2001": "denver-mile-high-escape"
                     },
                     "part_count": 1,
-                    "word_count": 516,
+                    "word_count": 577,
                     "reading_minutes": 3,
                     "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
                 },
@@ -1858,7 +1858,7 @@
                         "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
                     },
                     "part_count": 3,
-                    "word_count": 1840,
+                    "word_count": 1844,
                     "reading_minutes": 8,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg"
                 },
@@ -1950,7 +1950,7 @@
                         "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
                     },
                     "part_count": 5,
-                    "word_count": 6260,
+                    "word_count": 6264,
                     "reading_minutes": 26,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg"
                 },
@@ -2220,14 +2220,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-food-court-hint-panic",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -2324,7 +2324,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -2679,14 +2679,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-clinic-papers-spooked-exit",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -2783,7 +2783,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -3113,14 +3113,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-morning-after-second-thoughts",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -3217,7 +3217,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -3565,14 +3565,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-refuse-trailer-downgrade",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -3669,7 +3669,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -4112,7 +4112,7 @@
                 "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
             },
             "part_count": 1,
-            "word_count": 2170,
+            "word_count": 2223,
             "reading_minutes": 9,
             "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p001_norfolk_bay4_boarding.jpg",
             "eras": [
@@ -4121,21 +4121,21 @@
                     "era_title": "Gate Four Route: Refusing the Steps and Denise\u2019s Cab Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/ticket-snap-refuse-boarding/gate-four-route-refusing-the-steps-and-denise-s-cab-home",
                     "illustration_count": 2,
-                    "word_count": 2170,
+                    "word_count": 2223,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Dropped Mask at Bay Four and Denise's Cab Home",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/ticket-snap-refuse-boarding/gate-four-route-refusing-the-steps-and-denise-s-cab-home/chapter-1b-dropped-mask-at-bay-four-and-denise-s-cab-home",
                             "illustration_count": 2,
-                            "word_count": 2170,
+                            "word_count": 2223,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Snapping at Gate Four, Refusing the Steps, and Denise's Cab Home",
                                     "file_path": "paths/ticket-snap-refuse-boarding/e001/c001/p001.md",
                                     "url": "/waystation/paths/ticket-snap-refuse-boarding/gate-four-route-refusing-the-steps-and-denise-s-cab-home/chapter-1b-dropped-mask-at-bay-four-and-denise-s-cab-home/snapping-at-gate-four-refusing-the-steps-and-denise-s-cab-home",
-                                    "word_count": 2170,
+                                    "word_count": 2223,
                                     "reading_minutes": 9,
                                     "path_id": "ticket-snap-refuse-boarding",
                                     "date": "2001-08-21",
@@ -4194,14 +4194,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-ticket-snap-refuse-boarding",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -4298,7 +4298,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -4564,7 +4564,7 @@
                 "hampton-transit-center-2001": "hampton-cvta-escape"
             },
             "part_count": 1,
-            "word_count": 783,
+            "word_count": 852,
             "reading_minutes": 4,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -4573,21 +4573,21 @@
                     "era_title": "Hampton Escape: CVTA Route 61 Across the Tunnel Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/hampton-cvta-escape/hampton-escape-cvta-route-61-across-the-tunnel-home",
                     "illustration_count": 0,
-                    "word_count": 783,
+                    "word_count": 852,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: West Pembroke Avenue and Three CVTA Buses Home",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/hampton-cvta-escape/hampton-escape-cvta-route-61-across-the-tunnel-home/chapter-1b-west-pembroke-avenue-and-three-cvta-buses-home",
                             "illustration_count": 0,
-                            "word_count": 783,
+                            "word_count": 852,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "West Pembroke Avenue, Elevate-U Lift 6102, and Home Before Noon",
                                     "file_path": "paths/hampton-cvta-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/hampton-cvta-escape/hampton-escape-cvta-route-61-across-the-tunnel-home/chapter-1b-west-pembroke-avenue-and-three-cvta-buses-home/west-pembroke-avenue-elevate-u-lift-6102-and-home-before-noon",
-                                    "word_count": 783,
+                                    "word_count": 852,
                                     "reading_minutes": 4,
                                     "path_id": "hampton-cvta-escape",
                                     "date": "2001-08-21",
@@ -4633,14 +4633,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-hampton-cvta-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -4737,7 +4737,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -4999,7 +4999,7 @@
                 "newport-news-ft-eustis-2001": "newport-news-ft-eustis-escape"
             },
             "part_count": 1,
-            "word_count": 696,
+            "word_count": 750,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -5008,21 +5008,21 @@
                     "era_title": "Newport News Escape: From Route 60's Burger Stand to CVTA Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/newport-news-ft-eustis-escape/newport-news-escape-from-route-60-s-burger-stand-to-cvta-home",
                     "illustration_count": 0,
-                    "word_count": 696,
+                    "word_count": 750,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Stepping Off at the Converted Drive-Thru on Warwick Boulevard",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/newport-news-ft-eustis-escape/newport-news-escape-from-route-60-s-burger-stand-to-cvta-home/chapter-1b-stepping-off-at-the-converted-drive-thru-on-warwick-boulevard",
                             "illustration_count": 0,
-                            "word_count": 696,
+                            "word_count": 750,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Stepping Off at the Route 60 Burger Stand and Riding 116 South",
                                     "file_path": "paths/newport-news-ft-eustis-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/newport-news-ft-eustis-escape/newport-news-escape-from-route-60-s-burger-stand-to-cvta-home/chapter-1b-stepping-off-at-the-converted-drive-thru-on-warwick-boulevard/stepping-off-at-the-route-60-burger-stand-and-riding-116-south",
-                                    "word_count": 696,
+                                    "word_count": 750,
                                     "reading_minutes": 3,
                                     "path_id": "newport-news-ft-eustis-escape",
                                     "date": "2001-08-21",
@@ -5071,14 +5071,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-newport-news-ft-eustis-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -5175,7 +5175,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -5442,7 +5442,7 @@
                 "williamsburg-station-2001": "williamsburg-ctta-escape"
             },
             "part_count": 1,
-            "word_count": 629,
+            "word_count": 683,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -5451,21 +5451,21 @@
                     "era_title": "Williamsburg Escape: CTTA Grey Line to Lee Hall and CVTA Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/williamsburg-ctta-escape/williamsburg-escape-ctta-grey-line-to-lee-hall-and-cvta-home",
                     "illustration_count": 0,
-                    "word_count": 629,
+                    "word_count": 683,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Seventy-Five Cents at North Boundary Street and Six Buses Home",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/williamsburg-ctta-escape/williamsburg-escape-ctta-grey-line-to-lee-hall-and-cvta-home/chapter-1b-seventy-five-cents-at-north-boundary-street-and-six-buses-home",
                             "illustration_count": 0,
-                            "word_count": 629,
+                            "word_count": 683,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Seventy-Five Cents on Colonial Triangle and Elmhurst Street at Lee Hall",
                                     "file_path": "paths/williamsburg-ctta-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/williamsburg-ctta-escape/williamsburg-escape-ctta-grey-line-to-lee-hall-and-cvta-home/chapter-1b-seventy-five-cents-at-north-boundary-street-and-six-buses-home/seventy-five-cents-on-colonial-triangle-and-elmhurst-street-at-lee-hall",
-                                    "word_count": 629,
+                                    "word_count": 683,
                                     "reading_minutes": 3,
                                     "path_id": "williamsburg-ctta-escape",
                                     "date": "2001-08-21",
@@ -5517,14 +5517,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-williamsburg-ctta-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -5621,7 +5621,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -5893,7 +5893,7 @@
                 "richmond-terminal-2001": "richmond-call-escape"
             },
             "part_count": 1,
-            "word_count": 648,
+            "word_count": 715,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -5902,21 +5902,21 @@
                     "era_title": "Richmond Escape: Stopping Gate Two and Calling Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/richmond-call-escape/richmond-escape-stopping-gate-two-and-calling-home",
                     "illustration_count": 0,
-                    "word_count": 648,
+                    "word_count": 715,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Refusing the Bluff in Richmond and Riding Down Sixty-Four",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/richmond-call-escape/richmond-escape-stopping-gate-two-and-calling-home/chapter-1b-refusing-the-bluff-in-richmond-and-riding-down-sixty-four",
                             "illustration_count": 0,
-                            "word_count": 648,
+                            "word_count": 715,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Calling the Richmond Supervisor and Grandpa's Sedan Up Sixty-Four",
                                     "file_path": "paths/richmond-call-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/richmond-call-escape/richmond-escape-stopping-gate-two-and-calling-home/chapter-1b-refusing-the-bluff-in-richmond-and-riding-down-sixty-four/calling-the-richmond-supervisor-and-grandpa-s-sedan-up-sixty-four",
-                                    "word_count": 648,
+                                    "word_count": 715,
                                     "reading_minutes": 3,
                                     "path_id": "richmond-call-escape",
                                     "date": "2001-08-21",
@@ -5971,14 +5971,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-richmond-call-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -6075,7 +6075,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -6352,7 +6352,7 @@
                 "roanoke-blue-ridge-2001": "roanoke-call-escape"
             },
             "part_count": 1,
-            "word_count": 614,
+            "word_count": 675,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -6361,21 +6361,21 @@
                     "era_title": "Roanoke Escape: Blue Ridge Dusk and Back Before Shift",
                     "era_url": "/raggiesoft-books/books/waystation/paths/roanoke-call-escape/roanoke-escape-blue-ridge-dusk-and-back-before-shift",
                     "illustration_count": 0,
-                    "word_count": 614,
+                    "word_count": 675,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Turning Around in Roanoke Before Wednesday's Four-O'Clock Bell",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/roanoke-call-escape/roanoke-escape-blue-ridge-dusk-and-back-before-shift/chapter-1b-turning-around-in-roanoke-before-wednesday-s-four-o-clock-bell",
                             "illustration_count": 0,
-                            "word_count": 614,
+                            "word_count": 675,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Turning Around at Blue Ridge Dusk and Making Four O'Clock",
                                     "file_path": "paths/roanoke-call-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/roanoke-call-escape/roanoke-escape-blue-ridge-dusk-and-back-before-shift/chapter-1b-turning-around-in-roanoke-before-wednesday-s-four-o-clock-bell/turning-around-at-blue-ridge-dusk-and-making-four-o-clock",
-                                    "word_count": 614,
+                                    "word_count": 675,
                                     "reading_minutes": 3,
                                     "path_id": "roanoke-call-escape",
                                     "date": "2001-08-21",
@@ -6433,14 +6433,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-roanoke-call-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -6537,7 +6537,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -6819,7 +6819,7 @@
                 "bristol-state-line-2001": "bristol-state-line-escape"
             },
             "part_count": 1,
-            "word_count": 520,
+            "word_count": 586,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -6828,21 +6828,21 @@
                     "era_title": "Bristol Escape: Twenty Yards Short of Leaving Virginia",
                     "era_url": "/raggiesoft-books/books/waystation/paths/bristol-state-line-escape/bristol-escape-twenty-yards-short-of-leaving-virginia",
                     "illustration_count": 0,
-                    "word_count": 520,
+                    "word_count": 586,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Stopping on the Virginia Side of the Bristol Line",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/bristol-state-line-escape/bristol-escape-twenty-yards-short-of-leaving-virginia/chapter-1b-stopping-on-the-virginia-side-of-the-bristol-line",
                             "illustration_count": 0,
-                            "word_count": 520,
+                            "word_count": 586,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Twenty Yards Short of Tennessee and Saving My Blue Shirt",
                                     "file_path": "paths/bristol-state-line-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/bristol-state-line-escape/bristol-escape-twenty-yards-short-of-leaving-virginia/chapter-1b-stopping-on-the-virginia-side-of-the-bristol-line/twenty-yards-short-of-tennessee-and-saving-my-blue-shirt",
-                                    "word_count": 520,
+                                    "word_count": 586,
                                     "reading_minutes": 3,
                                     "path_id": "bristol-state-line-escape",
                                     "date": "2001-08-21",
@@ -6903,14 +6903,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-bristol-state-line-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -7007,7 +7007,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -7307,7 +7307,7 @@
                 "nashville-terminal-2001": "nashville-payphone-escape"
             },
             "part_count": 1,
-            "word_count": 529,
+            "word_count": 591,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -7316,21 +7316,21 @@
                     "era_title": "Nashville Escape: Speaking Up by the Payphones and Boarding Bay Three",
                     "era_url": "/raggiesoft-books/books/waystation/paths/nashville-payphone-escape/nashville-escape-speaking-up-by-the-payphones-and-boarding-bay-three",
                     "illustration_count": 0,
-                    "word_count": 529,
+                    "word_count": 591,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Calling Store Four-Twenty-One Ahead of Shift and Riding East",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/nashville-payphone-escape/nashville-escape-speaking-up-by-the-payphones-and-boarding-bay-three/chapter-1b-calling-store-four-twenty-one-ahead-of-shift-and-riding-east",
                             "illustration_count": 0,
-                            "word_count": 529,
+                            "word_count": 591,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Speaking Up on the Nashville Apron and Boarding Bay Three Home",
                                     "file_path": "paths/nashville-payphone-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/nashville-payphone-escape/nashville-escape-speaking-up-by-the-payphones-and-boarding-bay-three/chapter-1b-calling-store-four-twenty-one-ahead-of-shift-and-riding-east/speaking-up-on-the-nashville-apron-and-boarding-bay-three-home",
-                                    "word_count": 529,
+                                    "word_count": 591,
                                     "reading_minutes": 3,
                                     "path_id": "nashville-payphone-escape",
                                     "date": "2001-08-22",
@@ -7394,14 +7394,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-nashville-payphone-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -7498,7 +7498,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -7790,7 +7790,7 @@
                 "st-louis-airport-2001": "st-louis-airport-escape"
             },
             "part_count": 1,
-            "word_count": 544,
+            "word_count": 606,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -7799,21 +7799,21 @@
                     "era_title": "St. Louis Airport Escape: Stepping Off at Terminal One",
                     "era_url": "/raggiesoft-books/books/waystation/paths/st-louis-airport-escape/st-louis-airport-escape-stepping-off-at-terminal-one",
                     "illustration_count": 0,
-                    "word_count": 544,
+                    "word_count": 606,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Falling Steel, Terminal One, and Flying Gateway Home",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/st-louis-airport-escape/st-louis-airport-escape-stepping-off-at-terminal-one/chapter-1b-falling-steel-terminal-one-and-flying-gateway-home",
                             "illustration_count": 0,
-                            "word_count": 544,
+                            "word_count": 606,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Accepting the Driver's Offer at Terminal One and Flying Gateway Home",
                                     "file_path": "paths/st-louis-airport-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/st-louis-airport-escape/st-louis-airport-escape-stepping-off-at-terminal-one/chapter-1b-falling-steel-terminal-one-and-flying-gateway-home/accepting-the-driver-s-offer-at-terminal-one-and-flying-gateway-home",
-                                    "word_count": 544,
+                                    "word_count": 606,
                                     "reading_minutes": 3,
                                     "path_id": "st-louis-airport-escape",
                                     "date": "2001-08-22",
@@ -7880,14 +7880,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-st-louis-airport-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -7984,7 +7984,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -8290,7 +8290,7 @@
                 "colby-kansas-plaza-2001": "colby-prairie-escape"
             },
             "part_count": 1,
-            "word_count": 564,
+            "word_count": 626,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -8299,21 +8299,21 @@
                     "era_title": "Colby Escape: Stepping Inside the Prairie Diner at Two-Forty",
                     "era_url": "/raggiesoft-books/books/waystation/paths/colby-prairie-escape/colby-escape-stepping-inside-the-prairie-diner-at-two-forty",
                     "illustration_count": 0,
-                    "word_count": 564,
+                    "word_count": 626,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: One Kansas Highway Patrol Badge and Saving Friday's Clock",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/colby-prairie-escape/colby-escape-stepping-inside-the-prairie-diner-at-two-forty/chapter-1b-one-kansas-highway-patrol-badge-and-saving-friday-s-clock",
                             "illustration_count": 0,
-                            "word_count": 564,
+                            "word_count": 626,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "One Kansas Highway Patrol Badge and Saving Friday's Clock",
                                     "file_path": "paths/colby-prairie-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/colby-prairie-escape/colby-escape-stepping-inside-the-prairie-diner-at-two-forty/chapter-1b-one-kansas-highway-patrol-badge-and-saving-friday-s-clock/one-kansas-highway-patrol-badge-and-saving-friday-s-clock",
-                                    "word_count": 564,
+                                    "word_count": 626,
                                     "reading_minutes": 3,
                                     "path_id": "colby-prairie-escape",
                                     "date": "2001-08-24",
@@ -8383,14 +8383,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-colby-prairie-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -8487,7 +8487,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -8789,7 +8789,7 @@
                 "denver-terminal-2001": "denver-mile-high-escape"
             },
             "part_count": 1,
-            "word_count": 516,
+            "word_count": 577,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -8798,21 +8798,21 @@
                     "era_title": "Denver Escape: Calling Before Shift Three and Skipping O'Hare",
                     "era_url": "/raggiesoft-books/books/waystation/paths/denver-mile-high-escape/denver-escape-calling-before-shift-three-and-skipping-o-hare",
                     "illustration_count": 0,
-                    "word_count": 516,
+                    "word_count": 577,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Fifty-Five Minutes Before Strike Three at Gate Eight",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/denver-mile-high-escape/denver-escape-calling-before-shift-three-and-skipping-o-hare/chapter-1b-fifty-five-minutes-before-strike-three-at-gate-eight",
                             "illustration_count": 0,
-                            "word_count": 516,
+                            "word_count": 577,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Fifty-Five Minutes Before Shift Three and Flying Meridian Home",
                                     "file_path": "paths/denver-mile-high-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/denver-mile-high-escape/denver-escape-calling-before-shift-three-and-skipping-o-hare/chapter-1b-fifty-five-minutes-before-strike-three-at-gate-eight/fifty-five-minutes-before-shift-three-and-flying-meridian-home",
-                                    "word_count": 516,
+                                    "word_count": 577,
                                     "reading_minutes": 3,
                                     "path_id": "denver-mile-high-escape",
                                     "date": "2001-08-24",
@@ -8885,14 +8885,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-denver-mile-high-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -8989,7 +8989,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -9296,7 +9296,7 @@
                 "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
             },
             "part_count": 3,
-            "word_count": 1840,
+            "word_count": 1844,
             "reading_minutes": 8,
             "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg",
             "eras": [
@@ -9305,21 +9305,21 @@
                     "era_title": "Salt Lake Escape: Stopping Eight Hours Before Pasco",
                     "era_url": "/raggiesoft-books/books/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco",
                     "illustration_count": 1,
-                    "word_count": 1840,
+                    "word_count": 1844,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Urgent Care in Utah, Ray's Home Line, and Safe Home",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco/chapter-1b-urgent-care-in-utah-ray-s-home-line-and-safe-home",
                             "illustration_count": 1,
-                            "word_count": 1840,
+                            "word_count": 1844,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Pulling Back From Gate Nine, Urgent Care in Utah, and Ray's Home Line",
                                     "file_path": "paths/salt-lake-ulcer-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco/chapter-1b-urgent-care-in-utah-ray-s-home-line-and-safe-home/part-1-pulling-back-from-gate-nine-urgent-care-in-utah-and-ray-s-home-line",
-                                    "word_count": 729,
+                                    "word_count": 733,
                                     "reading_minutes": 3,
                                     "path_id": "salt-lake-ulcer-escape",
                                     "date": "2001-08-24",
@@ -9772,7 +9772,7 @@
                 "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
             },
             "part_count": 5,
-            "word_count": 6260,
+            "word_count": 6264,
             "reading_minutes": 26,
             "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg",
             "eras": [
@@ -9781,14 +9781,14 @@
                     "era_title": "Pasco Rescue Route: Intercept Before the Restroom",
                     "era_url": "/raggiesoft-books/books/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom",
                     "illustration_count": 7,
-                    "word_count": 6260,
+                    "word_count": 6264,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Eden Way North, US-287, and Five Minutes to Spare in Pasco",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco",
                             "illustration_count": 7,
-                            "word_count": 6260,
+                            "word_count": 6264,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -9969,7 +9969,7 @@
                                     "part_title": "Part 5: Empty Work Polos, Ray's Personal Number, and Home in Studio 205",
                                     "file_path": "paths/pasco-early-intercept/e001/c001/p005.md",
                                     "url": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205",
-                                    "word_count": 954,
+                                    "word_count": 958,
                                     "reading_minutes": 4,
                                     "path_id": "pasco-early-intercept",
                                     "date": "2001-12-01",
@@ -10973,7 +10973,7 @@
                 "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
             },
             "part_count": 12,
-            "word_count": 23234,
+            "word_count": 23233,
             "reading_minutes": 93,
             "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_safe_home_emerald_creek_porch.jpg",
             "eras": [
@@ -10982,14 +10982,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205",
                     "illustration_count": 8,
-                    "word_count": 18300,
+                    "word_count": 18299,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 8,
-                            "word_count": 18300,
+                            "word_count": 18299,
                             "parts": [
                                 {
                                     "part_num": 12,
@@ -11122,7 +11122,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -12583,14 +12583,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-food-court-hint-panic",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -12687,7 +12687,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -13042,14 +13042,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-clinic-papers-spooked-exit",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -13146,7 +13146,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -13476,14 +13476,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-morning-after-second-thoughts",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -13580,7 +13580,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -13928,14 +13928,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-refuse-trailer-downgrade",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -14032,7 +14032,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -14475,7 +14475,7 @@
                 "norfolk-bay-four-boarding-2001": "ticket-snap-refuse-boarding"
             },
             "part_count": 1,
-            "word_count": 2170,
+            "word_count": 2223,
             "reading_minutes": 9,
             "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p001_norfolk_bay4_boarding.jpg",
             "eras": [
@@ -14484,21 +14484,21 @@
                     "era_title": "Gate Four Route: Refusing the Steps and Denise\u2019s Cab Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/ticket-snap-refuse-boarding/gate-four-route-refusing-the-steps-and-denise-s-cab-home",
                     "illustration_count": 2,
-                    "word_count": 2170,
+                    "word_count": 2223,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Dropped Mask at Bay Four and Denise's Cab Home",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/ticket-snap-refuse-boarding/gate-four-route-refusing-the-steps-and-denise-s-cab-home/chapter-1b-dropped-mask-at-bay-four-and-denise-s-cab-home",
                             "illustration_count": 2,
-                            "word_count": 2170,
+                            "word_count": 2223,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Snapping at Gate Four, Refusing the Steps, and Denise's Cab Home",
                                     "file_path": "paths/ticket-snap-refuse-boarding/e001/c001/p001.md",
                                     "url": "/waystation/paths/ticket-snap-refuse-boarding/gate-four-route-refusing-the-steps-and-denise-s-cab-home/chapter-1b-dropped-mask-at-bay-four-and-denise-s-cab-home/snapping-at-gate-four-refusing-the-steps-and-denise-s-cab-home",
-                                    "word_count": 2170,
+                                    "word_count": 2223,
                                     "reading_minutes": 9,
                                     "path_id": "ticket-snap-refuse-boarding",
                                     "date": "2001-08-21",
@@ -14557,14 +14557,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-ticket-snap-refuse-boarding",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -14661,7 +14661,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -14927,7 +14927,7 @@
                 "hampton-transit-center-2001": "hampton-cvta-escape"
             },
             "part_count": 1,
-            "word_count": 783,
+            "word_count": 852,
             "reading_minutes": 4,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -14936,21 +14936,21 @@
                     "era_title": "Hampton Escape: CVTA Route 61 Across the Tunnel Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/hampton-cvta-escape/hampton-escape-cvta-route-61-across-the-tunnel-home",
                     "illustration_count": 0,
-                    "word_count": 783,
+                    "word_count": 852,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: West Pembroke Avenue and Three CVTA Buses Home",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/hampton-cvta-escape/hampton-escape-cvta-route-61-across-the-tunnel-home/chapter-1b-west-pembroke-avenue-and-three-cvta-buses-home",
                             "illustration_count": 0,
-                            "word_count": 783,
+                            "word_count": 852,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "West Pembroke Avenue, Elevate-U Lift 6102, and Home Before Noon",
                                     "file_path": "paths/hampton-cvta-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/hampton-cvta-escape/hampton-escape-cvta-route-61-across-the-tunnel-home/chapter-1b-west-pembroke-avenue-and-three-cvta-buses-home/west-pembroke-avenue-elevate-u-lift-6102-and-home-before-noon",
-                                    "word_count": 783,
+                                    "word_count": 852,
                                     "reading_minutes": 4,
                                     "path_id": "hampton-cvta-escape",
                                     "date": "2001-08-21",
@@ -14996,14 +14996,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-hampton-cvta-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -15100,7 +15100,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -15362,7 +15362,7 @@
                 "newport-news-ft-eustis-2001": "newport-news-ft-eustis-escape"
             },
             "part_count": 1,
-            "word_count": 696,
+            "word_count": 750,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -15371,21 +15371,21 @@
                     "era_title": "Newport News Escape: From Route 60's Burger Stand to CVTA Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/newport-news-ft-eustis-escape/newport-news-escape-from-route-60-s-burger-stand-to-cvta-home",
                     "illustration_count": 0,
-                    "word_count": 696,
+                    "word_count": 750,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Stepping Off at the Converted Drive-Thru on Warwick Boulevard",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/newport-news-ft-eustis-escape/newport-news-escape-from-route-60-s-burger-stand-to-cvta-home/chapter-1b-stepping-off-at-the-converted-drive-thru-on-warwick-boulevard",
                             "illustration_count": 0,
-                            "word_count": 696,
+                            "word_count": 750,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Stepping Off at the Route 60 Burger Stand and Riding 116 South",
                                     "file_path": "paths/newport-news-ft-eustis-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/newport-news-ft-eustis-escape/newport-news-escape-from-route-60-s-burger-stand-to-cvta-home/chapter-1b-stepping-off-at-the-converted-drive-thru-on-warwick-boulevard/stepping-off-at-the-route-60-burger-stand-and-riding-116-south",
-                                    "word_count": 696,
+                                    "word_count": 750,
                                     "reading_minutes": 3,
                                     "path_id": "newport-news-ft-eustis-escape",
                                     "date": "2001-08-21",
@@ -15434,14 +15434,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-newport-news-ft-eustis-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -15538,7 +15538,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -15805,7 +15805,7 @@
                 "williamsburg-station-2001": "williamsburg-ctta-escape"
             },
             "part_count": 1,
-            "word_count": 629,
+            "word_count": 683,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -15814,21 +15814,21 @@
                     "era_title": "Williamsburg Escape: CTTA Grey Line to Lee Hall and CVTA Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/williamsburg-ctta-escape/williamsburg-escape-ctta-grey-line-to-lee-hall-and-cvta-home",
                     "illustration_count": 0,
-                    "word_count": 629,
+                    "word_count": 683,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Seventy-Five Cents at North Boundary Street and Six Buses Home",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/williamsburg-ctta-escape/williamsburg-escape-ctta-grey-line-to-lee-hall-and-cvta-home/chapter-1b-seventy-five-cents-at-north-boundary-street-and-six-buses-home",
                             "illustration_count": 0,
-                            "word_count": 629,
+                            "word_count": 683,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Seventy-Five Cents on Colonial Triangle and Elmhurst Street at Lee Hall",
                                     "file_path": "paths/williamsburg-ctta-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/williamsburg-ctta-escape/williamsburg-escape-ctta-grey-line-to-lee-hall-and-cvta-home/chapter-1b-seventy-five-cents-at-north-boundary-street-and-six-buses-home/seventy-five-cents-on-colonial-triangle-and-elmhurst-street-at-lee-hall",
-                                    "word_count": 629,
+                                    "word_count": 683,
                                     "reading_minutes": 3,
                                     "path_id": "williamsburg-ctta-escape",
                                     "date": "2001-08-21",
@@ -15880,14 +15880,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-williamsburg-ctta-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -15984,7 +15984,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -16256,7 +16256,7 @@
                 "richmond-terminal-2001": "richmond-call-escape"
             },
             "part_count": 1,
-            "word_count": 648,
+            "word_count": 715,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -16265,21 +16265,21 @@
                     "era_title": "Richmond Escape: Stopping Gate Two and Calling Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/richmond-call-escape/richmond-escape-stopping-gate-two-and-calling-home",
                     "illustration_count": 0,
-                    "word_count": 648,
+                    "word_count": 715,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Refusing the Bluff in Richmond and Riding Down Sixty-Four",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/richmond-call-escape/richmond-escape-stopping-gate-two-and-calling-home/chapter-1b-refusing-the-bluff-in-richmond-and-riding-down-sixty-four",
                             "illustration_count": 0,
-                            "word_count": 648,
+                            "word_count": 715,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Calling the Richmond Supervisor and Grandpa's Sedan Up Sixty-Four",
                                     "file_path": "paths/richmond-call-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/richmond-call-escape/richmond-escape-stopping-gate-two-and-calling-home/chapter-1b-refusing-the-bluff-in-richmond-and-riding-down-sixty-four/calling-the-richmond-supervisor-and-grandpa-s-sedan-up-sixty-four",
-                                    "word_count": 648,
+                                    "word_count": 715,
                                     "reading_minutes": 3,
                                     "path_id": "richmond-call-escape",
                                     "date": "2001-08-21",
@@ -16334,14 +16334,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-richmond-call-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -16438,7 +16438,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -16715,7 +16715,7 @@
                 "roanoke-blue-ridge-2001": "roanoke-call-escape"
             },
             "part_count": 1,
-            "word_count": 614,
+            "word_count": 675,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -16724,21 +16724,21 @@
                     "era_title": "Roanoke Escape: Blue Ridge Dusk and Back Before Shift",
                     "era_url": "/raggiesoft-books/books/waystation/paths/roanoke-call-escape/roanoke-escape-blue-ridge-dusk-and-back-before-shift",
                     "illustration_count": 0,
-                    "word_count": 614,
+                    "word_count": 675,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Turning Around in Roanoke Before Wednesday's Four-O'Clock Bell",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/roanoke-call-escape/roanoke-escape-blue-ridge-dusk-and-back-before-shift/chapter-1b-turning-around-in-roanoke-before-wednesday-s-four-o-clock-bell",
                             "illustration_count": 0,
-                            "word_count": 614,
+                            "word_count": 675,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Turning Around at Blue Ridge Dusk and Making Four O'Clock",
                                     "file_path": "paths/roanoke-call-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/roanoke-call-escape/roanoke-escape-blue-ridge-dusk-and-back-before-shift/chapter-1b-turning-around-in-roanoke-before-wednesday-s-four-o-clock-bell/turning-around-at-blue-ridge-dusk-and-making-four-o-clock",
-                                    "word_count": 614,
+                                    "word_count": 675,
                                     "reading_minutes": 3,
                                     "path_id": "roanoke-call-escape",
                                     "date": "2001-08-21",
@@ -16796,14 +16796,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-roanoke-call-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -16900,7 +16900,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -17182,7 +17182,7 @@
                 "bristol-state-line-2001": "bristol-state-line-escape"
             },
             "part_count": 1,
-            "word_count": 520,
+            "word_count": 586,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -17191,21 +17191,21 @@
                     "era_title": "Bristol Escape: Twenty Yards Short of Leaving Virginia",
                     "era_url": "/raggiesoft-books/books/waystation/paths/bristol-state-line-escape/bristol-escape-twenty-yards-short-of-leaving-virginia",
                     "illustration_count": 0,
-                    "word_count": 520,
+                    "word_count": 586,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Stopping on the Virginia Side of the Bristol Line",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/bristol-state-line-escape/bristol-escape-twenty-yards-short-of-leaving-virginia/chapter-1b-stopping-on-the-virginia-side-of-the-bristol-line",
                             "illustration_count": 0,
-                            "word_count": 520,
+                            "word_count": 586,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Twenty Yards Short of Tennessee and Saving My Blue Shirt",
                                     "file_path": "paths/bristol-state-line-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/bristol-state-line-escape/bristol-escape-twenty-yards-short-of-leaving-virginia/chapter-1b-stopping-on-the-virginia-side-of-the-bristol-line/twenty-yards-short-of-tennessee-and-saving-my-blue-shirt",
-                                    "word_count": 520,
+                                    "word_count": 586,
                                     "reading_minutes": 3,
                                     "path_id": "bristol-state-line-escape",
                                     "date": "2001-08-21",
@@ -17266,14 +17266,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-bristol-state-line-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -17370,7 +17370,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -17670,7 +17670,7 @@
                 "nashville-terminal-2001": "nashville-payphone-escape"
             },
             "part_count": 1,
-            "word_count": 529,
+            "word_count": 591,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -17679,21 +17679,21 @@
                     "era_title": "Nashville Escape: Speaking Up by the Payphones and Boarding Bay Three",
                     "era_url": "/raggiesoft-books/books/waystation/paths/nashville-payphone-escape/nashville-escape-speaking-up-by-the-payphones-and-boarding-bay-three",
                     "illustration_count": 0,
-                    "word_count": 529,
+                    "word_count": 591,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Calling Store Four-Twenty-One Ahead of Shift and Riding East",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/nashville-payphone-escape/nashville-escape-speaking-up-by-the-payphones-and-boarding-bay-three/chapter-1b-calling-store-four-twenty-one-ahead-of-shift-and-riding-east",
                             "illustration_count": 0,
-                            "word_count": 529,
+                            "word_count": 591,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Speaking Up on the Nashville Apron and Boarding Bay Three Home",
                                     "file_path": "paths/nashville-payphone-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/nashville-payphone-escape/nashville-escape-speaking-up-by-the-payphones-and-boarding-bay-three/chapter-1b-calling-store-four-twenty-one-ahead-of-shift-and-riding-east/speaking-up-on-the-nashville-apron-and-boarding-bay-three-home",
-                                    "word_count": 529,
+                                    "word_count": 591,
                                     "reading_minutes": 3,
                                     "path_id": "nashville-payphone-escape",
                                     "date": "2001-08-22",
@@ -17757,14 +17757,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-nashville-payphone-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -17861,7 +17861,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -18153,7 +18153,7 @@
                 "st-louis-airport-2001": "st-louis-airport-escape"
             },
             "part_count": 1,
-            "word_count": 544,
+            "word_count": 606,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -18162,21 +18162,21 @@
                     "era_title": "St. Louis Airport Escape: Stepping Off at Terminal One",
                     "era_url": "/raggiesoft-books/books/waystation/paths/st-louis-airport-escape/st-louis-airport-escape-stepping-off-at-terminal-one",
                     "illustration_count": 0,
-                    "word_count": 544,
+                    "word_count": 606,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Falling Steel, Terminal One, and Flying Gateway Home",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/st-louis-airport-escape/st-louis-airport-escape-stepping-off-at-terminal-one/chapter-1b-falling-steel-terminal-one-and-flying-gateway-home",
                             "illustration_count": 0,
-                            "word_count": 544,
+                            "word_count": 606,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Accepting the Driver's Offer at Terminal One and Flying Gateway Home",
                                     "file_path": "paths/st-louis-airport-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/st-louis-airport-escape/st-louis-airport-escape-stepping-off-at-terminal-one/chapter-1b-falling-steel-terminal-one-and-flying-gateway-home/accepting-the-driver-s-offer-at-terminal-one-and-flying-gateway-home",
-                                    "word_count": 544,
+                                    "word_count": 606,
                                     "reading_minutes": 3,
                                     "path_id": "st-louis-airport-escape",
                                     "date": "2001-08-22",
@@ -18243,14 +18243,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-st-louis-airport-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -18347,7 +18347,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -18653,7 +18653,7 @@
                 "colby-kansas-plaza-2001": "colby-prairie-escape"
             },
             "part_count": 1,
-            "word_count": 564,
+            "word_count": 626,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -18662,21 +18662,21 @@
                     "era_title": "Colby Escape: Stepping Inside the Prairie Diner at Two-Forty",
                     "era_url": "/raggiesoft-books/books/waystation/paths/colby-prairie-escape/colby-escape-stepping-inside-the-prairie-diner-at-two-forty",
                     "illustration_count": 0,
-                    "word_count": 564,
+                    "word_count": 626,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: One Kansas Highway Patrol Badge and Saving Friday's Clock",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/colby-prairie-escape/colby-escape-stepping-inside-the-prairie-diner-at-two-forty/chapter-1b-one-kansas-highway-patrol-badge-and-saving-friday-s-clock",
                             "illustration_count": 0,
-                            "word_count": 564,
+                            "word_count": 626,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "One Kansas Highway Patrol Badge and Saving Friday's Clock",
                                     "file_path": "paths/colby-prairie-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/colby-prairie-escape/colby-escape-stepping-inside-the-prairie-diner-at-two-forty/chapter-1b-one-kansas-highway-patrol-badge-and-saving-friday-s-clock/one-kansas-highway-patrol-badge-and-saving-friday-s-clock",
-                                    "word_count": 564,
+                                    "word_count": 626,
                                     "reading_minutes": 3,
                                     "path_id": "colby-prairie-escape",
                                     "date": "2001-08-24",
@@ -18746,14 +18746,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-colby-prairie-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -18850,7 +18850,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -19152,7 +19152,7 @@
                 "denver-terminal-2001": "denver-mile-high-escape"
             },
             "part_count": 1,
-            "word_count": 516,
+            "word_count": 577,
             "reading_minutes": 3,
             "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
             "eras": [
@@ -19161,21 +19161,21 @@
                     "era_title": "Denver Escape: Calling Before Shift Three and Skipping O'Hare",
                     "era_url": "/raggiesoft-books/books/waystation/paths/denver-mile-high-escape/denver-escape-calling-before-shift-three-and-skipping-o-hare",
                     "illustration_count": 0,
-                    "word_count": 516,
+                    "word_count": 577,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Fifty-Five Minutes Before Strike Three at Gate Eight",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/denver-mile-high-escape/denver-escape-calling-before-shift-three-and-skipping-o-hare/chapter-1b-fifty-five-minutes-before-strike-three-at-gate-eight",
                             "illustration_count": 0,
-                            "word_count": 516,
+                            "word_count": 577,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Fifty-Five Minutes Before Shift Three and Flying Meridian Home",
                                     "file_path": "paths/denver-mile-high-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/denver-mile-high-escape/denver-escape-calling-before-shift-three-and-skipping-o-hare/chapter-1b-fifty-five-minutes-before-strike-three-at-gate-eight/fifty-five-minutes-before-shift-three-and-flying-meridian-home",
-                                    "word_count": 516,
+                                    "word_count": 577,
                                     "reading_minutes": 3,
                                     "path_id": "denver-mile-high-escape",
                                     "date": "2001-08-24",
@@ -19248,14 +19248,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-denver-mile-high-escape",
                     "illustration_count": 6,
-                    "word_count": 15172,
+                    "word_count": 15171,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 6,
-                            "word_count": 15172,
+                            "word_count": 15171,
                             "parts": [
                                 {
                                     "part_num": 13,
@@ -19352,7 +19352,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -19659,7 +19659,7 @@
                 "salt-lake-midnight-2001": "salt-lake-ulcer-escape"
             },
             "part_count": 3,
-            "word_count": 1840,
+            "word_count": 1844,
             "reading_minutes": 8,
             "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg",
             "eras": [
@@ -19668,21 +19668,21 @@
                     "era_title": "Salt Lake Escape: Stopping Eight Hours Before Pasco",
                     "era_url": "/raggiesoft-books/books/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco",
                     "illustration_count": 1,
-                    "word_count": 1840,
+                    "word_count": 1844,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Urgent Care in Utah, Ray's Home Line, and Safe Home",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco/chapter-1b-urgent-care-in-utah-ray-s-home-line-and-safe-home",
                             "illustration_count": 1,
-                            "word_count": 1840,
+                            "word_count": 1844,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Pulling Back From Gate Nine, Urgent Care in Utah, and Ray's Home Line",
                                     "file_path": "paths/salt-lake-ulcer-escape/e001/c001/p001.md",
                                     "url": "/waystation/paths/salt-lake-ulcer-escape/salt-lake-escape-stopping-eight-hours-before-pasco/chapter-1b-urgent-care-in-utah-ray-s-home-line-and-safe-home/part-1-pulling-back-from-gate-nine-urgent-care-in-utah-and-ray-s-home-line",
-                                    "word_count": 729,
+                                    "word_count": 733,
                                     "reading_minutes": 3,
                                     "path_id": "salt-lake-ulcer-escape",
                                     "date": "2001-08-24",
@@ -20135,7 +20135,7 @@
                 "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
             },
             "part_count": 5,
-            "word_count": 6260,
+            "word_count": 6264,
             "reading_minutes": 26,
             "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg",
             "eras": [
@@ -20144,14 +20144,14 @@
                     "era_title": "Pasco Rescue Route: Intercept Before the Restroom",
                     "era_url": "/raggiesoft-books/books/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom",
                     "illustration_count": 7,
-                    "word_count": 6260,
+                    "word_count": 6264,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Eden Way North, US-287, and Five Minutes to Spare in Pasco",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco",
                             "illustration_count": 7,
-                            "word_count": 6260,
+                            "word_count": 6264,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -20332,7 +20332,7 @@
                                     "part_title": "Part 5: Empty Work Polos, Ray's Personal Number, and Home in Studio 205",
                                     "file_path": "paths/pasco-early-intercept/e001/c001/p005.md",
                                     "url": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205",
-                                    "word_count": 954,
+                                    "word_count": 958,
                                     "reading_minutes": 4,
                                     "path_id": "pasco-early-intercept",
                                     "date": "2001-12-01",
@@ -21336,7 +21336,7 @@
                 "norfolk-pathfinder-terminal-2001": "lock-wheelchair-brakes-emerald-creek"
             },
             "part_count": 12,
-            "word_count": 23234,
+            "word_count": 23233,
             "reading_minutes": 93,
             "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_safe_home_emerald_creek_porch.jpg",
             "eras": [
@@ -21345,14 +21345,14 @@
                     "era_title": "Book One: Tidewater and Studio 205",
                     "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205",
                     "illustration_count": 8,
-                    "word_count": 18300,
+                    "word_count": 18299,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1: Two Names on One Studio Lease",
                             "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
                             "illustration_count": 8,
-                            "word_count": 18300,
+                            "word_count": 18299,
                             "parts": [
                                 {
                                     "part_num": 12,
@@ -21485,7 +21485,7 @@
                                     "part_title": "Part 18: Coming Back the Next Day, Hot Cocoa in Studio 205, and Zero Supervisor Pin",
                                     "file_path": "e001/c001/p018.md",
                                     "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-18-coming-back-the-next-day-hot-cocoa-in-studio-205-and-zero-supervisor-pin",
-                                    "word_count": 1458,
+                                    "word_count": 1457,
                                     "reading_minutes": 6,
                                     "date": "2002-03-02",
                                     "start_time": "14:20",
@@ -22786,5 +22786,5 @@
             ]
         }
     },
-    "content_revision": "ff3bd8da452e"
+    "content_revision": "13ab8b8febc2"
 }
