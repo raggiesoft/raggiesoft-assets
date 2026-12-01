@@ -53,10 +53,22 @@ desktop-apps/windows/**/*.exe
 desktop-apps/windows/**/*.msi
 desktop-apps/windows/**/*.cab
 
-# --- Strictly Local AI Handoff Staging (Recursive — NEVER on GitHub or CDN) ---
+# --- Strictly Local AI Handoff Staging & Quarantined Legacy Packaging (NEVER on GitHub or CDN) ---
 /ai-staging/
 **/ai-staging/
 **/ai-staging/**
+**/installaware/
+**/installaware/**
+**/*msicode*/
+*.mia
+*.miaf
+*.miap
+*.mpr
+*.rul
+*.ism
+*.wse
+*.wsi
+*.aip
 
 # --- Disc Image & Binary Data ---
 *.iso
