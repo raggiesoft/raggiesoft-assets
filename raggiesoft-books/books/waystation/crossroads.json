@@ -639,28 +639,67 @@
                 {
                     "id": "pasco-early-intercept",
                     "label": "Dial Store #421 Right Now to Ask If Nolan Worked Last Night",
-                    "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter—uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.",
+                    "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter—uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and Mallory Walsh fly west Friday, hear Nolan's frantic screams down the Pasco restroom hallway, and summon security to stop Tammy cold.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/pasco-early-intercept",
                     "entry_part": "paths/pasco-early-intercept/e001/c001/p001.md",
                     "rejoin_part": "e001/c001/p019.md",
                     "forbidden_terms": [
                         "Puget Sound General Hospital",
+                        "Our Lady of Lourdes Medical Center",
+                        "Officer Morales",
                         "RCW 9A.44.050",
                         "Downtown Seattle Pathfinder Terminal",
                         "Ms. Rivera"
                     ]
                 },
                 {
-                    "id": "seattle-full-exodus-rescue",
+                    "id": "pasco-unwarned-meal-stop",
                     "label": "Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight",
-                    "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.",
+                    "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama—leaving Chesapeake unaware Nolan is missing until Friday night, too late for Gwen and Mallory to reach Pasco before Saturday morning's forty-minute meal stop.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/pasco-unwarned-meal-stop",
+                    "entry_part": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+                    "forbidden_terms": [
+                        "Five Minutes Before the Restroom Door"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "pasco-family-restroom-door-2001",
+            "trigger_part": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+            "kicker": "Story Crossroads • Saturday, August 25, 2001, 7:44 AM PDT — Pasco Intermodal Terminal Rear Corridor",
+            "title": "Outside the Family Restroom With Gwen and Mallory Still Hours Away: Clang Metal or Freeze?",
+            "prompt": "With forty unhurried minutes on Pasco's morning meal stop so the Seattle coach won't leave without them—and Gwen and Mallory still three time zones behind—Tammy grabs feverish, ninety-hour-sleep-deprived Nolan's jacket sleeve to pull him inside the locking single-occupancy family restroom while passengers line up for breakfast up front. Two feet from Nolan's right crutch sits the hollow steel doorframe and metal wall placard.",
+            "options": [
+                {
+                    "id": "pasco-crutch-clang-security-rescue",
+                    "label": "Slam Your Metal Crutch Against the Steel Doorframe & Shout for Security",
+                    "subtitle": "Brace against the wall and bang your hollow aluminum Lofstrand crutch hard against the steel doorframe while shouting for help—summoning Pasco transit security Officer Morales to stop Tammy outside the bathroom, treat your hip early at Lourdes Medical Center, and reunite with Gwen and Mallory when their Saturday flight lands.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/pasco-crutch-clang-security-rescue",
+                    "entry_part": "paths/pasco-crutch-clang-security-rescue/e001/c001/p001.md",
+                    "rejoin_part": "e001/c001/p019.md",
+                    "forbidden_terms": [
+                        "Puget Sound General Hospital",
+                        "RCW 9A.44.050",
+                        "Downtown Seattle Pathfinder Terminal",
+                        "Ms. Rivera",
+                        "Five Minutes Before the Restroom Door"
+                    ]
+                },
+                {
+                    "id": "seattle-full-exodus-rescue",
+                    "label": "Too Exhausted and Scared of Tammy's Temper to Make a Loud Scene",
+                    "subtitle": "Burned out after ninety sleepless hours with fever and two years of fearing Tammy's rage three thousand miles from home, lack the strength to bang metal—leading behind the Pasco lock, across the Cascades to Puget Sound General, home to Norfolk's Studio 205, and back to Pasco Superior Court to watch Tammy convicted on all counts and sentenced to twenty years.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/seattle-full-exodus-rescue",
                     "entry_part": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
                     "rejoin_part": "e002/c001/p001.md",
                     "forbidden_terms": [
-                        "Pasco Regional Airport",
+                        "Our Lady of Lourdes Medical Center",
+                        "Officer Morales",
                         "Five Minutes Before the Restroom Door"
                     ]
                 }

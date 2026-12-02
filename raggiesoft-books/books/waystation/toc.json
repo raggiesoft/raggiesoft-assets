@@ -9,33 +9,33 @@
     "next_series_url": "",
     "ebook_sizes": {
         "epub": "23.9 MB",
-        "pdf": "22.2 MB",
-        "text_epub": "465 KB",
+        "pdf": "22.3 MB",
+        "text_epub": "483 KB",
         "text_pdf": "1.1 MB",
-        "package_7z": "246 KB",
-        "epub_bytes": 25064699,
-        "pdf_bytes": 23292367,
-        "text_epub_bytes": 476155,
-        "text_pdf_bytes": 1123536,
-        "package_7z_bytes": 252259
+        "package_7z": "254 KB",
+        "epub_bytes": 25084038,
+        "pdf_bytes": 23334996,
+        "text_epub_bytes": 495032,
+        "text_pdf_bytes": 1164162,
+        "package_7z_bytes": 259962
     },
-    "illustration_count": 82,
+    "illustration_count": 84,
     "word_stats": {
-        "story_word_count": 134849,
-        "lore_word_count": 14096,
-        "combined_word_count": 148945,
-        "story_page_count": 490,
-        "combined_page_count": 542,
-        "reading_hours": 9,
-        "reading_minutes": 539,
-        "novel_equivalent": 1.5,
+        "story_word_count": 139758,
+        "lore_word_count": 14294,
+        "combined_word_count": 154052,
+        "story_page_count": 508,
+        "combined_page_count": 560,
+        "reading_hours": 9.3,
+        "reading_minutes": 559,
+        "novel_equivalent": 1.6,
         "scale_category": "Epic Full-Length Novel",
         "scale_badge": "Epic Novel",
-        "benchmark_note": "1.5\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
+        "benchmark_note": "1.6\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
         "era_count": 2,
-        "chapter_count": 34,
-        "part_count": 109,
-        "illustration_count": 82,
+        "chapter_count": 36,
+        "part_count": 115,
+        "illustration_count": 84,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -1926,7 +1926,7 @@
                     "id": "pasco-early-intercept",
                     "crossroads_id": "chesapeake-thursday-phone-check-2001",
                     "label": "Dial Store #421 Right Now to Ask If Nolan Worked Last Night",
-                    "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter\u2014uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.",
+                    "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter\u2014uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and Mallory Walsh fly west Friday, hear Nolan's frantic screams down the Pasco restroom hallway, and summon security to stop Tammy cold.",
                     "entry_part": "paths/pasco-early-intercept/e001/c001/p001.md",
                     "entry_url": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-1-dialing-store-four-twenty-one-and-two-tickets-to-pasco",
                     "required_choices": {
@@ -1950,15 +1950,110 @@
                         "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
                     },
                     "part_count": 5,
-                    "word_count": 6264,
+                    "word_count": 6410,
                     "reading_minutes": 26,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg"
                 },
                 {
-                    "id": "seattle-full-exodus-rescue",
+                    "id": "pasco-unwarned-meal-stop",
                     "crossroads_id": "chesapeake-thursday-phone-check-2001",
                     "label": "Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight",
-                    "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.",
+                    "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Friday night, too late for Gwen and Mallory to reach Pasco before Saturday morning's forty-minute meal stop.",
+                    "entry_part": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+                    "entry_url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
+                    "required_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                    },
+                    "part_count": 1,
+                    "word_count": 628,
+                    "reading_minutes": 3,
+                    "image": "/raggiesoft-books/images/covers/og/waystation.jpg"
+                }
+            ]
+        },
+        {
+            "id": "pasco-family-restroom-door-2001",
+            "trigger_part": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+            "trigger_url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
+            "kicker": "Story Crossroads \u2022 Saturday, August 25, 2001, 7:44 AM PDT \u2014 Pasco Intermodal Terminal Rear Corridor",
+            "title": "Outside the Family Restroom With Gwen and Mallory Still Hours Away: Clang Metal or Freeze?",
+            "prompt": "With forty unhurried minutes on Pasco's morning meal stop so the Seattle coach won't leave without them\u2014and Gwen and Mallory still three time zones behind\u2014Tammy grabs feverish, ninety-hour-sleep-deprived Nolan's jacket sleeve to pull him inside the locking single-occupancy family restroom while passengers line up for breakfast up front. Two feet from Nolan's right crutch sits the hollow steel doorframe and metal wall placard.",
+            "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville",
+                "st-louis-airport-2001": "continue-past-st-louis",
+                "colby-kansas-plaza-2001": "continue-past-colby",
+                "denver-terminal-2001": "continue-past-denver",
+                "salt-lake-midnight-2001": "continue-past-salt-lake",
+                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+            },
+            "options": [
+                {
+                    "id": "pasco-crutch-clang-security-rescue",
+                    "crossroads_id": "pasco-family-restroom-door-2001",
+                    "label": "Slam Your Metal Crutch Against the Steel Doorframe & Shout for Security",
+                    "subtitle": "Brace against the wall and bang your hollow aluminum Lofstrand crutch hard against the steel doorframe while shouting for help\u2014summoning Pasco transit security Officer Morales to stop Tammy outside the bathroom, treat your hip early at Lourdes Medical Center, and reunite with Gwen and Mallory when their Saturday flight lands.",
+                    "entry_part": "paths/pasco-crutch-clang-security-rescue/e001/c001/p001.md",
+                    "entry_url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-1-aluminum-against-steel-officer-morales-and-early-antibiotics-in-pasco",
+                    "required_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                    },
+                    "part_count": 5,
+                    "word_count": 4154,
+                    "reading_minutes": 17,
+                    "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg"
+                },
+                {
+                    "id": "seattle-full-exodus-rescue",
+                    "crossroads_id": "pasco-family-restroom-door-2001",
+                    "label": "Too Exhausted and Scared of Tammy's Temper to Make a Loud Scene",
+                    "subtitle": "Burned out after ninety sleepless hours with fever and two years of fearing Tammy's rage three thousand miles from home, lack the strength to bang metal\u2014leading behind the Pasco lock, across the Cascades to Puget Sound General, home to Norfolk's Studio 205, and back to Pasco Superior Court to watch Tammy convicted on all counts and sentenced to twenty years.",
                     "entry_part": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
                     "entry_url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle",
                     "required_choices": {
@@ -1979,10 +2074,11 @@
                         "colby-kansas-plaza-2001": "continue-past-colby",
                         "denver-terminal-2001": "continue-past-denver",
                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                     },
                     "part_count": 13,
-                    "word_count": 19243,
+                    "word_count": 19224,
                     "reading_minutes": 77,
                     "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg"
                 }
@@ -10027,7 +10123,7 @@
             "id": "pasco-early-intercept",
             "crossroads_id": "chesapeake-thursday-phone-check-2001",
             "label": "Dial Store #421 Right Now to Ask If Nolan Worked Last Night",
-            "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter\u2014uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.",
+            "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter\u2014uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and Mallory Walsh fly west Friday, hear Nolan's frantic screams down the Pasco restroom hallway, and summon security to stop Tammy cold.",
             "entry_part": "paths/pasco-early-intercept/e001/c001/p001.md",
             "entry_url": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-1-dialing-store-four-twenty-one-and-two-tickets-to-pasco",
             "next_crossroads_id": "borderland-three-roads",
@@ -10052,7 +10148,7 @@
                 "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
             },
             "part_count": 5,
-            "word_count": 6264,
+            "word_count": 6410,
             "reading_minutes": 26,
             "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg",
             "eras": [
@@ -10061,21 +10157,21 @@
                     "era_title": "Pasco Rescue Route: Intercept Before the Restroom",
                     "era_url": "/raggiesoft-books/books/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom",
                     "illustration_count": 7,
-                    "word_count": 6264,
+                    "word_count": 6410,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Eden Way North, US-287, and Five Minutes to Spare in Pasco",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco",
                             "illustration_count": 7,
-                            "word_count": 6264,
+                            "word_count": 6410,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Dialing Store Four-Twenty-One and Two Tickets to Pasco",
                                     "file_path": "paths/pasco-early-intercept/e001/c001/p001.md",
                                     "url": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-1-dialing-store-four-twenty-one-and-two-tickets-to-pasco",
-                                    "word_count": 1278,
+                                    "word_count": 1281,
                                     "reading_minutes": 6,
                                     "path_id": "pasco-early-intercept",
                                     "date": "2001-08-23",
@@ -10121,7 +10217,7 @@
                                     "part_title": "Part 2: Five Minutes Before the Restroom Door and Crying Into Four Safe Arms in Pasco",
                                     "file_path": "paths/pasco-early-intercept/e001/c001/p002.md",
                                     "url": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-2-five-minutes-before-the-restroom-door-and-crying-into-four-safe-arms-in-pasco",
-                                    "word_count": 2327,
+                                    "word_count": 2470,
                                     "reading_minutes": 10,
                                     "path_id": "pasco-early-intercept",
                                     "date": "2001-08-25",
@@ -10488,11 +10584,585 @@
                 }
             ]
         },
-        "seattle-full-exodus-rescue": {
-            "id": "seattle-full-exodus-rescue",
+        "pasco-unwarned-meal-stop": {
+            "id": "pasco-unwarned-meal-stop",
             "crossroads_id": "chesapeake-thursday-phone-check-2001",
             "label": "Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight",
-            "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.",
+            "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Friday night, too late for Gwen and Mallory to reach Pasco before Saturday morning's forty-minute meal stop.",
+            "entry_part": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+            "entry_url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
+            "next_crossroads_id": "pasco-family-restroom-door-2001",
+            "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville",
+                "st-louis-airport-2001": "continue-past-st-louis",
+                "colby-kansas-plaza-2001": "continue-past-colby",
+                "denver-terminal-2001": "continue-past-denver",
+                "salt-lake-midnight-2001": "continue-past-salt-lake",
+                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+            },
+            "part_count": 1,
+            "word_count": 628,
+            "reading_minutes": 3,
+            "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
+            "eras": [
+                {
+                    "era_num": 1,
+                    "era_title": "Pasco Meal Stop: Alone at the Rear Restroom Corridor",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor",
+                    "illustration_count": 0,
+                    "word_count": 628,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "Chapter 1B: Forty Minutes on the Meal Clock and the Family Restroom Door",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door",
+                            "illustration_count": 0,
+                            "word_count": 628,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Forty Minutes on the Meal Clock and the Steel Doorframe in Pasco",
+                                    "file_path": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+                                    "url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
+                                    "word_count": 628,
+                                    "reading_minutes": 3,
+                                    "path_id": "pasco-unwarned-meal-stop",
+                                    "date": "2001-08-25",
+                                    "start_time": "07:40",
+                                    "location": "Pasco Intermodal Terminal, Pasco, Washington",
+                                    "excerpt": "Pasco Intermodal Terminal\u2014forty-minute morning meal and rest stop before Yakima, Ellensburg, and Seattle! Coach re-boards at eight-fifteen for an eight-twenty departure! Air brakes hissed loud and long outside\u2026",
+                                    "backstage": [
+                                        "books/waystation/from-monticello-to-pasco-why-there-were-no-family-restrooms"
+                                    ],
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                                    }
+                                }
+                            ],
+                            "path_id": "pasco-unwarned-meal-stop",
+                            "required_choices": {
+                                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                "sunday-morning-after-1999": "keep-dating-toward-november",
+                                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                "hampton-transit-center-2001": "continue-past-hampton",
+                                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                "williamsburg-station-2001": "continue-past-williamsburg",
+                                "richmond-terminal-2001": "continue-past-richmond",
+                                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                "bristol-state-line-2001": "continue-past-bristol",
+                                "nashville-terminal-2001": "continue-past-nashville",
+                                "st-louis-airport-2001": "continue-past-st-louis",
+                                "colby-kansas-plaza-2001": "continue-past-colby",
+                                "denver-terminal-2001": "continue-past-denver",
+                                "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                            }
+                        }
+                    ],
+                    "path_id": "pasco-unwarned-meal-stop",
+                    "required_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                    }
+                }
+            ]
+        },
+        "pasco-crutch-clang-security-rescue": {
+            "id": "pasco-crutch-clang-security-rescue",
+            "crossroads_id": "pasco-family-restroom-door-2001",
+            "label": "Slam Your Metal Crutch Against the Steel Doorframe & Shout for Security",
+            "subtitle": "Brace against the wall and bang your hollow aluminum Lofstrand crutch hard against the steel doorframe while shouting for help\u2014summoning Pasco transit security Officer Morales to stop Tammy outside the bathroom, treat your hip early at Lourdes Medical Center, and reunite with Gwen and Mallory when their Saturday flight lands.",
+            "entry_part": "paths/pasco-crutch-clang-security-rescue/e001/c001/p001.md",
+            "entry_url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-1-aluminum-against-steel-officer-morales-and-early-antibiotics-in-pasco",
+            "next_crossroads_id": "borderland-three-roads",
+            "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville",
+                "st-louis-airport-2001": "continue-past-st-louis",
+                "colby-kansas-plaza-2001": "continue-past-colby",
+                "denver-terminal-2001": "continue-past-denver",
+                "salt-lake-midnight-2001": "continue-past-salt-lake",
+                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+            },
+            "part_count": 5,
+            "word_count": 4154,
+            "reading_minutes": 17,
+            "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg",
+            "eras": [
+                {
+                    "era_num": 1,
+                    "era_title": "Pasco Security Rescue: Aluminum Against Hollow Steel",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel",
+                    "illustration_count": 2,
+                    "word_count": 4154,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "Chapter 1B: Officer Morales, Lourdes Medical Center, and Four Safe Arms",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms",
+                            "illustration_count": 2,
+                            "word_count": 4154,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: Aluminum Against Steel, Officer Morales, and Early Antibiotics in Pasco",
+                                    "file_path": "paths/pasco-crutch-clang-security-rescue/e001/c001/p001.md",
+                                    "url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-1-aluminum-against-steel-officer-morales-and-early-antibiotics-in-pasco",
+                                    "word_count": 1172,
+                                    "reading_minutes": 5,
+                                    "path_id": "pasco-crutch-clang-security-rescue",
+                                    "date": "2001-08-25",
+                                    "start_time": "07:45",
+                                    "location": "Pasco Intermodal Terminal & Our Lady of Lourdes Medical Center, Pasco, Washington",
+                                    "excerpt": "Something small, stubborn, and unbroken deep underneath ninety hours of exhaustion refused to let that steel door close behind me. Planting my left rubber tip wide and bracing my left shoulder hard against the\u2026",
+                                    "backstage": [
+                                        "books/waystation/from-monticello-to-pasco-why-there-were-no-family-restrooms"
+                                    ],
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Four Safe Arms at Lourdes, Ray's Home Line, and Zero Pin Between Us",
+                                    "file_path": "paths/pasco-crutch-clang-security-rescue/e001/c001/p002.md",
+                                    "url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-2-four-safe-arms-at-lourdes-ray-s-home-line-and-zero-pin-between-us",
+                                    "word_count": 1130,
+                                    "reading_minutes": 5,
+                                    "path_id": "pasco-crutch-clang-security-rescue",
+                                    "date": "2001-08-25",
+                                    "start_time": "19:20",
+                                    "location": "Third-Floor Observation Room, Our Lady of Lourdes Medical Center, Pasco, Washington",
+                                    "excerpt": "Soft amber eastern Washington sunset was slanting across the blinds of my quiet third-floor overnight observation room at Lourdes Medical Center\u2014where the physician had admitted me for twenty-four hours of\u2026",
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                                    }
+                                },
+                                {
+                                    "part_num": 3,
+                                    "part_title": "Part 3: One Safe King Bed in Pasco, Skipping the Prismatic Corridor, and Three Hops Home",
+                                    "file_path": "paths/pasco-crutch-clang-security-rescue/e001/c001/p003.md",
+                                    "url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-3-one-safe-king-bed-in-pasco-skipping-the-prismatic-corridor-and-three-hops-home",
+                                    "word_count": 851,
+                                    "reading_minutes": 4,
+                                    "path_id": "pasco-crutch-clang-security-rescue",
+                                    "date": "2001-08-26",
+                                    "start_time": "20:15",
+                                    "location": "Pasco Airport Hotel & Pasco Regional Airport Through Denver and Washington Dulles to Chesapeake, Virginia",
+                                    "excerpt": "By quarter past eight on Sunday evening inside a quiet ground-floor accessible room at a two-story brick airport hotel five minutes from Pasco Regional Airport, every sore muscle in my body felt as if somebody\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg",
+                                    "image_alt": "Inside a warm, dimly lit ground-floor accessible hotel room near Pasco Regional Airport on Sunday night, August 26, 2001, twenty-three-year-old Nolan Lennox lies fast asleep soundly and peacefully in the middle of the wide king-sized bed under a crisp white quilt while seventeen-year-old sister Gwen Lennox cuddles warmly along one side and twenty-three-year-old Mallory Walsh (with her thin silver wire-rimmed glasses folded neatly on the nightstand) sleeps peacefully along his other side, flanked by both Nolan's and Gwen's black manual wheelchairs parked near the curtains on the left and all four shorter matte-silver and taller matte-charcoal single-tube Lofstrand forearm crutches beside the nightstand.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg",
+                                            "alt": "Inside a warm, dimly lit ground-floor accessible hotel room near Pasco Regional Airport on Sunday night, August 26, 2001, twenty-three-year-old Nolan Lennox lies fast asleep soundly and peacefully in the middle of the wide king-sized bed under a crisp white quilt while seventeen-year-old sister Gwen Lennox cuddles warmly along one side and twenty-three-year-old Mallory Walsh (with her thin silver wire-rimmed glasses folded neatly on the nightstand) sleeps peacefully along his other side, flanked by both Nolan's and Gwen's black manual wheelchairs parked near the curtains on the left and all four shorter matte-silver and taller matte-charcoal single-tube Lofstrand forearm crutches beside the nightstand."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                                    }
+                                },
+                                {
+                                    "part_num": 4,
+                                    "part_title": "Part 4: Resting Off the Clock on Eden Way North When the Sky Went Silent",
+                                    "file_path": "paths/pasco-crutch-clang-security-rescue/e001/c001/p004.md",
+                                    "url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-4-resting-off-the-clock-on-eden-way-north-when-the-sky-went-silent",
+                                    "word_count": 342,
+                                    "reading_minutes": 2,
+                                    "path_id": "pasco-crutch-clang-security-rescue",
+                                    "date": "2001-09-11",
+                                    "start_time": "09:03",
+                                    "location": "Grandpa Walter's House Near Emerald Creek Mall, Chesapeake, Virginia",
+                                    "excerpt": "For the first two weeks back under Grandpa Walter's roof off Eden Way North\u2014resting flat on my right side across the unfolded downstairs family-room sofa bed while finishing my ten-day bottle of oral cephalexin\u2026",
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                                    }
+                                },
+                                {
+                                    "part_num": 5,
+                                    "part_title": "Part 5: Empty Work Polos, Ray's Personal Number, and Home in Studio 205",
+                                    "file_path": "paths/pasco-crutch-clang-security-rescue/e001/c001/p005.md",
+                                    "url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205",
+                                    "word_count": 659,
+                                    "reading_minutes": 3,
+                                    "path_id": "pasco-crutch-clang-security-rescue",
+                                    "date": "2001-12-01",
+                                    "start_time": "15:30",
+                                    "location": "Grandpa Walter's House in Chesapeake to Studio 205 at Harborview Towers, Norfolk, Virginia",
+                                    "excerpt": "Landing back at Norfolk International Airport that Monday evening in late August\u2014after Officer Morales answered my crutch banging in Pasco, Lourdes Medical Center knocked out my skin infection early, and Gwen\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg",
+                                    "image_alt": "On the quiet second-floor terrazzo stairwell landing outside white apartment door 205 at Harborview Towers in Norfolk in December 2001, twenty-three-year-old Nolan Lennox (5-foot-7, heather-navy Henley and jeans) stands beaming on his two matte-silver single-tube Lofstrand forearm crutches while off-duty Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green zip cardigan over cream tee, canvas tote) rests one warm hand gently over his wrist and smiles up into his eyes.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg",
+                                            "alt": "On the quiet second-floor terrazzo stairwell landing outside white apartment door 205 at Harborview Towers in Norfolk in December 2001, twenty-three-year-old Nolan Lennox (5-foot-7, heather-navy Henley and jeans) stands beaming on his two matte-silver single-tube Lofstrand forearm crutches while off-duty Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green zip cardigan over cream tee, canvas tote) rests one warm hand gently over his wrist and smiles up into his eyes."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "backstage": [
+                                        "books/waystation/ray-halsteads-two-telephone-references-for-cchr"
+                                    ],
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                                    }
+                                }
+                            ],
+                            "path_id": "pasco-crutch-clang-security-rescue",
+                            "required_choices": {
+                                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                "sunday-morning-after-1999": "keep-dating-toward-november",
+                                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                "hampton-transit-center-2001": "continue-past-hampton",
+                                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                "williamsburg-station-2001": "continue-past-williamsburg",
+                                "richmond-terminal-2001": "continue-past-richmond",
+                                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                "bristol-state-line-2001": "continue-past-bristol",
+                                "nashville-terminal-2001": "continue-past-nashville",
+                                "st-louis-airport-2001": "continue-past-st-louis",
+                                "colby-kansas-plaza-2001": "continue-past-colby",
+                                "denver-terminal-2001": "continue-past-denver",
+                                "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                            }
+                        }
+                    ],
+                    "path_id": "pasco-crutch-clang-security-rescue",
+                    "required_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                    }
+                },
+                {
+                    "era_num": 1,
+                    "era_title": "Book One: Tidewater and Studio 205",
+                    "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-pasco-crutch-clang-security-rescue",
+                    "illustration_count": 1,
+                    "word_count": 2532,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "Chapter 1: Two Names on One Studio Lease",
+                            "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
+                            "illustration_count": 1,
+                            "word_count": 2532,
+                            "parts": [
+                                {
+                                    "part_num": 19,
+                                    "part_title": "Part 19: Third-Floor Food Court, Laced Fingers, and Nothing Left to Weaponize",
+                                    "file_path": "e001/c001/p019.md",
+                                    "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize",
+                                    "word_count": 1684,
+                                    "reading_minutes": 7,
+                                    "date": "2002-06-01",
+                                    "start_time": "12:15",
+                                    "location": "Third-Floor Food Court, The Admiral Center, Downtown Norfolk, Virginia",
+                                    "excerpt": "Sunlight poured down through the vaulted third-floor glass skylights of The Admiral Center in Downtown Norfolk while Gwen tapped a crispy french fry against mine in a celebratory toast over our food-court trays\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p016_admiral_center_food_court_tammy.jpg",
+                                    "image_alt": "Beneath the bright vaulted glass skylights of the third-floor food court at The Admiral Center in Downtown Norfolk in June 2002, twenty-four-year-old Nolan Lennox (5-foot-7, navy collared shirt, seated in his black manual wheelchair with his matte-silver single-tube Lofstrand forearm crutches stowed upright behind his backrest) and Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, sage-green top) sit side by side at a food-court table with Mallory's fingers laced firmly and protectively over Nolan's hand on the tabletop across from eighteen-year-old Gwen Lennox (6-foot-1, burgundy tee) seated calmly in her manual wheelchair with her matte-charcoal single-tube Lofstrand forearm crutches stowed behind her backrest, while petite five-foot-tall ex-girlfriend Tammy (glossy straight black hair, baby-blue cardigan over white tank, flared jeans, chunky platform sneakers) stands three feet back in stunned, speechless jealousy as her attempt to poison Mallory over Nolan and Gwen's shared studio completely backfires.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p016_admiral_center_food_court_tammy.jpg",
+                                            "alt": "Beneath the bright vaulted glass skylights of the third-floor food court at The Admiral Center in Downtown Norfolk in June 2002, twenty-four-year-old Nolan Lennox (5-foot-7, navy collared shirt, seated in his black manual wheelchair with his matte-silver single-tube Lofstrand forearm crutches stowed upright behind his backrest) and Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, sage-green top) sit side by side at a food-court table with Mallory's fingers laced firmly and protectively over Nolan's hand on the tabletop across from eighteen-year-old Gwen Lennox (6-foot-1, burgundy tee) seated calmly in her manual wheelchair with her matte-charcoal single-tube Lofstrand forearm crutches stowed behind her backrest, while petite five-foot-tall ex-girlfriend Tammy (glossy straight black hair, baby-blue cardigan over white tank, flared jeans, chunky platform sneakers) stands three feet back in stunned, speechless jealousy as her attempt to poison Mallory over Nolan and Gwen's shared studio completely backfires."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "backstage": [
+                                        "books/waystation/the-admiral-center-escalator-blindspot-and-section-18-2-387"
+                                    ]
+                                },
+                                {
+                                    "part_num": 20,
+                                    "part_title": "Part 20: Eighty-Nine Degrees and One Rattling Fan",
+                                    "file_path": "e001/c001/p020.md",
+                                    "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+                                    "word_count": 848,
+                                    "reading_minutes": 4,
+                                    "date": "2002-08-17",
+                                    "start_time": "15:10",
+                                    "location": "Studio 205, Harborview Towers off West Brambleton Avenue, Norfolk, Virginia",
+                                    "excerpt": "By the third week of August, the small beige window air-conditioner wedged above the corner of my full-sized bed sounded like a tin can rattling loose bolts and barely cooled Studio 205 two degrees below the\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "era_num": 2,
+                    "era_title": "Book Two: Vaeloria \u2014 Beyond the Studio Rift",
+                    "era_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift#rejoin-pasco-crutch-clang-security-rescue",
+                    "illustration_count": 4,
+                    "word_count": 4934,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "Chapter 1: No Wheelchairs in the Star-Moss",
+                            "chap_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss",
+                            "illustration_count": 3,
+                            "word_count": 3536,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: Amber Glass Beside the Full-Sized Bed",
+                                    "file_path": "e002/c001/p001.md",
+                                    "url": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-1-amber-glass-beside-the-full-sized-bed",
+                                    "word_count": 2195,
+                                    "reading_minutes": 9,
+                                    "realm_time": "First Night of the Twin Moons \u2014 Autumn 2002, Studio 205 to Western Vaeloria",
+                                    "start_time": "21:15",
+                                    "location": "Studio 205 at Harborview Towers in Norfolk to The Star-Moss Hollow, Vaeloria",
+                                    "excerpt": "October rain ticked steady against the silent window air-conditioner above our corner headboard while tinny hold music from Regional Mobility Supply warbled through the beige corded speakerphone on our\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_rift_meadow_arrival.jpg",
+                                    "image_alt": "Under two glowing moons in a painted 1980s fantasy twilight meadow of soft silver-blue star-moss, barefoot twenty-four-year-old Nolan Lennox (5-foot-7, navy t-shirt and jeans) sits on a mossy cedar log between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy t-shirt and jeans) and his girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail with a blue pen behind her right ear, thin silver wire-rimmed glasses, forest-green cardigan over cream tee, jeans, barefoot), cuddled closely together under Grandpa Walter's green-and-navy plaid wool blanket with Nolan's matte-silver and Gwen's matte-charcoal single-tube Lofstrand forearm crutches leaning beside them.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_rift_meadow_arrival.jpg",
+                                            "alt": "Under two glowing moons in a painted 1980s fantasy twilight meadow of soft silver-blue star-moss, barefoot twenty-four-year-old Nolan Lennox (5-foot-7, navy t-shirt and jeans) sits on a mossy cedar log between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy t-shirt and jeans) and his girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail with a blue pen behind her right ear, thin silver wire-rimmed glasses, forest-green cardigan over cream tee, jeans, barefoot), cuddled closely together under Grandpa Walter's green-and-navy plaid wool blanket with Nolan's matte-silver and Gwen's matte-charcoal single-tube Lofstrand forearm crutches leaning beside them."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "backstage": [
+                                        "books/waystation/the-paused-vcr-clock-and-two-world-time"
+                                    ]
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Six Inches Taller and Four Crutches Strong",
+                                    "file_path": "e002/c001/p002.md",
+                                    "url": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-2-six-inches-taller-and-four-crutches-strong",
+                                    "word_count": 1341,
+                                    "reading_minutes": 6,
+                                    "realm_time": "Second Dawn of the Twin Moons, The Whispering Causeway",
+                                    "start_time": "07:40",
+                                    "location": "The Whispering Quartz Causeway, Borderland of Vaeloria",
+                                    "excerpt": "Back in Norfolk, our single corner mattress inside Studio 205 was fifty-four inches wide\u2014barely room enough for six-foot-one me and five-foot-seven Nolan to sleep shoulder to shoulder without an elbow hanging\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p002_ancient_causeway_dawn.jpg",
+                                    "image_alt": "At golden-rose 1980s fantasy sunrise inside a wide sheltered mossy rose-quartz stone arch alcove beside a satin-smooth flagstone causeway and golden honey-plum orchard, barefoot twenty-four-year-old Nolan Lennox (5-foot-7, navy tee and jeans) sleeps peacefully right in the middle between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee and jeans) on one side and his girlfriend Mallory Walsh (5-foot-5, copper-auburn hair, forest-green cardigan over cream tee, jeans, barefoot, silver glasses resting safely beside her) on his other side under Grandpa Walter's green-and-navy plaid wool blanket, with Nolan's matte-silver and Gwen's matte-charcoal single-tube Lofstrand forearm crutches leaning neatly within arm's reach.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p002_ancient_causeway_dawn.jpg",
+                                            "alt": "At golden-rose 1980s fantasy sunrise inside a wide sheltered mossy rose-quartz stone arch alcove beside a satin-smooth flagstone causeway and golden honey-plum orchard, barefoot twenty-four-year-old Nolan Lennox (5-foot-7, navy tee and jeans) sleeps peacefully right in the middle between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee and jeans) on one side and his girlfriend Mallory Walsh (5-foot-5, copper-auburn hair, forest-green cardigan over cream tee, jeans, barefoot, silver glasses resting safely beside her) on his other side under Grandpa Walter's green-and-navy plaid wool blanket, with Nolan's matte-silver and Gwen's matte-charcoal single-tube Lofstrand forearm crutches leaning neatly within arm's reach."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c001_p002_causeway_night_comfort_trauma.jpg",
+                                            "alt": "In pre-dawn indigo-and-rose twilight inside a sheltered mossy rose-quartz bridge alcove in Vaeloria, barefoot twenty-four-year-old Nolan Lennox sits jolted awake and frightened in the middle of a soft emerald moss bed under Grandpa Walter's plaid wool blanket while his taller nineteen-year-old sister Gwen Lennox (6-foot-1) holds his shoulders in a steady, protective hug on one side and girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green cardigan) gently holds his hand and comforts him on his other side beside their four matte-silver and matte-charcoal Lofstrand forearm crutches."
+                                        }
+                                    ],
+                                    "image_count": 2
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 2,
+                            "chap_title": "Chapter 2: The Three Roads of the Sunken Milestone",
+                            "chap_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-2-the-three-roads-of-the-sunken-milestone",
+                            "illustration_count": 1,
+                            "word_count": 1398,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Where the Flagstones Divide",
+                                    "file_path": "e002/c002/p001.md",
+                                    "url": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-2-the-three-roads-of-the-sunken-milestone/where-the-flagstones-divide",
+                                    "word_count": 1398,
+                                    "reading_minutes": 6,
+                                    "realm_time": "Second Afternoon of the Twin Moons, The Sunken Milestone",
+                                    "start_time": "15:30",
+                                    "location": "The Sunken Three-Faced Milestone, Vaeloria Borderlands",
+                                    "excerpt": "The sweet applewood smoke belonged to a round copper kettle bubbling on a folding iron brazier beside the cheerfulest wooden tinker's cart any of the three of us had ever laid eyes on. Strings of blown-glass\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c002_p001_three_roads_milestone.jpg",
+                                    "image_alt": "In warm afternoon light at a mossy stone crossroads with a carved three-faced fantasy milestone where a sapphire-lantern canal dock, a lush emerald moss forest road, and a cliffside brass counterweight gondola diverge, twenty-four-year-old Nolan Lennox (5-foot-7, navy tee and jeans) sits on a wide woven-rush cedar bench between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee) and his girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail with blue pen behind her ear, thin silver wire-rimmed glasses, forest-green cardigan over cream tee) holding three steaming earthenware mugs of spiced cider beside kindly white-whiskered peddler Bramwell Kettle and his lantern-hung cart, with all four silver and charcoal single-tube Lofstrand forearm crutches leaning cleanly beside them.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c002_p001_three_roads_milestone.jpg",
+                                            "alt": "In warm afternoon light at a mossy stone crossroads with a carved three-faced fantasy milestone where a sapphire-lantern canal dock, a lush emerald moss forest road, and a cliffside brass counterweight gondola diverge, twenty-four-year-old Nolan Lennox (5-foot-7, navy tee and jeans) sits on a wide woven-rush cedar bench between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee) and his girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail with blue pen behind her ear, thin silver wire-rimmed glasses, forest-green cardigan over cream tee) holding three steaming earthenware mugs of spiced cider beside kindly white-whiskered peddler Bramwell Kettle and his lantern-hung cart, with all four silver and charcoal single-tube Lofstrand forearm crutches leaning cleanly beside them."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "seattle-full-exodus-rescue": {
+            "id": "seattle-full-exodus-rescue",
+            "crossroads_id": "pasco-family-restroom-door-2001",
+            "label": "Too Exhausted and Scared of Tammy's Temper to Make a Loud Scene",
+            "subtitle": "Burned out after ninety sleepless hours with fever and two years of fearing Tammy's rage three thousand miles from home, lack the strength to bang metal\u2014leading behind the Pasco lock, across the Cascades to Puget Sound General, home to Norfolk's Studio 205, and back to Pasco Superior Court to watch Tammy convicted on all counts and sentenced to twenty years.",
             "entry_part": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
             "entry_url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle",
             "next_crossroads_id": "borderland-three-roads",
@@ -10514,10 +11184,11 @@
                 "colby-kansas-plaza-2001": "continue-past-colby",
                 "denver-terminal-2001": "continue-past-denver",
                 "salt-lake-midnight-2001": "continue-past-salt-lake",
-                "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
             },
             "part_count": 13,
-            "word_count": 19243,
+            "word_count": 19224,
             "reading_minutes": 77,
             "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg",
             "eras": [
@@ -10526,27 +11197,27 @@
                     "era_title": "Seattle Rescue Route: Puget Sound General and Coming Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home",
                     "illustration_count": 16,
-                    "word_count": 19243,
+                    "word_count": 19224,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Pasco, Puget Sound General, and Two Hundred and Forty Months",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months",
                             "illustration_count": 16,
-                            "word_count": 19243,
+                            "word_count": 19224,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Fog in Pasco, Across the Cascades, and Abandoned in Seattle",
                                     "file_path": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
                                     "url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle",
-                                    "word_count": 2586,
+                                    "word_count": 2555,
                                     "reading_minutes": 11,
                                     "path_id": "seattle-full-exodus-rescue",
                                     "date": "2001-08-25",
                                     "start_time": "07:45",
                                     "location": "Pasco Intermodal Terminal Across Ellensburg & the Cascades to Downtown Seattle Pathfinder Terminal, Washington",
-                                    "excerpt": "Back in Chesapeake on Thursday morning, Gwen had set the beige kitchen handset gently back onto its wall hook\u2014deciding not to embarrass me at my register over what looked like another stubborn three-week Tammy\u2026",
+                                    "excerpt": "Standing two paces outside that open steel family-restroom doorframe at quarter to eight\u2014with thirty-five unhurried minutes still sitting on our forty-minute morning meal stop while the rest of our coach lined\u2026",
                                     "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg",
                                     "image_alt": "Inside the rainy concourse of the Downtown Seattle Pathfinder Terminal on Saturday afternoon, August 25, 2001, weary, heartbroken twenty-three-year-old Nolan Lennox stands leaning on his two matte-silver single-tube Lofstrand forearm crutches beside a concrete column and unbranded chrome payphones next to his folded manual wheelchair, two detached metal footrests, and olive duffel bag on the terrazzo floor, while petite five-foot-tall Tammy strides coldly out the rain-streaked glass exit doors pulling her rolling suitcase without looking back.",
                                     "images": [
@@ -10581,7 +11252,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -10623,7 +11295,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -10677,7 +11350,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -10719,7 +11393,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -10752,7 +11427,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -10797,7 +11473,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -10843,7 +11520,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -10885,7 +11563,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -10930,7 +11609,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -10963,7 +11643,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -10971,7 +11652,7 @@
                                     "part_title": "Part 11: Department Two in Pasco, Plain Literal Truth, and Guilty on All Three Counts",
                                     "file_path": "paths/seattle-full-exodus-rescue/e001/c001/p011.md",
                                     "url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-11-department-two-in-pasco-plain-literal-truth-and-guilty-on-all-three-counts",
-                                    "word_count": 1772,
+                                    "word_count": 1784,
                                     "reading_minutes": 8,
                                     "path_id": "seattle-full-exodus-rescue",
                                     "date": "2002-08-26",
@@ -11005,7 +11686,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -11047,7 +11729,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -11089,7 +11772,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 }
                             ],
@@ -11112,7 +11796,8 @@
                                 "colby-kansas-plaza-2001": "continue-past-colby",
                                 "denver-terminal-2001": "continue-past-denver",
                                 "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                             }
                         }
                     ],
@@ -11135,7 +11820,8 @@
                         "colby-kansas-plaza-2001": "continue-past-colby",
                         "denver-terminal-2001": "continue-past-denver",
                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                     }
                 },
                 {
@@ -20670,7 +21356,7 @@
             "id": "pasco-early-intercept",
             "crossroads_id": "chesapeake-thursday-phone-check-2001",
             "label": "Dial Store #421 Right Now to Ask If Nolan Worked Last Night",
-            "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter\u2014uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and his supervisor Mallory Walsh can fly west Friday and intercept the bus in Pasco.",
+            "subtitle": "Trust your sisterly gut over worrying about embarrassing Nolan at his counter\u2014uncovering his missed shifts and Tammy's Seattle bus trip before noon Thursday so you and Mallory Walsh fly west Friday, hear Nolan's frantic screams down the Pasco restroom hallway, and summon security to stop Tammy cold.",
             "entry_part": "paths/pasco-early-intercept/e001/c001/p001.md",
             "entry_url": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-1-dialing-store-four-twenty-one-and-two-tickets-to-pasco",
             "next_crossroads_id": "borderland-three-roads",
@@ -20695,7 +21381,7 @@
                 "chesapeake-thursday-phone-check-2001": "pasco-early-intercept"
             },
             "part_count": 5,
-            "word_count": 6264,
+            "word_count": 6410,
             "reading_minutes": 26,
             "image": "/raggiesoft-books/images/scenes/waystation/paths/exodus_p003_mallory_timeclock_ncns.jpg",
             "eras": [
@@ -20704,21 +21390,21 @@
                     "era_title": "Pasco Rescue Route: Intercept Before the Restroom",
                     "era_url": "/raggiesoft-books/books/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom",
                     "illustration_count": 7,
-                    "word_count": 6264,
+                    "word_count": 6410,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Eden Way North, US-287, and Five Minutes to Spare in Pasco",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco",
                             "illustration_count": 7,
-                            "word_count": 6264,
+                            "word_count": 6410,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Dialing Store Four-Twenty-One and Two Tickets to Pasco",
                                     "file_path": "paths/pasco-early-intercept/e001/c001/p001.md",
                                     "url": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-1-dialing-store-four-twenty-one-and-two-tickets-to-pasco",
-                                    "word_count": 1278,
+                                    "word_count": 1281,
                                     "reading_minutes": 6,
                                     "path_id": "pasco-early-intercept",
                                     "date": "2001-08-23",
@@ -20764,7 +21450,7 @@
                                     "part_title": "Part 2: Five Minutes Before the Restroom Door and Crying Into Four Safe Arms in Pasco",
                                     "file_path": "paths/pasco-early-intercept/e001/c001/p002.md",
                                     "url": "/waystation/paths/pasco-early-intercept/pasco-rescue-route-intercept-before-the-restroom/chapter-1b-eden-way-north-us-287-and-five-minutes-to-spare-in-pasco/part-2-five-minutes-before-the-restroom-door-and-crying-into-four-safe-arms-in-pasco",
-                                    "word_count": 2327,
+                                    "word_count": 2470,
                                     "reading_minutes": 10,
                                     "path_id": "pasco-early-intercept",
                                     "date": "2001-08-25",
@@ -21131,11 +21817,585 @@
                 }
             ]
         },
-        "seattle-full-exodus-rescue": {
-            "id": "seattle-full-exodus-rescue",
+        "pasco-unwarned-meal-stop": {
+            "id": "pasco-unwarned-meal-stop",
             "crossroads_id": "chesapeake-thursday-phone-check-2001",
             "label": "Hang Up & Give Nolan Space Assuming Tammy Is Picking Another Fight",
-            "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Store #421 phones Grandpa Walter's house Friday night, leading to Puget Sound General, rebuilding home inside Norfolk's Studio 205, Tammy's Pasco felony trial and 20-year sentencing, and returning safe to Studio 205 for Gwen's 19th birthday.",
+            "subtitle": "Set the kitchen receiver back on the hook rather than calling Nolan's supervisors over relationship drama\u2014leaving Chesapeake unaware Nolan is missing until Friday night, too late for Gwen and Mallory to reach Pasco before Saturday morning's forty-minute meal stop.",
+            "entry_part": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+            "entry_url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
+            "next_crossroads_id": "pasco-family-restroom-door-2001",
+            "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville",
+                "st-louis-airport-2001": "continue-past-st-louis",
+                "colby-kansas-plaza-2001": "continue-past-colby",
+                "denver-terminal-2001": "continue-past-denver",
+                "salt-lake-midnight-2001": "continue-past-salt-lake",
+                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+            },
+            "part_count": 1,
+            "word_count": 628,
+            "reading_minutes": 3,
+            "image": "/raggiesoft-books/images/covers/og/waystation.jpg",
+            "eras": [
+                {
+                    "era_num": 1,
+                    "era_title": "Pasco Meal Stop: Alone at the Rear Restroom Corridor",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor",
+                    "illustration_count": 0,
+                    "word_count": 628,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "Chapter 1B: Forty Minutes on the Meal Clock and the Family Restroom Door",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door",
+                            "illustration_count": 0,
+                            "word_count": 628,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Forty Minutes on the Meal Clock and the Steel Doorframe in Pasco",
+                                    "file_path": "paths/pasco-unwarned-meal-stop/e001/c001/p001.md",
+                                    "url": "/waystation/paths/pasco-unwarned-meal-stop/pasco-meal-stop-alone-at-the-rear-restroom-corridor/chapter-1b-forty-minutes-on-the-meal-clock-and-the-family-restroom-door/forty-minutes-on-the-meal-clock-and-the-steel-doorframe-in-pasco",
+                                    "word_count": 628,
+                                    "reading_minutes": 3,
+                                    "path_id": "pasco-unwarned-meal-stop",
+                                    "date": "2001-08-25",
+                                    "start_time": "07:40",
+                                    "location": "Pasco Intermodal Terminal, Pasco, Washington",
+                                    "excerpt": "Pasco Intermodal Terminal\u2014forty-minute morning meal and rest stop before Yakima, Ellensburg, and Seattle! Coach re-boards at eight-fifteen for an eight-twenty departure! Air brakes hissed loud and long outside\u2026",
+                                    "backstage": [
+                                        "books/waystation/from-monticello-to-pasco-why-there-were-no-family-restrooms"
+                                    ],
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                                    }
+                                }
+                            ],
+                            "path_id": "pasco-unwarned-meal-stop",
+                            "required_choices": {
+                                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                "sunday-morning-after-1999": "keep-dating-toward-november",
+                                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                "hampton-transit-center-2001": "continue-past-hampton",
+                                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                "williamsburg-station-2001": "continue-past-williamsburg",
+                                "richmond-terminal-2001": "continue-past-richmond",
+                                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                "bristol-state-line-2001": "continue-past-bristol",
+                                "nashville-terminal-2001": "continue-past-nashville",
+                                "st-louis-airport-2001": "continue-past-st-louis",
+                                "colby-kansas-plaza-2001": "continue-past-colby",
+                                "denver-terminal-2001": "continue-past-denver",
+                                "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                            }
+                        }
+                    ],
+                    "path_id": "pasco-unwarned-meal-stop",
+                    "required_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop"
+                    }
+                }
+            ]
+        },
+        "pasco-crutch-clang-security-rescue": {
+            "id": "pasco-crutch-clang-security-rescue",
+            "crossroads_id": "pasco-family-restroom-door-2001",
+            "label": "Slam Your Metal Crutch Against the Steel Doorframe & Shout for Security",
+            "subtitle": "Brace against the wall and bang your hollow aluminum Lofstrand crutch hard against the steel doorframe while shouting for help\u2014summoning Pasco transit security Officer Morales to stop Tammy outside the bathroom, treat your hip early at Lourdes Medical Center, and reunite with Gwen and Mallory when their Saturday flight lands.",
+            "entry_part": "paths/pasco-crutch-clang-security-rescue/e001/c001/p001.md",
+            "entry_url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-1-aluminum-against-steel-officer-morales-and-early-antibiotics-in-pasco",
+            "next_crossroads_id": "borderland-three-roads",
+            "required_choices": {
+                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                "sunday-morning-after-1999": "keep-dating-toward-november",
+                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                "hampton-transit-center-2001": "continue-past-hampton",
+                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                "williamsburg-station-2001": "continue-past-williamsburg",
+                "richmond-terminal-2001": "continue-past-richmond",
+                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                "bristol-state-line-2001": "continue-past-bristol",
+                "nashville-terminal-2001": "continue-past-nashville",
+                "st-louis-airport-2001": "continue-past-st-louis",
+                "colby-kansas-plaza-2001": "continue-past-colby",
+                "denver-terminal-2001": "continue-past-denver",
+                "salt-lake-midnight-2001": "continue-past-salt-lake",
+                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+            },
+            "part_count": 5,
+            "word_count": 4154,
+            "reading_minutes": 17,
+            "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg",
+            "eras": [
+                {
+                    "era_num": 1,
+                    "era_title": "Pasco Security Rescue: Aluminum Against Hollow Steel",
+                    "era_url": "/raggiesoft-books/books/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel",
+                    "illustration_count": 2,
+                    "word_count": 4154,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "Chapter 1B: Officer Morales, Lourdes Medical Center, and Four Safe Arms",
+                            "chap_url": "/raggiesoft-books/books/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms",
+                            "illustration_count": 2,
+                            "word_count": 4154,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: Aluminum Against Steel, Officer Morales, and Early Antibiotics in Pasco",
+                                    "file_path": "paths/pasco-crutch-clang-security-rescue/e001/c001/p001.md",
+                                    "url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-1-aluminum-against-steel-officer-morales-and-early-antibiotics-in-pasco",
+                                    "word_count": 1172,
+                                    "reading_minutes": 5,
+                                    "path_id": "pasco-crutch-clang-security-rescue",
+                                    "date": "2001-08-25",
+                                    "start_time": "07:45",
+                                    "location": "Pasco Intermodal Terminal & Our Lady of Lourdes Medical Center, Pasco, Washington",
+                                    "excerpt": "Something small, stubborn, and unbroken deep underneath ninety hours of exhaustion refused to let that steel door close behind me. Planting my left rubber tip wide and bracing my left shoulder hard against the\u2026",
+                                    "backstage": [
+                                        "books/waystation/from-monticello-to-pasco-why-there-were-no-family-restrooms"
+                                    ],
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Four Safe Arms at Lourdes, Ray's Home Line, and Zero Pin Between Us",
+                                    "file_path": "paths/pasco-crutch-clang-security-rescue/e001/c001/p002.md",
+                                    "url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-2-four-safe-arms-at-lourdes-ray-s-home-line-and-zero-pin-between-us",
+                                    "word_count": 1130,
+                                    "reading_minutes": 5,
+                                    "path_id": "pasco-crutch-clang-security-rescue",
+                                    "date": "2001-08-25",
+                                    "start_time": "19:20",
+                                    "location": "Third-Floor Observation Room, Our Lady of Lourdes Medical Center, Pasco, Washington",
+                                    "excerpt": "Soft amber eastern Washington sunset was slanting across the blinds of my quiet third-floor overnight observation room at Lourdes Medical Center\u2014where the physician had admitted me for twenty-four hours of\u2026",
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                                    }
+                                },
+                                {
+                                    "part_num": 3,
+                                    "part_title": "Part 3: One Safe King Bed in Pasco, Skipping the Prismatic Corridor, and Three Hops Home",
+                                    "file_path": "paths/pasco-crutch-clang-security-rescue/e001/c001/p003.md",
+                                    "url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-3-one-safe-king-bed-in-pasco-skipping-the-prismatic-corridor-and-three-hops-home",
+                                    "word_count": 851,
+                                    "reading_minutes": 4,
+                                    "path_id": "pasco-crutch-clang-security-rescue",
+                                    "date": "2001-08-26",
+                                    "start_time": "20:15",
+                                    "location": "Pasco Airport Hotel & Pasco Regional Airport Through Denver and Washington Dulles to Chesapeake, Virginia",
+                                    "excerpt": "By quarter past eight on Sunday evening inside a quiet ground-floor accessible room at a two-story brick airport hotel five minutes from Pasco Regional Airport, every sore muscle in my body felt as if somebody\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg",
+                                    "image_alt": "Inside a warm, dimly lit ground-floor accessible hotel room near Pasco Regional Airport on Sunday night, August 26, 2001, twenty-three-year-old Nolan Lennox lies fast asleep soundly and peacefully in the middle of the wide king-sized bed under a crisp white quilt while seventeen-year-old sister Gwen Lennox cuddles warmly along one side and twenty-three-year-old Mallory Walsh (with her thin silver wire-rimmed glasses folded neatly on the nightstand) sleeps peacefully along his other side, flanked by both Nolan's and Gwen's black manual wheelchairs parked near the curtains on the left and all four shorter matte-silver and taller matte-charcoal single-tube Lofstrand forearm crutches beside the nightstand.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p004_hotel_king_bed_sound_sleep.jpg",
+                                            "alt": "Inside a warm, dimly lit ground-floor accessible hotel room near Pasco Regional Airport on Sunday night, August 26, 2001, twenty-three-year-old Nolan Lennox lies fast asleep soundly and peacefully in the middle of the wide king-sized bed under a crisp white quilt while seventeen-year-old sister Gwen Lennox cuddles warmly along one side and twenty-three-year-old Mallory Walsh (with her thin silver wire-rimmed glasses folded neatly on the nightstand) sleeps peacefully along his other side, flanked by both Nolan's and Gwen's black manual wheelchairs parked near the curtains on the left and all four shorter matte-silver and taller matte-charcoal single-tube Lofstrand forearm crutches beside the nightstand."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                                    }
+                                },
+                                {
+                                    "part_num": 4,
+                                    "part_title": "Part 4: Resting Off the Clock on Eden Way North When the Sky Went Silent",
+                                    "file_path": "paths/pasco-crutch-clang-security-rescue/e001/c001/p004.md",
+                                    "url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-4-resting-off-the-clock-on-eden-way-north-when-the-sky-went-silent",
+                                    "word_count": 342,
+                                    "reading_minutes": 2,
+                                    "path_id": "pasco-crutch-clang-security-rescue",
+                                    "date": "2001-09-11",
+                                    "start_time": "09:03",
+                                    "location": "Grandpa Walter's House Near Emerald Creek Mall, Chesapeake, Virginia",
+                                    "excerpt": "For the first two weeks back under Grandpa Walter's roof off Eden Way North\u2014resting flat on my right side across the unfolded downstairs family-room sofa bed while finishing my ten-day bottle of oral cephalexin\u2026",
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                                    }
+                                },
+                                {
+                                    "part_num": 5,
+                                    "part_title": "Part 5: Empty Work Polos, Ray's Personal Number, and Home in Studio 205",
+                                    "file_path": "paths/pasco-crutch-clang-security-rescue/e001/c001/p005.md",
+                                    "url": "/waystation/paths/pasco-crutch-clang-security-rescue/pasco-security-rescue-aluminum-against-hollow-steel/chapter-1b-officer-morales-lourdes-medical-center-and-four-safe-arms/part-5-empty-work-polos-ray-s-personal-number-and-home-in-studio-205",
+                                    "word_count": 659,
+                                    "reading_minutes": 3,
+                                    "path_id": "pasco-crutch-clang-security-rescue",
+                                    "date": "2001-12-01",
+                                    "start_time": "15:30",
+                                    "location": "Grandpa Walter's House in Chesapeake to Studio 205 at Harborview Towers, Norfolk, Virginia",
+                                    "excerpt": "Landing back at Norfolk International Airport that Monday evening in late August\u2014after Officer Morales answered my crutch banging in Pasco, Lourdes Medical Center knocked out my skin infection early, and Gwen\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg",
+                                    "image_alt": "On the quiet second-floor terrazzo stairwell landing outside white apartment door 205 at Harborview Towers in Norfolk in December 2001, twenty-three-year-old Nolan Lennox (5-foot-7, heather-navy Henley and jeans) stands beaming on his two matte-silver single-tube Lofstrand forearm crutches while off-duty Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green zip cardigan over cream tee, canvas tote) rests one warm hand gently over his wrist and smiles up into his eyes.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/paths/pasco_p003_door_205_landing_confession.jpg",
+                                            "alt": "On the quiet second-floor terrazzo stairwell landing outside white apartment door 205 at Harborview Towers in Norfolk in December 2001, twenty-three-year-old Nolan Lennox (5-foot-7, heather-navy Henley and jeans) stands beaming on his two matte-silver single-tube Lofstrand forearm crutches while off-duty Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green zip cardigan over cream tee, canvas tote) rests one warm hand gently over his wrist and smiles up into his eyes."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "backstage": [
+                                        "books/waystation/ray-halsteads-two-telephone-references-for-cchr"
+                                    ],
+                                    "required_choices": {
+                                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                        "hampton-transit-center-2001": "continue-past-hampton",
+                                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                        "williamsburg-station-2001": "continue-past-williamsburg",
+                                        "richmond-terminal-2001": "continue-past-richmond",
+                                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                        "bristol-state-line-2001": "continue-past-bristol",
+                                        "nashville-terminal-2001": "continue-past-nashville",
+                                        "st-louis-airport-2001": "continue-past-st-louis",
+                                        "colby-kansas-plaza-2001": "continue-past-colby",
+                                        "denver-terminal-2001": "continue-past-denver",
+                                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                                    }
+                                }
+                            ],
+                            "path_id": "pasco-crutch-clang-security-rescue",
+                            "required_choices": {
+                                "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                                "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                                "sunday-morning-after-1999": "keep-dating-toward-november",
+                                "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                                "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                                "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                                "hampton-transit-center-2001": "continue-past-hampton",
+                                "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                                "williamsburg-station-2001": "continue-past-williamsburg",
+                                "richmond-terminal-2001": "continue-past-richmond",
+                                "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                                "bristol-state-line-2001": "continue-past-bristol",
+                                "nashville-terminal-2001": "continue-past-nashville",
+                                "st-louis-airport-2001": "continue-past-st-louis",
+                                "colby-kansas-plaza-2001": "continue-past-colby",
+                                "denver-terminal-2001": "continue-past-denver",
+                                "salt-lake-midnight-2001": "continue-past-salt-lake",
+                                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                            }
+                        }
+                    ],
+                    "path_id": "pasco-crutch-clang-security-rescue",
+                    "required_choices": {
+                        "emerald-creek-food-court-1999": "miss-food-court-hint-mainline",
+                        "pinecrest-clinic-papers-1999": "stay-first-night-mainline",
+                        "sunday-morning-after-1999": "keep-dating-toward-november",
+                        "pinecrest-trailer-downgrade-1999": "sign-pinecrest-lease-mainline",
+                        "norfolk-pathfinder-terminal-2001": "norfolk-ticket-counter",
+                        "norfolk-bay-four-boarding-2001": "seattle-pathfinder-exodus",
+                        "hampton-transit-center-2001": "continue-past-hampton",
+                        "newport-news-ft-eustis-2001": "continue-past-newport-news",
+                        "williamsburg-station-2001": "continue-past-williamsburg",
+                        "richmond-terminal-2001": "continue-past-richmond",
+                        "roanoke-blue-ridge-2001": "continue-past-roanoke",
+                        "bristol-state-line-2001": "continue-past-bristol",
+                        "nashville-terminal-2001": "continue-past-nashville",
+                        "st-louis-airport-2001": "continue-past-st-louis",
+                        "colby-kansas-plaza-2001": "continue-past-colby",
+                        "denver-terminal-2001": "continue-past-denver",
+                        "salt-lake-midnight-2001": "continue-past-salt-lake",
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                        "pasco-family-restroom-door-2001": "pasco-crutch-clang-security-rescue"
+                    }
+                },
+                {
+                    "era_num": 1,
+                    "era_title": "Book One: Tidewater and Studio 205",
+                    "era_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205#rejoin-pasco-crutch-clang-security-rescue",
+                    "illustration_count": 1,
+                    "word_count": 2532,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "Chapter 1: Two Names on One Studio Lease",
+                            "chap_url": "/raggiesoft-books/books/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease",
+                            "illustration_count": 1,
+                            "word_count": 2532,
+                            "parts": [
+                                {
+                                    "part_num": 19,
+                                    "part_title": "Part 19: Third-Floor Food Court, Laced Fingers, and Nothing Left to Weaponize",
+                                    "file_path": "e001/c001/p019.md",
+                                    "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-19-third-floor-food-court-laced-fingers-and-nothing-left-to-weaponize",
+                                    "word_count": 1684,
+                                    "reading_minutes": 7,
+                                    "date": "2002-06-01",
+                                    "start_time": "12:15",
+                                    "location": "Third-Floor Food Court, The Admiral Center, Downtown Norfolk, Virginia",
+                                    "excerpt": "Sunlight poured down through the vaulted third-floor glass skylights of The Admiral Center in Downtown Norfolk while Gwen tapped a crispy french fry against mine in a celebratory toast over our food-court trays\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p016_admiral_center_food_court_tammy.jpg",
+                                    "image_alt": "Beneath the bright vaulted glass skylights of the third-floor food court at The Admiral Center in Downtown Norfolk in June 2002, twenty-four-year-old Nolan Lennox (5-foot-7, navy collared shirt, seated in his black manual wheelchair with his matte-silver single-tube Lofstrand forearm crutches stowed upright behind his backrest) and Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, sage-green top) sit side by side at a food-court table with Mallory's fingers laced firmly and protectively over Nolan's hand on the tabletop across from eighteen-year-old Gwen Lennox (6-foot-1, burgundy tee) seated calmly in her manual wheelchair with her matte-charcoal single-tube Lofstrand forearm crutches stowed behind her backrest, while petite five-foot-tall ex-girlfriend Tammy (glossy straight black hair, baby-blue cardigan over white tank, flared jeans, chunky platform sneakers) stands three feet back in stunned, speechless jealousy as her attempt to poison Mallory over Nolan and Gwen's shared studio completely backfires.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p016_admiral_center_food_court_tammy.jpg",
+                                            "alt": "Beneath the bright vaulted glass skylights of the third-floor food court at The Admiral Center in Downtown Norfolk in June 2002, twenty-four-year-old Nolan Lennox (5-foot-7, navy collared shirt, seated in his black manual wheelchair with his matte-silver single-tube Lofstrand forearm crutches stowed upright behind his backrest) and Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, sage-green top) sit side by side at a food-court table with Mallory's fingers laced firmly and protectively over Nolan's hand on the tabletop across from eighteen-year-old Gwen Lennox (6-foot-1, burgundy tee) seated calmly in her manual wheelchair with her matte-charcoal single-tube Lofstrand forearm crutches stowed behind her backrest, while petite five-foot-tall ex-girlfriend Tammy (glossy straight black hair, baby-blue cardigan over white tank, flared jeans, chunky platform sneakers) stands three feet back in stunned, speechless jealousy as her attempt to poison Mallory over Nolan and Gwen's shared studio completely backfires."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "backstage": [
+                                        "books/waystation/the-admiral-center-escalator-blindspot-and-section-18-2-387"
+                                    ]
+                                },
+                                {
+                                    "part_num": 20,
+                                    "part_title": "Part 20: Eighty-Nine Degrees and One Rattling Fan",
+                                    "file_path": "e001/c001/p020.md",
+                                    "url": "/waystation/book-one-tidewater-and-studio-205/chapter-1-two-names-on-one-studio-lease/part-20-eighty-nine-degrees-and-one-rattling-fan",
+                                    "word_count": 848,
+                                    "reading_minutes": 4,
+                                    "date": "2002-08-17",
+                                    "start_time": "15:10",
+                                    "location": "Studio 205, Harborview Towers off West Brambleton Avenue, Norfolk, Virginia",
+                                    "excerpt": "By the third week of August, the small beige window air-conditioner wedged above the corner of my full-sized bed sounded like a tin can rattling loose bolts and barely cooled Studio 205 two degrees below the\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "era_num": 2,
+                    "era_title": "Book Two: Vaeloria \u2014 Beyond the Studio Rift",
+                    "era_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift#rejoin-pasco-crutch-clang-security-rescue",
+                    "illustration_count": 4,
+                    "word_count": 4934,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "Chapter 1: No Wheelchairs in the Star-Moss",
+                            "chap_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss",
+                            "illustration_count": 3,
+                            "word_count": 3536,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: Amber Glass Beside the Full-Sized Bed",
+                                    "file_path": "e002/c001/p001.md",
+                                    "url": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-1-amber-glass-beside-the-full-sized-bed",
+                                    "word_count": 2195,
+                                    "reading_minutes": 9,
+                                    "realm_time": "First Night of the Twin Moons \u2014 Autumn 2002, Studio 205 to Western Vaeloria",
+                                    "start_time": "21:15",
+                                    "location": "Studio 205 at Harborview Towers in Norfolk to The Star-Moss Hollow, Vaeloria",
+                                    "excerpt": "October rain ticked steady against the silent window air-conditioner above our corner headboard while tinny hold music from Regional Mobility Supply warbled through the beige corded speakerphone on our\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_rift_meadow_arrival.jpg",
+                                    "image_alt": "Under two glowing moons in a painted 1980s fantasy twilight meadow of soft silver-blue star-moss, barefoot twenty-four-year-old Nolan Lennox (5-foot-7, navy t-shirt and jeans) sits on a mossy cedar log between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy t-shirt and jeans) and his girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail with a blue pen behind her right ear, thin silver wire-rimmed glasses, forest-green cardigan over cream tee, jeans, barefoot), cuddled closely together under Grandpa Walter's green-and-navy plaid wool blanket with Nolan's matte-silver and Gwen's matte-charcoal single-tube Lofstrand forearm crutches leaning beside them.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p001_rift_meadow_arrival.jpg",
+                                            "alt": "Under two glowing moons in a painted 1980s fantasy twilight meadow of soft silver-blue star-moss, barefoot twenty-four-year-old Nolan Lennox (5-foot-7, navy t-shirt and jeans) sits on a mossy cedar log between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy t-shirt and jeans) and his girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail with a blue pen behind her right ear, thin silver wire-rimmed glasses, forest-green cardigan over cream tee, jeans, barefoot), cuddled closely together under Grandpa Walter's green-and-navy plaid wool blanket with Nolan's matte-silver and Gwen's matte-charcoal single-tube Lofstrand forearm crutches leaning beside them."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "backstage": [
+                                        "books/waystation/the-paused-vcr-clock-and-two-world-time"
+                                    ]
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Six Inches Taller and Four Crutches Strong",
+                                    "file_path": "e002/c001/p002.md",
+                                    "url": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-1-no-wheelchairs-in-the-star-moss/part-2-six-inches-taller-and-four-crutches-strong",
+                                    "word_count": 1341,
+                                    "reading_minutes": 6,
+                                    "realm_time": "Second Dawn of the Twin Moons, The Whispering Causeway",
+                                    "start_time": "07:40",
+                                    "location": "The Whispering Quartz Causeway, Borderland of Vaeloria",
+                                    "excerpt": "Back in Norfolk, our single corner mattress inside Studio 205 was fifty-four inches wide\u2014barely room enough for six-foot-one me and five-foot-seven Nolan to sleep shoulder to shoulder without an elbow hanging\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p002_ancient_causeway_dawn.jpg",
+                                    "image_alt": "At golden-rose 1980s fantasy sunrise inside a wide sheltered mossy rose-quartz stone arch alcove beside a satin-smooth flagstone causeway and golden honey-plum orchard, barefoot twenty-four-year-old Nolan Lennox (5-foot-7, navy tee and jeans) sleeps peacefully right in the middle between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee and jeans) on one side and his girlfriend Mallory Walsh (5-foot-5, copper-auburn hair, forest-green cardigan over cream tee, jeans, barefoot, silver glasses resting safely beside her) on his other side under Grandpa Walter's green-and-navy plaid wool blanket, with Nolan's matte-silver and Gwen's matte-charcoal single-tube Lofstrand forearm crutches leaning neatly within arm's reach.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c001_p002_ancient_causeway_dawn.jpg",
+                                            "alt": "At golden-rose 1980s fantasy sunrise inside a wide sheltered mossy rose-quartz stone arch alcove beside a satin-smooth flagstone causeway and golden honey-plum orchard, barefoot twenty-four-year-old Nolan Lennox (5-foot-7, navy tee and jeans) sleeps peacefully right in the middle between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee and jeans) on one side and his girlfriend Mallory Walsh (5-foot-5, copper-auburn hair, forest-green cardigan over cream tee, jeans, barefoot, silver glasses resting safely beside her) on his other side under Grandpa Walter's green-and-navy plaid wool blanket, with Nolan's matte-silver and Gwen's matte-charcoal single-tube Lofstrand forearm crutches leaning neatly within arm's reach."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e002/e002_c001_p002_causeway_night_comfort_trauma.jpg",
+                                            "alt": "In pre-dawn indigo-and-rose twilight inside a sheltered mossy rose-quartz bridge alcove in Vaeloria, barefoot twenty-four-year-old Nolan Lennox sits jolted awake and frightened in the middle of a soft emerald moss bed under Grandpa Walter's plaid wool blanket while his taller nineteen-year-old sister Gwen Lennox (6-foot-1) holds his shoulders in a steady, protective hug on one side and girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail, thin silver wire-rimmed glasses, forest-green cardigan) gently holds his hand and comforts him on his other side beside their four matte-silver and matte-charcoal Lofstrand forearm crutches."
+                                        }
+                                    ],
+                                    "image_count": 2
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 2,
+                            "chap_title": "Chapter 2: The Three Roads of the Sunken Milestone",
+                            "chap_url": "/raggiesoft-books/books/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-2-the-three-roads-of-the-sunken-milestone",
+                            "illustration_count": 1,
+                            "word_count": 1398,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Where the Flagstones Divide",
+                                    "file_path": "e002/c002/p001.md",
+                                    "url": "/waystation/book-two-vaeloria-beyond-the-studio-rift/chapter-2-the-three-roads-of-the-sunken-milestone/where-the-flagstones-divide",
+                                    "word_count": 1398,
+                                    "reading_minutes": 6,
+                                    "realm_time": "Second Afternoon of the Twin Moons, The Sunken Milestone",
+                                    "start_time": "15:30",
+                                    "location": "The Sunken Three-Faced Milestone, Vaeloria Borderlands",
+                                    "excerpt": "The sweet applewood smoke belonged to a round copper kettle bubbling on a folding iron brazier beside the cheerfulest wooden tinker's cart any of the three of us had ever laid eyes on. Strings of blown-glass\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/waystation/e001/e001_c002_p001_three_roads_milestone.jpg",
+                                    "image_alt": "In warm afternoon light at a mossy stone crossroads with a carved three-faced fantasy milestone where a sapphire-lantern canal dock, a lush emerald moss forest road, and a cliffside brass counterweight gondola diverge, twenty-four-year-old Nolan Lennox (5-foot-7, navy tee and jeans) sits on a wide woven-rush cedar bench between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee) and his girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail with blue pen behind her ear, thin silver wire-rimmed glasses, forest-green cardigan over cream tee) holding three steaming earthenware mugs of spiced cider beside kindly white-whiskered peddler Bramwell Kettle and his lantern-hung cart, with all four silver and charcoal single-tube Lofstrand forearm crutches leaning cleanly beside them.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/waystation/e001/e001_c002_p001_three_roads_milestone.jpg",
+                                            "alt": "In warm afternoon light at a mossy stone crossroads with a carved three-faced fantasy milestone where a sapphire-lantern canal dock, a lush emerald moss forest road, and a cliffside brass counterweight gondola diverge, twenty-four-year-old Nolan Lennox (5-foot-7, navy tee and jeans) sits on a wide woven-rush cedar bench between his taller nineteen-year-old sister Gwen Lennox (6-foot-1, burgundy tee) and his girlfriend Mallory Walsh (5-foot-5, copper-auburn ponytail with blue pen behind her ear, thin silver wire-rimmed glasses, forest-green cardigan over cream tee) holding three steaming earthenware mugs of spiced cider beside kindly white-whiskered peddler Bramwell Kettle and his lantern-hung cart, with all four silver and charcoal single-tube Lofstrand forearm crutches leaning cleanly beside them."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "seattle-full-exodus-rescue": {
+            "id": "seattle-full-exodus-rescue",
+            "crossroads_id": "pasco-family-restroom-door-2001",
+            "label": "Too Exhausted and Scared of Tammy's Temper to Make a Loud Scene",
+            "subtitle": "Burned out after ninety sleepless hours with fever and two years of fearing Tammy's rage three thousand miles from home, lack the strength to bang metal\u2014leading behind the Pasco lock, across the Cascades to Puget Sound General, home to Norfolk's Studio 205, and back to Pasco Superior Court to watch Tammy convicted on all counts and sentenced to twenty years.",
             "entry_part": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
             "entry_url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle",
             "next_crossroads_id": "borderland-three-roads",
@@ -21157,10 +22417,11 @@
                 "colby-kansas-plaza-2001": "continue-past-colby",
                 "denver-terminal-2001": "continue-past-denver",
                 "salt-lake-midnight-2001": "continue-past-salt-lake",
-                "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
             },
             "part_count": 13,
-            "word_count": 19243,
+            "word_count": 19224,
             "reading_minutes": 77,
             "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg",
             "eras": [
@@ -21169,27 +22430,27 @@
                     "era_title": "Seattle Rescue Route: Puget Sound General and Coming Home",
                     "era_url": "/raggiesoft-books/books/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home",
                     "illustration_count": 16,
-                    "word_count": 19243,
+                    "word_count": 19224,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Chapter 1B: Pasco, Puget Sound General, and Two Hundred and Forty Months",
                             "chap_url": "/raggiesoft-books/books/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months",
                             "illustration_count": 16,
-                            "word_count": 19243,
+                            "word_count": 19224,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Fog in Pasco, Across the Cascades, and Abandoned in Seattle",
                                     "file_path": "paths/seattle-full-exodus-rescue/e001/c001/p001.md",
                                     "url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-1-fog-in-pasco-across-the-cascades-and-abandoned-in-seattle",
-                                    "word_count": 2586,
+                                    "word_count": 2555,
                                     "reading_minutes": 11,
                                     "path_id": "seattle-full-exodus-rescue",
                                     "date": "2001-08-25",
                                     "start_time": "07:45",
                                     "location": "Pasco Intermodal Terminal Across Ellensburg & the Cascades to Downtown Seattle Pathfinder Terminal, Washington",
-                                    "excerpt": "Back in Chesapeake on Thursday morning, Gwen had set the beige kitchen handset gently back onto its wall hook\u2014deciding not to embarrass me at my register over what looked like another stubborn three-week Tammy\u2026",
+                                    "excerpt": "Standing two paces outside that open steel family-restroom doorframe at quarter to eight\u2014with thirty-five unhurried minutes still sitting on our forty-minute morning meal stop while the rest of our coach lined\u2026",
                                     "image": "/raggiesoft-books/images/scenes/waystation/paths/seattle_p002_abandoned_seattle_terminal_rain.jpg",
                                     "image_alt": "Inside the rainy concourse of the Downtown Seattle Pathfinder Terminal on Saturday afternoon, August 25, 2001, weary, heartbroken twenty-three-year-old Nolan Lennox stands leaning on his two matte-silver single-tube Lofstrand forearm crutches beside a concrete column and unbranded chrome payphones next to his folded manual wheelchair, two detached metal footrests, and olive duffel bag on the terrazzo floor, while petite five-foot-tall Tammy strides coldly out the rain-streaked glass exit doors pulling her rolling suitcase without looking back.",
                                     "images": [
@@ -21224,7 +22485,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21266,7 +22528,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21320,7 +22583,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21362,7 +22626,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21395,7 +22660,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21440,7 +22706,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21486,7 +22753,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21528,7 +22796,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21573,7 +22842,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21606,7 +22876,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21614,7 +22885,7 @@
                                     "part_title": "Part 11: Department Two in Pasco, Plain Literal Truth, and Guilty on All Three Counts",
                                     "file_path": "paths/seattle-full-exodus-rescue/e001/c001/p011.md",
                                     "url": "/waystation/paths/seattle-full-exodus-rescue/seattle-rescue-route-puget-sound-general-and-coming-home/chapter-1b-pasco-puget-sound-general-and-two-hundred-and-forty-months/part-11-department-two-in-pasco-plain-literal-truth-and-guilty-on-all-three-counts",
-                                    "word_count": 1772,
+                                    "word_count": 1784,
                                     "reading_minutes": 8,
                                     "path_id": "seattle-full-exodus-rescue",
                                     "date": "2002-08-26",
@@ -21648,7 +22919,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21690,7 +22962,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 },
                                 {
@@ -21732,7 +23005,8 @@
                                         "colby-kansas-plaza-2001": "continue-past-colby",
                                         "denver-terminal-2001": "continue-past-denver",
                                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                                     }
                                 }
                             ],
@@ -21755,7 +23029,8 @@
                                 "colby-kansas-plaza-2001": "continue-past-colby",
                                 "denver-terminal-2001": "continue-past-denver",
                                 "salt-lake-midnight-2001": "continue-past-salt-lake",
-                                "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                                "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                                "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                             }
                         }
                     ],
@@ -21778,7 +23053,8 @@
                         "colby-kansas-plaza-2001": "continue-past-colby",
                         "denver-terminal-2001": "continue-past-denver",
                         "salt-lake-midnight-2001": "continue-past-salt-lake",
-                        "chesapeake-thursday-phone-check-2001": "seattle-full-exodus-rescue"
+                        "chesapeake-thursday-phone-check-2001": "pasco-unwarned-meal-stop",
+                        "pasco-family-restroom-door-2001": "seattle-full-exodus-rescue"
                     }
                 },
                 {
@@ -23346,5 +24622,5 @@
             ]
         }
     },
-    "content_revision": "bfe505880195"
+    "content_revision": "8e6dab570665"
 }

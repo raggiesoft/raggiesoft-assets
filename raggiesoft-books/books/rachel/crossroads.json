@@ -1,0 +1,168 @@
+{
+    "crossroads": [
+        {
+            "id": "portsmouth-thanksgiving-2004",
+            "trigger_part": "e014/c003/p001.md",
+            "kicker": "Story Crossroads • Thursday, November 25, 2004, 2:05 PM — Portsmouth, Virginia",
+            "title": "The Naked Kitchen Ambush: Pull Guardian Rank Right Now or Hold the Peace Through Dinner?",
+            "prompt": "Eleven weeks into nineteen-year-old Michael's relationship with Delores, she walks into the Portsmouth apartment kitchen naked from the waist up ten feet from visiting Jessica and seventeen-year-old minor Rachel. Feeling Rachel tremble against Michael's arm, does Jessica pull rank immediately as Rachel's guardian—packing all three siblings out of Portsmouth and flying Michael west to Washington—or defuse the stove with calm safety logic and leave the door open for later?",
+            "options": [
+                {
+                    "id": "pull-rank-thanksgiving-2004",
+                    "label": "Pull Guardian Rank Immediately, Pack Michael Out & Fly West Together",
+                    "subtitle": "Refuse to keep seventeen-year-old Rachel in that apartment another minute, help Michael break clean on the spot with his West Ghent anchors intact, and fly all three siblings home to Washington for two peaceful years.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/pull-rank-thanksgiving-2004",
+                    "entry_part": "paths/pull-rank-thanksgiving-2004/e014/c003/p001.md",
+                    "rejoin_part": "e017/c006/p001.md",
+                    "forbidden_terms": [
+                        "RCW 9A.44.050",
+                        "Rape in the second degree",
+                        "Route 159",
+                        "on a 159",
+                        "onto the 159",
+                        "left for dead",
+                        "left me for dead",
+                        "welt across my",
+                        "Aunt Lynne",
+                        "Brandi",
+                        "ghost of Kent",
+                        "locked rooms in Kent"
+                    ]
+                },
+                {
+                    "id": "endure-thanksgiving-2004",
+                    "label": "Critique Thermal Safety, Endure Dinner & Set Up a Future Lifeline",
+                    "subtitle": "Force Delores back into a robe with executive composure, retreat to a Portsmouth hotel after dinner—and when December's solo Christmas flight collapses, teach Michael the five-foot-seven Rachel hoodie-size tripwire.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e014/c003/p002.md",
+                    "forbidden_terms": [
+                        "Three seats confirmed through to SeaTac"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "middletown-christmas-2005",
+            "trigger_part": "e014/c004/p001.md",
+            "kicker": "Story Crossroads • Thursday, December 22, 2005, 7:40 PM — West Main Road, Middletown, Rhode Island",
+            "title": "Forty-Five Seconds by the Ice Machine: Send the Five-Foot-Seven Hoodie Tripwire or Clear the Screen?",
+            "prompt": "Staying in a cheap roadside motel off West Main Road while visiting Grandma Helen and Uncle Eddie in Newport—with Delores holding both Pathfinder return tickets in her purse—twenty-year-old Michael types out the innocent-looking emergency text Jessica taught him: asking what size winter hoodie five-foot-seven Rachel wears. With Delores ten steps from the door, does Michael press Send so Jessica flies to Rhode Island in person, or tap Clear?",
+            "options": [
+                {
+                    "id": "coded-hoodie-christmas-2005",
+                    "label": "Press Send on the Hoodie Tripwire & Let Jessica Fly to Rhode Island",
+                    "subtitle": "Pass Delores's snoop check seamlessly while ringing five-alarm bells in Building 35—bringing Jessica via DTW and PVD onto OSTA Route 60 to Middletown, an accessible single-king refuge on West Exchange Street, and First Class flights home to Rachel at SeaTac.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/coded-hoodie-christmas-2005",
+                    "entry_part": "paths/coded-hoodie-christmas-2005/e014/c004/p001.md",
+                    "rejoin_part": "e017/c006/p001.md",
+                    "forbidden_terms": [
+                        "RCW 9A.44.050",
+                        "Rape in the second degree",
+                        "Route 159",
+                        "on a 159",
+                        "onto the 159",
+                        "left for dead",
+                        "left me for dead",
+                        "welt across my",
+                        "Aunt Lynne",
+                        "Brandi",
+                        "ghost of Kent",
+                        "locked rooms in Kent"
+                    ]
+                },
+                {
+                    "id": "stay-middletown-christmas-2005",
+                    "label": "Tap Clear Before the Latch Turns & Ride Route 60 Back Toward Norfolk",
+                    "subtitle": "Unable to initiate the break alone three time zones from help, clear the sixteen-word draft before Delores steps inside and follow the established return route through Kennedy Plaza into 2006.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e014/c004/p002.md",
+                    "forbidden_terms": [
+                        "West Exchange Street",
+                        "December Snow"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "kent-bathroom-2006",
+            "trigger_part": "e015/c006/p001.md",
+            "kicker": "Story Crossroads • Wednesday, November 15, 2006, 8:02 AM — Upstairs Bathroom, Kent, Washington",
+            "title": "Inside the Locked Bathroom: Crank the Shower to Full Blast or Keep the Bathwater Gentle?",
+            "prompt": "Behind the locked hollow-core door of a cat-feces-strewn Kent bathroom the morning after Stille Nacht, twenty-one-year-old Michael reaches for the tub valve to help Jessica wash up and dress for Redmond. Does Jessica tell him to crank the overhead shower on full blast the entire time so nobody outside can hear her ask point-blank if he's happy and map out a zero-cash transit extraction to Building 35, or keep it gentle with \"Think about it\"?",
+            "options": [
+                {
+                    "id": "bathroom-showerhead-plan",
+                    "label": "Crank the Shower to Full Blast, Ask Point-Blank & Map the Exit",
+                    "subtitle": "Drown out the hallway with roaring water while washing up and dressing in Quantum armor, hear Michael confess that Stille Nacht made him want Christmas with his two sisters, and map a debit-card Seattle rail ticket that doubles as a three-zone 545 transfer.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/bathroom-showerhead-plan",
+                    "entry_part": "paths/bathroom-showerhead-plan/e015/c006/p001.md",
+                    "forbidden_terms": [
+                        "RCW 9A.44.050",
+                        "Rape in the second degree",
+                        "Route 159",
+                        "on a 159",
+                        "onto the 159",
+                        "left for dead",
+                        "left me for dead",
+                        "welt across my"
+                    ]
+                },
+                {
+                    "id": "bathroom-gentle-canon",
+                    "label": "Keep It Gentle (\"Think About It\") & Hope He Chooses on His Own",
+                    "subtitle": "Hold back from forcing an immediate ultimatum inside a hostile house—whispering \"Please come with me to Renton... Think about it\" before Aunt Lynne drops the three of you off at Kent Station.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e015/c006/p002.md",
+                    "forbidden_terms": [
+                        "QUANTUM_GUEST",
+                        "three-zone rail transfer"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "kent-station-delores-pitch-2006",
+            "trigger_part": "paths/bathroom-showerhead-plan/e015/c006/p001.md",
+            "kicker": "Story Crossroads • Wednesday, November 15, 2006, 8:14 AM — Kent Station Rail Platform",
+            "title": "Delores's Last-Minute Platform Pitch: Board the Train With Jessica or Fold to Keep the Peace?",
+            "prompt": "With zero cash in her bag, Jessica has just used her debit card at the Kent Station vending machine to hand Michael a one-way Seattle commuter train ticket that doubles as a three-zone 545 bus transfer to NE 40th Freeway Station. Spotting the ticket as the bi-level doors slide open, Delores drops her anger for trembling tears and begs Michael not to leave her standing alone three thousand miles from Virginia.",
+            "options": [
+                {
+                    "id": "board-train-with-jessica-2006",
+                    "label": "Pry Free & Board the Seattle Train With Jessica Right Now",
+                    "subtitle": "End the relationship on the platform, share \"Before the Distance\" on the train to King Street, transfer onto the 545 to Building 35 for QUANTUM_GUEST WiFi and QEFCU quarter rolls, and reunite with Rachel in Renton tonight.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/board-train-with-jessica-2006",
+                    "entry_part": "paths/board-train-with-jessica-2006/e015/c006/p001.md",
+                    "rejoin_part": "e015/c007/p003.md",
+                    "forbidden_terms": [
+                        "RCW 9A.44.050",
+                        "Rape in the second degree",
+                        "Route 159",
+                        "on a 159",
+                        "onto the 159",
+                        "left for dead",
+                        "left me for dead",
+                        "welt across my"
+                    ]
+                },
+                {
+                    "id": "fold-to-delores-pitch-2006",
+                    "label": "Fold to Delores's Tears & Stay Behind on the Platform",
+                    "subtitle": "Against Jessica's fierce warning and better judgment, slide the unused train ticket into your pocket to keep the peace—watching the steel doors close as the established Kent storyline unfolds.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/fold-to-delores-pitch-2006",
+                    "entry_part": "paths/fold-to-delores-pitch-2006/e015/c006/p001.md",
+                    "rejoin_part": "e015/c006/p003.md",
+                    "forbidden_terms": [
+                        "QUANTUM_GUEST",
+                        "three-zone rail transfer"
+                    ]
+                }
+            ]
+        }
+    ]
+}
