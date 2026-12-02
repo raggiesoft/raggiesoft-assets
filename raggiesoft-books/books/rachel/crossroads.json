@@ -88,14 +88,14 @@
         {
             "id": "kent-bathroom-2006",
             "trigger_part": "e015/c005/p003.md",
-            "kicker": "Story Crossroads • Tuesday, November 14, 2006, 9:50 PM — Upstairs Bathroom, Kent, Washington",
-            "title": "Against the Tub Under Full-Blast Water: Seize Your Chance to Escape & See Rachel, or Worry Delores Will Get Angry?",
-            "prompt": "Sitting inside the non-accessible Kent bathtub with the showerhead roaring at full blast while Michael sits in her wheelchair pressed up against the tub lip off the cat-poop floor, Jessica asks how he feels about Delores—promising he can ride to Redmond with her, hang out in Building 35, eat a real lunch, come home to Renton to hear Rachel's voice, and use credit-union quarters and bus directions to go see his baby sister in Lakewood a day sooner. Does Michael realize now is his chance to escape, or worry that Delores will get angry?",
+            "kicker": "Story Crossroads • Tuesday, November 14, 2006, 9:55 PM — Upstairs Bathroom, Kent, Washington",
+            "title": "Mouth-to-Ear Beside the Roaring Tub: Seize the Escape to Redmond & Rachel, or Worry Delores Will Get Angry?",
+            "prompt": "Sitting in Aunt Lynne's non-wheelchair-accessible tub with the shower roaring on full blast—telling Michael not to turn away and having him sit carefully clear of the cat filth at mouth-to-ear level—Jessica asks how he feels about Delores and promises that if he comes to Redmond with her, he can hang out in her office, eat real food, hear his baby sister Rachel's voice on the phone, come home to Renton, and get credit-union quarters and bus directions to Lakewood to see Rachel at work a day sooner. Does Michael realize now is his chance to escape, or worry Delores will get angry?",
             "options": [
                 {
                     "id": "bathroom-showerhead-plan",
-                    "label": "Realize Now Is Your Chance to Escape & Tell Jessica You Want to Ride the Train to Work",
-                    "subtitle": "Know you will get to hear and see your little sister Rachel too—admitting you aren't happy with Delores, locking in the morning extraction beneath Stille Nacht, and leaving Aunt Lynne's house for Kent Station ASAP.",
+                    "label": "Realize Now Is My Chance: Tell Jessica I Want to Ride the Train With Her (and See Rachel!)",
+                    "subtitle": "Look straight into Jessica's eyes beneath the roaring shower and say yes—knowing you'll hear Rachel's voice from Building 35, come home to Renton, and ride down to Lakewood with credit-union quarters to hug your little sister free of Delores.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/bathroom-showerhead-plan",
                     "entry_part": "paths/bathroom-showerhead-plan/e015/c005/p004.md",
@@ -112,13 +112,13 @@
                 },
                 {
                     "id": "bathroom-gentle-canon",
-                    "label": "Worry That Delores Will Get Angry & Freeze Inside the Fog",
-                    "subtitle": "Paralyzed by two years of conditioned dread over how furiously Delores will explode if you leave, stammer that you don't know how to respond before Stille Nacht and an early-morning exit to Kent Station.",
+                    "label": "Worry Delores Will Get Angry & Say \"I Don't Know How to Respond\"",
+                    "subtitle": "Even hearing you could talk to Rachel tomorrow morning, twenty-six months of conditioned fear lock your chest—leaving Jessica to whisper \"Think about it\" before Stille Nacht and a solo morning train ride.",
                     "source_type": "inline_continuation",
                     "entry_part": "e015/c005/p004.md",
                     "forbidden_terms": [
-                        "forty dollars in credit-union quarters",
-                        "Three-zone rail transfer"
+                        "QUANTUM_GUEST",
+                        "four tight, heavy orange-and-white paper rolls"
                     ]
                 }
             ]
@@ -133,7 +133,7 @@
                 {
                     "id": "board-train-with-jessica-2006",
                     "label": "Pry Free & Board the Seattle Train With Jessica Right Now",
-                    "subtitle": "End the relationship on the platform, hang out in Building 35, hear Rachel's voice from Renton tonight, and use QEFCU quarters to visit your baby sister at work in Lakewood a day sooner.",
+                    "subtitle": "End the relationship on the platform, share \"Before the Distance\" on the train to King Street, transfer onto the 545 to Building 35 for QUANTUM_GUEST WiFi and QEFCU quarter rolls, and reunite with Rachel in Renton tonight.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/board-train-with-jessica-2006",
                     "entry_part": "paths/board-train-with-jessica-2006/e015/c006/p001.md",
@@ -158,8 +158,8 @@
                     "entry_part": "paths/fold-to-delores-pitch-2006/e015/c006/p001.md",
                     "rejoin_part": "e015/c006/p002.md",
                     "forbidden_terms": [
-                        "forty dollars in credit-union quarters",
-                        "Three-zone rail transfer"
+                        "QUANTUM_GUEST",
+                        "four tight, heavy orange-and-white paper rolls"
                     ]
                 }
             ]
