@@ -367,6 +367,7 @@
     { id: 'storetrainer', href: 'https://storetrainer.raggiesoft.com', host: 'storetrainer.raggiesoft.com', icon: '💾', label: 'StoreTrainer' },
     { id: 'waystation', href: 'https://waystation.raggiesoft.com', host: 'waystation.raggiesoft.com', icon: '🔮', label: 'Global Directory' },
     { id: 'jessica', href: 'https://jessica.raggiesoft.com', host: 'jessica.raggiesoft.com', icon: '🛡️', label: 'Jessica (Stories)' },
+    { id: 'updates', href: 'https://updates.raggiesoft.com', host: 'updates.raggiesoft.com', icon: '📰', label: 'Studio Updates' },
     { id: 'portfolio', href: 'https://michaelpragsdale.com', host: 'michaelpragsdale.com', icon: '👔', label: 'Portfolio & Resume' }
   ];
 
@@ -1361,11 +1362,15 @@
       currentPath.indexOf('/projects/stardust-engine-cms') !== 0;
     var isWaystationActive = currentHost === 'waystation.raggiesoft.com';
     var isJessicaActive = currentHost === 'jessica.raggiesoft.com';
+    var isUpdatesActive = currentHost === 'updates.raggiesoft.com';
 
     var links = [
       '<li><a href="https://raggiesoft.com"' +
         (isHubActive ? ' aria-current="page" class="is-active"' : '') +
         ' data-no-spa="true">🌐 Hub</a></li>',
+      '<li><a href="https://updates.raggiesoft.com"' +
+        (isUpdatesActive ? ' aria-current="page" class="is-active"' : '') +
+        ' data-no-spa="true">📰 Updates</a></li>',
       '<li><a href="https://jessica.raggiesoft.com"' +
         (isJessicaActive ? ' aria-current="page" class="is-active"' : '') +
         ' data-no-spa="true">🛡️ Jessica</a></li>',
@@ -2397,6 +2402,7 @@
               'https://cedarrun.raggiesoft.com',
               'https://waystation.raggiesoft.com',
               'https://jessica.raggiesoft.com',
+              'https://updates.raggiesoft.com',
               'https://lore.raggiesoft.com',
               'https://backstage.raggiesoft.com',
               'https://music.raggiesoft.com',
@@ -2441,6 +2447,7 @@
               { '@type': 'WebPage', name: 'Cedar Run (Story Crossroads Wilderness Launchpad)', url: 'https://cedarrun.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'The Uncharted Waystation (Global RaggieSoft Directory)', url: 'https://waystation.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'Jessica — Stories Behind Every RaggieSoft Project', url: 'https://jessica.raggiesoft.com/' },
+              { '@type': 'WebPage', name: 'RaggieSoft Studio Updates — Apartment 3B Dispatch Desk', url: 'https://updates.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'Escape Velocity: Ad Astra Book Series', url: 'https://books.raggiesoft.com/ad-astra' },
               { '@type': 'WebPage', name: 'RaggieSoft Lore Graph', url: 'https://lore.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Backstage', url: 'https://backstage.raggiesoft.com/' },

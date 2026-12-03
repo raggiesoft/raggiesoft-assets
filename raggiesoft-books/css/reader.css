@@ -2216,6 +2216,217 @@ em.pa-announcement, .pa-announcement {
     border-color: #fbbf24;
 }
 
+/* ============================================================================
+ * 15. KINDLE-STYLE BOOK PAGES MULTI-COLUMN PAGINATOR (`data-reading-flow="paged"`)
+ * ============================================================================
+ * Default reading mode across Web PWA, Windows, and macOS/iOS (`paged`):
+ *   - Locks `#stardust-reading-pane` to viewport height (`overflow: hidden`) on
+ *     story chapters (`data-file-path` non-empty) while leaving Library, TOC,
+ *     Series Overview, and Settings routes in normal vertical scroll!
+ *   - Flows prose, illustrations, Zoë's logs, and Story Crossroads cards across
+ *     1 centered book page (phones/compact windows or `data-page-spread="single"`)
+ *     or a 2-page side-by-side open-book spread (`is-two-page` on wide screens).
+ *   - Switching Settings -> Reading Mode to `Continuous Vertical Scroll`
+ *     (`html[data-reading-flow="scroll"]`) immediately restores classic scrolling.
+ * ============================================================================ */
+html[data-reading-flow="scroll"] .rs-page-turn-bar {
+    display: none !important;
+}
+
+html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) {
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) > .reader-page {
+    flex: 1 1 0% !important;
+    min-height: 0 !important;
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    padding-bottom: max(0.45rem, env(safe-area-inset-bottom, 0px)) !important;
+}
+
+/* Expand `.reader-page` smoothly on wide screens when 2-page open-book spread is active */
+html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) > .reader-page.is-spread-two {
+    max-width: min(1460px, 96vw) !important;
+}
+
+/* Clear the mobile iOS/Android bottom tab bar (`bottom-nav.php`) on `< 768px` screens */
+@media (max-width: 767.98px) {
+    html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) > .reader-page {
+        padding-bottom: calc(4.2rem + env(safe-area-inset-bottom, 0px)) !important;
+    }
+}
+
+/* Keep top breadcrumb bar compact in Book Pages mode so maximum height goes to book prose */
+html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) .reader-nav {
+    margin-bottom: 0.55rem !important;
+    flex-shrink: 0;
+}
+
+html:not([data-reading-flow="scroll"]) .rs-paged-viewport {
+    flex: 1 1 0%;
+    min-height: 0;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Subtle center book-spine rule when viewing 2 pages side by side on wide screens */
+html:not([data-reading-flow="scroll"]) .rs-paged-viewport.is-two-page::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 1.5%;
+    bottom: 1.5%;
+    width: 1px;
+    background: var(--rs-border);
+    opacity: 0.65;
+    pointer-events: none;
+    z-index: 2;
+}
+
+html:not([data-reading-flow="scroll"]) .rs-paged-columns {
+    column-fill: auto;
+    height: var(--rs-page-height, 100%);
+    margin: 0 auto;
+    will-change: transform;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html:not([data-reading-flow="scroll"]) .rs-paged-columns.no-page-anim {
+    transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html:not([data-reading-flow="scroll"]) .rs-paged-columns {
+        transition: none !important;
+    }
+}
+
+/* Prevent awkward mid-card/mid-image splits and orphaned headings across page breaks */
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .reader-chapter-plate,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .rs-crossroads-card,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .rs-soundtrack-cue-card,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .rs-margin-note-chip,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .rs-arc-reader-banner,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .rs-active-path-bar,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .reader-scene-mini-toc,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .rs-chapter-companion-bar {
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+html:not([data-reading-flow="scroll"]) .rs-paged-columns h1,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns h2,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns h3,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns h4,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .reader-part-header,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .reader-series-header {
+    break-after: avoid;
+    -webkit-column-break-after: avoid;
+}
+
+html:not([data-reading-flow="scroll"]) .rs-paged-columns p {
+    orphans: 2;
+    widows: 2;
+}
+
+/* Cap illustration height relative to the active page height so no image overflows a column */
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .reader-chapter-plate img,
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .story-content img {
+    max-height: calc(var(--rs-page-height, 68vh) * 0.54) !important;
+}
+
+html:not([data-reading-flow="scroll"]) .rs-paged-columns #rs-offline-cta-card {
+    margin-top: 1.5rem !important;
+    padding: 1.25rem !important;
+}
+
+html:not([data-reading-flow="scroll"]) .rs-paged-columns .bottom-nav-container {
+    margin-top: 1.5rem !important;
+    padding-top: 1.15rem !important;
+}
+
+/* Persistent Bottom Book Page Bar (`‹ Prev | Page X of Y + Scrubber | Next ›`) */
+.rs-page-turn-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.45rem 0.15rem 0.15rem;
+    margin-top: 0.35rem;
+    border-top: 1px solid var(--rs-border);
+    flex-shrink: 0;
+    user-select: none;
+}
+
+.rs-page-turn-btn {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 38px;
+    padding: 0.35rem 0.75rem !important;
+    font-size: 0.84rem !important;
+    font-weight: 700 !important;
+    border-radius: 999px !important;
+    flex-shrink: 0;
+}
+
+.rs-page-turn-center {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 440px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.18rem;
+}
+
+.rs-page-turn-readout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--rs-text-muted);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.rs-page-turn-pct {
+    color: var(--rs-primary);
+    font-weight: 800;
+}
+
+.rs-page-scrubber {
+    width: 100%;
+    max-width: 320px;
+    height: 5px;
+    accent-color: var(--rs-primary, #0F4C5C);
+    cursor: pointer;
+    margin: 0;
+}
+
+@media (max-width: 480px) {
+    .rs-page-turn-btn-label {
+        display: none;
+    }
+    .rs-page-turn-btn {
+        min-width: 42px;
+        justify-content: center;
+        padding: 0.35rem 0.55rem !important;
+    }
+}
+
 @media (forced-colors: active) {
     .rs-highlighted-block,
     .rs-read-aloud-active,
@@ -2228,6 +2439,9 @@ em.pa-announcement, .pa-announcement {
         background: Canvas;
         color: CanvasText;
         border: 2px solid Highlight;
+    }
+    .rs-page-turn-bar {
+        border-top: 1px solid CanvasText;
     }
 }
 

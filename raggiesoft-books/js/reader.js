@@ -1205,6 +1205,8 @@ function initOceanViewReader() {
     let currentAutoPlayAudio = 'false';
     let currentCustomThemeEnabled = true;
     let currentShowOfflineCta = true;
+    let currentReadingFlow = 'paged';
+    let currentPageSpread = 'auto';
     let currentLineHeight = localStorage.getItem('rs-line-height') || '1.8';
 
     /* Updates `--rs-font-size` on `<html>` (and inline on `.story-content`) in `rem` units,
@@ -1216,6 +1218,7 @@ function initOceanViewReader() {
         document.documentElement.style.setProperty('--rs-font-size', `${currentFontSize}rem`);
         if (contentBody) contentBody.style.fontSize = `${currentFontSize}rem`;
         if (persist) saveSettings();
+        if (typeof window.rsSchedulePaginationRecalc === 'function') window.rsSchedulePaginationRecalc(true);
     }
 
     /* Updates `--rs-line-height` (default `1.8`) and persists to `localStorage['rs-line-height']`. */
@@ -1226,7 +1229,9 @@ function initOceanViewReader() {
         if (persist) {
             localStorage.setItem('rs-line-height', currentLineHeight);
         }
+        if (typeof window.rsSchedulePaginationRecalc === 'function') window.rsSchedulePaginationRecalc(true);
     }
+    window.applyLineHeight = applyLineHeight;
 
     /* Clamp font size between `0.8rem` minimum and `2.5rem` maximum (> 200% WCAG 1.4.4 Resize Text). */
     if (btnIncrease) btnIncrease.addEventListener('click', () => applyFontSize(Math.min(currentFontSize + 0.1, 2.5), true));
@@ -1342,9 +1347,33 @@ function initOceanViewReader() {
         }
         if (widthSelect) widthSelect.value = currentWidth;
         if (persist) saveSettings();
+        if (typeof window.rsSchedulePaginationRecalc === 'function') window.rsSchedulePaginationRecalc(true);
     }
+    window.applyWidth = applyWidth;
     
     if (widthSelect) widthSelect.addEventListener('change', (e) => applyWidth(e.target.value, true));
+
+    function applyReadingFlow(flow, persist = true) {
+        currentReadingFlow = (flow === 'scroll') ? 'scroll' : 'paged';
+        document.documentElement.setAttribute('data-reading-flow', currentReadingFlow);
+        const navLbl = document.getElementById('rs-nav-flow-label');
+        if (navLbl) navLbl.textContent = (currentReadingFlow === 'paged') ? 'Book Pages' : 'Scroll Mode';
+        const settingsFlowSel = document.getElementById('rs-settings-reading-flow');
+        if (settingsFlowSel) settingsFlowSel.value = currentReadingFlow;
+        if (persist) saveSettings();
+        if (typeof window.rsSchedulePaginationRecalc === 'function') window.rsSchedulePaginationRecalc(true);
+    }
+    window.applyReadingFlow = applyReadingFlow;
+
+    function applyPageSpread(spread, persist = true) {
+        currentPageSpread = (spread === 'single') ? 'single' : 'auto';
+        document.documentElement.setAttribute('data-page-spread', currentPageSpread);
+        const settingsSpreadSel = document.getElementById('rs-settings-page-spread');
+        if (settingsSpreadSel) settingsSpreadSel.value = currentPageSpread;
+        if (persist) saveSettings();
+        if (typeof window.rsSchedulePaginationRecalc === 'function') window.rsSchedulePaginationRecalc(true);
+    }
+    window.applyPageSpread = applyPageSpread;
 
     function applyFontFamily(font, persist = true) {
         const fontKey = normalizeFontKey(font);
@@ -1355,7 +1384,9 @@ function initOceanViewReader() {
         if (contentBody) contentBody.style.fontFamily = resolvedStack;
         if (fontSelect) fontSelect.value = fontKey;
         if (persist) saveSettings();
+        if (typeof window.rsSchedulePaginationRecalc === 'function') window.rsSchedulePaginationRecalc(true);
     }
+    window.applyFontFamily = applyFontFamily;
 
     if (fontSelect) fontSelect.addEventListener('change', (e) => applyFontFamily(e.target.value, true));
 
@@ -1397,6 +1428,8 @@ function initOceanViewReader() {
             applyLineHeight('1.8', true);
             applyTheme('auto', true, true);
             applyWidth('default', true);
+            applyReadingFlow('paged', true);
+            applyPageSpread('auto', true);
             applyFontFamily('system', true);
             applyAudioSetting('false', true);
             applyOfflineCtaSetting(true, true);
@@ -1416,6 +1449,8 @@ function initOceanViewReader() {
             customThemeEnabled: currentCustomThemeEnabled,
             fontSize: currentFontSize,
             width: currentWidth,
+            readingFlow: currentReadingFlow,
+            pageSpread: currentPageSpread,
             fontFamily: normalizeFontKey(currentFontFamily),
             autoPlayAudio: currentAutoPlayAudio,
             showOfflineCta: currentShowOfflineCta
@@ -1434,6 +1469,8 @@ function initOceanViewReader() {
             applyTheme(settings.theme || 'auto', settings.customThemeEnabled !== false, false);
             applyFontSize(settings.fontSize || 1.15, false);
             applyWidth(settings.width || 'default', false);
+            applyReadingFlow(settings.readingFlow || 'paged', false);
+            applyPageSpread(settings.pageSpread || 'auto', false);
             applyFontFamily(normalizedFont, false);
             applyAudioSetting(settings.autoPlayAudio || 'false', false);
             applyOfflineCtaSetting(settings.showOfflineCta !== false, false);
@@ -1445,6 +1482,8 @@ function initOceanViewReader() {
             applyTheme('auto', true, false);
             applyFontSize(1.15, false);
             applyWidth('default', false);
+            applyReadingFlow('paged', false);
+            applyPageSpread('auto', false);
             applyFontFamily('system', false);
             applyAudioSetting('false', false);
             applyOfflineCtaSetting(true, false);
@@ -1453,6 +1492,8 @@ function initOceanViewReader() {
         applyTheme('auto', true, false);
         applyFontSize(1.15, false);
         applyWidth('default', false);
+        applyReadingFlow('paged', false);
+        applyPageSpread('auto', false);
         applyFontFamily('system', false);
         applyAudioSetting('false', false);
         applyOfflineCtaSetting(true, false);
@@ -2510,6 +2551,8 @@ function initOceanViewReader() {
                 fontScalePercent: fontScalePct,
                 lineSpacing: String(lineSpacing),
                 pageWidth: String(rawSettings.width || 'default'),
+                readingFlow: (rawSettings.readingFlow === 'scroll') ? 'scroll' : 'paged',
+                pageSpread: (rawSettings.pageSpread === 'single') ? 'single' : 'auto',
                 translationMode: String(rawSettings.translationMode || 'original'),
                 customThemeEnabled: rawSettings.customThemeEnabled !== false,
                 eveningWindDown: Boolean(rawSettings.eveningWindDown),
@@ -2556,6 +2599,8 @@ function initOceanViewReader() {
                 fontFamily: normalizeFontKey(p.fontFamily || existing.fontFamily || 'system'),
                 fontSize: remSize,
                 width: String(p.pageWidth || existing.width || 'default'),
+                readingFlow: (p.readingFlow === 'scroll' || p.readingFlow === 'paged') ? p.readingFlow : ((existing.readingFlow === 'scroll') ? 'scroll' : 'paged'),
+                pageSpread: (p.pageSpread === 'single' || p.pageSpread === 'auto') ? p.pageSpread : ((existing.pageSpread === 'single') ? 'single' : 'auto'),
                 translationMode: String(p.translationMode || existing.translationMode || 'original'),
                 customThemeEnabled: p.customThemeEnabled !== false,
                 eveningWindDown: p.eveningWindDown !== undefined ? Boolean(p.eveningWindDown) : Boolean(existing.eveningWindDown),
@@ -2570,6 +2615,8 @@ function initOceanViewReader() {
             applyFontFamily(merged.fontFamily, false);
             applyFontSize(merged.fontSize, false);
             applyWidth(merged.width, false);
+            applyReadingFlow(merged.readingFlow, false);
+            applyPageSpread(merged.pageSpread, false);
         }
 
         if (Array.isArray(parsed.highlights)) {
@@ -2764,13 +2811,24 @@ function initOceanViewReader() {
     if (!window.oceanViewKeydownBound) {
         window.oceanViewKeydownBound = true;
         document.addEventListener('keydown', (e) => {
-            // Ignore if typing in an input field
+            // Ignore if any modal `<dialog>` is open or if typing in an input field / slider
+            if (document.querySelector('dialog[open]')) {
+                return;
+            }
             const active = document.activeElement;
             if (active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.tagName === 'SELECT' || active.isContentEditable)) {
                 return;
             }
 
-            // Ignore if modifier keys are pressed (let OS handle them)
+            // Shift+Space steps back one page in Book Pages mode before the general modifier guard
+            if (e.key === ' ' && e.shiftKey && !e.ctrlKey && !e.metaKey && !e.altKey) {
+                if (typeof window.rsStepBookPage === 'function' && window.rsStepBookPage(-1)) {
+                    e.preventDefault();
+                    return;
+                }
+            }
+
+            // Ignore if modifier keys are pressed (let OS/browser handle text selection & shortcuts)
             if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) {
                 return;
             }
@@ -2819,8 +2877,40 @@ function initOceanViewReader() {
                 showShortcutToast(nextState.label);
             }
 
-            // N or Right Arrow: Next Chapter
-            if (e.key.toLowerCase() === 'n' || e.key === 'ArrowRight') {
+            // Right Arrow / PageDown / Space: Turn Next Page in Book Pages mode (or Next Chapter on `N` / Scroll mode)
+            if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
+                if (typeof window.rsStepBookPage === 'function' && window.rsStepBookPage(1)) {
+                    e.preventDefault();
+                    return;
+                }
+                if (e.key === 'ArrowRight') {
+                    const nextBtn = document.getElementById('reader-btn-next');
+                    if (nextBtn && nextBtn.tagName === 'A' && nextBtn.href) {
+                        showShortcutToast("Next Chapter \u2192");
+                        nextBtn.click();
+                    }
+                }
+                return;
+            }
+
+            // Left Arrow / PageUp: Turn Previous Page in Book Pages mode (or Previous Chapter in Scroll mode)
+            if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+                if (typeof window.rsStepBookPage === 'function' && window.rsStepBookPage(-1)) {
+                    e.preventDefault();
+                    return;
+                }
+                if (e.key === 'ArrowLeft') {
+                    const prevBtn = document.getElementById('reader-btn-prev');
+                    if (prevBtn && prevBtn.tagName === 'A' && prevBtn.href) {
+                        showShortcutToast("\u2190 Previous Chapter");
+                        prevBtn.click();
+                    }
+                }
+                return;
+            }
+
+            // N: Explicit Next Chapter shortcut
+            if (e.key.toLowerCase() === 'n') {
                 const nextBtn = document.getElementById('reader-btn-next');
                 if (nextBtn && nextBtn.tagName === 'A' && nextBtn.href) {
                     showShortcutToast("Next Chapter \u2192");
@@ -2828,8 +2918,8 @@ function initOceanViewReader() {
                 }
             }
 
-            // P or Left Arrow: Previous Chapter
-            if (e.key.toLowerCase() === 'p' || e.key === 'ArrowLeft') {
+            // P: Explicit Previous Chapter shortcut
+            if (e.key.toLowerCase() === 'p') {
                 const prevBtn = document.getElementById('reader-btn-prev');
                 if (prevBtn && prevBtn.tagName === 'A' && prevBtn.href) {
                     showShortcutToast("\u2190 Previous Chapter");
@@ -3080,56 +3170,92 @@ function initOceanViewReader() {
         const explicitParaParam = urlParams.has('p') ? parseInt(urlParams.get('p') || '0', 10) : null;
         const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-        // Restore scroll position OR jump to In-Book Search match when no `#hash` anchor is present
-        if (!window.location.hash) {
-            if (highlightQuery.length >= 2 && proseBlocks.length > 0) {
-                const needle = highlightQuery.toLowerCase();
-                const matchedBlock = proseBlocks.find((el) => (el.textContent || '').toLowerCase().includes(needle));
-                if (matchedBlock) {
-                    requestAnimationFrame(() => {
-                        matchedBlock.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
-                        matchedBlock.classList.add('rs-search-highlight-flash');
-                        setTimeout(() => matchedBlock.classList.remove('rs-search-highlight-flash'), 2600);
-                    });
-                }
-            } else if (explicitParaParam !== null && !isNaN(explicitParaParam) && proseBlocks[explicitParaParam]) {
-                requestAnimationFrame(() => {
-                    proseBlocks[explicitParaParam].scrollIntoView({ behavior: 'auto', block: 'start' });
-                });
-            } else {
-                const savedProgMap = loadReadingProgressMap();
-                const savedBookProg = savedProgMap[activeBookSlug];
-                if (
-                    savedBookProg &&
-                    (savedBookProg.filePath === activeFilePath || savedBookProg.url === window.location.pathname) &&
-                    typeof savedBookProg.paragraphIndex === 'number' &&
-                    savedBookProg.paragraphIndex > 0 &&
-                    proseBlocks[savedBookProg.paragraphIndex]
-                ) {
-                    requestAnimationFrame(() => {
-                        proseBlocks[savedBookProg.paragraphIndex].scrollIntoView({ behavior: 'auto', block: 'start' });
-                    });
-                }
-            }
+        // ====================================================================
+        // 10C-1. KINDLE-STYLE BOOK PAGES MULTI-COLUMN ENGINE (`#rs-paged-viewport`)
+        // ====================================================================
+        // Flows the chapter horizontally into integer-pixel 1-page or 2-page
+        // hardcover spreads (`colsPerSpread = 2` on wide viewports >= 900px when
+        // `currentPageSpread === 'auto'`), keeping exact `paragraphIndex` parity
+        // across window resizes, font size adjustments, Read Aloud, and backups!
+        const pagedViewport = document.getElementById('rs-paged-viewport');
+        const pagedColumns = document.getElementById('rs-paged-columns');
+        const pageTurnBar = document.getElementById('rs-page-turn-bar');
+        const pagePrevBtn = document.getElementById('rs-page-prev-btn');
+        const pageNextBtn = document.getElementById('rs-page-next-btn');
+        const pageNextLbl = document.getElementById('rs-page-next-label');
+        const pageStatusEl = document.getElementById('rs-page-status');
+        const pagePctEl = document.getElementById('rs-page-chapter-pct');
+        const pageScrubber = document.getElementById('rs-page-scrubber');
+
+        // Hoist any `<dialog>` inside `#rs-paged-viewport` up to `readingPaneEl`
+        // so modal dialogs never live inside a CSS `transform` subtree.
+        if (pagedViewport) {
+            pagedViewport.querySelectorAll('dialog').forEach((dlg) => {
+                readingPaneEl.appendChild(dlg);
+            });
+            pagedViewport.querySelectorAll('img[loading="lazy"]').forEach((img) => {
+                img.setAttribute('loading', 'eager');
+            });
         }
 
-        // Save initial chapter visit immediately, then debounce paragraph scroll updates
-        const recordCurrentChapterProgress = () => {
-            const paneRect = readingPaneEl.getBoundingClientRect();
-            const scrollTop = readingPaneEl.scrollTop || window.scrollY || 0;
-            const maxScroll = Math.max(1, (readingPaneEl.scrollHeight - readingPaneEl.clientHeight) || (document.documentElement.scrollHeight - window.innerHeight) || 1);
-            const scrollRatio = Math.max(0, Math.min(1, Math.round((scrollTop / maxScroll) * 1000) / 1000));
+        const pgState = {
+            currentSpread: 0,
+            totalSpreads: 1,
+            totalColumns: 1,
+            colsPerSpread: 1,
+            colWidth: 0,
+            colGap: 40,
+            stridePx: 0,
+            anchorParagraphIdx: 0,
+            recalcTimer: null
+        };
 
-            let paraIdx = 0;
-            if (scrollTop > 24 && proseBlocks.length > 0) {
+        const isPagedModeActive = () => Boolean(
+            pagedViewport &&
+            pagedColumns &&
+            document.documentElement.getAttribute('data-reading-flow') !== 'scroll'
+        );
+
+        const findFirstVisibleParagraphIndex = () => {
+            if (!proseBlocks.length) return 0;
+            if (!isPagedModeActive()) {
+                const paneRect = readingPaneEl.getBoundingClientRect();
+                const scrollTop = readingPaneEl.scrollTop || window.scrollY || 0;
+                if (scrollTop <= 24) return 0;
                 const targetY = paneRect.top + 96;
                 for (let i = 0; i < proseBlocks.length; i++) {
-                    const r = proseBlocks[i].getBoundingClientRect();
-                    if (r.bottom >= targetY) {
-                        paraIdx = i;
-                        break;
+                    if (proseBlocks[i].getBoundingClientRect().bottom >= targetY) return i;
+                }
+                return 0;
+            }
+            const vpRect = pagedViewport.getBoundingClientRect();
+            for (let i = 0; i < proseBlocks.length; i++) {
+                const rects = proseBlocks[i].getClientRects();
+                for (let r = 0; r < rects.length; r++) {
+                    const bx = rects[r];
+                    if (bx.width > 0 && bx.height > 0 && bx.right > vpRect.left + 8 && bx.left < vpRect.right - 8) {
+                        return i;
                     }
                 }
+            }
+            return pgState.anchorParagraphIdx || 0;
+        };
+
+        const saveChapterProgressSnapshot = () => {
+            let scrollRatio = 0;
+            let paraIdx = 0;
+            if (isPagedModeActive()) {
+                paraIdx = findFirstVisibleParagraphIndex();
+                pgState.anchorParagraphIdx = paraIdx;
+                scrollRatio = pgState.totalSpreads <= 1
+                    ? 1
+                    : Math.max(0, Math.min(1, Math.round((pgState.currentSpread / (pgState.totalSpreads - 1)) * 1000) / 1000));
+            } else {
+                const scrollTop = readingPaneEl.scrollTop || window.scrollY || 0;
+                const maxScroll = Math.max(1, (readingPaneEl.scrollHeight - readingPaneEl.clientHeight) || (document.documentElement.scrollHeight - window.innerHeight) || 1);
+                scrollRatio = Math.max(0, Math.min(1, Math.round((scrollTop / maxScroll) * 1000) / 1000));
+                paraIdx = findFirstVisibleParagraphIndex();
+                pgState.anchorParagraphIdx = paraIdx;
             }
 
             let pctComplete = 1;
@@ -3154,14 +3280,365 @@ function initOceanViewReader() {
             } catch (e) {}
         };
 
-        recordCurrentChapterProgress();
+        const syncPageTurnBarUi = () => {
+            if (!pageTurnBar) return;
+            if (!isPagedModeActive()) {
+                pageTurnBar.hidden = true;
+                return;
+            }
+            pageTurnBar.hidden = false;
+            const curHuman = pgState.currentSpread + 1;
+            const totHuman = pgState.totalSpreads;
+            const hasCrossroadsEnd = Boolean(document.getElementById('rs-story-crossroads'));
+            const nextChapterLink = document.getElementById('reader-btn-next');
+            const prevChapterLink = document.getElementById('reader-btn-prev');
+            const canNextChapter = Boolean(!hasCrossroadsEnd && nextChapterLink && nextChapterLink.tagName === 'A' && nextChapterLink.href);
+            const canPrevChapter = Boolean(prevChapterLink && prevChapterLink.tagName === 'A' && prevChapterLink.href);
+
+            if (pageStatusEl) {
+                if (pgState.colsPerSpread === 2) {
+                    const leftPageNum = pgState.currentSpread * 2 + 1;
+                    const rightPageNum = Math.min(pgState.totalColumns, leftPageNum + 1);
+                    pageStatusEl.textContent = leftPageNum === rightPageNum
+                        ? `Page ${leftPageNum} of ${pgState.totalColumns}`
+                        : `Pages ${leftPageNum}\u2013${rightPageNum} of ${pgState.totalColumns}`;
+                } else {
+                    pageStatusEl.textContent = `Page ${curHuman} of ${totHuman}`;
+                }
+            }
+            if (pagePctEl) {
+                const pct = totHuman <= 1 ? 100 : Math.round((curHuman / totHuman) * 100);
+                pagePctEl.textContent = `\u2022 ${pct}%`;
+            }
+            if (pageScrubber) {
+                pageScrubber.max = String(Math.max(1, totHuman));
+                pageScrubber.value = String(curHuman);
+                pageScrubber.disabled = totHuman <= 1;
+            }
+            if (pagePrevBtn) {
+                pagePrevBtn.disabled = (pgState.currentSpread <= 0 && !canPrevChapter);
+            }
+            if (pageNextBtn) {
+                const atEnd = pgState.currentSpread + 1 >= totHuman;
+                pageNextBtn.disabled = (atEnd && !canNextChapter);
+                if (pageNextLbl) {
+                    pageNextLbl.textContent = (atEnd && canNextChapter) ? 'Next Chapter' : 'Next';
+                }
+            }
+        };
+
+        const applySpreadTransform = (spreadIdx, animate = true) => {
+            if (!pagedColumns || !pagedViewport) return;
+            pagedViewport.scrollLeft = 0;
+            pgState.currentSpread = Math.max(0, Math.min(pgState.totalSpreads - 1, spreadIdx));
+            if (!animate || reduceMotion) {
+                pagedColumns.classList.add('no-page-anim');
+            } else {
+                pagedColumns.classList.remove('no-page-anim');
+            }
+            const offsetPx = pgState.currentSpread * pgState.stridePx;
+            pagedColumns.style.transform = `translate3d(-${offsetPx}px, 0, 0)`;
+            if (!animate || reduceMotion) {
+                requestAnimationFrame(() => pagedColumns.classList.remove('no-page-anim'));
+            }
+            syncPageTurnBarUi();
+        };
+
+        const getSpreadForElement = (el) => {
+            if (!el || !pagedColumns || pgState.colWidth <= 0) return 0;
+            const trackRect = pagedColumns.getBoundingClientRect();
+            const rects = el.getClientRects ? el.getClientRects() : [];
+            const firstRect = (rects && rects.length > 0) ? rects[0] : el.getBoundingClientRect();
+            const relLeft = firstRect.left - trackRect.left;
+            const colIdx = Math.max(0, Math.floor((relLeft + 4) / (pgState.colWidth + pgState.colGap)));
+            return Math.max(0, Math.min(pgState.totalSpreads - 1, Math.floor(colIdx / pgState.colsPerSpread)));
+        };
+
+        const recalculatePaginationGeometry = (preserveParagraphAnchor = true, openAtLastPage = false) => {
+            if (!pagedViewport || !pagedColumns) return;
+            const readerPageBox = readingPaneEl.querySelector('.reader-page');
+            if (!isPagedModeActive()) {
+                if (readerPageBox) readerPageBox.classList.remove('is-spread-two');
+                pagedViewport.classList.remove('is-two-page');
+                pagedColumns.style.removeProperty('width');
+                pagedColumns.style.removeProperty('height');
+                pagedColumns.style.removeProperty('column-width');
+                pagedColumns.style.removeProperty('column-gap');
+                pagedColumns.style.removeProperty('transform');
+                pagedViewport.style.removeProperty('--rs-page-height');
+                syncPageTurnBarUi();
+                if (preserveParagraphAnchor && proseBlocks[pgState.anchorParagraphIdx]) {
+                    proseBlocks[pgState.anchorParagraphIdx].scrollIntoView({ behavior: 'auto', block: 'start' });
+                }
+                return;
+            }
+
+            // Decide 2-page side-by-side spread vs 1-page centered layout based on preference + viewport width
+            const wantSpreadTwo = (document.documentElement.getAttribute('data-page-spread') !== 'single') && (readingPaneEl.clientWidth >= 960);
+            if (readerPageBox) {
+                readerPageBox.classList.toggle('is-spread-two', wantSpreadTwo);
+            }
+
+            const vpW = Math.max(240, Math.floor(pagedViewport.clientWidth));
+            const vpH = Math.max(220, Math.floor(pagedViewport.clientHeight));
+            const useTwoCols = wantSpreadTwo && vpW >= 880;
+            const cols = useTwoCols ? 2 : 1;
+            const gap = useTwoCols ? 56 : 40;
+            const colW = useTwoCols
+                ? Math.max(320, Math.floor((vpW - gap) / 2))
+                : Math.min(vpW, 760);
+            const trackW = useTwoCols ? (colW * 2 + gap) : colW;
+
+            pagedViewport.classList.toggle('is-two-page', useTwoCols);
+            pagedViewport.style.setProperty('--rs-page-height', `${vpH}px`);
+            pagedColumns.classList.add('no-page-anim');
+            pagedColumns.style.width = `${trackW}px`;
+            pagedColumns.style.height = `${vpH}px`;
+            pagedColumns.style.columnWidth = `${colW}px`;
+            pagedColumns.style.columnGap = `${gap}px`;
+            pagedColumns.style.transform = 'translate3d(0, 0, 0)';
+
+            // Measure exact rendered column count from `scrollWidth`
+            const rawScrollW = Math.max(trackW, pagedColumns.scrollWidth);
+            const totalCols = Math.max(1, Math.round((rawScrollW + gap) / (colW + gap)));
+            const totalSpreads = Math.max(1, Math.ceil(totalCols / cols));
+
+            pgState.colsPerSpread = cols;
+            pgState.colWidth = colW;
+            pgState.colGap = gap;
+            pgState.stridePx = trackW + gap;
+            pgState.totalColumns = totalCols;
+            pgState.totalSpreads = totalSpreads;
+
+            let targetSpread = 0;
+            if (openAtLastPage) {
+                targetSpread = totalSpreads - 1;
+            } else if (preserveParagraphAnchor && proseBlocks[pgState.anchorParagraphIdx]) {
+                targetSpread = getSpreadForElement(proseBlocks[pgState.anchorParagraphIdx]);
+            } else {
+                targetSpread = Math.min(pgState.currentSpread, totalSpreads - 1);
+            }
+            applySpreadTransform(targetSpread, false);
+        };
+
+        window.rsSchedulePaginationRecalc = (preserveAnchor = true) => {
+            if (pgState.recalcTimer) clearTimeout(pgState.recalcTimer);
+            pgState.recalcTimer = setTimeout(() => {
+                recalculatePaginationGeometry(preserveAnchor, false);
+                saveChapterProgressSnapshot();
+            }, 40);
+        };
+
+        window.rsJumpToElementPage = (targetEl, animate = true) => {
+            if (!targetEl || !isPagedModeActive()) return false;
+            const targetSpread = getSpreadForElement(targetEl);
+            applySpreadTransform(targetSpread, animate);
+            saveChapterProgressSnapshot();
+            return true;
+        };
+
+        window.rsStepBookPage = (delta) => {
+            if (!isPagedModeActive()) return false;
+            if (delta > 0) {
+                if (pgState.currentSpread + 1 < pgState.totalSpreads) {
+                    applySpreadTransform(pgState.currentSpread + 1, true);
+                    saveChapterProgressSnapshot();
+                    return true;
+                }
+                // At final page of chapter: pause on Story Crossroads so reader never skips choosing a route!
+                if (document.getElementById('rs-story-crossroads')) {
+                    showShortcutToast('Choose your Story Crossroads path on this page');
+                    return true;
+                }
+                const nextBtn = document.getElementById('reader-btn-next');
+                if (nextBtn && nextBtn.tagName === 'A' && nextBtn.href) {
+                    showShortcutToast('Next Chapter \u2192');
+                    nextBtn.click();
+                    return true;
+                }
+                return true;
+            }
+            if (delta < 0) {
+                if (pgState.currentSpread > 0) {
+                    applySpreadTransform(pgState.currentSpread - 1, true);
+                    saveChapterProgressSnapshot();
+                    return true;
+                }
+                const prevBtn = document.getElementById('reader-btn-prev');
+                if (prevBtn && prevBtn.tagName === 'A' && prevBtn.href) {
+                    try { sessionStorage.setItem('rs-open-at-last-page', '1'); } catch (e) {}
+                    showShortcutToast('\u2190 Previous Chapter');
+                    prevBtn.click();
+                    return true;
+                }
+                return true;
+            }
+            return false;
+        };
+
+        // Bind footer buttons, scrubber, touch swipe, margin tap zones, image load, & ResizeObserver
+        if (pagePrevBtn) {
+            pagePrevBtn.addEventListener('click', () => window.rsStepBookPage(-1), { signal: audioSignal });
+        }
+        if (pageNextBtn) {
+            pageNextBtn.addEventListener('click', () => window.rsStepBookPage(1), { signal: audioSignal });
+        }
+        if (pageScrubber) {
+            pageScrubber.addEventListener('input', () => {
+                const target = Math.max(0, (parseInt(pageScrubber.value, 10) || 1) - 1);
+                applySpreadTransform(target, false);
+                saveChapterProgressSnapshot();
+            }, { signal: audioSignal });
+        }
+
+        const navFlowToggle = document.getElementById('rs-nav-flow-toggle');
+        if (navFlowToggle) {
+            const navLbl = document.getElementById('rs-nav-flow-label');
+            if (navLbl) navLbl.textContent = isPagedModeActive() ? 'Book Pages' : 'Scroll Mode';
+            navFlowToggle.addEventListener('click', () => {
+                pgState.anchorParagraphIdx = findFirstVisibleParagraphIndex();
+                const nextFlow = isPagedModeActive() ? 'scroll' : 'paged';
+                applyReadingFlow(nextFlow, true);
+                showShortcutToast(nextFlow === 'paged' ? 'Book Pages Mode (\u2190 / \u2192 to turn pages)' : 'Continuous Scroll Mode');
+            }, { signal: audioSignal });
+        }
+
+        if (pagedViewport) {
+            // Left/Right outer 18% margin tap zones (leaves links, buttons, images, carousels, & text selection untouched!)
+            pagedViewport.addEventListener('click', (e) => {
+                if (!isPagedModeActive()) return;
+                const sel = window.getSelection ? String(window.getSelection() || '').trim() : '';
+                if (sel.length > 0) return;
+                if (e.target && e.target.closest && e.target.closest('a, button, input, select, textarea, summary, label, audio, video, img, [data-hero-carousel], .rs-wiki-link, .foreign-language')) {
+                    return;
+                }
+                const rect = pagedViewport.getBoundingClientRect();
+                const relX = e.clientX - rect.left;
+                if (relX >= 0 && relX <= rect.width * 0.18) {
+                    window.rsStepBookPage(-1);
+                } else if (relX >= rect.width * 0.82 && relX <= rect.width) {
+                    window.rsStepBookPage(1);
+                }
+            }, { signal: audioSignal });
+
+            // Horizontal swipe page turns for iOS/iPadOS/Android touchscreens
+            let pgTouchX = null;
+            let pgTouchY = null;
+            pagedViewport.addEventListener('touchstart', (e) => {
+                if (!isPagedModeActive() || !e.touches || e.touches.length !== 1) return;
+                if (e.target && e.target.closest && e.target.closest('[data-hero-carousel], input, a, button')) {
+                    pgTouchX = null;
+                    return;
+                }
+                pgTouchX = e.touches[0].clientX;
+                pgTouchY = e.touches[0].clientY;
+            }, { passive: true, signal: audioSignal });
+
+            pagedViewport.addEventListener('touchend', (e) => {
+                if (!isPagedModeActive() || pgTouchX === null || pgTouchY === null) return;
+                const sel = window.getSelection ? String(window.getSelection() || '').trim() : '';
+                if (!sel && e.changedTouches && e.changedTouches.length === 1) {
+                    const dx = e.changedTouches[0].clientX - pgTouchX;
+                    const dy = e.changedTouches[0].clientY - pgTouchY;
+                    if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+                        window.rsStepBookPage(dx < 0 ? 1 : -1);
+                    }
+                }
+                pgTouchX = null;
+                pgTouchY = null;
+            }, { passive: true, signal: audioSignal });
+
+            // Keep keyboard `Tab` focus aligned with the active book spread without horizontal scroll drift
+            pagedViewport.addEventListener('focusin', (e) => {
+                if (!isPagedModeActive() || !e.target) return;
+                pagedViewport.scrollLeft = 0;
+                const sp = getSpreadForElement(e.target);
+                if (sp !== pgState.currentSpread) {
+                    applySpreadTransform(sp, false);
+                }
+            }, { signal: audioSignal });
+
+            pagedViewport.querySelectorAll('img').forEach((img) => {
+                if (!img.complete) {
+                    img.addEventListener('load', () => window.rsSchedulePaginationRecalc(true), { once: true, signal: audioSignal });
+                }
+            });
+
+            if (typeof ResizeObserver !== 'undefined') {
+                const ro = new ResizeObserver(() => window.rsSchedulePaginationRecalc(true));
+                ro.observe(readingPaneEl);
+                audioSignal.addEventListener('abort', () => ro.disconnect(), { once: true });
+            } else {
+                window.addEventListener('resize', () => window.rsSchedulePaginationRecalc(true), { passive: true, signal: audioSignal });
+            }
+        }
+
+        // Determine initial anchor paragraph or `rs-open-at-last-page` handoff (when stepping Left from Page 1!)
+        let openLastFlag = false;
+        try {
+            if (sessionStorage.getItem('rs-open-at-last-page') === '1') {
+                openLastFlag = true;
+                sessionStorage.removeItem('rs-open-at-last-page');
+            }
+        } catch (e) {}
+
+        let matchedInitialTarget = null;
+        if (window.location.hash) {
+            const hashEl = document.getElementById(window.location.hash.slice(1));
+            if (hashEl) matchedInitialTarget = hashEl;
+        } else if (highlightQuery.length >= 2 && proseBlocks.length > 0) {
+            const needle = highlightQuery.toLowerCase();
+            matchedInitialTarget = proseBlocks.find((el) => (el.textContent || '').toLowerCase().includes(needle)) || null;
+            if (matchedInitialTarget) {
+                const idx = proseBlocks.indexOf(matchedInitialTarget);
+                if (idx >= 0) pgState.anchorParagraphIdx = idx;
+            }
+        } else if (explicitParaParam !== null && !isNaN(explicitParaParam) && proseBlocks[explicitParaParam]) {
+            pgState.anchorParagraphIdx = explicitParaParam;
+            matchedInitialTarget = proseBlocks[explicitParaParam];
+        } else if (!openLastFlag) {
+            const savedProgMap = loadReadingProgressMap();
+            const savedBookProg = savedProgMap[activeBookSlug];
+            if (
+                savedBookProg &&
+                (savedBookProg.filePath === activeFilePath || savedBookProg.url === window.location.pathname) &&
+                typeof savedBookProg.paragraphIndex === 'number' &&
+                savedBookProg.paragraphIndex > 0 &&
+                proseBlocks[savedBookProg.paragraphIndex]
+            ) {
+                pgState.anchorParagraphIdx = savedBookProg.paragraphIndex;
+                matchedInitialTarget = proseBlocks[savedBookProg.paragraphIndex];
+            }
+        }
+
+        requestAnimationFrame(() => {
+            recalculatePaginationGeometry(Boolean(matchedInitialTarget && !openLastFlag), openLastFlag);
+            if (matchedInitialTarget) {
+                if (isPagedModeActive()) {
+                    window.rsJumpToElementPage(matchedInitialTarget, false);
+                } else {
+                    matchedInitialTarget.scrollIntoView({ behavior: highlightQuery ? (reduceMotion ? 'auto' : 'smooth') : 'auto', block: highlightQuery ? 'center' : 'start' });
+                }
+                if (highlightQuery.length >= 2) {
+                    matchedInitialTarget.classList.add('rs-search-highlight-flash');
+                    setTimeout(() => matchedInitialTarget.classList.remove('rs-search-highlight-flash'), 2600);
+                }
+            }
+            saveChapterProgressSnapshot();
+        });
+
         let scrollSaveTimer = null;
         const onReaderScroll = () => {
+            if (isPagedModeActive()) return;
             if (scrollSaveTimer) clearTimeout(scrollSaveTimer);
-            scrollSaveTimer = setTimeout(recordCurrentChapterProgress, 240);
+            scrollSaveTimer = setTimeout(saveChapterProgressSnapshot, 240);
         };
         readingPaneEl.addEventListener('scroll', onReaderScroll, { passive: true, signal: audioSignal });
         window.addEventListener('scroll', onReaderScroll, { passive: true, signal: audioSignal });
+    } else {
+        window.rsStepBookPage = null;
+        window.rsJumpToElementPage = null;
+        window.rsSchedulePaginationRecalc = null;
     }
 
     // ========================================================================
@@ -4265,7 +4742,11 @@ function initOceanViewReader() {
             clearTtsHighlights();
             block.classList.add('rs-read-aloud-active');
             const reduceM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            block.scrollIntoView({ behavior: reduceM ? 'auto' : 'smooth', block: 'center' });
+            if (typeof window.rsJumpToElementPage === 'function' && window.rsJumpToElementPage(block, !reduceM)) {
+                // Automatically turned Book Pages spread to keep the spoken paragraph visible
+            } else {
+                block.scrollIntoView({ behavior: reduceM ? 'auto' : 'smooth', block: 'center' });
+            }
 
             if (ttsPosEl) ttsPosEl.textContent = `Paragraph ${ttsState.index + 1} of ${blocks.length}`;
             if (ttsPreviewEl) ttsPreviewEl.textContent = payload.text;
