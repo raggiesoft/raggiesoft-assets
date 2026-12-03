@@ -318,9 +318,10 @@
         paused ? 'Turn falling snow back on' : 'Turn off falling snow'
       );
       if (btn.getAttribute('data-rs-snow-custom-label') !== 'true') {
+        var compactSnow = btn.classList.contains('rs-network-snow-pill');
         btn.innerHTML = paused
-          ? '<span aria-hidden="true">❄️</span><span>Play Snow</span>'
-          : '<span aria-hidden="true">⏸</span><span>Pause Snow</span>';
+          ? '<span aria-hidden="true">❄️</span><span>' + (compactSnow ? 'Snow' : 'Play Snow') + '</span>'
+          : '<span aria-hidden="true">⏸</span><span>' + (compactSnow ? 'Snow' : 'Pause Snow') + '</span>';
       }
     }
 
@@ -534,17 +535,38 @@
   var PRODUCT_ITEMS = [
     {
       id: 'studio-suite',
-      name: 'RaggieSoft Studio Suite',
+      name: 'RaggieSoft Studio Suite (v0.9.3)',
       mobileLabel: 'Studio Suite',
       href: 'https://raggiesoftstudio.com',
       icon: '🛠️'
     },
     {
       id: 'installer-studio',
-      name: 'RaggieSoft Installer Studio (v0.5)',
+      name: 'RaggieSoft Installer Studio (v0.9.3)',
       mobileLabel: 'Installer Studio',
       href: 'https://raggiesoftstudio.com/installer-studio',
       icon: '🧰'
+    },
+    {
+      id: 'help-studio',
+      name: 'RaggieSoft Help Studio (v0.8)',
+      mobileLabel: 'Help Studio',
+      href: 'https://raggiesoftstudio.com/help-studio',
+      icon: '📖'
+    },
+    {
+      id: 'showcase-studio',
+      name: 'RaggieSoft Showcase Studio (v0.6)',
+      mobileLabel: 'Showcase Studio',
+      href: 'https://raggiesoftstudio.com/showcase-studio',
+      icon: '💿'
+    },
+    {
+      id: 'publishing-studio',
+      name: 'RaggieSoft Publishing Studio (v1.0)',
+      mobileLabel: 'Publishing Studio',
+      href: 'https://raggiesoftstudio.com/publishing-studio',
+      icon: '🖋️'
     },
     {
       id: 'a11y-studio',
@@ -554,18 +576,18 @@
       icon: '♿'
     },
     {
+      id: 'training-studio',
+      name: 'RaggieSoft Training Studio',
+      mobileLabel: 'Training Studio',
+      href: 'https://raggiesoftstudio.com/training-studio',
+      icon: '🎓'
+    },
+    {
       id: 'launcher-studio',
-      name: 'RaggieSoft Launcher Studio (Preview)',
+      name: 'RaggieSoft Launcher Studio',
       mobileLabel: 'Launcher Studio',
       href: 'https://raggiesoftstudio.com/launcher-studio',
       icon: '🚀'
-    },
-    {
-      id: 'showcase-studio',
-      name: 'RaggieSoft Showcase Studio (Preview)',
-      mobileLabel: 'Showcase Studio',
-      href: 'https://raggiesoftstudio.com/showcase-studio',
-      icon: '💿'
     },
     {
       id: 'backstage-app',
@@ -765,6 +787,15 @@
         (currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/accessibility-studio') === 0)
       );
     }
+    if (product.id === 'help-studio') {
+      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/help-studio') === 0;
+    }
+    if (product.id === 'publishing-studio') {
+      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/publishing-studio') === 0;
+    }
+    if (product.id === 'training-studio') {
+      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/training-studio') === 0;
+    }
     if (product.id === 'launcher-studio') {
       return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/launcher-studio') === 0;
     }
@@ -877,16 +908,18 @@
     style.id = 'rs-network-core-css';
     style.textContent = [
       '[slot="banner"], .bs-banner-slot { display: flex !important; flex-direction: column !important; align-items: stretch !important; width: 100% !important; max-width: 100% !important; position: relative !important; z-index: 1060 !important; overflow: visible !important; }',
-      '.rs-network-bar { display: block !important; width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; flex: 0 0 100% !important; position: relative; z-index: 1055 !important; overflow: visible !important; background-color: #060913 !important; color: #f8fafc !important; border-bottom: 1px solid rgba(148, 163, 184, 0.35) !important; }',
+      '.rs-network-bar { display: block !important; width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; flex: 0 0 100% !important; position: relative; z-index: 1055 !important; overflow: visible !important; background-color: #060913 !important; color: #f8fafc !important; border-bottom: 1px solid rgba(148, 163, 184, 0.32) !important; font-size: 0.72rem; line-height: 1.2; }',
       'html[data-bs-theme="light"] .rs-network-bar, html[data-theme="light"] .rs-network-bar, html[data-color-scheme="light"] .rs-network-bar { background-color: #0b1120 !important; color: #f8fafc !important; border-bottom: 1px solid #1e293b !important; }',
-      '.rs-network-bar-inner, .rs-network-bar > div { width: 100% !important; max-width: none !important; box-sizing: border-box !important; margin: 0 !important; padding: 0.35rem 1.25rem !important; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.35rem 0.65rem; }',
+      '.rs-network-bar-inner, .rs-network-bar > div { width: 100% !important; max-width: none !important; box-sizing: border-box !important; margin: 0 !important; min-height: 28px; padding: 0.15rem 0.9rem !important; display: flex; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 0.25rem 0.5rem; }',
       '.rs-network-bar-inner, .rs-network-links, .rs-network-bar > div, .rs-network-bar > div > ul { overflow: visible !important; }',
-      '.rs-network-label, .rs-network-bar > div > span:first-child { color: #fbbf24 !important; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 700; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; }',
-      '.rs-network-links > li > a, .rs-network-bar > div > ul > li > a { display: inline-flex; align-items: center; gap: 0.25rem; padding: 0.2rem 0.5rem; border-radius: 0.35rem; background-color: transparent !important; color: #f1f5f9 !important; text-decoration: none !important; font-weight: 600; font-size: 0.74rem; border: 1px solid transparent !important; white-space: nowrap; }',
+      '.rs-network-label, .rs-network-bar > div > span:first-child { color: #fbbf24 !important; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 700; font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; }',
+      '@media (min-width: 768px) and (max-width: 1180px) { .rs-network-label, .rs-network-bar > div > span:first-child { display: none !important; } .rs-network-bar-inner, .rs-network-bar > div { justify-content: center; } }',
+      '.rs-network-links, .rs-network-bar > div > ul:not(.rs-network-dropdown-menu) { display: flex; align-items: center; flex-wrap: nowrap; gap: 0.12rem; list-style: none; margin: 0; padding: 0; }',
+      '.rs-network-links > li > a, .rs-network-bar > div > ul > li > a { display: inline-flex; align-items: center; gap: 0.22rem; padding: 0.12rem 0.42rem; border-radius: 0.3rem; background-color: transparent !important; color: #f1f5f9 !important; text-decoration: none !important; font-weight: 600; font-size: 0.72rem; line-height: 1.2; border: 1px solid transparent !important; white-space: nowrap; }',
       '.rs-network-links > li > a:hover, .rs-network-links > li > a:focus-visible, .rs-network-bar > div > ul > li > a:hover, .rs-network-bar > div > ul > li > a:focus-visible { background-color: #1e293b !important; color: #38bdf8 !important; border-color: rgba(56, 189, 248, 0.55) !important; }',
       '.rs-network-links > li > a[aria-current="page"], .rs-network-links > li > a.is-active, .rs-network-bar > div > ul > li > a[aria-current="page"], .rs-network-bar > div > ul > li > a.is-active { background-color: rgba(56, 189, 248, 0.2) !important; color: #38bdf8 !important; border-color: rgba(56, 189, 248, 0.65) !important; font-weight: 700; }',
       '.rs-network-dropdown { position: relative; display: inline-flex; align-items: center; }',
-      '.rs-network-dropdown-toggle { display: inline-flex; align-items: center; gap: 0.28rem; padding: 0.2rem 0.5rem; border-radius: 0.35rem; background: transparent !important; color: #f1f5f9 !important; font-family: inherit; font-weight: 600; font-size: 0.74rem; line-height: 1.3; border: 1px solid transparent !important; cursor: pointer; white-space: nowrap; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease; }',
+      '.rs-network-dropdown-toggle { display: inline-flex; align-items: center; gap: 0.22rem; padding: 0.12rem 0.42rem; border-radius: 0.3rem; background: transparent !important; color: #f1f5f9 !important; font-family: inherit; font-weight: 600; font-size: 0.72rem; line-height: 1.2; border: 1px solid transparent !important; cursor: pointer; white-space: nowrap; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease; }',
       '.rs-network-dropdown-toggle:hover, .rs-network-dropdown-toggle:focus-visible, .rs-network-dropdown.is-open .rs-network-dropdown-toggle { background-color: #1e293b !important; color: #38bdf8 !important; border-color: rgba(56, 189, 248, 0.55) !important; }',
       '.rs-network-dropdown-toggle.is-active { background-color: rgba(56, 189, 248, 0.2) !important; color: #38bdf8 !important; border-color: rgba(56, 189, 248, 0.65) !important; font-weight: 700; }',
       '.rs-network-caret { font-size: 0.65rem; opacity: 0.85; transition: transform 0.15s ease; }',
@@ -938,24 +971,12 @@
       '.rs-memoriam-link { display: inline-flex; align-items: center; gap: 0.3rem; min-block-size: 26px; padding: 0.2rem 0.65rem; border-radius: 999px; background-color: rgba(251, 191, 36, 0.14) !important; color: #fde68a !important; border: 1px solid rgba(251, 191, 36, 0.55) !important; font-size: 0.74rem; font-weight: 700; text-decoration: none !important; white-space: nowrap; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease; }',
       '.rs-memoriam-link:hover, .rs-memoriam-link:focus-visible { background-color: #fbbf24 !important; color: #090d16 !important; border-color: #fbbf24 !important; }',
       '.rs-memoriam-link:focus-visible { outline: 3px solid #38bdf8 !important; outline-offset: 2px !important; }',
-      '@media (max-width: 767.98px) { .rs-memoriam-inner { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 0.5rem; padding: 0.3rem 0.75rem !important; } .rs-memoriam-text { font-size: 0.72rem; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; } .rs-memoriam-sep, .rs-memoriam-quote { display: none !important; } .rs-memoriam-link { padding: 0.16rem 0.55rem; min-block-size: 24px; font-size: 0.7rem; flex-shrink: 0; } .rs-holiday-inner { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 0.45rem; padding: 0.3rem 0.75rem !important; } .rs-holiday-text { font-size: 0.72rem; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; } .rs-holiday-sep, .rs-holiday-message { display: none !important; } }',
-      '.rs-holiday-bar { display: block !important; width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; flex: 0 0 100% !important; background: linear-gradient(90deg, #071e16 0%, #143d2b 35%, #4a121b 72%, #071e16 100%) !important; color: #f8fafc !important; border-bottom: 1px solid rgba(251, 191, 36, 0.55) !important; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 0.78rem; line-height: 1.45; z-index: 1054; position: relative; }',
-      'html[data-bs-theme="light"] .rs-holiday-bar, html[data-theme="light"] .rs-holiday-bar, html[data-color-scheme="light"] .rs-holiday-bar, html.light .rs-holiday-bar { background: linear-gradient(90deg, #0b291e 0%, #164e35 38%, #5c1622 75%, #0b291e 100%) !important; color: #f8fafc !important; border-bottom: 1px solid #b45309 !important; }',
-      '.rs-holiday-inner { width: 100% !important; max-width: none !important; box-sizing: border-box !important; margin: 0 !important; padding: 0.4rem 1.25rem !important; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.45rem 1rem; }',
-      '.rs-holiday-text { margin: 0 !important; padding: 0 !important; color: #f8fafc !important; font-size: 0.78rem; line-height: 1.45; text-wrap: pretty; }',
-      '.rs-holiday-icon { margin-right: 0.35rem; font-size: 0.88rem; }',
-      '.rs-holiday-label { color: #fde68a !important; font-weight: 700; letter-spacing: 0.02em; }',
-      '.rs-holiday-sep { color: #cbd5e1 !important; margin: 0 0.35rem; }',
-      '.rs-holiday-message { color: #f1f5f9 !important; }',
-      '.rs-holiday-actions { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0.45rem; }',
-      '.rs-holiday-link, .rs-holiday-snow-btn { display: inline-flex; align-items: center; gap: 0.3rem; min-block-size: 28px; padding: 0.22rem 0.7rem; border-radius: 999px; font-family: inherit; font-size: 0.74rem; font-weight: 700; line-height: 1.2; text-decoration: none !important; white-space: nowrap; cursor: pointer; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease; }',
-      '.rs-holiday-link { background-color: rgba(251, 191, 36, 0.16) !important; color: #fde68a !important; border: 1px solid rgba(251, 191, 36, 0.65) !important; }',
-      '.rs-holiday-link:hover, .rs-holiday-link:focus-visible { background-color: #fbbf24 !important; color: #090d16 !important; border-color: #fbbf24 !important; }',
-      '.rs-holiday-snow-btn { background-color: rgba(15, 23, 42, 0.72) !important; color: #f8fafc !important; border: 1px solid rgba(226, 232, 240, 0.55) !important; }',
+      '@media (max-width: 767.98px) { .rs-memoriam-inner { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 0.5rem; padding: 0.3rem 0.75rem !important; } .rs-memoriam-text { font-size: 0.72rem; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; } .rs-memoriam-sep, .rs-memoriam-quote { display: none !important; } .rs-memoriam-link { padding: 0.16rem 0.55rem; min-block-size: 24px; font-size: 0.7rem; flex-shrink: 0; } }',
+      '.rs-holiday-bar { display: none !important; }',
+      '.rs-holiday-snow-btn { display: inline-flex; align-items: center; gap: 0.25rem; min-block-size: 22px; padding: 0.12rem 0.5rem; border-radius: 999px; font-family: inherit; font-size: 0.7rem; font-weight: 700; line-height: 1.2; text-decoration: none !important; white-space: nowrap; cursor: pointer; background-color: rgba(15, 23, 42, 0.78) !important; color: #f8fafc !important; border: 1px solid rgba(148, 163, 184, 0.5) !important; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease; }',
       '.rs-holiday-snow-btn:hover, .rs-holiday-snow-btn:focus-visible { background-color: #f8fafc !important; color: #090d16 !important; border-color: #f8fafc !important; }',
-      '.rs-holiday-link:focus-visible, .rs-holiday-snow-btn:focus-visible { outline: 3px solid #38bdf8 !important; outline-offset: 2px !important; }',
-      '@media (forced-colors: active) { .rs-holiday-bar, .rs-memoriam-bar { background: Canvas !important; color: CanvasText !important; border-bottom: 2px solid CanvasText !important; } .rs-holiday-link, .rs-holiday-snow-btn, .rs-memoriam-link { background: ButtonFace !important; color: ButtonText !important; border: 1px solid ButtonText !important; } .rs-snowfall-layer { display: none !important; } }',
-      '@media (max-width: 767.98px) { .rs-holiday-inner { flex-direction: column; align-items: flex-start; gap: 0.4rem; padding: 0.5rem 0.85rem; } }',
+      '.rs-holiday-snow-btn:focus-visible { outline: 3px solid #38bdf8 !important; outline-offset: 2px !important; }',
+      '@media (forced-colors: active) { .rs-memoriam-bar { background: Canvas !important; color: CanvasText !important; border-bottom: 2px solid CanvasText !important; } .rs-holiday-snow-btn, .rs-memoriam-link { background: ButtonFace !important; color: ButtonText !important; border: 1px solid ButtonText !important; } .rs-snowfall-layer { display: none !important; } }',
       '.rs-snowfall-layer { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none !important; user-select: none !important; overflow: hidden; z-index: 9990; contain: strict; }',
       '.rs-snowflake { position: absolute; top: 0; left: var(--rs-flake-x, 50%); width: var(--rs-flake-size, 6px); height: var(--rs-flake-size, 6px); border-radius: 50%; background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(224, 242, 254, 0.72) 65%, rgba(224, 242, 254, 0) 100%); box-shadow: 0 0 4px rgba(15, 23, 42, 0.28); opacity: var(--rs-flake-alpha, 0.72); transform: translate3d(0, -12vh, 0); will-change: transform, opacity; animation: rs-snow-fall var(--rs-flake-dur, 14s) linear var(--rs-flake-delay, 0s) infinite; }',
       'html[data-bs-theme="light"] .rs-snowflake, html[data-theme="light"] .rs-snowflake, html[data-color-scheme="light"] .rs-snowflake, html.light .rs-snowflake { background: radial-gradient(circle, rgba(255, 255, 255, 0.98) 0%, rgba(186, 230, 253, 0.92) 62%, rgba(56, 189, 248, 0.25) 100%); box-shadow: 0 0 4px rgba(14, 116, 144, 0.35); }',
@@ -1162,7 +1183,7 @@
       (isPortfolioGroupActive ? ' is-active' : '') +
       '" aria-expanded="false" aria-controls="rs-dropdown-portfolio">' +
       '<span aria-hidden="true">👔</span>' +
-      '<span>Portfolio &amp; Resume</span>' +
+      '<span>Portfolio</span>' +
       '<span class="rs-network-caret" aria-hidden="true">▾</span>' +
       '</button>' +
       '<ul id="rs-dropdown-portfolio" class="rs-network-dropdown-menu" aria-label="Michael P. Ragsdale Portfolio, Resume & Build Suite">' +
@@ -1374,6 +1395,12 @@
           '"' +
           (isMemoriamPage ? ' aria-current="page"' : '') +
           ' data-no-spa="true">✦ In Memoriam</a></li>'
+      );
+    } else if (isHolidaySeasonActive()) {
+      links.push(
+        '<li><button type="button" class="rs-holiday-snow-btn rs-network-snow-pill" data-rs-snow-toggle="true" aria-pressed="false">' +
+          '<span aria-hidden="true">⏸</span><span>Snow</span>' +
+          '</button></li>'
       );
     }
 
@@ -1593,7 +1620,7 @@
 
     var currentHost = getCurrentHost();
     var currentPath = getCurrentPathname();
-    var stateKey = currentHost + '::' + currentPath;
+    var stateKey = currentHost + '::' + currentPath + '::' + (isHolidaySeasonActive() ? 'hol1' : 'hol0');
 
     var dropdownCount = linksList.querySelectorAll(':scope > li.rs-network-dropdown').length;
     if (dropdownCount < 5 || linksList.getAttribute('data-rs-state') !== stateKey) {
@@ -1801,9 +1828,13 @@
       );
     }).join('');
 
+    var mobileSnowControlHtml = isHolidaySeasonActive()
+      ? '<button type="button" class="rs-holiday-snow-btn rs-network-snow-pill" style="margin-left:auto;" data-rs-snow-toggle="true" aria-pressed="false"><span aria-hidden="true">⏸</span><span>Snow</span></button>'
+      : '';
+
     return (
       '<div class="rs-mobile-network-section" data-rs-breakpoint="' + breakpointAttr + '" role="region" aria-label="RaggieSoft Ecosystem Switcher">' +
-      '<div class="rs-mobile-network-title">✦ Switch RaggieSoft Property</div>' +
+      '<div class="rs-mobile-network-title"><span>✦ Switch RaggieSoft Property</span>' + mobileSnowControlHtml + '</div>' +
       '<ul class="rs-mobile-network-grid">' +
       itemsHtml +
       '</ul>' +
@@ -2277,12 +2308,12 @@
   }
 
   /**
-   * Synchronizes the yearly Holiday Mode across all RaggieSoft web properties:
+   * Synchronizes the yearly Holiday Snowfall Mode across all RaggieSoft web properties:
    * - Toggles `html.rs-holiday-season` + `data-rs-holiday="active"` and dispatches
-   *   `raggiesoft:holidaychange` so host apps (like StoreTrainer's Quantum OS 98
-   *   or The Listening Room) can activate seasonal themes in lockstep.
-   * - Injects `.rs-snowfall-layer` and `.rs-holiday-bar` (with Pause/Play Snow toggle
-   *   and direct link to The Listening Room's Winter & Holiday Showcase).
+   *   `raggiesoft:holidaychange` so host apps (like StoreTrainer's Quantum OS 98)
+   *   can activate seasonal themes in lockstep.
+   * - Injects `.rs-snowfall-layer` and keeps snow controls inline inside `.rs-network-bar`
+   *   (zero extra horizontal banner row and zero holiday music promo!).
    * - Automatically packs everything away on January 2 (`America/New_York`).
    */
   function syncHolidaySeason() {
@@ -2310,99 +2341,17 @@
     ensureSnowfallLayer(active);
     ensureStandalonePwaSnowControl(active);
 
+    /* Remove any legacy `.rs-holiday-bar` DOM nodes so top-of-page vertical height stays minimal! */
     var existingBars = document.querySelectorAll('.rs-holiday-bar');
-    if (!active || isStandalonePwa()) {
-      for (var k = 0; k < existingBars.length; k++) {
-        if (existingBars[k] && existingBars[k].parentNode) {
-          existingBars[k].parentNode.removeChild(existingBars[k]);
-        }
+    for (var k = 0; k < existingBars.length; k++) {
+      if (existingBars[k] && existingBars[k].parentNode) {
+        existingBars[k].parentNode.removeChild(existingBars[k]);
       }
-      if (active) {
-        applySnowPlaybackState();
-      }
-      return;
     }
 
-    var networkBar = document.querySelector('.rs-network-bar');
-    if (!networkBar && document.querySelector('mpr-root, app-root')) {
+    if (active) {
       applySnowPlaybackState();
-      return;
     }
-
-    var currentHost = getCurrentHost();
-    var greetingLabel = 'Happy Holidays from RaggieSoft';
-    var greetingMessage = 'Celebrate the season with winter stories and symphonic holiday music.';
-    var musicHref = 'https://music.raggiesoft.com/#holiday-music-showcase-heading';
-    var musicLabel = 'Winter Soundtrack';
-    var musicArrow = '→';
-
-    /* Tailor the seasonal greeting message slightly to match the property's personality. */
-    if (currentHost === 'storetrainer.raggiesoft.com') {
-      greetingLabel = 'Happy Holidays from RaggieSoft';
-      greetingMessage = 'Quantum OS 98 Holiday Desktop Edition is active for the season.';
-    } else if (currentHost === 'michaelpragsdale.com') {
-      greetingLabel = 'Happy Holidays from Michael P. Ragsdale';
-      greetingMessage = 'Wishing you a peaceful winter season and a wonderful New Year.';
-    } else if (currentHost === 'music.raggiesoft.com') {
-      greetingMessage = 'Stream instrumental winter symphonies from The Arctic Symphony Project.';
-      musicHref = '#holiday-music-showcase-heading';
-      musicArrow = '↓';
-    }
-
-    var ribbon;
-    if (existingBars.length > 0) {
-      for (var m = 1; m < existingBars.length; m++) {
-        if (existingBars[m] && existingBars[m].parentNode) {
-          existingBars[m].parentNode.removeChild(existingBars[m]);
-        }
-      }
-      ribbon = existingBars[0];
-    } else {
-      ribbon = document.createElement('div');
-      ribbon.className = 'rs-holiday-bar';
-      ribbon.setAttribute('role', 'region');
-      ribbon.setAttribute('aria-label', 'Seasonal Holiday Greeting & Snow Controls');
-    }
-
-    ribbon.innerHTML =
-      '<div class="rs-holiday-inner">' +
-      '<p class="rs-holiday-text">' +
-      '<span class="rs-holiday-icon" aria-hidden="true">🎄</span>' +
-      '<strong class="rs-holiday-label">' + greetingLabel + '</strong>' +
-      '<span class="rs-holiday-sep" aria-hidden="true">—</span>' +
-      '<span class="rs-holiday-message">' + greetingMessage + '</span>' +
-      '</p>' +
-      '<div class="rs-holiday-actions">' +
-      '<a href="' + musicHref + '" class="rs-holiday-link"' +
-      (currentHost === 'music.raggiesoft.com' ? '' : ' data-no-spa="true"') +
-      '>' +
-      '<span aria-hidden="true">🎧</span>' +
-      '<span>' + musicLabel + '</span>' +
-      '<span aria-hidden="true">' + musicArrow + '</span>' +
-      '</a>' +
-      '<button type="button" class="rs-holiday-snow-btn" data-rs-snow-toggle="true" aria-pressed="false">' +
-      '<span aria-hidden="true">⏸</span><span>Pause Snow</span>' +
-      '</button>' +
-      '</div>' +
-      '</div>';
-
-    if (networkBar && networkBar.parentNode) {
-      if (networkBar.nextElementSibling !== ribbon) {
-        if (networkBar.nextSibling) {
-          networkBar.parentNode.insertBefore(ribbon, networkBar.nextSibling);
-        } else {
-          networkBar.parentNode.appendChild(ribbon);
-        }
-      }
-    } else if (!ribbon.parentNode) {
-      if (document.body.firstChild) {
-        document.body.insertBefore(ribbon, document.body.firstChild);
-      } else {
-        document.body.appendChild(ribbon);
-      }
-    }
-
-    applySnowPlaybackState();
   }
 
   /**

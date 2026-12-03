@@ -226,121 +226,36 @@ html[data-color-scheme="light"] .rs-memoriam-bar {
 }
 
 /* ==========================================================================
-   0B. Yearly Automatic Holiday Season Ribbon & Compositor Snowfall
+   0B. Yearly Automatic Holiday Season Snowfall & Inline Snow Toggle Pill
        Active Black Friday (Nov 29 in 2026) through New Year's Day (packs away Jan 2)
    ==========================================================================
-   Evergreen-to-cranberry gradient bar containing the "Winter Soundtrack" link
-   and accessible "Pause Snow / Play Snow" toggle button (`aria-pressed`).
+   Compact accessible "Pause Snow / Play Snow" toggle button (`aria-pressed`)
+   rendered inline inside `.rs-network-bar` (desktop), `.rs-mobile-network-title`
+   (mobile drawer), and `#rs-pwa-snow-fab` (standalone PWAs)—zero extra top bar!
    ========================================================================== */
 .rs-holiday-bar {
-  display: block !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  box-sizing: border-box !important;
-  flex: 0 0 100% !important;
-  background: linear-gradient(90deg, #062217 0%, #0f3926 52%, #4c0d19 100%) !important;
-  color: #f8fafc !important;
-  border-bottom: 1px solid rgba(251, 191, 36, 0.5) !important;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  font-size: 0.78rem;
-  line-height: 1.45;
-  z-index: 1054;
-  position: relative;
+  display: none !important;
 }
 
-html[data-bs-theme="light"] .rs-holiday-bar,
-html[data-theme="light"] .rs-holiday-bar,
-html[data-color-scheme="light"] .rs-holiday-bar {
-  background: linear-gradient(90deg, #07291b 0%, #11422c 52%, #59101e 100%) !important;
-  color: #f8fafc !important;
-  border-bottom: 1px solid #b45309 !important;
-}
-
-.rs-holiday-inner {
-  width: 100% !important;
-  max-width: none !important;
-  box-sizing: border-box !important;
-  margin: 0 !important;
-  padding: 0.4rem 1.25rem !important;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.45rem 1rem;
-}
-
-.rs-holiday-text {
-  margin: 0 !important;
-  padding: 0 !important;
-  color: #f8fafc !important;
-  font-size: 0.78rem;
-  line-height: 1.45;
-  text-wrap: pretty;
-}
-
-.rs-holiday-icon {
-  margin-right: 0.35rem;
-  font-size: 0.88rem;
-}
-
-.rs-holiday-label {
-  color: #fde68a !important;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-}
-
-.rs-holiday-sep {
-  color: #cbd5e1 !important;
-  margin: 0 0.35rem;
-}
-
-.rs-holiday-message {
-  color: #f1f5f9 !important;
-}
-
-.rs-holiday-actions {
-  display: inline-flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-}
-
-/* Shared pill geometry for both the `<a>` soundtrack link and `<button>` snow toggle. */
-.rs-holiday-link,
+/* Compact pill geometry for the `<button class="rs-holiday-snow-btn">` snow toggle. */
 .rs-holiday-snow-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.3rem;
-  min-block-size: 28px;
-  padding: 0.22rem 0.7rem;
+  gap: 0.25rem;
+  min-block-size: 22px;
+  padding: 0.12rem 0.5rem;
   border-radius: 999px;
   font-family: inherit;
-  font-size: 0.74rem;
+  font-size: 0.7rem;
   font-weight: 700;
   line-height: 1.2;
   text-decoration: none !important;
   white-space: nowrap;
   cursor: pointer;
-  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-}
-
-.rs-holiday-link {
-  background-color: rgba(251, 191, 36, 0.16) !important;
-  color: #fde68a !important;
-  border: 1px solid rgba(251, 191, 36, 0.65) !important;
-}
-
-.rs-holiday-link:hover,
-.rs-holiday-link:focus-visible {
-  background-color: #fbbf24 !important;
-  color: #090d16 !important;
-  border-color: #fbbf24 !important;
-}
-
-.rs-holiday-snow-btn {
-  background-color: rgba(15, 23, 42, 0.72) !important;
+  background-color: rgba(15, 23, 42, 0.78) !important;
   color: #f8fafc !important;
-  border: 1px solid rgba(226, 232, 240, 0.55) !important;
+  border: 1px solid rgba(148, 163, 184, 0.5) !important;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
 .rs-holiday-snow-btn:hover,
@@ -350,7 +265,6 @@ html[data-color-scheme="light"] .rs-holiday-bar {
   border-color: #f8fafc !important;
 }
 
-.rs-holiday-link:focus-visible,
 .rs-holiday-snow-btn:focus-visible {
   outline: 3px solid #38bdf8 !important;
   outline-offset: 2px !important;
@@ -362,13 +276,11 @@ html[data-color-scheme="light"] .rs-holiday-bar {
  * `ButtonFace`, `ButtonText`) honors the user's exact OS contrast colors and hides
  * decorative falling snow so text stays 100% crisp! */
 @media (forced-colors: active) {
-  .rs-holiday-bar,
   .rs-memoriam-bar {
     background: Canvas !important;
     color: CanvasText !important;
     border-bottom: 2px solid CanvasText !important;
   }
-  .rs-holiday-link,
   .rs-holiday-snow-btn,
   .rs-memoriam-link {
     background: ButtonFace !important;
@@ -377,45 +289,6 @@ html[data-color-scheme="light"] .rs-holiday-bar {
   }
   .rs-snowfall-layer {
     display: none !important;
-  }
-}
-
-/* Compact single-row seasonal greeting on phone viewports (< 768px). */
-@media (max-width: 767.98px) {
-  .rs-holiday-inner {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: nowrap;
-    gap: 0.45rem;
-    padding: 0.3rem 0.75rem !important;
-  }
-
-  .rs-holiday-text {
-    font-size: 0.72rem;
-    line-height: 1.25;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    min-width: 0;
-  }
-
-  .rs-holiday-sep,
-  .rs-holiday-message {
-    display: none !important;
-  }
-
-  .rs-holiday-actions {
-    flex-wrap: nowrap;
-    flex-shrink: 0;
-    gap: 0.3rem;
-  }
-
-  .rs-holiday-link,
-  .rs-holiday-snow-btn {
-    padding: 0.16rem 0.5rem;
-    min-block-size: 24px;
-    font-size: 0.68rem;
   }
 }
 
@@ -525,10 +398,10 @@ html.rs-tab-hidden .rs-snowflake {
   flex: 0 0 100% !important;
   background-color: #060913 !important;
   color: #f8fafc !important;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.35) !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.32) !important;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  font-size: 0.76rem;
-  line-height: 1.3;
+  font-size: 0.72rem;
+  line-height: 1.2;
   z-index: 1055;
   position: relative;
 }
@@ -541,33 +414,47 @@ html[data-color-scheme="light"] .rs-network-bar {
   border-bottom: 1px solid #1e293b !important;
 }
 
-/* Full-width fluid flex container aligning the left `"RAGGIESOFT NETWORK"` badge with the right link list. */
+/* Slim single-row desktop container (~28px tall) aligning the left `"RAGGIESOFT NETWORK"` badge with the right link list. */
 .rs-network-bar-inner,
 .rs-network-bar > div {
   width: 100% !important;
   max-width: none !important;
   box-sizing: border-box !important;
   margin: 0 !important;
-  padding: 0.35rem 1.25rem !important;
+  min-height: 28px;
+  padding: 0.15rem 0.9rem !important;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.35rem 0.65rem;
+  flex-wrap: nowrap;
+  gap: 0.25rem 0.5rem;
 }
 
 .rs-network-label,
 .rs-network-bar > div > span:first-child {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-weight: 700;
-  font-size: 0.7rem;
+  font-size: 0.66rem;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   color: #fbbf24 !important;
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.28rem;
   white-space: nowrap;
+}
+
+/* Hide the decorative left label on narrower laptop/tablet widths (`768px..1180px`)
+ * so the 10 network links + snow toggle stay on ONE single 28px row without wrapping! */
+@media (min-width: 768px) and (max-width: 1180px) {
+  .rs-network-label,
+  .rs-network-bar > div > span:first-child {
+    display: none !important;
+  }
+  .rs-network-bar-inner,
+  .rs-network-bar > div {
+    justify-content: center;
+  }
 }
 
 /* Horizontal list of top-level property links & dropdown triggers (excluding nested dropdown menus). */
@@ -575,8 +462,8 @@ html[data-color-scheme="light"] .rs-network-bar {
 .rs-network-bar > div > ul:not(.rs-network-dropdown-menu) {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 0.2rem 0.3rem;
+  flex-wrap: nowrap;
+  gap: 0.12rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -586,14 +473,15 @@ html[data-color-scheme="light"] .rs-network-bar {
 .rs-network-bar > div > ul > li > a {
   display: inline-flex;
   align-items: center;
-  gap: 0.25rem;
-  padding: 0.2rem 0.5rem;
-  border-radius: 0.35rem;
+  gap: 0.22rem;
+  padding: 0.12rem 0.42rem;
+  border-radius: 0.3rem;
   background-color: transparent !important;
   color: #f1f5f9 !important;
   text-decoration: none !important;
   font-weight: 600;
-  font-size: 0.74rem;
+  font-size: 0.72rem;
+  line-height: 1.2;
   border: 1px solid transparent !important;
   transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
   white-space: nowrap;
@@ -660,15 +548,15 @@ html[data-color-scheme="light"] .rs-network-bar {
 .rs-network-dropdown-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 0.28rem;
-  padding: 0.2rem 0.5rem;
-  border-radius: 0.35rem;
+  gap: 0.22rem;
+  padding: 0.12rem 0.42rem;
+  border-radius: 0.3rem;
   background: transparent;
   color: #e2e8f0 !important;
   font-family: inherit;
   font-weight: 600;
-  font-size: 0.74rem;
-  line-height: 1.3;
+  font-size: 0.72rem;
+  line-height: 1.2;
   border: 1px solid transparent;
   cursor: pointer;
   white-space: nowrap;
