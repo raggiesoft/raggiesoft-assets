@@ -8,7 +8,7 @@
         "first_route": "/raggiesoft-books/books/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars/movement-i-the-cage-industrial-park-road-subterranean-silo-alpha/industrial-park-road-subterranean-silo-alpha",
         "folder": "ad-astra",
         "hide": false,
-        "content_revision": "5e65006bacdb",
+        "content_revision": "fb77a197f40b",
         "ebook_sizes": {
             "epub": "3.8 MB",
             "pdf": "2.1 MB",
@@ -19,7 +19,7 @@
             "pdf_bytes": 2159999,
             "text_epub_bytes": 83457,
             "text_pdf_bytes": 262204,
-            "package_7z_bytes": 67713
+            "package_7z_bytes": 67706
         },
         "illustration_count": 13,
         "story_arc_count": 0,
@@ -52,7 +52,7 @@
         "first_route": "/raggiesoft-books/books/aethel/era-1-the-age-of-myth/book-i-the-silver-sun/part-1-chapter-1-the-architect-s-lesson",
         "folder": "aethel",
         "hide": false,
-        "content_revision": "638d3bdea257",
+        "content_revision": "0952f804cfb6",
         "ebook_sizes": {
             "epub": "295 KB",
             "pdf": "838 KB",
@@ -63,7 +63,7 @@
             "pdf_bytes": 858099,
             "text_epub_bytes": 301659,
             "text_pdf_bytes": 858099,
-            "package_7z_bytes": 228940
+            "package_7z_bytes": 228933
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -90,26 +90,26 @@
     {
         "slug": "alex-chloe",
         "title": "Beyond Words",
-        "short_description": "A lifelong coming-of-age journey tracing the unbreakable bond between Alex, his cousin Megan, and Chlo\u00e9.",
-        "description": "A lifelong coming-of-age journey of resilience, connection, and found family\u2014tracing childhood best friends Alex Miller and Chlo\u00e9 Mason whose bond grows across a lifetime alongside his fiercely loyal cousin Megan Carter.",
+        "short_description": "A lifelong Story Crossroads journey tracing the unbreakable bond between Alex, his cousin Megan, and Chlo\u00e9.",
+        "description": "A lifelong coming-of-age Story Crossroads interactive novel of resilience, connection, and found family\u2014tracing childhood best friends Alex Miller and Chlo\u00e9 Mason whose bond grows across six decades alongside his fiercely loyal cousin Megan Carter, with six Crossroads signposts letting you shape their road from Virginia Beach to Puget Sound and the Eastern Townships of Qu\u00e9bec.",
         "image": "/raggiesoft-books/images/covers/2x3/alex-chloe.jpg",
         "first_route": "/raggiesoft-books/books/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
         "folder": "alex-chloe",
         "hide": false,
-        "content_revision": "e333b402f9cb",
+        "content_revision": "d88dda922149",
         "ebook_sizes": {
-            "epub": "19.2 MB",
-            "pdf": "22.4 MB",
-            "text_epub": "647 KB",
-            "text_pdf": "1.7 MB",
-            "package_7z": "460 KB",
-            "epub_bytes": 20127976,
-            "pdf_bytes": 23465499,
-            "text_epub_bytes": 662216,
-            "text_pdf_bytes": 1794908,
-            "package_7z_bytes": 471042
+            "epub": "23.1 MB",
+            "pdf": "26.7 MB",
+            "text_epub": "754 KB",
+            "text_pdf": "1.9 MB",
+            "package_7z": "519 KB",
+            "epub_bytes": 24180352,
+            "pdf_bytes": 28008779,
+            "text_epub_bytes": 772100,
+            "text_pdf_bytes": 2007749,
+            "package_7z_bytes": 531010
         },
-        "illustration_count": 27,
+        "illustration_count": 33,
         "story_arc_count": 3,
         "story_arcs": [
             {
@@ -119,16 +119,16 @@
                 "backstage_playlist_slug": "alex-chloe-alex-megan-chloe-foundations-and-sanctuary",
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-alex-megan-chloe-foundations-and-sanctuary/",
                 "title": "The Three Musketeers: Childhood, Summer of 1999 & Surviving the Storm",
-                "subtitle": "1990\u20132005 \u2022 'He's My Cuz,' Lisa Court, Northwood High, The Kent Rescue & Coming Home",
-                "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, Chlo\u00e9's daring French-coded rescue of Alex from Kent, Washington, and their two alternate Fall 2003 'What If?' timelines.",
+                "subtitle": "1990\u20132005 \u2022 'He's My Cuz,' Lisa Court, Northwood High, Story Crossroads & Coming Home",
+                "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, senior-year college Crossroads, and Fall 2003 turning points across Virginia and Puget Sound.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                 "start_url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting?arc=alex-megan-chloe-foundations-and-sanctuary",
-                "part_count": 19,
-                "backstage_count": 3,
+                "part_count": 21,
+                "backstage_count": 1,
                 "stop_count": 22,
-                "word_count": 54568,
-                "reading_minutes": 219,
-                "reading_hours": 3.6
+                "word_count": 55356,
+                "reading_minutes": 222,
+                "reading_hours": 3.7
             },
             {
                 "slug": "two-beanies-and-a-toque-cross-border-saga",
@@ -137,16 +137,16 @@
                 "backstage_playlist_slug": "alex-chloe-two-beanies-and-a-toque-cross-border-saga",
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-two-beanies-and-a-toque-cross-border-saga/",
                 "title": "Two Beanies and a Toque: Rue Canusa, Stanstead & Sixty Years of Rivalry",
-                "subtitle": "2000\u20132060s \u2022 Split-Nation Library, Golden Goal 2010, Stanstead Wedding, Brawlers Payback & Eternity",
-                "description": "Experience every cross-border milestone uniting New England and the Eastern Townships of Qu\u00e9bec: straddling the 45th Parallel on Rue Canusa, smuggling Koko-Kapsels stories, losing the 2010 overtime hockey bet at Montr\u00e9al-Trudeau Preclearance, dancing eye-to-eye at Le Manoir Massawippi, dressing Chlo\u00e9 in black-and-gold for Boston's 2011 victory parade, and settling 'beanie versus toque' in eternity.",
+                "subtitle": "2000\u20132057 \u2022 Split-Nation Library, Golden Goal 2010, Stanstead Wedding, Brawlers Payback & Eternity",
+                "description": "Experience every cross-border milestone uniting New England and the Eastern Townships of Qu\u00e9bec: straddling the 45th Parallel on Rue Canusa, smuggling Koko-Kapsels stories, the 2010 overtime hockey bet Crossroads at Montr\u00e9al-Trudeau Preclearance, dancing eye-to-eye at Le Manoir Massawippi, dressing Chlo\u00e9 in black-and-gold for Boston's 2011 victory parade, and settling 'beanie versus toque' in eternity.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                 "start_url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries?arc=two-beanies-and-a-toque-cross-border-saga",
-                "part_count": 19,
+                "part_count": 21,
                 "backstage_count": 1,
-                "stop_count": 20,
-                "word_count": 52921,
-                "reading_minutes": 212,
-                "reading_hours": 3.5
+                "stop_count": 22,
+                "word_count": 53993,
+                "reading_minutes": 216,
+                "reading_hours": 3.6
             },
             {
                 "slug": "standing-tall-and-echo-bridge-axon",
@@ -155,34 +155,34 @@
                 "backstage_playlist_slug": "alex-chloe-standing-tall-and-echo-bridge-axon",
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-standing-tall-and-echo-bridge-axon/",
                 "title": "Standing Tall & Echo Bridge Axon: Engineering Accessibility Without Compromise",
-                "subtitle": "1998\u20132030 \u2022 Delivery Day, Custom KeyScript Vows, The Lynnwood Sanctuary & Rejecting Pinnacle",
-                "description": "Trace Alex Miller's journey from teenaged level-editor tinkerer to CEO of Echo Bridge, LLC\u2014rising to his feet for the first time in his Quantum Glide standing power chair, scripting custom bilingual wedding vows, building the Lynnwood Discovery and Care Center with Chlo\u00e9 and Megan, and delivering an unforgettable refusal to the insurer that once denied his voice.",
+                "subtitle": "1998\u20132032 \u2022 Delivery Day, Custom KeyScript Vows, The Lynnwood Sanctuary & Answering Pinnacle",
+                "description": "Trace Alex Miller's journey from teenaged level-editor tinkerer to CEO of Echo Bridge, LLC\u2014rising to his feet for the first time in his Quantum Glide standing power chair, scripting custom bilingual wedding vows, building the Lynnwood Discovery and Care Center with Chlo\u00e9 and Megan, and choosing at the 2028 Story Crossroads how Echo Bridge answers the insurer that once denied his voice.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                 "start_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=standing-tall-and-echo-bridge-axon",
-                "part_count": 19,
+                "part_count": 20,
                 "backstage_count": 1,
-                "stop_count": 20,
-                "word_count": 40896,
+                "stop_count": 21,
+                "word_count": 40897,
                 "reading_minutes": 164,
                 "reading_hours": 2.7
             }
         ],
         "word_stats": {
-            "story_word_count": 270890,
-            "lore_word_count": 6774,
-            "combined_word_count": 277664,
-            "story_page_count": 985,
-            "combined_page_count": 1010,
-            "reading_hours": 18.1,
-            "reading_minutes": 1084,
-            "novel_equivalent": 3,
+            "story_word_count": 293286,
+            "lore_word_count": 5203,
+            "combined_word_count": 298489,
+            "story_page_count": 1066,
+            "combined_page_count": 1085,
+            "reading_hours": 19.6,
+            "reading_minutes": 1173,
+            "novel_equivalent": 3.3,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "3.0\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
+            "benchmark_note": "3.3\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
             "era_count": 19,
-            "chapter_count": 71,
-            "part_count": 117,
-            "illustration_count": 27,
+            "chapter_count": 83,
+            "part_count": 134,
+            "illustration_count": 33,
             "story_arc_count": 3
         }
     },
@@ -195,7 +195,7 @@
         "first_route": "/raggiesoft-books/books/apex-fall-of-earth/wyatt-s-prologue/wyatt-expendable-assets/part-1-the-deep-end-mid-october-2044-the-washroom",
         "folder": "apex-fall-of-earth",
         "hide": false,
-        "content_revision": "233525e4c5da",
+        "content_revision": "4e683e883cfb",
         "ebook_sizes": {
             "epub": "589 KB",
             "pdf": "1.7 MB",
@@ -206,7 +206,7 @@
             "pdf_bytes": 1745890,
             "text_epub_bytes": 602944,
             "text_pdf_bytes": 1745890,
-            "package_7z_bytes": 422442
+            "package_7z_bytes": 422450
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -239,7 +239,7 @@
         "first_route": "/raggiesoft-books/books/ashley-tower/book-1-the-ascent/chapter-1-the-gathering-storm-tuesday-february-9-2021/best-laid-plans-7-30-pm-the-ten-o-clock-news-10-00-pm",
         "folder": "ashley-tower",
         "hide": false,
-        "content_revision": "913e23efe0b8",
+        "content_revision": "594936064f7e",
         "ebook_sizes": {
             "epub": "82 KB",
             "pdf": "235 KB",
@@ -250,7 +250,7 @@
             "pdf_bytes": 240591,
             "text_epub_bytes": 83733,
             "text_pdf_bytes": 240591,
-            "package_7z_bytes": 68193
+            "package_7z_bytes": 68199
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -283,7 +283,7 @@
         "first_route": "/raggiesoft-books/books/aubrie/the-eleventh-child-the-virginia-beach-years/the-ninth-grade-loophole-the-quiet-corner/part-1-the-ninth-grade-loophole-the-opt-out-stamp",
         "folder": "aubrie",
         "hide": false,
-        "content_revision": "41818e57bab5",
+        "content_revision": "4bfc20d639d6",
         "ebook_sizes": {
             "epub": "66 MB",
             "pdf": "54.7 MB",
@@ -294,7 +294,7 @@
             "pdf_bytes": 57382269,
             "text_epub_bytes": 0,
             "text_pdf_bytes": 5143933,
-            "package_7z_bytes": 726423
+            "package_7z_bytes": 726428
         },
         "illustration_count": 72,
         "story_arc_count": 2,
@@ -408,7 +408,7 @@
         "first_route": "/raggiesoft-books/books/bob-emily/life-without-a-father/the-longest-day/the-final-promise-a-new-plan-of-action",
         "folder": "bob-emily",
         "hide": false,
-        "content_revision": "b33b6c3e5bb6",
+        "content_revision": "dfd97e404943",
         "ebook_sizes": {
             "epub": "84 KB",
             "pdf": "229 KB",
@@ -419,7 +419,7 @@
             "pdf_bytes": 234787,
             "text_epub_bytes": 85521,
             "text_pdf_bytes": 234787,
-            "package_7z_bytes": 63706
+            "package_7z_bytes": 63708
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -452,7 +452,7 @@
         "first_route": "/raggiesoft-books/books/cedar-run/episode-1-past-the-back-fence/chapter-1-first-night-without-shouting/part-1-five-miles-past-the-wire",
         "folder": "cedar-run",
         "hide": false,
-        "content_revision": "d7541da143bc",
+        "content_revision": "9d9f3e35a3b4",
         "ebook_sizes": {
             "epub": "2.4 MB",
             "pdf": "1.1 MB",
@@ -463,7 +463,7 @@
             "pdf_bytes": 1181987,
             "text_epub_bytes": 31203,
             "text_pdf_bytes": 77363,
-            "package_7z_bytes": 20936
+            "package_7z_bytes": 20932
         },
         "illustration_count": 6,
         "story_arc_count": 0,
@@ -496,7 +496,7 @@
         "first_route": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-1-the-approach-ndash-friday-april-23-1999/anomalies",
         "folder": "crimson-node",
         "hide": false,
-        "content_revision": "c5556bd32cc2",
+        "content_revision": "237a60a89dda",
         "ebook_sizes": {
             "epub": "20 MB",
             "pdf": "20.2 MB",
@@ -507,7 +507,7 @@
             "pdf_bytes": 21143357,
             "text_epub_bytes": 55608,
             "text_pdf_bytes": 168226,
-            "package_7z_bytes": 45144
+            "package_7z_bytes": 45137
         },
         "illustration_count": 9,
         "story_arc_count": 0,
@@ -540,7 +540,7 @@
         "first_route": "/raggiesoft-books/books/drew/book-1-the-hospital-year/chapter-1-the-dojang-incident/part-1-the-core-check-unannounced-arrival",
         "folder": "drew",
         "hide": false,
-        "content_revision": "60c2dde715a7",
+        "content_revision": "89fecd1e5cb6",
         "ebook_sizes": {
             "epub": "72 KB",
             "pdf": "201 KB",
@@ -551,7 +551,7 @@
             "pdf_bytes": 206039,
             "text_epub_bytes": 74019,
             "text_pdf_bytes": 206039,
-            "package_7z_bytes": 57790
+            "package_7z_bytes": 57791
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -672,7 +672,7 @@
         "first_route": "/raggiesoft-books/books/heather/scales-tails-and-safe-people/saturday-pretzel-day-the-empty-shelf-the-boy-without-a-phone-bridge/part-1-the-empty-pretzel-table-the-oak-frame-off-the-shelf-why-wesley-blew-up",
         "folder": "heather",
         "hide": false,
-        "content_revision": "b29c68137b40",
+        "content_revision": "b13e7783cb9a",
         "ebook_sizes": {
             "epub": "717 KB",
             "pdf": "767 KB",
@@ -683,7 +683,7 @@
             "pdf_bytes": 785826,
             "text_epub_bytes": 15393,
             "text_pdf_bytes": 47154,
-            "package_7z_bytes": 13885
+            "package_7z_bytes": 13884
         },
         "illustration_count": 2,
         "story_arc_count": 1,
@@ -735,7 +735,7 @@
         "first_route": "/raggiesoft-books/books/jack-sarah/life-at-fairlawn/the-end-of-a-war/the-discovery-the-alliance",
         "folder": "jack-sarah",
         "hide": false,
-        "content_revision": "575b9b497809",
+        "content_revision": "aeb93183628d",
         "ebook_sizes": {
             "epub": "185 KB",
             "pdf": "3.2 MB",
@@ -746,7 +746,7 @@
             "pdf_bytes": 3364801,
             "text_epub_bytes": 189364,
             "text_pdf_bytes": 3364804,
-            "package_7z_bytes": 144801
+            "package_7z_bytes": 144799
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -779,7 +779,7 @@
         "first_route": "/raggiesoft-books/books/julian/era-1-the-winter-palace-the-breach-spring-december-1996/foreign-language/the-8th-grade-iep-meeting",
         "folder": "julian",
         "hide": false,
-        "content_revision": "3608a89d0741",
+        "content_revision": "2844f44ea465",
         "ebook_sizes": {
             "epub": "166 KB",
             "pdf": "471 KB",
@@ -790,7 +790,7 @@
             "pdf_bytes": 482428,
             "text_epub_bytes": 169681,
             "text_pdf_bytes": 482428,
-            "package_7z_bytes": 126128
+            "package_7z_bytes": 126133
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -823,7 +823,7 @@
         "first_route": "/raggiesoft-books/books/katie/early-childhood/the-great-afternoon/cartoons-are-for-life-the-secret-password-the-afternoon-sanctuary",
         "folder": "katie",
         "hide": false,
-        "content_revision": "8e1018ccfeec",
+        "content_revision": "c616265efcff",
         "ebook_sizes": {
             "epub": "62.2 MB",
             "pdf": "60.8 MB",
@@ -834,7 +834,7 @@
             "pdf_bytes": 63772245,
             "text_epub_bytes": 749367,
             "text_pdf_bytes": 2037744,
-            "package_7z_bytes": 565884
+            "package_7z_bytes": 565885
         },
         "illustration_count": 135,
         "story_arc_count": 4,
@@ -940,7 +940,7 @@
         "first_route": "/raggiesoft-books/books/luna-leo/early-years/birthday-morning-and-the-grandparents-arrival/birthday-morning-and-the-grandparents-arrival-birthday-cake-and-sweet-memories-on-ludlow-road",
         "folder": "luna-leo",
         "hide": false,
-        "content_revision": "bb72f46db686",
+        "content_revision": "9cac51581af9",
         "ebook_sizes": {
             "epub": "10 MB",
             "pdf": "11.6 MB",
@@ -951,7 +951,7 @@
             "pdf_bytes": 12128201,
             "text_epub_bytes": 784847,
             "text_pdf_bytes": 2322077,
-            "package_7z_bytes": 561891
+            "package_7z_bytes": 561902
         },
         "illustration_count": 3,
         "story_arc_count": 0,
@@ -1028,7 +1028,7 @@
         "first_route": "/raggiesoft-books/books/meredith/book-4-the-vanguard/chapter-1-the-first-drop-off/part-1-the-garage-barracks-the-color-correction",
         "folder": "meredith",
         "hide": false,
-        "content_revision": "172181af1344",
+        "content_revision": "31d8100d042f",
         "ebook_sizes": {
             "epub": "40 KB",
             "pdf": "119 KB",
@@ -1039,7 +1039,7 @@
             "pdf_bytes": 121729,
             "text_epub_bytes": 41112,
             "text_pdf_bytes": 121729,
-            "package_7z_bytes": 32518
+            "package_7z_bytes": 32520
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1116,7 +1116,7 @@
         "first_route": "/raggiesoft-books/books/nichole/elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch",
         "folder": "nichole",
         "hide": false,
-        "content_revision": "f1782e7d41ef",
+        "content_revision": "8b8bc21c389c",
         "ebook_sizes": {
             "epub": "444 KB",
             "pdf": "1.2 MB",
@@ -1127,7 +1127,7 @@
             "pdf_bytes": 1267657,
             "text_epub_bytes": 454825,
             "text_pdf_bytes": 1267657,
-            "package_7z_bytes": 328527
+            "package_7z_bytes": 328540
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1160,7 +1160,7 @@
         "first_route": "/raggiesoft-books/books/paige/freshman-year/band-camp/part-1-the-downbeat-rocket-burger",
         "folder": "paige",
         "hide": false,
-        "content_revision": "48bbfb907b78",
+        "content_revision": "ed55afa6f2a5",
         "ebook_sizes": {
             "epub": "495 KB",
             "pdf": "1.4 MB",
@@ -1171,7 +1171,7 @@
             "pdf_bytes": 1444112,
             "text_epub_bytes": 507229,
             "text_pdf_bytes": 1444112,
-            "package_7z_bytes": 370517
+            "package_7z_bytes": 370526
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1204,7 +1204,7 @@
         "first_route": "/raggiesoft-books/books/pebble-borrow/the-motel-on-the-highway/the-threshold/out-of-the-storm",
         "folder": "pebble-borrow",
         "hide": false,
-        "content_revision": "f441139e1d97",
+        "content_revision": "daea1c1544c1",
         "ebook_sizes": {
             "epub": "137 KB",
             "pdf": "386 KB",
@@ -1215,7 +1215,7 @@
             "pdf_bytes": 395026,
             "text_epub_bytes": 140527,
             "text_pdf_bytes": 395026,
-            "package_7z_bytes": 111918
+            "package_7z_bytes": 111919
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1248,7 +1248,7 @@
         "first_route": "/raggiesoft-books/books/quantum-directive-1-jessica/currents-and-crosswinds/an-ordinary-july/part-1-day-to-day-at-quantum-providence-to-boston",
         "folder": "quantum-directive-1-jessica",
         "hide": false,
-        "content_revision": "d3b60807be63",
+        "content_revision": "c9f436ad99c2",
         "ebook_sizes": {
             "epub": "85 KB",
             "pdf": "250 KB",
@@ -1259,7 +1259,7 @@
             "pdf_bytes": 256451,
             "text_epub_bytes": 87024,
             "text_pdf_bytes": 256451,
-            "package_7z_bytes": 70718
+            "package_7z_bytes": 70720
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1292,7 +1292,7 @@
         "first_route": "/raggiesoft-books/books/quantum-directive-2-kelly/the-anchor/a-fork-in-the-road/the-bulletin-board-pager-code-005-1",
         "folder": "quantum-directive-2-kelly",
         "hide": false,
-        "content_revision": "0e708a64feb8",
+        "content_revision": "97ee09e854e0",
         "ebook_sizes": {
             "epub": "77 KB",
             "pdf": "5.3 MB",
@@ -1303,7 +1303,7 @@
             "pdf_bytes": 5511079,
             "text_epub_bytes": 79019,
             "text_pdf_bytes": 5511078,
-            "package_7z_bytes": 61366
+            "package_7z_bytes": 61368
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1336,7 +1336,7 @@
         "first_route": "/raggiesoft-books/books/quantum-directive-3-casey/book-1-the-george-wythe-expedition/chapter-1-the-northern-regional/departing-npn-the-crown-burger-debrief",
         "folder": "quantum-directive-3-casey",
         "hide": false,
-        "content_revision": "c1cf336886a7",
+        "content_revision": "feb2ae60ade5",
         "ebook_sizes": {
             "epub": "5.1 MB",
             "pdf": "4.8 MB",
@@ -1347,7 +1347,7 @@
             "pdf_bytes": 5056921,
             "text_epub_bytes": 407463,
             "text_pdf_bytes": 1261860,
-            "package_7z_bytes": 304908
+            "package_7z_bytes": 304915
         },
         "illustration_count": 10,
         "story_arc_count": 2,
@@ -1417,7 +1417,7 @@
         "first_route": "/raggiesoft-books/books/rachel/the-delaney-street-years/the-sabertooth-kitty/the-sensory-avalanche",
         "folder": "rachel",
         "hide": false,
-        "content_revision": "1eaaff8c324b",
+        "content_revision": "68ce7ab212b6",
         "ebook_sizes": {
             "epub": "78.2 MB",
             "pdf": "83 MB",
@@ -1428,7 +1428,7 @@
             "pdf_bytes": 87032287,
             "text_epub_bytes": 1245630,
             "text_pdf_bytes": 3435000,
-            "package_7z_bytes": 862544
+            "package_7z_bytes": 862551
         },
         "illustration_count": 137,
         "story_arc_count": 2,
@@ -1498,7 +1498,7 @@
         "first_route": "/raggiesoft-books/books/ruby-mountain/book-the-great-schism/chapter-1-the-eve-of-exile/the-traitor-the-migration",
         "folder": "ruby-mountain",
         "hide": false,
-        "content_revision": "5c846d0b42c4",
+        "content_revision": "415a9b5cd347",
         "ebook_sizes": {
             "epub": "232 KB",
             "pdf": "648 KB",
@@ -1509,7 +1509,7 @@
             "pdf_bytes": 663662,
             "text_epub_bytes": 237662,
             "text_pdf_bytes": 663662,
-            "package_7z_bytes": 172154
+            "package_7z_bytes": 172156
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1542,7 +1542,7 @@
         "first_route": "/raggiesoft-books/books/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec/part-1-main-theme-the-living-room",
         "folder": "runebreaker",
         "hide": false,
-        "content_revision": "ae9eed5cb299",
+        "content_revision": "fafa03365fbd",
         "ebook_sizes": {
             "epub": "14 KB",
             "pdf": "41 KB",
@@ -1553,7 +1553,7 @@
             "pdf_bytes": 41824,
             "text_epub_bytes": 14621,
             "text_pdf_bytes": 41824,
-            "package_7z_bytes": 35548
+            "package_7z_bytes": 35555
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1586,7 +1586,7 @@
         "first_route": "/raggiesoft-books/books/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-13-1997/the-father-and-the-uncle",
         "folder": "samantha",
         "hide": false,
-        "content_revision": "3fe03ae9dad7",
+        "content_revision": "068b1988dfa5",
         "ebook_sizes": {
             "epub": "65 KB",
             "pdf": "183 KB",
@@ -1597,7 +1597,7 @@
             "pdf_bytes": 187632,
             "text_epub_bytes": 66115,
             "text_pdf_bytes": 187632,
-            "package_7z_bytes": 50597
+            "package_7z_bytes": 50596
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1711,18 +1711,18 @@
         "first_route": null,
         "folder": "water-planet",
         "hide": false,
-        "content_revision": "0f8ebfc0988c",
+        "content_revision": "ac17f9c79df0",
         "ebook_sizes": {
             "epub": "5.3 KB",
             "pdf": "3.2 KB",
             "text_epub": "5.3 KB",
             "text_pdf": "3.2 KB",
-            "package_7z": "938 B",
+            "package_7z": "937 B",
             "epub_bytes": 5409,
             "pdf_bytes": 3262,
             "text_epub_bytes": 5410,
             "text_pdf_bytes": 3262,
-            "package_7z_bytes": 938
+            "package_7z_bytes": 937
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1755,7 +1755,7 @@
         "first_route": "/raggiesoft-books/books/waystation/book-one-before-the-ramp-childhood-in-chesapeake/chapter-1-the-one-story-house-and-the-weekend-sofa-bed/blue-grid-paper-three-wooden-porch-steps-and-the-downstairs-sofa-bed",
         "folder": "waystation",
         "hide": false,
-        "content_revision": "638b95838daa",
+        "content_revision": "9a2070d7c5eb",
         "ebook_sizes": {
             "epub": "24 MB",
             "pdf": "22.4 MB",
@@ -1766,7 +1766,7 @@
             "pdf_bytes": 23443728,
             "text_epub_bytes": 535924,
             "text_pdf_bytes": 1272903,
-            "package_7z_bytes": 288916
+            "package_7z_bytes": 288929
         },
         "illustration_count": 84,
         "story_arc_count": 0,
