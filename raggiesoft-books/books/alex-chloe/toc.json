@@ -8,34 +8,34 @@
     "series_image": "/raggiesoft-books/images/covers/2x3/alex-chloe.jpg",
     "next_series_url": "",
     "ebook_sizes": {
-        "epub": "23.8 MB",
-        "pdf": "27.6 MB",
-        "text_epub": "774 KB",
+        "epub": "26 MB",
+        "pdf": "30.2 MB",
+        "text_epub": "814 KB",
         "text_pdf": "2 MB",
-        "package_7z": "529 KB",
-        "epub_bytes": 24955900,
-        "pdf_bytes": 28955396,
-        "text_epub_bytes": 792456,
-        "text_pdf_bytes": 2049699,
-        "package_7z_bytes": 541631
+        "package_7z": "549 KB",
+        "epub_bytes": 27251909,
+        "pdf_bytes": 31709706,
+        "text_epub_bytes": 833162,
+        "text_pdf_bytes": 2134173,
+        "package_7z_bytes": 562458
     },
-    "illustration_count": 34,
+    "illustration_count": 37,
     "word_stats": {
-        "story_word_count": 298517,
-        "lore_word_count": 5254,
-        "combined_word_count": 303771,
-        "story_page_count": 1086,
-        "combined_page_count": 1105,
-        "reading_hours": 19.9,
-        "reading_minutes": 1194,
-        "novel_equivalent": 3.3,
+        "story_word_count": 309066,
+        "lore_word_count": 5297,
+        "combined_word_count": 314363,
+        "story_page_count": 1124,
+        "combined_page_count": 1143,
+        "reading_hours": 20.6,
+        "reading_minutes": 1236,
+        "novel_equivalent": 3.4,
         "scale_category": "Multi-Volume Epic Omnibus",
         "scale_badge": "Multi-Volume Omnibus",
-        "benchmark_note": "3.3\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
+        "benchmark_note": "3.4\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
         "era_count": 19,
-        "chapter_count": 86,
-        "part_count": 138,
-        "illustration_count": 34,
+        "chapter_count": 92,
+        "part_count": 145,
+        "illustration_count": 37,
         "story_arc_count": 3
     },
     "story_arcs": [
@@ -47,15 +47,15 @@
             "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-alex-megan-chloe-foundations-and-sanctuary/",
             "title": "The Three Musketeers: Childhood, Summer of 1999 & Surviving the Storm",
             "subtitle": "1990\u20132005 \u2022 'He's My Cuz,' Lisa Court, Northwood High, Story Crossroads & Coming Home",
-            "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, senior-year college Crossroads, and Fall 2003 turning points across Virginia and Puget Sound.",
+            "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree, late-shift sleepovers at Aunt Karen's house, and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, senior-year 4-Way college Crossroads, and Fall 2003 turning points across Virginia and Puget Sound.",
             "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
             "start_url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting?arc=alex-megan-chloe-foundations-and-sanctuary",
-            "part_count": 22,
+            "part_count": 23,
             "backstage_count": 1,
-            "stop_count": 23,
-            "word_count": 55435,
-            "reading_minutes": 222,
-            "reading_hours": 3.7,
+            "stop_count": 24,
+            "word_count": 56815,
+            "reading_minutes": 228,
+            "reading_hours": 3.8,
             "stops": [
                 {
                     "stop_num": 1,
@@ -68,7 +68,7 @@
                     "era_title": "Alex\u2019s Childhood",
                     "chap_title": "The Carter House",
                     "date": "1987-07-13",
-                    "location": "Carter Residence, Middletown, Rhode Island",
+                    "location": "Carter Residence, Virginia Beach, Virginia",
                     "excerpt": "The summer of 1987 was a time of immense change for the Miller and Carter families. James and Emily, with their two-year-old son, Alex, had just completed the long, exhausting move from Newport, Rhode Island, to\u2026",
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                     "url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
@@ -87,7 +87,7 @@
                     "era_title": "Alex\u2019s Childhood",
                     "chap_title": "Elementary School",
                     "date": "1990-09-04",
-                    "location": "Elementary School & Carter Residence, Middletown, Rhode Island",
+                    "location": "Elementary School & Carter Residence, Virginia Beach, Virginia",
                     "excerpt": "The first day of kindergarten was a sensory assault. The room was a riot of primary colors, the air thick with the unfamiliar smells of chalk dust, paste, and the slightly sweet scent of dozens of nervous\u2026",
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/1990_oak_tree_recess_sanctuary.jpg",
                     "url": "/alex-chloe/alex-s-childhood/elementary-school/part-1-the-first-day-of-kindergarten-the-nickname",
@@ -97,6 +97,25 @@
                 },
                 {
                     "stop_num": 3,
+                    "kind": "part",
+                    "series_slug": "alex-chloe",
+                    "series_title": "Beyond Words",
+                    "file_path": "e001/c002/p002.md",
+                    "title": "Part 2: A Quiet Place in the Chaos & Late Shifts at Aunt Karen's",
+                    "subtitle": "Elementary School \u2022 Alex\u2019s Childhood",
+                    "era_title": "Alex\u2019s Childhood",
+                    "chap_title": "Elementary School",
+                    "date": "1992-11-12",
+                    "location": "Carter Residence, Virginia Beach, Virginia",
+                    "excerpt": "The Carter house after school was a symphony of cheerful, chaotic energy. The front door would burst open, and in would tumble a cascade of backpacks, lunchboxes, and three lively sisters\u2014Jessica, Megan, and\u2026",
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg",
+                    "url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s",
+                    "arc_url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s?arc=alex-megan-chloe-foundations-and-sanctuary",
+                    "word_count": 1360,
+                    "reading_minutes": 6
+                },
+                {
+                    "stop_num": 4,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -115,7 +134,7 @@
                     "reading_minutes": 11
                 },
                 {
-                    "stop_num": 4,
+                    "stop_num": 5,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -134,7 +153,7 @@
                     "reading_minutes": 10
                 },
                 {
-                    "stop_num": 5,
+                    "stop_num": 6,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -153,7 +172,7 @@
                     "reading_minutes": 11
                 },
                 {
-                    "stop_num": 6,
+                    "stop_num": 7,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -172,7 +191,7 @@
                     "reading_minutes": 15
                 },
                 {
-                    "stop_num": 7,
+                    "stop_num": 8,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -191,7 +210,7 @@
                     "reading_minutes": 10
                 },
                 {
-                    "stop_num": 8,
+                    "stop_num": 9,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -210,7 +229,7 @@
                     "reading_minutes": 13
                 },
                 {
-                    "stop_num": 9,
+                    "stop_num": 10,
                     "kind": "backstage",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -229,7 +248,7 @@
                     "reading_minutes": 3
                 },
                 {
-                    "stop_num": 10,
+                    "stop_num": 11,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -248,7 +267,7 @@
                     "reading_minutes": 15
                 },
                 {
-                    "stop_num": 11,
+                    "stop_num": 12,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -263,11 +282,11 @@
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                     "url": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
                     "arc_url": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting?arc=alex-megan-chloe-foundations-and-sanctuary",
-                    "word_count": 706,
+                    "word_count": 726,
                     "reading_minutes": 3
                 },
                 {
-                    "stop_num": 12,
+                    "stop_num": 13,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -286,7 +305,7 @@
                     "reading_minutes": 12
                 },
                 {
-                    "stop_num": 13,
+                    "stop_num": 14,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -305,7 +324,7 @@
                     "reading_minutes": 11
                 },
                 {
-                    "stop_num": 14,
+                    "stop_num": 15,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -324,7 +343,7 @@
                     "reading_minutes": 6
                 },
                 {
-                    "stop_num": 15,
+                    "stop_num": 16,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -343,7 +362,7 @@
                     "reading_minutes": 3
                 },
                 {
-                    "stop_num": 16,
+                    "stop_num": 17,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -362,7 +381,7 @@
                     "reading_minutes": 13
                 },
                 {
-                    "stop_num": 17,
+                    "stop_num": 18,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -381,7 +400,7 @@
                     "reading_minutes": 10
                 },
                 {
-                    "stop_num": 18,
+                    "stop_num": 19,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -400,7 +419,7 @@
                     "reading_minutes": 13
                 },
                 {
-                    "stop_num": 19,
+                    "stop_num": 20,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -419,7 +438,7 @@
                     "reading_minutes": 11
                 },
                 {
-                    "stop_num": 20,
+                    "stop_num": 21,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -438,7 +457,7 @@
                     "reading_minutes": 13
                 },
                 {
-                    "stop_num": 21,
+                    "stop_num": 22,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -457,7 +476,7 @@
                     "reading_minutes": 10
                 },
                 {
-                    "stop_num": 22,
+                    "stop_num": 23,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -476,7 +495,7 @@
                     "reading_minutes": 16
                 },
                 {
-                    "stop_num": 23,
+                    "stop_num": 24,
                     "kind": "part",
                     "series_slug": "alex-chloe",
                     "series_title": "Beyond Words",
@@ -1359,8 +1378,8 @@
             "era_num": 1,
             "era_title": "Alex\u2019s Childhood",
             "era_url": "/raggiesoft-books/books/alex-chloe/alex-s-childhood",
-            "illustration_count": 1,
-            "word_count": 12693,
+            "illustration_count": 2,
+            "word_count": 13479,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -1378,7 +1397,7 @@
                             "reading_minutes": 3,
                             "date": "1987-07-13",
                             "start_time": "13:00",
-                            "location": "Carter Residence, Middletown, Rhode Island",
+                            "location": "Carter Residence, Virginia Beach, Virginia",
                             "excerpt": "The summer of 1987 was a time of immense change for the Miller and Carter families. James and Emily, with their two-year-old son, Alex, had just completed the long, exhausting move from Newport, Rhode Island, to\u2026"
                         }
                     ]
@@ -1387,8 +1406,8 @@
                     "chap_num": 2,
                     "chap_title": "Elementary School",
                     "chap_url": "/raggiesoft-books/books/alex-chloe/alex-s-childhood/elementary-school",
-                    "illustration_count": 1,
-                    "word_count": 4145,
+                    "illustration_count": 2,
+                    "word_count": 4931,
                     "parts": [
                         {
                             "part_num": 1,
@@ -1399,7 +1418,7 @@
                             "reading_minutes": 13,
                             "date": "1990-09-04",
                             "start_time": "08:30",
-                            "location": "Elementary School & Carter Residence, Middletown, Rhode Island",
+                            "location": "Elementary School & Carter Residence, Virginia Beach, Virginia",
                             "excerpt": "The first day of kindergarten was a sensory assault. The room was a riot of primary colors, the air thick with the unfamiliar smells of chalk dust, paste, and the slightly sweet scent of dozens of nervous\u2026",
                             "image": "/raggiesoft-books/images/scenes/alex-chloe/1990_oak_tree_recess_sanctuary.jpg",
                             "image_alt": "Under the dappled golden shade of a playground oak tree in Fall 1990, eight-year-old Megan Carter sits cross-legged on the grass reading aloud from a hardcover fantasy novel while five-year-old Alex Miller leans happily from his youth manual wheelchair tracing a castle blueprint in the dirt with a wooden stick.",
@@ -1413,15 +1432,36 @@
                         },
                         {
                             "part_num": 2,
-                            "part_title": "Part 2: A Quiet Place in the Chaos & The Grand Prix",
+                            "part_title": "Part 2: A Quiet Place in the Chaos & Late Shifts at Aunt Karen's",
                             "file_path": "e001/c002/p002.md",
-                            "url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-the-grand-prix",
-                            "word_count": 1003,
-                            "reading_minutes": 5,
-                            "date": "1996-05-04",
+                            "url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s",
+                            "word_count": 1360,
+                            "reading_minutes": 6,
+                            "date": "1992-11-12",
                             "start_time": "15:30",
-                            "location": "Carter & Miller Residences, Virginia Beach, Virginia",
-                            "excerpt": "The Carter house after school was a symphony of cheerful, chaotic energy. The front door would burst open, and in would tumble a cascade of backpacks, lunchboxes, and three lively sisters\u2014Jessica, Megan, and\u2026"
+                            "location": "Carter Residence, Virginia Beach, Virginia",
+                            "excerpt": "The Carter house after school was a symphony of cheerful, chaotic energy. The front door would burst open, and in would tumble a cascade of backpacks, lunchboxes, and three lively sisters\u2014Jessica, Megan, and\u2026",
+                            "image": "/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg",
+                            "image_alt": "Inside a softly lit early-1990s bedroom at Aunt Karen's Virginia Beach house, seven-year-old Alex Miller in a navy star pajama sweatshirt sleeps peacefully beneath a patchwork quilt beside ten-year-old cousin Megan Carter with his youth manual wheelchair parked at the foot of the bed while Aunt Karen and post-shift Mom Emily peek tenderly from the hallway doorway.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg",
+                                    "alt": "Inside a softly lit early-1990s bedroom at Aunt Karen's Virginia Beach house, seven-year-old Alex Miller in a navy star pajama sweatshirt sleeps peacefully beneath a patchwork quilt beside ten-year-old cousin Megan Carter with his youth manual wheelchair parked at the foot of the bed while Aunt Karen and post-shift Mom Emily peek tenderly from the hallway doorway."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 3,
+                            "part_title": "Part 3: The Grand Prix",
+                            "file_path": "e001/c002/p003.md",
+                            "url": "/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix",
+                            "word_count": 429,
+                            "reading_minutes": 2,
+                            "date": "1996-05-04",
+                            "start_time": "10:00",
+                            "location": "Miller Residence & The Twin Barrows, Virginia Beach, Virginia",
+                            "excerpt": "In the spring of 1996, the annual Community Grand Prix was the biggest event of the season for the kids in Virginia Beach. It was a classic soap box derby-style race down the steep, grassy slope of the city's\u2026"
                         }
                     ]
                 },
@@ -2011,7 +2051,7 @@
             "era_title": "Seniors Rule the School",
             "era_url": "/raggiesoft-books/books/alex-chloe/seniors-rule-the-school",
             "illustration_count": 1,
-            "word_count": 10892,
+            "word_count": 10912,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -2081,14 +2121,14 @@
                     "chap_title": "The Fork in the Road",
                     "chap_url": "/raggiesoft-books/books/alex-chloe/seniors-rule-the-school/the-fork-in-the-road",
                     "illustration_count": 0,
-                    "word_count": 706,
+                    "word_count": 726,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The 'What's Next?' Meeting",
                             "file_path": "e006/c003/p001.md",
                             "url": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
-                            "word_count": 706,
+                            "word_count": 726,
                             "reading_minutes": 3,
                             "date": "2002-10-27",
                             "start_time": "18:30",
@@ -2227,7 +2267,7 @@
             "era_title": "Separate Coast, Separate Lives",
             "era_url": "/raggiesoft-books/books/alex-chloe/separate-coast-separate-lives",
             "illustration_count": 3,
-            "word_count": 58283,
+            "word_count": 58402,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -2333,7 +2373,7 @@
                     "chap_title": "The VDU Open House",
                     "chap_url": "/raggiesoft-books/books/alex-chloe/separate-coast-separate-lives/the-vdu-open-house",
                     "illustration_count": 1,
-                    "word_count": 13382,
+                    "word_count": 13501,
                     "parts": [
                         {
                             "part_num": 1,
@@ -2352,7 +2392,7 @@
                             "part_title": "Part 2: A Night of Healing & The Campus Tour",
                             "file_path": "e008/c004/p002.md",
                             "url": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-2-a-night-of-healing-the-campus-tour",
-                            "word_count": 3588,
+                            "word_count": 3707,
                             "reading_minutes": 15,
                             "date": "2003-10-24",
                             "start_time": "20:00",
@@ -2863,7 +2903,7 @@
             "era_title": "Young Adults, New Worlds",
             "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds",
             "illustration_count": 3,
-            "word_count": 20389,
+            "word_count": 20454,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -2900,14 +2940,14 @@
                     "chap_title": "The Final Semester",
                     "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-final-semester",
                     "illustration_count": 1,
-                    "word_count": 2927,
+                    "word_count": 2992,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Power Couple of Campus & Graduation Day",
                             "file_path": "e010/c002/p001.md",
                             "url": "/alex-chloe/young-adults-new-worlds/the-final-semester/the-power-couple-of-campus-graduation-day",
-                            "word_count": 2927,
+                            "word_count": 2992,
                             "reading_minutes": 12,
                             "date": "2006-03-15",
                             "start_time": "14:00",
@@ -3268,7 +3308,7 @@
             "era_title": "Our Real Beginning",
             "era_url": "/raggiesoft-books/books/alex-chloe/our-real-beginning",
             "illustration_count": 2,
-            "word_count": 18985,
+            "word_count": 18983,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -3359,7 +3399,7 @@
                     "chap_title": "Le Grand Jour (The Big Day)",
                     "chap_url": "/raggiesoft-books/books/alex-chloe/our-real-beginning/le-grand-jour-the-big-day",
                     "illustration_count": 1,
-                    "word_count": 7931,
+                    "word_count": 7929,
                     "parts": [
                         {
                             "part_num": 1,
@@ -3399,7 +3439,7 @@
                             "part_title": "Part 3: Bonus Scene: A View from Portsmouth",
                             "file_path": "e014/c004/p003.md",
                             "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-3-bonus-scene-a-view-from-portsmouth",
-                            "word_count": 815,
+                            "word_count": 813,
                             "reading_minutes": 4,
                             "date": "2010-10-08",
                             "start_time": "17:00",
@@ -3875,30 +3915,60 @@
             "id": "senior-college-fork-2002",
             "trigger_part": "e006/c003/p001.md",
             "trigger_url": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
-            "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach",
-            "title": "The 'What's Next?' Meeting: Keep the Team Together in Tidewater or Try Two Years Across a Continent?",
-            "prompt": "All four parents have just laid out a practical two-step college plan that sends Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Inside Chlo\u00e9's canvas backpack sits a folded set of brochures for Virginia Dominion University in Norfolk\u2014twenty minutes down the interstate, where cousin Megan is already an upperclassman.",
+            "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach (4-Way Crossroads)",
+            "title": "The 'What's Next?' Meeting: Stay Together at CCHR, Enroll Together at VDU, Split Tidewater Commutes, or Try Two Coasts?",
+            "prompt": "All four parents have just laid out a two-step college plan sending Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Chlo\u00e9 knows Alex better than anyone outside his family\u2014she sees how devastated he would be, and between CCHR ten minutes away, Virginia Dominion University's local commuter freshman exemption on Lisa Court, and cousin Megan ready to move into the spare bedroom, there are four real roads ahead.",
             "required_choices": [],
             "options": [
                 {
+                    "id": "chloe-stays-at-cchr-together",
+                    "crossroads_id": "senior-college-fork-2002",
+                    "label": "Stubbornly Inseparable: Chlo\u00e9 Refuses to Leave & Enrolls Beside Alex at CCHR",
+                    "subtitle": "Refuse any campus separation flat-out\u2014enrolling side by side at CCHR Virginia Beach ten minutes from Lisa Court, claiming the chair right beside Alex on Day One so Vera never gets a foothold, and waiting until both of them are ready for a four-year university together.",
+                    "entry_part": "paths/chloe-stays-at-cchr-together/e006/c004/p001.md",
+                    "entry_url": "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact/refusing-the-separation-sticking-together-no-matter-what",
+                    "required_choices": {
+                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                    },
+                    "part_count": 3,
+                    "word_count": 4711,
+                    "reading_minutes": 19,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg"
+                },
+                {
+                    "id": "both-enroll-at-vdu-together",
+                    "crossroads_id": "senior-college-fork-2002",
+                    "label": "Both Enroll Directly at VDU: Lisa Court Commuters & Alex's OEA Car Exemption",
+                    "subtitle": "Apply together as freshmen to Virginia Dominion University under the local Tidewater commuter exemption\u2014with Megan canceling her dorm contract to move into Lisa Court's spare bedroom, OEA issuing Alex a disability freshman car exemption, and Megan and Chlo\u00e9 taking turns driving.",
+                    "entry_part": "paths/both-enroll-at-vdu-together/e006/c004/p001.md",
+                    "entry_url": "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound/both-enrolling-at-vdu-the-oea-exemption-carefree-puget-sound",
+                    "required_choices": {
+                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                    },
+                    "part_count": 3,
+                    "word_count": 4621,
+                    "reading_minutes": 19,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg"
+                },
+                {
                     "id": "virginia-dominion-trio",
                     "crossroads_id": "senior-college-fork-2002",
-                    "label": "Pitch the Tidewater Trio Plan: VDU & CCHR Side by Side",
-                    "subtitle": "Pull the Virginia Dominion University brochures from Chlo\u00e9's backpack right now\u2014enrolling Chlo\u00e9 in Applied Linguistics at VDU Monarch Commons alongside Megan while Alex dual-enrolls between CCHR and VDU, keeping the three musketeers unbroken on the East Coast until they drive west together.",
+                    "label": "Tidewater Split-Campus Trio: Chlo\u00e9 at VDU (Megan Driving) & Alex at CCHR",
+                    "subtitle": "Keep Chlo\u00e9 on Lisa Court under VDU's local commuter exemption while Alex starts at CCHR\u2014with Megan canceling on-campus housing before the deadline to move into the Lisa Court spare bedroom and drive freshman Chlo\u00e9 to VDU.",
                     "entry_part": "paths/virginia-dominion-trio/e006/c004/p001.md",
                     "entry_url": "/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact/twenty-minutes-down-the-interstate/the-tidewater-counter-proposal-carefree-puget-sound",
                     "required_choices": {
                         "senior-college-fork-2002": "virginia-dominion-trio"
                     },
                     "part_count": 3,
-                    "word_count": 4983,
-                    "reading_minutes": 20,
+                    "word_count": 5212,
+                    "reading_minutes": 21,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg"
                 },
                 {
                     "id": "two-coast-plan-mainline",
                     "crossroads_id": "senior-college-fork-2002",
-                    "label": "Accept the Two-Year Plan: Chlo\u00e9 to Seattle, Alex at CCHR",
+                    "label": "Accept the Two-Year Plan: Chlo\u00e9 to NPU in Seattle, Alex at CCHR",
                     "subtitle": "Promise daily video calls and every holiday break home while Chlo\u00e9 establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.",
                     "entry_part": "e006/c004/p001.md",
                     "entry_url": "/alex-chloe/seniors-rule-the-school/a-different-kind-of-anchor/a-quiet-hurt-a-simple-offer",
@@ -3999,7 +4069,7 @@
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                     },
                     "part_count": 12,
-                    "word_count": 34281,
+                    "word_count": 34400,
                     "reading_minutes": 138,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg"
                 }
@@ -4050,7 +4120,7 @@
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     },
                     "part_count": 33,
-                    "word_count": 78006,
+                    "word_count": 78071,
                     "reading_minutes": 313,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                 }
@@ -4076,7 +4146,7 @@
                         "golden-goal-bet-2010": "canada-golden-goal-mainline"
                     },
                     "part_count": 25,
-                    "word_count": 52930,
+                    "word_count": 52928,
                     "reading_minutes": 212,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg"
                 },
@@ -4191,17 +4261,17 @@
             "entry_url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
             "next_crossroads_id": "senior-college-fork-2002",
             "required_choices": [],
-            "part_count": 37,
-            "word_count": 84000,
-            "reading_minutes": 336,
+            "part_count": 38,
+            "word_count": 84806,
+            "reading_minutes": 340,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/1990_oak_tree_recess_sanctuary.jpg",
             "eras": [
                 {
                     "era_num": 1,
                     "era_title": "Alex\u2019s Childhood",
                     "era_url": "/raggiesoft-books/books/alex-chloe/alex-s-childhood",
-                    "illustration_count": 1,
-                    "word_count": 12693,
+                    "illustration_count": 2,
+                    "word_count": 13479,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -4219,7 +4289,7 @@
                                     "reading_minutes": 3,
                                     "date": "1987-07-13",
                                     "start_time": "13:00",
-                                    "location": "Carter Residence, Middletown, Rhode Island",
+                                    "location": "Carter Residence, Virginia Beach, Virginia",
                                     "excerpt": "The summer of 1987 was a time of immense change for the Miller and Carter families. James and Emily, with their two-year-old son, Alex, had just completed the long, exhausting move from Newport, Rhode Island, to\u2026"
                                 }
                             ]
@@ -4228,8 +4298,8 @@
                             "chap_num": 2,
                             "chap_title": "Elementary School",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/alex-s-childhood/elementary-school",
-                            "illustration_count": 1,
-                            "word_count": 4145,
+                            "illustration_count": 2,
+                            "word_count": 4931,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -4240,7 +4310,7 @@
                                     "reading_minutes": 13,
                                     "date": "1990-09-04",
                                     "start_time": "08:30",
-                                    "location": "Elementary School & Carter Residence, Middletown, Rhode Island",
+                                    "location": "Elementary School & Carter Residence, Virginia Beach, Virginia",
                                     "excerpt": "The first day of kindergarten was a sensory assault. The room was a riot of primary colors, the air thick with the unfamiliar smells of chalk dust, paste, and the slightly sweet scent of dozens of nervous\u2026",
                                     "image": "/raggiesoft-books/images/scenes/alex-chloe/1990_oak_tree_recess_sanctuary.jpg",
                                     "image_alt": "Under the dappled golden shade of a playground oak tree in Fall 1990, eight-year-old Megan Carter sits cross-legged on the grass reading aloud from a hardcover fantasy novel while five-year-old Alex Miller leans happily from his youth manual wheelchair tracing a castle blueprint in the dirt with a wooden stick.",
@@ -4254,15 +4324,36 @@
                                 },
                                 {
                                     "part_num": 2,
-                                    "part_title": "Part 2: A Quiet Place in the Chaos & The Grand Prix",
+                                    "part_title": "Part 2: A Quiet Place in the Chaos & Late Shifts at Aunt Karen's",
                                     "file_path": "e001/c002/p002.md",
-                                    "url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-the-grand-prix",
-                                    "word_count": 1003,
-                                    "reading_minutes": 5,
-                                    "date": "1996-05-04",
+                                    "url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s",
+                                    "word_count": 1360,
+                                    "reading_minutes": 6,
+                                    "date": "1992-11-12",
                                     "start_time": "15:30",
-                                    "location": "Carter & Miller Residences, Virginia Beach, Virginia",
-                                    "excerpt": "The Carter house after school was a symphony of cheerful, chaotic energy. The front door would burst open, and in would tumble a cascade of backpacks, lunchboxes, and three lively sisters\u2014Jessica, Megan, and\u2026"
+                                    "location": "Carter Residence, Virginia Beach, Virginia",
+                                    "excerpt": "The Carter house after school was a symphony of cheerful, chaotic energy. The front door would burst open, and in would tumble a cascade of backpacks, lunchboxes, and three lively sisters\u2014Jessica, Megan, and\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg",
+                                    "image_alt": "Inside a softly lit early-1990s bedroom at Aunt Karen's Virginia Beach house, seven-year-old Alex Miller in a navy star pajama sweatshirt sleeps peacefully beneath a patchwork quilt beside ten-year-old cousin Megan Carter with his youth manual wheelchair parked at the foot of the bed while Aunt Karen and post-shift Mom Emily peek tenderly from the hallway doorway.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg",
+                                            "alt": "Inside a softly lit early-1990s bedroom at Aunt Karen's Virginia Beach house, seven-year-old Alex Miller in a navy star pajama sweatshirt sleeps peacefully beneath a patchwork quilt beside ten-year-old cousin Megan Carter with his youth manual wheelchair parked at the foot of the bed while Aunt Karen and post-shift Mom Emily peek tenderly from the hallway doorway."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                },
+                                {
+                                    "part_num": 3,
+                                    "part_title": "Part 3: The Grand Prix",
+                                    "file_path": "e001/c002/p003.md",
+                                    "url": "/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix",
+                                    "word_count": 429,
+                                    "reading_minutes": 2,
+                                    "date": "1996-05-04",
+                                    "start_time": "10:00",
+                                    "location": "Miller Residence & The Twin Barrows, Virginia Beach, Virginia",
+                                    "excerpt": "In the spring of 1996, the annual Community Grand Prix was the biggest event of the season for the kids in Virginia Beach. It was a classic soap box derby-style race down the steep, grassy slope of the city's\u2026"
                                 }
                             ]
                         },
@@ -4852,7 +4943,7 @@
                     "era_title": "Seniors Rule the School",
                     "era_url": "/raggiesoft-books/books/alex-chloe/seniors-rule-the-school",
                     "illustration_count": 1,
-                    "word_count": 7254,
+                    "word_count": 7274,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -4922,14 +5013,14 @@
                             "chap_title": "The Fork in the Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/seniors-rule-the-school/the-fork-in-the-road",
                             "illustration_count": 0,
-                            "word_count": 706,
+                            "word_count": 726,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The 'What's Next?' Meeting",
                                     "file_path": "e006/c003/p001.md",
                                     "url": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
-                                    "word_count": 706,
+                                    "word_count": 726,
                                     "reading_minutes": 3,
                                     "date": "2002-10-27",
                                     "start_time": "18:30",
@@ -4942,11 +5033,731 @@
                 }
             ]
         },
+        "chloe-stays-at-cchr-together": {
+            "id": "chloe-stays-at-cchr-together",
+            "crossroads_id": "senior-college-fork-2002",
+            "label": "Stubbornly Inseparable: Chlo\u00e9 Refuses to Leave & Enrolls Beside Alex at CCHR",
+            "subtitle": "Refuse any campus separation flat-out\u2014enrolling side by side at CCHR Virginia Beach ten minutes from Lisa Court, claiming the chair right beside Alex on Day One so Vera never gets a foothold, and waiting until both of them are ready for a four-year university together.",
+            "entry_part": "paths/chloe-stays-at-cchr-together/e006/c004/p001.md",
+            "entry_url": "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact/refusing-the-separation-sticking-together-no-matter-what",
+            "next_crossroads_id": "golden-goal-bet-2010",
+            "required_choices": {
+                "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+            },
+            "part_count": 3,
+            "word_count": 4711,
+            "reading_minutes": 19,
+            "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg",
+            "eras": [
+                {
+                    "era_num": 6,
+                    "era_title": "Seniors Rule the School",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school",
+                    "illustration_count": 0,
+                    "word_count": 1597,
+                    "chapters": [
+                        {
+                            "chap_num": 4,
+                            "chap_title": "Not One Mile Apart & Our Virginia Pact",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact",
+                            "illustration_count": 0,
+                            "word_count": 1597,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Refusing the Separation & Sticking Together No Matter What",
+                                    "file_path": "paths/chloe-stays-at-cchr-together/e006/c004/p001.md",
+                                    "url": "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact/refusing-the-separation-sticking-together-no-matter-what",
+                                    "word_count": 1597,
+                                    "reading_minutes": 7,
+                                    "path_id": "chloe-stays-at-cchr-together",
+                                    "date": "2002-10-27",
+                                    "start_time": "19:15",
+                                    "location": "Lisa Court, Virginia Beach & Stanstead, Qu\u00e9bec",
+                                    "excerpt": "The synthesized echo of Alex's question hung in the quiet of the Millers' living room, raw enough to make the lamplight feel suddenly cold. Emily Miller opened her mouth to offer gentle comfort about how fast\u2026",
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "chloe-stays-at-cchr-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                            }
+                        }
+                    ],
+                    "path_id": "chloe-stays-at-cchr-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                    }
+                },
+                {
+                    "era_num": 8,
+                    "era_title": "Side by Side at CCHR",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr",
+                    "illustration_count": 1,
+                    "word_count": 1574,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "That Seat Is Taken, Kempsville Lunches & Our Courthouse Pact",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact",
+                            "illustration_count": 1,
+                            "word_count": 1574,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "That Seat Is Taken, Sarah's Study Table & Our Practical Covenant",
+                                    "file_path": "paths/chloe-stays-at-cchr-together/e008/c001/p001.md",
+                                    "url": "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/that-seat-is-taken-sarah-s-study-table-our-practical-covenant",
+                                    "word_count": 1574,
+                                    "reading_minutes": 7,
+                                    "path_id": "chloe-stays-at-cchr-together",
+                                    "date": "2003-08-25",
+                                    "start_time": "09:50",
+                                    "location": "CCHR Virginia Beach & Lisa Court, Virginia",
+                                    "excerpt": "Ten minutes before ten o'clock on the first Monday morning of the Fall 2003 semester, morning sunshine slanted through the tall blinds of Room 118 at the Community College of Hampton Roads, glinting off the\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg",
+                                    "image_alt": "Inside a sunlit CCHR Virginia Beach classroom on the first morning of Fall 2003, eighteen-year-old Alex Miller sits in his spoked manual wheelchair with his Quantum Communicator XT angled toward his eyes while Chlo\u00e9 Mason sits proudly right beside him holding his hand over their matching schedules as an older classmate pauses in the aisle realizing the seat is taken.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg",
+                                            "alt": "Inside a sunlit CCHR Virginia Beach classroom on the first morning of Fall 2003, eighteen-year-old Alex Miller sits in his spoked manual wheelchair with his Quantum Communicator XT angled toward his eyes while Chlo\u00e9 Mason sits proudly right beside him holding his hand over their matching schedules as an older classmate pauses in the aisle realizing the seat is taken."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "chloe-stays-at-cchr-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                            }
+                        }
+                    ],
+                    "path_id": "chloe-stays-at-cchr-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                    }
+                },
+                {
+                    "era_num": 9,
+                    "era_title": "Buckner Boulevard & Fighting for Standing Tall",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall",
+                    "illustration_count": 0,
+                    "word_count": 1540,
+                    "chapters": [
+                        {
+                            "chap_num": 8,
+                            "chap_title": "Paper Armor, Buckner Boulevard & The Silver Wayfarer",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer",
+                            "illustration_count": 0,
+                            "word_count": 1540,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Crushed on Paper, Buckner Boulevard & Rolling Up the Ramp",
+                                    "file_path": "paths/chloe-stays-at-cchr-together/e009/c008/p001.md",
+                                    "url": "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer/crushed-on-paper-buckner-boulevard-rolling-up-the-ramp",
+                                    "word_count": 1540,
+                                    "reading_minutes": 7,
+                                    "path_id": "chloe-stays-at-cchr-together",
+                                    "date": "2004-06-12",
+                                    "start_time": "14:00",
+                                    "location": "CCHR Campus & Buckner Boulevard, Virginia Beach, Virginia",
+                                    "excerpt": "\"Okay, nobody breathe on it\u2014tell me if Lake Memphremagog is dead level!\" Megan Carter called out from two steps up on the kitchen stepstool, holding the framed Qu\u00e9bec landscape painting against the freshly\u2026",
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "chloe-stays-at-cchr-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                            }
+                        }
+                    ],
+                    "path_id": "chloe-stays-at-cchr-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                    }
+                },
+                {
+                    "era_num": 10,
+                    "era_title": "Young Adults, New Worlds",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-chloe-stays-at-cchr-together",
+                    "illustration_count": 3,
+                    "word_count": 20454,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "Standing Tall",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/standing-tall",
+                            "illustration_count": 1,
+                            "word_count": 2858,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Delivery Day & A New Day on Campus",
+                                    "file_path": "e010/c001/p001.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus",
+                                    "word_count": 2858,
+                                    "reading_minutes": 12,
+                                    "date": "2005-10-28",
+                                    "start_time": "10:00",
+                                    "location": "Buckner Boulevard Apartment & CCHR Campus, Virginia Beach, Virginia",
+                                    "excerpt": "The air in Alex and Chlo\u00e9's apartment across the street from CCHR was thick with an almost unbearable anticipation. It was a crisp autumn day, nearly a year after the family had made the decision to pursue new\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                                    "image_alt": "Inside their sunlit Virginia Beach apartment in October 2005 with blue, green, and yellow ceramic mugs on the kitchen counter behind them, twenty-year-old Alex Miller rises upright at full height in the motorized standing mode of his new matte-black Quantum Glide power wheelchair to hug Chlo\u00e9 eye-to-eye while Megan smiles through happy tears.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                                            "alt": "Inside their sunlit Virginia Beach apartment in October 2005 with blue, green, and yellow ceramic mugs on the kitchen counter behind them, twenty-year-old Alex Miller rises upright at full height in the motorized standing mode of his new matte-black Quantum Glide power wheelchair to hug Chlo\u00e9 eye-to-eye while Megan smiles through happy tears."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 2,
+                            "chap_title": "The Final Semester",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-final-semester",
+                            "illustration_count": 1,
+                            "word_count": 2992,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "The Power Couple of Campus & Graduation Day",
+                                    "file_path": "e010/c002/p001.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-final-semester/the-power-couple-of-campus-graduation-day",
+                                    "word_count": 2992,
+                                    "reading_minutes": 12,
+                                    "date": "2006-03-15",
+                                    "start_time": "14:00",
+                                    "location": "CCHR Campus & Tidewater Convention Center, Virginia",
+                                    "excerpt": "The CCHR Virginia Beach campus in the spring of 2006 was Alex and Chlo\u00e9's kingdom. Alex, now twenty, was a master of his \"Quantum Glide\" power chair, navigating the busy hallways of the Advanced Technology\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_cchr_commencement_caps_and_gowns.jpg",
+                                    "image_alt": "Outside a sunlit convention plaza in spring 2006, Alex Miller and Chlo\u00e9 Mason wear matching navy commencement caps and gowns holding ribbon-tied diplomas\u2014Alex seated proudly in his matte-black motorized power wheelchair\u2014while older cousin Megan Carter applauds in a tailored navy blazer.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2006_cchr_commencement_caps_and_gowns.jpg",
+                                            "alt": "Outside a sunlit convention plaza in spring 2006, Alex Miller and Chlo\u00e9 Mason wear matching navy commencement caps and gowns holding ribbon-tied diplomas\u2014Alex seated proudly in his matte-black motorized power wheelchair\u2014while older cousin Megan Carter applauds in a tailored navy blazer."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 3,
+                            "chap_title": "The Northern Road",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
+                            "illustration_count": 1,
+                            "word_count": 10509,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: The Launch & A Sweet Discovery",
+                                    "file_path": "e010/c003/p001.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
+                                    "word_count": 3309,
+                                    "reading_minutes": 14,
+                                    "date": "2006-07-22",
+                                    "start_time": "05:00",
+                                    "location": "Virginia Beach, Virginia to Stanstead, Qu\u00e9bec",
+                                    "excerpt": "The late July morning on Lisa Court was a study in organized chaos. The brand-new, accessible Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready to be filled\u2026"
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: A Walk Through a Changed Town & Tensions at the Deli",
+                                    "file_path": "e010/c003/p002.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-2-a-walk-through-a-changed-town-tensions-at-the-deli",
+                                    "word_count": 3412,
+                                    "reading_minutes": 14,
+                                    "date": "2006-07-23",
+                                    "start_time": "10:30",
+                                    "location": "Stanstead, Qu\u00e9bec, Derby Line, Vermont & Montr\u00e9al, Qu\u00e9bec",
+                                    "excerpt": "After finishing their Koko-Bons on the park bench, a sense of satisfaction settled over the three of them. \"So,\" Chlo\u00e9 said, checking the time. \"Still four and a half hours to kill before we can check in. What's\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_montreal_smoked_meat_deli_lesson.jpg",
+                                    "image_alt": "Inside a classic wood-paneled Montr\u00e9al delicatessen in July 2006 with stacked smoked-meat rye sandwiches and kosher dill pickles on the table, Alex Miller in his matte-black motorized power wheelchair grins beside Chlo\u00e9 Mason and Megan Carter as an older waiter takes their order.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2006_montreal_smoked_meat_deli_lesson.jpg",
+                                            "alt": "Inside a classic wood-paneled Montr\u00e9al delicatessen in July 2006 with stacked smoked-meat rye sandwiches and kosher dill pickles on the table, Alex Miller in his matte-black motorized power wheelchair grins beside Chlo\u00e9 Mason and Megan Carter as an older waiter takes their order."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                },
+                                {
+                                    "part_num": 3,
+                                    "part_title": "Part 3: A Quiet Day of Decompression & A New Dream on the Boardwalk",
+                                    "file_path": "e010/c003/p003.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-3-a-quiet-day-of-decompression-a-new-dream-on-the-boardwalk",
+                                    "word_count": 3427,
+                                    "reading_minutes": 14,
+                                    "date": "2006-07-26",
+                                    "start_time": "09:00",
+                                    "location": "Stanstead, Qu\u00e9bec & Burlington, Vermont",
+                                    "excerpt": "The morning after their second trip to Montr\u00e9al, a profound quiet settled in their Stanstead hotel room. The previous two days of city noise, bustling crowds, and the intense social energy of the deli had been\u2026"
+                                },
+                                {
+                                    "part_num": 4,
+                                    "part_title": "Part 4: The Long Road Home",
+                                    "file_path": "e010/c003/p004.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-4-the-long-road-home",
+                                    "word_count": 361,
+                                    "reading_minutes": 2,
+                                    "date": "2006-07-28",
+                                    "start_time": "09:00",
+                                    "location": "Burlington, Vermont to Virginia Beach, Virginia",
+                                    "excerpt": "The two-hour journey south from Newport to Burlington was quiet and reflective. The week had been a whirlwind of family, memories, and profound, life-altering realizations. As they drove towards the setting sun\u2026"
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 4,
+                            "chap_title": "The Last Summer in Virginia",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia",
+                            "illustration_count": 0,
+                            "word_count": 4095,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: Operation: Pacific Northwest & The Last Swim",
+                                    "file_path": "e010/c004/p001.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-1-operation-pacific-northwest-the-last-swim",
+                                    "word_count": 3362,
+                                    "reading_minutes": 14,
+                                    "date": "2006-07-31",
+                                    "start_time": "19:00",
+                                    "location": "Buckner Boulevard & Fairlawn Recreation Center, Virginia Beach, Virginia",
+                                    "excerpt": "The summer of 2006 was not a time for rest. For Alex, Chlo\u00e9, and Megan, it was the launch sequence. Their small apartment, which had been a sanctuary of healing and study, was transformed into a bustling command\u2026"
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Weathering the Storm",
+                                    "file_path": "e010/c004/p002.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm",
+                                    "word_count": 733,
+                                    "reading_minutes": 3,
+                                    "date": "2006-08-20",
+                                    "start_time": "15:30",
+                                    "location": "Fairlawn Recreation Center & Lisa Court, Virginia Beach, Virginia",
+                                    "excerpt": "They went through the routine of changing. Alex, with his newfound confidence, handled the men's locker room by himself, retrieving his main AAC device from his locker. He met Chlo\u00e9 and Megan in the hallway, and\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "era_num": 11,
+                    "era_title": "Forging a Future",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/forging-a-future#rejoin-chloe-stays-at-cchr-together",
+                    "illustration_count": 1,
+                    "word_count": 8780,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "The Road West",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-road-west",
+                            "illustration_count": 1,
+                            "word_count": 5031,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: The Launch & The First Adventure",
+                                    "file_path": "e011/c001/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure",
+                                    "word_count": 3398,
+                                    "reading_minutes": 14,
+                                    "date": "2006-08-21",
+                                    "start_time": "05:30",
+                                    "location": "Virginia Beach, Virginia to Cedar Park, Lynnwood, Washington",
+                                    "excerpt": "The late August morning on Lisa Court was a study in organized chaos. The now-familiar, accessible Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready for the\u2026"
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: A Day in the City & The Welcome Home",
+                                    "file_path": "e011/c001/p002.md",
+                                    "url": "/alex-chloe/forging-a-future/the-road-west/part-2-a-day-in-the-city-the-welcome-home",
+                                    "word_count": 1633,
+                                    "reading_minutes": 7,
+                                    "date": "2006-08-28",
+                                    "start_time": "11:45",
+                                    "location": "Downtown Seattle & Lynnwood, Washington",
+                                    "excerpt": "The TAPS Route 511 express bus dropped them off in the heart of downtown Seattle, directly in front of Westlake Plaza, a bustling, modern shopping center. The energy of the city was a vibrant, chaotic symphony\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg",
+                                    "image_alt": "Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chlo\u00e9 Mason and Megan Carter.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg",
+                                            "alt": "Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chlo\u00e9 Mason and Megan Carter."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 2,
+                            "chap_title": "The First Ecosystem",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-first-ecosystem",
+                            "illustration_count": 0,
+                            "word_count": 990,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "The Micro-Test & A Quiet Success",
+                                    "file_path": "e011/c002/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-first-ecosystem/the-micro-test-a-quiet-success",
+                                    "word_count": 990,
+                                    "reading_minutes": 4,
+                                    "date": "2006-11-04",
+                                    "start_time": "14:00",
+                                    "location": "Cedar Park Apartment, Lynnwood, Washington",
+                                    "excerpt": "The dream that had been born on the Newport boardwalk\u2014a future filled with rescued animals\u2014had settled into a quiet, constant hum in the background of their lives. The Lynnwood Discovery and Care Center was a\u2026"
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 3,
+                            "chap_title": "The Evergreen Project",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-evergreen-project",
+                            "illustration_count": 0,
+                            "word_count": 2759,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Weekend Warriors & The Long Road to a Dream",
+                                    "file_path": "e011/c003/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
+                                    "word_count": 2759,
+                                    "reading_minutes": 12,
+                                    "date": "2007-04-14",
+                                    "start_time": "09:00",
+                                    "location": "Evergreen Animal Shelter & Lynnwood, Washington",
+                                    "excerpt": "The serene, self-contained world of their aquarium was a daily source of quiet joy, but it also sparked a new kind of hunger in them. It was a successful test, but they wanted to do more. After weeks of careful\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "era_num": 12,
+                    "era_title": "Winter Ice & Gold",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/winter-ice-gold#rejoin-chloe-stays-at-cchr-together",
+                    "illustration_count": 0,
+                    "word_count": 1279,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "A House Divided",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/winter-ice-gold/a-house-divided",
+                            "illustration_count": 0,
+                            "word_count": 1279,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: The Matchup is Set & The Overtime Bet",
+                                    "file_path": "e012/c001/p001.md",
+                                    "url": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
+                                    "word_count": 1279,
+                                    "reading_minutes": 6,
+                                    "date": "2010-02-26",
+                                    "start_time": "12:00",
+                                    "location": "Stanstead & Montr\u00e9al, Qu\u00e9bec",
+                                    "excerpt": "The living room of the Leclerc house in Stanstead was a sanctuary of nervous, hopeful energy. It was Megan Carter's second trip to Canada, and she was getting a full immersion into the most sacred of Qu\u00e9b\u00e9cois\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "both-enroll-at-vdu-together": {
+            "id": "both-enroll-at-vdu-together",
+            "crossroads_id": "senior-college-fork-2002",
+            "label": "Both Enroll Directly at VDU: Lisa Court Commuters & Alex's OEA Car Exemption",
+            "subtitle": "Apply together as freshmen to Virginia Dominion University under the local Tidewater commuter exemption\u2014with Megan canceling her dorm contract to move into Lisa Court's spare bedroom, OEA issuing Alex a disability freshman car exemption, and Megan and Chlo\u00e9 taking turns driving.",
+            "entry_part": "paths/both-enroll-at-vdu-together/e006/c004/p001.md",
+            "entry_url": "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound/both-enrolling-at-vdu-the-oea-exemption-carefree-puget-sound",
+            "next_crossroads_id": "golden-goal-bet-2010",
+            "required_choices": {
+                "senior-college-fork-2002": "both-enroll-at-vdu-together"
+            },
+            "part_count": 3,
+            "word_count": 4621,
+            "reading_minutes": 19,
+            "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg",
+            "eras": [
+                {
+                    "era_num": 6,
+                    "era_title": "Seniors Rule the School",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school",
+                    "illustration_count": 0,
+                    "word_count": 1608,
+                    "chapters": [
+                        {
+                            "chap_num": 4,
+                            "chap_title": "Three Admirals on Lisa Court & Carefree Puget Sound",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound",
+                            "illustration_count": 0,
+                            "word_count": 1608,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Both Enrolling at VDU, The OEA Exemption & Carefree Puget Sound",
+                                    "file_path": "paths/both-enroll-at-vdu-together/e006/c004/p001.md",
+                                    "url": "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound/both-enrolling-at-vdu-the-oea-exemption-carefree-puget-sound",
+                                    "word_count": 1608,
+                                    "reading_minutes": 7,
+                                    "path_id": "both-enroll-at-vdu-together",
+                                    "date": "2002-10-27",
+                                    "start_time": "19:15",
+                                    "location": "Lisa Court, Virginia Beach & Puget Sound, Washington",
+                                    "excerpt": "The synthesized ache of Alex's question lingered in the warm lamplight of the Millers' living room, making the three thousand miles between Virginia Beach and Seattle feel like an ocean neither\u2026",
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "both-enroll-at-vdu-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                            }
+                        }
+                    ],
+                    "path_id": "both-enroll-at-vdu-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                    }
+                },
+                {
+                    "era_num": 8,
+                    "era_title": "Three Admirals on Hampton Boulevard",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard",
+                    "illustration_count": 1,
+                    "word_count": 1519,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "The OEA Hangtag, Taking Turns at the Wheel & Our Courthouse Pact",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact",
+                            "illustration_count": 1,
+                            "word_count": 1519,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Morning Commutes From Lisa Court, Shutting Down Vera & Our Practical Covenant",
+                                    "file_path": "paths/both-enroll-at-vdu-together/e008/c001/p001.md",
+                                    "url": "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/morning-commutes-from-lisa-court-shutting-down-vera-our-practical-covenant",
+                                    "word_count": 1519,
+                                    "reading_minutes": 7,
+                                    "path_id": "both-enroll-at-vdu-together",
+                                    "date": "2003-09-08",
+                                    "start_time": "08:00",
+                                    "location": "Lisa Court, Virginia Beach & VDU Monarch Commons, Norfolk, Virginia",
+                                    "excerpt": "Morning sunlight gilded the oak tree on Lisa Court at eight o'clock sharp as the front door of the Miller house swung open and twenty-one-year-old Megan Carter stepped out from her new home in the spare bedroom\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg",
+                                    "image_alt": "On a sunlit late-August morning on the Lisa Court driveway in Virginia Beach, eighteen-year-old Alex Miller in his spoked manual wheelchair holds his blue-and-silver Office of Educational Accessibility parking permit hangtag beside Chlo\u00e9 Mason and cousin Megan Carter before their morning commute to Virginia Dominion University.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg",
+                                            "alt": "On a sunlit late-August morning on the Lisa Court driveway in Virginia Beach, eighteen-year-old Alex Miller in his spoked manual wheelchair holds his blue-and-silver Office of Educational Accessibility parking permit hangtag beside Chlo\u00e9 Mason and cousin Megan Carter before their morning commute to Virginia Dominion University."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "both-enroll-at-vdu-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                            }
+                        }
+                    ],
+                    "path_id": "both-enroll-at-vdu-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                    }
+                },
+                {
+                    "era_num": 10,
+                    "era_title": "Standing Tall at VDU & Bound for Cascadia",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia",
+                    "illustration_count": 0,
+                    "word_count": 1494,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "The Silver Wayfarer, Quantum Glide & Twin VDU Degrees",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia/the-silver-wayfarer-quantum-glide-twin-vdu-degrees",
+                            "illustration_count": 0,
+                            "word_count": 1494,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "The Silver Wayfarer, First Standing Hug & VDU Commencement",
+                                    "file_path": "paths/both-enroll-at-vdu-together/e010/c001/p001.md",
+                                    "url": "/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia/the-silver-wayfarer-quantum-glide-twin-vdu-degrees/the-silver-wayfarer-first-standing-hug-vdu-commencement",
+                                    "word_count": 1494,
+                                    "reading_minutes": 6,
+                                    "path_id": "both-enroll-at-vdu-together",
+                                    "date": "2006-05-14",
+                                    "start_time": "14:00",
+                                    "location": "Virginia Beach, Norfolk & Stanstead, Qu\u00e9bec",
+                                    "excerpt": "Sunlight gleamed off metallic-silver paint outside their ground-floor two-bedroom apartment at two o'clock on Sunday afternoon as Chlo\u00e9 pressed the remote button on her keychain and the right-side curbside\u2026",
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "both-enroll-at-vdu-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                            }
+                        }
+                    ],
+                    "path_id": "both-enroll-at-vdu-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                    }
+                },
+                {
+                    "era_num": 11,
+                    "era_title": "Forging a Future",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/forging-a-future#rejoin-both-enroll-at-vdu-together",
+                    "illustration_count": 1,
+                    "word_count": 8780,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "The Road West",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-road-west",
+                            "illustration_count": 1,
+                            "word_count": 5031,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: The Launch & The First Adventure",
+                                    "file_path": "e011/c001/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure",
+                                    "word_count": 3398,
+                                    "reading_minutes": 14,
+                                    "date": "2006-08-21",
+                                    "start_time": "05:30",
+                                    "location": "Virginia Beach, Virginia to Cedar Park, Lynnwood, Washington",
+                                    "excerpt": "The late August morning on Lisa Court was a study in organized chaos. The now-familiar, accessible Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready for the\u2026"
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: A Day in the City & The Welcome Home",
+                                    "file_path": "e011/c001/p002.md",
+                                    "url": "/alex-chloe/forging-a-future/the-road-west/part-2-a-day-in-the-city-the-welcome-home",
+                                    "word_count": 1633,
+                                    "reading_minutes": 7,
+                                    "date": "2006-08-28",
+                                    "start_time": "11:45",
+                                    "location": "Downtown Seattle & Lynnwood, Washington",
+                                    "excerpt": "The TAPS Route 511 express bus dropped them off in the heart of downtown Seattle, directly in front of Westlake Plaza, a bustling, modern shopping center. The energy of the city was a vibrant, chaotic symphony\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg",
+                                    "image_alt": "Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chlo\u00e9 Mason and Megan Carter.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg",
+                                            "alt": "Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chlo\u00e9 Mason and Megan Carter."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 2,
+                            "chap_title": "The First Ecosystem",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-first-ecosystem",
+                            "illustration_count": 0,
+                            "word_count": 990,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "The Micro-Test & A Quiet Success",
+                                    "file_path": "e011/c002/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-first-ecosystem/the-micro-test-a-quiet-success",
+                                    "word_count": 990,
+                                    "reading_minutes": 4,
+                                    "date": "2006-11-04",
+                                    "start_time": "14:00",
+                                    "location": "Cedar Park Apartment, Lynnwood, Washington",
+                                    "excerpt": "The dream that had been born on the Newport boardwalk\u2014a future filled with rescued animals\u2014had settled into a quiet, constant hum in the background of their lives. The Lynnwood Discovery and Care Center was a\u2026"
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 3,
+                            "chap_title": "The Evergreen Project",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-evergreen-project",
+                            "illustration_count": 0,
+                            "word_count": 2759,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Weekend Warriors & The Long Road to a Dream",
+                                    "file_path": "e011/c003/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
+                                    "word_count": 2759,
+                                    "reading_minutes": 12,
+                                    "date": "2007-04-14",
+                                    "start_time": "09:00",
+                                    "location": "Evergreen Animal Shelter & Lynnwood, Washington",
+                                    "excerpt": "The serene, self-contained world of their aquarium was a daily source of quiet joy, but it also sparked a new kind of hunger in them. It was a successful test, but they wanted to do more. After weeks of careful\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "era_num": 12,
+                    "era_title": "Winter Ice & Gold",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/winter-ice-gold#rejoin-both-enroll-at-vdu-together",
+                    "illustration_count": 0,
+                    "word_count": 1279,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "A House Divided",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/winter-ice-gold/a-house-divided",
+                            "illustration_count": 0,
+                            "word_count": 1279,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: The Matchup is Set & The Overtime Bet",
+                                    "file_path": "e012/c001/p001.md",
+                                    "url": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
+                                    "word_count": 1279,
+                                    "reading_minutes": 6,
+                                    "date": "2010-02-26",
+                                    "start_time": "12:00",
+                                    "location": "Stanstead & Montr\u00e9al, Qu\u00e9bec",
+                                    "excerpt": "The living room of the Leclerc house in Stanstead was a sanctuary of nervous, hopeful energy. It was Megan Carter's second trip to Canada, and she was getting a full immersion into the most sacred of Qu\u00e9b\u00e9cois\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
         "virginia-dominion-trio": {
             "id": "virginia-dominion-trio",
             "crossroads_id": "senior-college-fork-2002",
-            "label": "Pitch the Tidewater Trio Plan: VDU & CCHR Side by Side",
-            "subtitle": "Pull the Virginia Dominion University brochures from Chlo\u00e9's backpack right now\u2014enrolling Chlo\u00e9 in Applied Linguistics at VDU Monarch Commons alongside Megan while Alex dual-enrolls between CCHR and VDU, keeping the three musketeers unbroken on the East Coast until they drive west together.",
+            "label": "Tidewater Split-Campus Trio: Chlo\u00e9 at VDU (Megan Driving) & Alex at CCHR",
+            "subtitle": "Keep Chlo\u00e9 on Lisa Court under VDU's local commuter exemption while Alex starts at CCHR\u2014with Megan canceling on-campus housing before the deadline to move into the Lisa Court spare bedroom and drive freshman Chlo\u00e9 to VDU.",
             "entry_part": "paths/virginia-dominion-trio/e006/c004/p001.md",
             "entry_url": "/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact/twenty-minutes-down-the-interstate/the-tidewater-counter-proposal-carefree-puget-sound",
             "next_crossroads_id": "golden-goal-bet-2010",
@@ -4954,8 +5765,8 @@
                 "senior-college-fork-2002": "virginia-dominion-trio"
             },
             "part_count": 3,
-            "word_count": 4983,
-            "reading_minutes": 20,
+            "word_count": 5212,
+            "reading_minutes": 21,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg",
             "eras": [
                 {
@@ -4963,21 +5774,21 @@
                     "era_title": "Senior Year \u2014 The Tidewater Pact",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact",
                     "illustration_count": 0,
-                    "word_count": 1791,
+                    "word_count": 1916,
                     "chapters": [
                         {
                             "chap_num": 4,
                             "chap_title": "Twenty Minutes Down the Interstate",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact/twenty-minutes-down-the-interstate",
                             "illustration_count": 0,
-                            "word_count": 1791,
+                            "word_count": 1916,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tidewater Counter-Proposal & Carefree Puget Sound",
                                     "file_path": "paths/virginia-dominion-trio/e006/c004/p001.md",
                                     "url": "/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact/twenty-minutes-down-the-interstate/the-tidewater-counter-proposal-carefree-puget-sound",
-                                    "word_count": 1791,
+                                    "word_count": 1916,
                                     "reading_minutes": 8,
                                     "path_id": "virginia-dominion-trio",
                                     "date": "2002-10-27",
@@ -5005,21 +5816,21 @@
                     "era_title": "Monarch Commons & Unbroken Sanctuary",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary",
                     "illustration_count": 1,
-                    "word_count": 1797,
+                    "word_count": 1870,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Three Strong on Two Campuses",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses",
                             "illustration_count": 1,
-                            "word_count": 1797,
+                            "word_count": 1870,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Monarch Commons, Shutting Down Vera & A Practical Covenant",
                                     "file_path": "paths/virginia-dominion-trio/e008/c001/p001.md",
                                     "url": "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses/monarch-commons-shutting-down-vera-a-practical-covenant",
-                                    "word_count": 1797,
+                                    "word_count": 1870,
                                     "reading_minutes": 8,
                                     "path_id": "virginia-dominion-trio",
                                     "date": "2003-09-12",
@@ -5056,21 +5867,21 @@
                     "era_title": "Standing Tall in Tidewater",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/standing-tall-in-tidewater",
                     "illustration_count": 0,
-                    "word_count": 1395,
+                    "word_count": 1426,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Delivery Day & Twin Commencements",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/standing-tall-in-tidewater/delivery-day-twin-commencements",
                             "illustration_count": 0,
-                            "word_count": 1395,
+                            "word_count": 1426,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Silver Wayfarer, First Standing Hug & Bound for Cascadia",
                                     "file_path": "paths/virginia-dominion-trio/e010/c001/p001.md",
                                     "url": "/alex-chloe/paths/virginia-dominion-trio/standing-tall-in-tidewater/delivery-day-twin-commencements/the-silver-wayfarer-first-standing-hug-bound-for-cascadia",
-                                    "word_count": 1395,
+                                    "word_count": 1426,
                                     "reading_minutes": 6,
                                     "path_id": "virginia-dominion-trio",
                                     "date": "2006-05-14",
@@ -5221,7 +6032,7 @@
         "two-coast-plan-mainline": {
             "id": "two-coast-plan-mainline",
             "crossroads_id": "senior-college-fork-2002",
-            "label": "Accept the Two-Year Plan: Chlo\u00e9 to Seattle, Alex at CCHR",
+            "label": "Accept the Two-Year Plan: Chlo\u00e9 to NPU in Seattle, Alex at CCHR",
             "subtitle": "Promise daily video calls and every holiday break home while Chlo\u00e9 establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.",
             "entry_part": "e006/c004/p001.md",
             "entry_url": "/alex-chloe/seniors-rule-the-school/a-different-kind-of-anchor/a-quiet-hurt-a-simple-offer",
@@ -5626,7 +6437,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-accept-sarah-cchr-anchor",
                     "illustration_count": 3,
-                    "word_count": 20389,
+                    "word_count": 20454,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -5663,14 +6474,14 @@
                             "chap_title": "The Final Semester",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-final-semester",
                             "illustration_count": 1,
-                            "word_count": 2927,
+                            "word_count": 2992,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Power Couple of Campus & Graduation Day",
                                     "file_path": "e010/c002/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-final-semester/the-power-couple-of-campus-graduation-day",
-                                    "word_count": 2927,
+                                    "word_count": 2992,
                                     "reading_minutes": 12,
                                     "date": "2006-03-15",
                                     "start_time": "14:00",
@@ -6139,7 +6950,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-megan-intercepts-vera",
                     "illustration_count": 3,
-                    "word_count": 20389,
+                    "word_count": 20454,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -6176,14 +6987,14 @@
                             "chap_title": "The Final Semester",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-final-semester",
                             "illustration_count": 1,
-                            "word_count": 2927,
+                            "word_count": 2992,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Power Couple of Campus & Graduation Day",
                                     "file_path": "e010/c002/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-final-semester/the-power-couple-of-campus-graduation-day",
-                                    "word_count": 2927,
+                                    "word_count": 2992,
                                     "reading_minutes": 12,
                                     "date": "2006-03-15",
                                     "start_time": "14:00",
@@ -6441,7 +7252,7 @@
                 "portsmouth-overnight-2003": "portsmouth-trap-mainline"
             },
             "part_count": 12,
-            "word_count": 34281,
+            "word_count": 34400,
             "reading_minutes": 138,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg",
             "eras": [
@@ -6450,7 +7261,7 @@
                     "era_title": "Separate Coast, Separate Lives",
                     "era_url": "/raggiesoft-books/books/alex-chloe/separate-coast-separate-lives",
                     "illustration_count": 2,
-                    "word_count": 34281,
+                    "word_count": 34400,
                     "chapters": [
                         {
                             "chap_num": 2,
@@ -6541,7 +7352,7 @@
                             "chap_title": "The VDU Open House",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/separate-coast-separate-lives/the-vdu-open-house",
                             "illustration_count": 1,
-                            "word_count": 13382,
+                            "word_count": 13501,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -6566,7 +7377,7 @@
                                     "part_title": "Part 2: A Night of Healing & The Campus Tour",
                                     "file_path": "e008/c004/p002.md",
                                     "url": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-2-a-night-of-healing-the-campus-tour",
-                                    "word_count": 3588,
+                                    "word_count": 3707,
                                     "reading_minutes": 15,
                                     "date": "2003-10-24",
                                     "start_time": "20:00",
@@ -7014,7 +7825,7 @@
                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
             },
             "part_count": 33,
-            "word_count": 78006,
+            "word_count": 78071,
             "reading_minutes": 313,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
             "eras": [
@@ -7645,7 +8456,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds",
                     "illustration_count": 3,
-                    "word_count": 20389,
+                    "word_count": 20454,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -7682,14 +8493,14 @@
                             "chap_title": "The Final Semester",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-final-semester",
                             "illustration_count": 1,
-                            "word_count": 2927,
+                            "word_count": 2992,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Power Couple of Campus & Graduation Day",
                                     "file_path": "e010/c002/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-final-semester/the-power-couple-of-campus-graduation-day",
-                                    "word_count": 2927,
+                                    "word_count": 2992,
                                     "reading_minutes": 12,
                                     "date": "2006-03-15",
                                     "start_time": "14:00",
@@ -8111,7 +8922,7 @@
                     "era_title": "Our Real Beginning",
                     "era_url": "/raggiesoft-books/books/alex-chloe/our-real-beginning#rejoin-usa-overtime-upset-2010",
                     "illustration_count": 2,
-                    "word_count": 18985,
+                    "word_count": 18983,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -8202,7 +9013,7 @@
                             "chap_title": "Le Grand Jour (The Big Day)",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/our-real-beginning/le-grand-jour-the-big-day",
                             "illustration_count": 1,
-                            "word_count": 7931,
+                            "word_count": 7929,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -8242,7 +9053,7 @@
                                     "part_title": "Part 3: Bonus Scene: A View from Portsmouth",
                                     "file_path": "e014/c004/p003.md",
                                     "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-3-bonus-scene-a-view-from-portsmouth",
-                                    "word_count": 815,
+                                    "word_count": 813,
                                     "reading_minutes": 4,
                                     "date": "2010-10-08",
                                     "start_time": "17:00",
@@ -8579,7 +9390,7 @@
                 "golden-goal-bet-2010": "canada-golden-goal-mainline"
             },
             "part_count": 25,
-            "word_count": 52930,
+            "word_count": 52928,
             "reading_minutes": 212,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
             "eras": [
@@ -8736,7 +9547,7 @@
                     "era_title": "Our Real Beginning",
                     "era_url": "/raggiesoft-books/books/alex-chloe/our-real-beginning",
                     "illustration_count": 2,
-                    "word_count": 18985,
+                    "word_count": 18983,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -8827,7 +9638,7 @@
                             "chap_title": "Le Grand Jour (The Big Day)",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/our-real-beginning/le-grand-jour-the-big-day",
                             "illustration_count": 1,
-                            "word_count": 7931,
+                            "word_count": 7929,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -8867,7 +9678,7 @@
                                     "part_title": "Part 3: Bonus Scene: A View from Portsmouth",
                                     "file_path": "e014/c004/p003.md",
                                     "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-3-bonus-scene-a-view-from-portsmouth",
-                                    "word_count": 815,
+                                    "word_count": 813,
                                     "reading_minutes": 4,
                                     "date": "2010-10-08",
                                     "start_time": "17:00",
@@ -9715,8 +10526,8 @@
             "era_num": 1,
             "era_title": "Alex\u2019s Childhood",
             "era_url": "/raggiesoft-books/books/alex-chloe/alex-s-childhood",
-            "illustration_count": 1,
-            "word_count": 12693,
+            "illustration_count": 2,
+            "word_count": 13479,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -9734,7 +10545,7 @@
                             "reading_minutes": 3,
                             "date": "1987-07-13",
                             "start_time": "13:00",
-                            "location": "Carter Residence, Middletown, Rhode Island",
+                            "location": "Carter Residence, Virginia Beach, Virginia",
                             "excerpt": "The summer of 1987 was a time of immense change for the Miller and Carter families. James and Emily, with their two-year-old son, Alex, had just completed the long, exhausting move from Newport, Rhode Island, to\u2026"
                         }
                     ]
@@ -9743,8 +10554,8 @@
                     "chap_num": 2,
                     "chap_title": "Elementary School",
                     "chap_url": "/raggiesoft-books/books/alex-chloe/alex-s-childhood/elementary-school",
-                    "illustration_count": 1,
-                    "word_count": 4145,
+                    "illustration_count": 2,
+                    "word_count": 4931,
                     "parts": [
                         {
                             "part_num": 1,
@@ -9755,7 +10566,7 @@
                             "reading_minutes": 13,
                             "date": "1990-09-04",
                             "start_time": "08:30",
-                            "location": "Elementary School & Carter Residence, Middletown, Rhode Island",
+                            "location": "Elementary School & Carter Residence, Virginia Beach, Virginia",
                             "excerpt": "The first day of kindergarten was a sensory assault. The room was a riot of primary colors, the air thick with the unfamiliar smells of chalk dust, paste, and the slightly sweet scent of dozens of nervous\u2026",
                             "image": "/raggiesoft-books/images/scenes/alex-chloe/1990_oak_tree_recess_sanctuary.jpg",
                             "image_alt": "Under the dappled golden shade of a playground oak tree in Fall 1990, eight-year-old Megan Carter sits cross-legged on the grass reading aloud from a hardcover fantasy novel while five-year-old Alex Miller leans happily from his youth manual wheelchair tracing a castle blueprint in the dirt with a wooden stick.",
@@ -9769,15 +10580,36 @@
                         },
                         {
                             "part_num": 2,
-                            "part_title": "Part 2: A Quiet Place in the Chaos & The Grand Prix",
+                            "part_title": "Part 2: A Quiet Place in the Chaos & Late Shifts at Aunt Karen's",
                             "file_path": "e001/c002/p002.md",
-                            "url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-the-grand-prix",
-                            "word_count": 1003,
-                            "reading_minutes": 5,
-                            "date": "1996-05-04",
+                            "url": "/alex-chloe/alex-s-childhood/elementary-school/part-2-a-quiet-place-in-the-chaos-late-shifts-at-aunt-karen-s",
+                            "word_count": 1360,
+                            "reading_minutes": 6,
+                            "date": "1992-11-12",
                             "start_time": "15:30",
-                            "location": "Carter & Miller Residences, Virginia Beach, Virginia",
-                            "excerpt": "The Carter house after school was a symphony of cheerful, chaotic energy. The front door would burst open, and in would tumble a cascade of backpacks, lunchboxes, and three lively sisters\u2014Jessica, Megan, and\u2026"
+                            "location": "Carter Residence, Virginia Beach, Virginia",
+                            "excerpt": "The Carter house after school was a symphony of cheerful, chaotic energy. The front door would burst open, and in would tumble a cascade of backpacks, lunchboxes, and three lively sisters\u2014Jessica, Megan, and\u2026",
+                            "image": "/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg",
+                            "image_alt": "Inside a softly lit early-1990s bedroom at Aunt Karen's Virginia Beach house, seven-year-old Alex Miller in a navy star pajama sweatshirt sleeps peacefully beneath a patchwork quilt beside ten-year-old cousin Megan Carter with his youth manual wheelchair parked at the foot of the bed while Aunt Karen and post-shift Mom Emily peek tenderly from the hallway doorway.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/1992_carter_house_late_shift_sleepover.jpg",
+                                    "alt": "Inside a softly lit early-1990s bedroom at Aunt Karen's Virginia Beach house, seven-year-old Alex Miller in a navy star pajama sweatshirt sleeps peacefully beneath a patchwork quilt beside ten-year-old cousin Megan Carter with his youth manual wheelchair parked at the foot of the bed while Aunt Karen and post-shift Mom Emily peek tenderly from the hallway doorway."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 3,
+                            "part_title": "Part 3: The Grand Prix",
+                            "file_path": "e001/c002/p003.md",
+                            "url": "/alex-chloe/alex-s-childhood/elementary-school/part-3-the-grand-prix",
+                            "word_count": 429,
+                            "reading_minutes": 2,
+                            "date": "1996-05-04",
+                            "start_time": "10:00",
+                            "location": "Miller Residence & The Twin Barrows, Virginia Beach, Virginia",
+                            "excerpt": "In the spring of 1996, the annual Community Grand Prix was the biggest event of the season for the kids in Virginia Beach. It was a classic soap box derby-style race down the steep, grassy slope of the city's\u2026"
                         }
                     ]
                 },
@@ -10367,7 +11199,7 @@
             "era_title": "Seniors Rule the School",
             "era_url": "/raggiesoft-books/books/alex-chloe/seniors-rule-the-school",
             "illustration_count": 1,
-            "word_count": 7254,
+            "word_count": 7274,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -10437,14 +11269,14 @@
                     "chap_title": "The Fork in the Road",
                     "chap_url": "/raggiesoft-books/books/alex-chloe/seniors-rule-the-school/the-fork-in-the-road",
                     "illustration_count": 0,
-                    "word_count": 706,
+                    "word_count": 726,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The 'What's Next?' Meeting",
                             "file_path": "e006/c003/p001.md",
                             "url": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
-                            "word_count": 706,
+                            "word_count": 726,
                             "reading_minutes": 3,
                             "date": "2002-10-27",
                             "start_time": "18:30",
@@ -10457,11 +11289,731 @@
         }
     ],
     "paths": {
+        "chloe-stays-at-cchr-together": {
+            "id": "chloe-stays-at-cchr-together",
+            "crossroads_id": "senior-college-fork-2002",
+            "label": "Stubbornly Inseparable: Chlo\u00e9 Refuses to Leave & Enrolls Beside Alex at CCHR",
+            "subtitle": "Refuse any campus separation flat-out\u2014enrolling side by side at CCHR Virginia Beach ten minutes from Lisa Court, claiming the chair right beside Alex on Day One so Vera never gets a foothold, and waiting until both of them are ready for a four-year university together.",
+            "entry_part": "paths/chloe-stays-at-cchr-together/e006/c004/p001.md",
+            "entry_url": "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact/refusing-the-separation-sticking-together-no-matter-what",
+            "next_crossroads_id": "golden-goal-bet-2010",
+            "required_choices": {
+                "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+            },
+            "part_count": 3,
+            "word_count": 4711,
+            "reading_minutes": 19,
+            "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg",
+            "eras": [
+                {
+                    "era_num": 6,
+                    "era_title": "Seniors Rule the School",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school",
+                    "illustration_count": 0,
+                    "word_count": 1597,
+                    "chapters": [
+                        {
+                            "chap_num": 4,
+                            "chap_title": "Not One Mile Apart & Our Virginia Pact",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact",
+                            "illustration_count": 0,
+                            "word_count": 1597,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Refusing the Separation & Sticking Together No Matter What",
+                                    "file_path": "paths/chloe-stays-at-cchr-together/e006/c004/p001.md",
+                                    "url": "/alex-chloe/paths/chloe-stays-at-cchr-together/seniors-rule-the-school/not-one-mile-apart-our-virginia-pact/refusing-the-separation-sticking-together-no-matter-what",
+                                    "word_count": 1597,
+                                    "reading_minutes": 7,
+                                    "path_id": "chloe-stays-at-cchr-together",
+                                    "date": "2002-10-27",
+                                    "start_time": "19:15",
+                                    "location": "Lisa Court, Virginia Beach & Stanstead, Qu\u00e9bec",
+                                    "excerpt": "The synthesized echo of Alex's question hung in the quiet of the Millers' living room, raw enough to make the lamplight feel suddenly cold. Emily Miller opened her mouth to offer gentle comfort about how fast\u2026",
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "chloe-stays-at-cchr-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                            }
+                        }
+                    ],
+                    "path_id": "chloe-stays-at-cchr-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                    }
+                },
+                {
+                    "era_num": 8,
+                    "era_title": "Side by Side at CCHR",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr",
+                    "illustration_count": 1,
+                    "word_count": 1574,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "That Seat Is Taken, Kempsville Lunches & Our Courthouse Pact",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact",
+                            "illustration_count": 1,
+                            "word_count": 1574,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "That Seat Is Taken, Sarah's Study Table & Our Practical Covenant",
+                                    "file_path": "paths/chloe-stays-at-cchr-together/e008/c001/p001.md",
+                                    "url": "/alex-chloe/paths/chloe-stays-at-cchr-together/side-by-side-at-cchr/that-seat-is-taken-kempsville-lunches-our-courthouse-pact/that-seat-is-taken-sarah-s-study-table-our-practical-covenant",
+                                    "word_count": 1574,
+                                    "reading_minutes": 7,
+                                    "path_id": "chloe-stays-at-cchr-together",
+                                    "date": "2003-08-25",
+                                    "start_time": "09:50",
+                                    "location": "CCHR Virginia Beach & Lisa Court, Virginia",
+                                    "excerpt": "Ten minutes before ten o'clock on the first Monday morning of the Fall 2003 semester, morning sunshine slanted through the tall blinds of Room 118 at the Community College of Hampton Roads, glinting off the\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg",
+                                    "image_alt": "Inside a sunlit CCHR Virginia Beach classroom on the first morning of Fall 2003, eighteen-year-old Alex Miller sits in his spoked manual wheelchair with his Quantum Communicator XT angled toward his eyes while Chlo\u00e9 Mason sits proudly right beside him holding his hand over their matching schedules as an older classmate pauses in the aisle realizing the seat is taken.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_day_one_chloe_stays_beside_alex.jpg",
+                                            "alt": "Inside a sunlit CCHR Virginia Beach classroom on the first morning of Fall 2003, eighteen-year-old Alex Miller sits in his spoked manual wheelchair with his Quantum Communicator XT angled toward his eyes while Chlo\u00e9 Mason sits proudly right beside him holding his hand over their matching schedules as an older classmate pauses in the aisle realizing the seat is taken."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "chloe-stays-at-cchr-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                            }
+                        }
+                    ],
+                    "path_id": "chloe-stays-at-cchr-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                    }
+                },
+                {
+                    "era_num": 9,
+                    "era_title": "Buckner Boulevard & Fighting for Standing Tall",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall",
+                    "illustration_count": 0,
+                    "word_count": 1540,
+                    "chapters": [
+                        {
+                            "chap_num": 8,
+                            "chap_title": "Paper Armor, Buckner Boulevard & The Silver Wayfarer",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer",
+                            "illustration_count": 0,
+                            "word_count": 1540,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Crushed on Paper, Buckner Boulevard & Rolling Up the Ramp",
+                                    "file_path": "paths/chloe-stays-at-cchr-together/e009/c008/p001.md",
+                                    "url": "/alex-chloe/paths/chloe-stays-at-cchr-together/buckner-boulevard-fighting-for-standing-tall/paper-armor-buckner-boulevard-the-silver-wayfarer/crushed-on-paper-buckner-boulevard-rolling-up-the-ramp",
+                                    "word_count": 1540,
+                                    "reading_minutes": 7,
+                                    "path_id": "chloe-stays-at-cchr-together",
+                                    "date": "2004-06-12",
+                                    "start_time": "14:00",
+                                    "location": "CCHR Campus & Buckner Boulevard, Virginia Beach, Virginia",
+                                    "excerpt": "\"Okay, nobody breathe on it\u2014tell me if Lake Memphremagog is dead level!\" Megan Carter called out from two steps up on the kitchen stepstool, holding the framed Qu\u00e9bec landscape painting against the freshly\u2026",
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "chloe-stays-at-cchr-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                            }
+                        }
+                    ],
+                    "path_id": "chloe-stays-at-cchr-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                    }
+                },
+                {
+                    "era_num": 10,
+                    "era_title": "Young Adults, New Worlds",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-chloe-stays-at-cchr-together",
+                    "illustration_count": 3,
+                    "word_count": 20454,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "Standing Tall",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/standing-tall",
+                            "illustration_count": 1,
+                            "word_count": 2858,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Delivery Day & A New Day on Campus",
+                                    "file_path": "e010/c001/p001.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/standing-tall/delivery-day-a-new-day-on-campus",
+                                    "word_count": 2858,
+                                    "reading_minutes": 12,
+                                    "date": "2005-10-28",
+                                    "start_time": "10:00",
+                                    "location": "Buckner Boulevard Apartment & CCHR Campus, Virginia Beach, Virginia",
+                                    "excerpt": "The air in Alex and Chlo\u00e9's apartment across the street from CCHR was thick with an almost unbearable anticipation. It was a crisp autumn day, nearly a year after the family had made the decision to pursue new\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                                    "image_alt": "Inside their sunlit Virginia Beach apartment in October 2005 with blue, green, and yellow ceramic mugs on the kitchen counter behind them, twenty-year-old Alex Miller rises upright at full height in the motorized standing mode of his new matte-black Quantum Glide power wheelchair to hug Chlo\u00e9 eye-to-eye while Megan smiles through happy tears.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
+                                            "alt": "Inside their sunlit Virginia Beach apartment in October 2005 with blue, green, and yellow ceramic mugs on the kitchen counter behind them, twenty-year-old Alex Miller rises upright at full height in the motorized standing mode of his new matte-black Quantum Glide power wheelchair to hug Chlo\u00e9 eye-to-eye while Megan smiles through happy tears."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 2,
+                            "chap_title": "The Final Semester",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-final-semester",
+                            "illustration_count": 1,
+                            "word_count": 2992,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "The Power Couple of Campus & Graduation Day",
+                                    "file_path": "e010/c002/p001.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-final-semester/the-power-couple-of-campus-graduation-day",
+                                    "word_count": 2992,
+                                    "reading_minutes": 12,
+                                    "date": "2006-03-15",
+                                    "start_time": "14:00",
+                                    "location": "CCHR Campus & Tidewater Convention Center, Virginia",
+                                    "excerpt": "The CCHR Virginia Beach campus in the spring of 2006 was Alex and Chlo\u00e9's kingdom. Alex, now twenty, was a master of his \"Quantum Glide\" power chair, navigating the busy hallways of the Advanced Technology\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_cchr_commencement_caps_and_gowns.jpg",
+                                    "image_alt": "Outside a sunlit convention plaza in spring 2006, Alex Miller and Chlo\u00e9 Mason wear matching navy commencement caps and gowns holding ribbon-tied diplomas\u2014Alex seated proudly in his matte-black motorized power wheelchair\u2014while older cousin Megan Carter applauds in a tailored navy blazer.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2006_cchr_commencement_caps_and_gowns.jpg",
+                                            "alt": "Outside a sunlit convention plaza in spring 2006, Alex Miller and Chlo\u00e9 Mason wear matching navy commencement caps and gowns holding ribbon-tied diplomas\u2014Alex seated proudly in his matte-black motorized power wheelchair\u2014while older cousin Megan Carter applauds in a tailored navy blazer."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 3,
+                            "chap_title": "The Northern Road",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
+                            "illustration_count": 1,
+                            "word_count": 10509,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: The Launch & A Sweet Discovery",
+                                    "file_path": "e010/c003/p001.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
+                                    "word_count": 3309,
+                                    "reading_minutes": 14,
+                                    "date": "2006-07-22",
+                                    "start_time": "05:00",
+                                    "location": "Virginia Beach, Virginia to Stanstead, Qu\u00e9bec",
+                                    "excerpt": "The late July morning on Lisa Court was a study in organized chaos. The brand-new, accessible Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready to be filled\u2026"
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: A Walk Through a Changed Town & Tensions at the Deli",
+                                    "file_path": "e010/c003/p002.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-2-a-walk-through-a-changed-town-tensions-at-the-deli",
+                                    "word_count": 3412,
+                                    "reading_minutes": 14,
+                                    "date": "2006-07-23",
+                                    "start_time": "10:30",
+                                    "location": "Stanstead, Qu\u00e9bec, Derby Line, Vermont & Montr\u00e9al, Qu\u00e9bec",
+                                    "excerpt": "After finishing their Koko-Bons on the park bench, a sense of satisfaction settled over the three of them. \"So,\" Chlo\u00e9 said, checking the time. \"Still four and a half hours to kill before we can check in. What's\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_montreal_smoked_meat_deli_lesson.jpg",
+                                    "image_alt": "Inside a classic wood-paneled Montr\u00e9al delicatessen in July 2006 with stacked smoked-meat rye sandwiches and kosher dill pickles on the table, Alex Miller in his matte-black motorized power wheelchair grins beside Chlo\u00e9 Mason and Megan Carter as an older waiter takes their order.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2006_montreal_smoked_meat_deli_lesson.jpg",
+                                            "alt": "Inside a classic wood-paneled Montr\u00e9al delicatessen in July 2006 with stacked smoked-meat rye sandwiches and kosher dill pickles on the table, Alex Miller in his matte-black motorized power wheelchair grins beside Chlo\u00e9 Mason and Megan Carter as an older waiter takes their order."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                },
+                                {
+                                    "part_num": 3,
+                                    "part_title": "Part 3: A Quiet Day of Decompression & A New Dream on the Boardwalk",
+                                    "file_path": "e010/c003/p003.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-3-a-quiet-day-of-decompression-a-new-dream-on-the-boardwalk",
+                                    "word_count": 3427,
+                                    "reading_minutes": 14,
+                                    "date": "2006-07-26",
+                                    "start_time": "09:00",
+                                    "location": "Stanstead, Qu\u00e9bec & Burlington, Vermont",
+                                    "excerpt": "The morning after their second trip to Montr\u00e9al, a profound quiet settled in their Stanstead hotel room. The previous two days of city noise, bustling crowds, and the intense social energy of the deli had been\u2026"
+                                },
+                                {
+                                    "part_num": 4,
+                                    "part_title": "Part 4: The Long Road Home",
+                                    "file_path": "e010/c003/p004.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-4-the-long-road-home",
+                                    "word_count": 361,
+                                    "reading_minutes": 2,
+                                    "date": "2006-07-28",
+                                    "start_time": "09:00",
+                                    "location": "Burlington, Vermont to Virginia Beach, Virginia",
+                                    "excerpt": "The two-hour journey south from Newport to Burlington was quiet and reflective. The week had been a whirlwind of family, memories, and profound, life-altering realizations. As they drove towards the setting sun\u2026"
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 4,
+                            "chap_title": "The Last Summer in Virginia",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia",
+                            "illustration_count": 0,
+                            "word_count": 4095,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: Operation: Pacific Northwest & The Last Swim",
+                                    "file_path": "e010/c004/p001.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-1-operation-pacific-northwest-the-last-swim",
+                                    "word_count": 3362,
+                                    "reading_minutes": 14,
+                                    "date": "2006-07-31",
+                                    "start_time": "19:00",
+                                    "location": "Buckner Boulevard & Fairlawn Recreation Center, Virginia Beach, Virginia",
+                                    "excerpt": "The summer of 2006 was not a time for rest. For Alex, Chlo\u00e9, and Megan, it was the launch sequence. Their small apartment, which had been a sanctuary of healing and study, was transformed into a bustling command\u2026"
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: Weathering the Storm",
+                                    "file_path": "e010/c004/p002.md",
+                                    "url": "/alex-chloe/young-adults-new-worlds/the-last-summer-in-virginia/part-2-weathering-the-storm",
+                                    "word_count": 733,
+                                    "reading_minutes": 3,
+                                    "date": "2006-08-20",
+                                    "start_time": "15:30",
+                                    "location": "Fairlawn Recreation Center & Lisa Court, Virginia Beach, Virginia",
+                                    "excerpt": "They went through the routine of changing. Alex, with his newfound confidence, handled the men's locker room by himself, retrieving his main AAC device from his locker. He met Chlo\u00e9 and Megan in the hallway, and\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "era_num": 11,
+                    "era_title": "Forging a Future",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/forging-a-future#rejoin-chloe-stays-at-cchr-together",
+                    "illustration_count": 1,
+                    "word_count": 8780,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "The Road West",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-road-west",
+                            "illustration_count": 1,
+                            "word_count": 5031,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: The Launch & The First Adventure",
+                                    "file_path": "e011/c001/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure",
+                                    "word_count": 3398,
+                                    "reading_minutes": 14,
+                                    "date": "2006-08-21",
+                                    "start_time": "05:30",
+                                    "location": "Virginia Beach, Virginia to Cedar Park, Lynnwood, Washington",
+                                    "excerpt": "The late August morning on Lisa Court was a study in organized chaos. The now-familiar, accessible Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready for the\u2026"
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: A Day in the City & The Welcome Home",
+                                    "file_path": "e011/c001/p002.md",
+                                    "url": "/alex-chloe/forging-a-future/the-road-west/part-2-a-day-in-the-city-the-welcome-home",
+                                    "word_count": 1633,
+                                    "reading_minutes": 7,
+                                    "date": "2006-08-28",
+                                    "start_time": "11:45",
+                                    "location": "Downtown Seattle & Lynnwood, Washington",
+                                    "excerpt": "The TAPS Route 511 express bus dropped them off in the heart of downtown Seattle, directly in front of Westlake Plaza, a bustling, modern shopping center. The energy of the city was a vibrant, chaotic symphony\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg",
+                                    "image_alt": "Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chlo\u00e9 Mason and Megan Carter.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg",
+                                            "alt": "Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chlo\u00e9 Mason and Megan Carter."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 2,
+                            "chap_title": "The First Ecosystem",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-first-ecosystem",
+                            "illustration_count": 0,
+                            "word_count": 990,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "The Micro-Test & A Quiet Success",
+                                    "file_path": "e011/c002/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-first-ecosystem/the-micro-test-a-quiet-success",
+                                    "word_count": 990,
+                                    "reading_minutes": 4,
+                                    "date": "2006-11-04",
+                                    "start_time": "14:00",
+                                    "location": "Cedar Park Apartment, Lynnwood, Washington",
+                                    "excerpt": "The dream that had been born on the Newport boardwalk\u2014a future filled with rescued animals\u2014had settled into a quiet, constant hum in the background of their lives. The Lynnwood Discovery and Care Center was a\u2026"
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 3,
+                            "chap_title": "The Evergreen Project",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-evergreen-project",
+                            "illustration_count": 0,
+                            "word_count": 2759,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Weekend Warriors & The Long Road to a Dream",
+                                    "file_path": "e011/c003/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
+                                    "word_count": 2759,
+                                    "reading_minutes": 12,
+                                    "date": "2007-04-14",
+                                    "start_time": "09:00",
+                                    "location": "Evergreen Animal Shelter & Lynnwood, Washington",
+                                    "excerpt": "The serene, self-contained world of their aquarium was a daily source of quiet joy, but it also sparked a new kind of hunger in them. It was a successful test, but they wanted to do more. After weeks of careful\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "era_num": 12,
+                    "era_title": "Winter Ice & Gold",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/winter-ice-gold#rejoin-chloe-stays-at-cchr-together",
+                    "illustration_count": 0,
+                    "word_count": 1279,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "A House Divided",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/winter-ice-gold/a-house-divided",
+                            "illustration_count": 0,
+                            "word_count": 1279,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: The Matchup is Set & The Overtime Bet",
+                                    "file_path": "e012/c001/p001.md",
+                                    "url": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
+                                    "word_count": 1279,
+                                    "reading_minutes": 6,
+                                    "date": "2010-02-26",
+                                    "start_time": "12:00",
+                                    "location": "Stanstead & Montr\u00e9al, Qu\u00e9bec",
+                                    "excerpt": "The living room of the Leclerc house in Stanstead was a sanctuary of nervous, hopeful energy. It was Megan Carter's second trip to Canada, and she was getting a full immersion into the most sacred of Qu\u00e9b\u00e9cois\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "both-enroll-at-vdu-together": {
+            "id": "both-enroll-at-vdu-together",
+            "crossroads_id": "senior-college-fork-2002",
+            "label": "Both Enroll Directly at VDU: Lisa Court Commuters & Alex's OEA Car Exemption",
+            "subtitle": "Apply together as freshmen to Virginia Dominion University under the local Tidewater commuter exemption\u2014with Megan canceling her dorm contract to move into Lisa Court's spare bedroom, OEA issuing Alex a disability freshman car exemption, and Megan and Chlo\u00e9 taking turns driving.",
+            "entry_part": "paths/both-enroll-at-vdu-together/e006/c004/p001.md",
+            "entry_url": "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound/both-enrolling-at-vdu-the-oea-exemption-carefree-puget-sound",
+            "next_crossroads_id": "golden-goal-bet-2010",
+            "required_choices": {
+                "senior-college-fork-2002": "both-enroll-at-vdu-together"
+            },
+            "part_count": 3,
+            "word_count": 4621,
+            "reading_minutes": 19,
+            "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg",
+            "eras": [
+                {
+                    "era_num": 6,
+                    "era_title": "Seniors Rule the School",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school",
+                    "illustration_count": 0,
+                    "word_count": 1608,
+                    "chapters": [
+                        {
+                            "chap_num": 4,
+                            "chap_title": "Three Admirals on Lisa Court & Carefree Puget Sound",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound",
+                            "illustration_count": 0,
+                            "word_count": 1608,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Both Enrolling at VDU, The OEA Exemption & Carefree Puget Sound",
+                                    "file_path": "paths/both-enroll-at-vdu-together/e006/c004/p001.md",
+                                    "url": "/alex-chloe/paths/both-enroll-at-vdu-together/seniors-rule-the-school/three-admirals-on-lisa-court-carefree-puget-sound/both-enrolling-at-vdu-the-oea-exemption-carefree-puget-sound",
+                                    "word_count": 1608,
+                                    "reading_minutes": 7,
+                                    "path_id": "both-enroll-at-vdu-together",
+                                    "date": "2002-10-27",
+                                    "start_time": "19:15",
+                                    "location": "Lisa Court, Virginia Beach & Puget Sound, Washington",
+                                    "excerpt": "The synthesized ache of Alex's question lingered in the warm lamplight of the Millers' living room, making the three thousand miles between Virginia Beach and Seattle feel like an ocean neither\u2026",
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "both-enroll-at-vdu-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                            }
+                        }
+                    ],
+                    "path_id": "both-enroll-at-vdu-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                    }
+                },
+                {
+                    "era_num": 8,
+                    "era_title": "Three Admirals on Hampton Boulevard",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard",
+                    "illustration_count": 1,
+                    "word_count": 1519,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "The OEA Hangtag, Taking Turns at the Wheel & Our Courthouse Pact",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact",
+                            "illustration_count": 1,
+                            "word_count": 1519,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Morning Commutes From Lisa Court, Shutting Down Vera & Our Practical Covenant",
+                                    "file_path": "paths/both-enroll-at-vdu-together/e008/c001/p001.md",
+                                    "url": "/alex-chloe/paths/both-enroll-at-vdu-together/three-admirals-on-hampton-boulevard/the-oea-hangtag-taking-turns-at-the-wheel-our-courthouse-pact/morning-commutes-from-lisa-court-shutting-down-vera-our-practical-covenant",
+                                    "word_count": 1519,
+                                    "reading_minutes": 7,
+                                    "path_id": "both-enroll-at-vdu-together",
+                                    "date": "2003-09-08",
+                                    "start_time": "08:00",
+                                    "location": "Lisa Court, Virginia Beach & VDU Monarch Commons, Norfolk, Virginia",
+                                    "excerpt": "Morning sunlight gilded the oak tree on Lisa Court at eight o'clock sharp as the front door of the Miller house swung open and twenty-one-year-old Megan Carter stepped out from her new home in the spare bedroom\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg",
+                                    "image_alt": "On a sunlit late-August morning on the Lisa Court driveway in Virginia Beach, eighteen-year-old Alex Miller in his spoked manual wheelchair holds his blue-and-silver Office of Educational Accessibility parking permit hangtag beside Chlo\u00e9 Mason and cousin Megan Carter before their morning commute to Virginia Dominion University.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_oea_permit_vdu_commute.jpg",
+                                            "alt": "On a sunlit late-August morning on the Lisa Court driveway in Virginia Beach, eighteen-year-old Alex Miller in his spoked manual wheelchair holds his blue-and-silver Office of Educational Accessibility parking permit hangtag beside Chlo\u00e9 Mason and cousin Megan Carter before their morning commute to Virginia Dominion University."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "both-enroll-at-vdu-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                            }
+                        }
+                    ],
+                    "path_id": "both-enroll-at-vdu-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                    }
+                },
+                {
+                    "era_num": 10,
+                    "era_title": "Standing Tall at VDU & Bound for Cascadia",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia",
+                    "illustration_count": 0,
+                    "word_count": 1494,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "The Silver Wayfarer, Quantum Glide & Twin VDU Degrees",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia/the-silver-wayfarer-quantum-glide-twin-vdu-degrees",
+                            "illustration_count": 0,
+                            "word_count": 1494,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "The Silver Wayfarer, First Standing Hug & VDU Commencement",
+                                    "file_path": "paths/both-enroll-at-vdu-together/e010/c001/p001.md",
+                                    "url": "/alex-chloe/paths/both-enroll-at-vdu-together/standing-tall-at-vdu-bound-for-cascadia/the-silver-wayfarer-quantum-glide-twin-vdu-degrees/the-silver-wayfarer-first-standing-hug-vdu-commencement",
+                                    "word_count": 1494,
+                                    "reading_minutes": 6,
+                                    "path_id": "both-enroll-at-vdu-together",
+                                    "date": "2006-05-14",
+                                    "start_time": "14:00",
+                                    "location": "Virginia Beach, Norfolk & Stanstead, Qu\u00e9bec",
+                                    "excerpt": "Sunlight gleamed off metallic-silver paint outside their ground-floor two-bedroom apartment at two o'clock on Sunday afternoon as Chlo\u00e9 pressed the remote button on her keychain and the right-side curbside\u2026",
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                                    }
+                                }
+                            ],
+                            "path_id": "both-enroll-at-vdu-together",
+                            "required_choices": {
+                                "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                            }
+                        }
+                    ],
+                    "path_id": "both-enroll-at-vdu-together",
+                    "required_choices": {
+                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                    }
+                },
+                {
+                    "era_num": 11,
+                    "era_title": "Forging a Future",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/forging-a-future#rejoin-both-enroll-at-vdu-together",
+                    "illustration_count": 1,
+                    "word_count": 8780,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "The Road West",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-road-west",
+                            "illustration_count": 1,
+                            "word_count": 5031,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: The Launch & The First Adventure",
+                                    "file_path": "e011/c001/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-road-west/part-1-the-launch-the-first-adventure",
+                                    "word_count": 3398,
+                                    "reading_minutes": 14,
+                                    "date": "2006-08-21",
+                                    "start_time": "05:30",
+                                    "location": "Virginia Beach, Virginia to Cedar Park, Lynnwood, Washington",
+                                    "excerpt": "The late August morning on Lisa Court was a study in organized chaos. The now-familiar, accessible Holt Wayfarer minivan stood in the Miller driveway, its sliding door open like a welcoming mouth, ready for the\u2026"
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: A Day in the City & The Welcome Home",
+                                    "file_path": "e011/c001/p002.md",
+                                    "url": "/alex-chloe/forging-a-future/the-road-west/part-2-a-day-in-the-city-the-welcome-home",
+                                    "word_count": 1633,
+                                    "reading_minutes": 7,
+                                    "date": "2006-08-28",
+                                    "start_time": "11:45",
+                                    "location": "Downtown Seattle & Lynnwood, Washington",
+                                    "excerpt": "The TAPS Route 511 express bus dropped them off in the heart of downtown Seattle, directly in front of Westlake Plaza, a bustling, modern shopping center. The energy of the city was a vibrant, chaotic symphony\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg",
+                                    "image_alt": "Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chlo\u00e9 Mason and Megan Carter.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2006_seattle_central_library_spiral_ramp.jpg",
+                                            "alt": "Ascending the sunlit glass-and-steel spiral book-stack ramp of Seattle's Central Library in August 2006, twenty-one-year-old Alex Miller drives his matte-black motorized power wheelchair effortlessly alongside Chlo\u00e9 Mason and Megan Carter."
+                                        }
+                                    ],
+                                    "image_count": 1
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 2,
+                            "chap_title": "The First Ecosystem",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-first-ecosystem",
+                            "illustration_count": 0,
+                            "word_count": 990,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "The Micro-Test & A Quiet Success",
+                                    "file_path": "e011/c002/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-first-ecosystem/the-micro-test-a-quiet-success",
+                                    "word_count": 990,
+                                    "reading_minutes": 4,
+                                    "date": "2006-11-04",
+                                    "start_time": "14:00",
+                                    "location": "Cedar Park Apartment, Lynnwood, Washington",
+                                    "excerpt": "The dream that had been born on the Newport boardwalk\u2014a future filled with rescued animals\u2014had settled into a quiet, constant hum in the background of their lives. The Lynnwood Discovery and Care Center was a\u2026"
+                                }
+                            ]
+                        },
+                        {
+                            "chap_num": 3,
+                            "chap_title": "The Evergreen Project",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/forging-a-future/the-evergreen-project",
+                            "illustration_count": 0,
+                            "word_count": 2759,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Weekend Warriors & The Long Road to a Dream",
+                                    "file_path": "e011/c003/p001.md",
+                                    "url": "/alex-chloe/forging-a-future/the-evergreen-project/weekend-warriors-the-long-road-to-a-dream",
+                                    "word_count": 2759,
+                                    "reading_minutes": 12,
+                                    "date": "2007-04-14",
+                                    "start_time": "09:00",
+                                    "location": "Evergreen Animal Shelter & Lynnwood, Washington",
+                                    "excerpt": "The serene, self-contained world of their aquarium was a daily source of quiet joy, but it also sparked a new kind of hunger in them. It was a successful test, but they wanted to do more. After weeks of careful\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "era_num": 12,
+                    "era_title": "Winter Ice & Gold",
+                    "era_url": "/raggiesoft-books/books/alex-chloe/winter-ice-gold#rejoin-both-enroll-at-vdu-together",
+                    "illustration_count": 0,
+                    "word_count": 1279,
+                    "chapters": [
+                        {
+                            "chap_num": 1,
+                            "chap_title": "A House Divided",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/winter-ice-gold/a-house-divided",
+                            "illustration_count": 0,
+                            "word_count": 1279,
+                            "parts": [
+                                {
+                                    "part_num": 1,
+                                    "part_title": "Part 1: The Matchup is Set & The Overtime Bet",
+                                    "file_path": "e012/c001/p001.md",
+                                    "url": "/alex-chloe/winter-ice-gold/a-house-divided/part-1-the-matchup-is-set-the-overtime-bet",
+                                    "word_count": 1279,
+                                    "reading_minutes": 6,
+                                    "date": "2010-02-26",
+                                    "start_time": "12:00",
+                                    "location": "Stanstead & Montr\u00e9al, Qu\u00e9bec",
+                                    "excerpt": "The living room of the Leclerc house in Stanstead was a sanctuary of nervous, hopeful energy. It was Megan Carter's second trip to Canada, and she was getting a full immersion into the most sacred of Qu\u00e9b\u00e9cois\u2026"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
         "virginia-dominion-trio": {
             "id": "virginia-dominion-trio",
             "crossroads_id": "senior-college-fork-2002",
-            "label": "Pitch the Tidewater Trio Plan: VDU & CCHR Side by Side",
-            "subtitle": "Pull the Virginia Dominion University brochures from Chlo\u00e9's backpack right now\u2014enrolling Chlo\u00e9 in Applied Linguistics at VDU Monarch Commons alongside Megan while Alex dual-enrolls between CCHR and VDU, keeping the three musketeers unbroken on the East Coast until they drive west together.",
+            "label": "Tidewater Split-Campus Trio: Chlo\u00e9 at VDU (Megan Driving) & Alex at CCHR",
+            "subtitle": "Keep Chlo\u00e9 on Lisa Court under VDU's local commuter exemption while Alex starts at CCHR\u2014with Megan canceling on-campus housing before the deadline to move into the Lisa Court spare bedroom and drive freshman Chlo\u00e9 to VDU.",
             "entry_part": "paths/virginia-dominion-trio/e006/c004/p001.md",
             "entry_url": "/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact/twenty-minutes-down-the-interstate/the-tidewater-counter-proposal-carefree-puget-sound",
             "next_crossroads_id": "golden-goal-bet-2010",
@@ -10469,8 +12021,8 @@
                 "senior-college-fork-2002": "virginia-dominion-trio"
             },
             "part_count": 3,
-            "word_count": 4983,
-            "reading_minutes": 20,
+            "word_count": 5212,
+            "reading_minutes": 21,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_trio_monarch_commons_quad.jpg",
             "eras": [
                 {
@@ -10478,21 +12030,21 @@
                     "era_title": "Senior Year \u2014 The Tidewater Pact",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact",
                     "illustration_count": 0,
-                    "word_count": 1791,
+                    "word_count": 1916,
                     "chapters": [
                         {
                             "chap_num": 4,
                             "chap_title": "Twenty Minutes Down the Interstate",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact/twenty-minutes-down-the-interstate",
                             "illustration_count": 0,
-                            "word_count": 1791,
+                            "word_count": 1916,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tidewater Counter-Proposal & Carefree Puget Sound",
                                     "file_path": "paths/virginia-dominion-trio/e006/c004/p001.md",
                                     "url": "/alex-chloe/paths/virginia-dominion-trio/senior-year-the-tidewater-pact/twenty-minutes-down-the-interstate/the-tidewater-counter-proposal-carefree-puget-sound",
-                                    "word_count": 1791,
+                                    "word_count": 1916,
                                     "reading_minutes": 8,
                                     "path_id": "virginia-dominion-trio",
                                     "date": "2002-10-27",
@@ -10520,21 +12072,21 @@
                     "era_title": "Monarch Commons & Unbroken Sanctuary",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary",
                     "illustration_count": 1,
-                    "word_count": 1797,
+                    "word_count": 1870,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Three Strong on Two Campuses",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses",
                             "illustration_count": 1,
-                            "word_count": 1797,
+                            "word_count": 1870,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Monarch Commons, Shutting Down Vera & A Practical Covenant",
                                     "file_path": "paths/virginia-dominion-trio/e008/c001/p001.md",
                                     "url": "/alex-chloe/paths/virginia-dominion-trio/monarch-commons-unbroken-sanctuary/three-strong-on-two-campuses/monarch-commons-shutting-down-vera-a-practical-covenant",
-                                    "word_count": 1797,
+                                    "word_count": 1870,
                                     "reading_minutes": 8,
                                     "path_id": "virginia-dominion-trio",
                                     "date": "2003-09-12",
@@ -10571,21 +12123,21 @@
                     "era_title": "Standing Tall in Tidewater",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/standing-tall-in-tidewater",
                     "illustration_count": 0,
-                    "word_count": 1395,
+                    "word_count": 1426,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Delivery Day & Twin Commencements",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/virginia-dominion-trio/standing-tall-in-tidewater/delivery-day-twin-commencements",
                             "illustration_count": 0,
-                            "word_count": 1395,
+                            "word_count": 1426,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Silver Wayfarer, First Standing Hug & Bound for Cascadia",
                                     "file_path": "paths/virginia-dominion-trio/e010/c001/p001.md",
                                     "url": "/alex-chloe/paths/virginia-dominion-trio/standing-tall-in-tidewater/delivery-day-twin-commencements/the-silver-wayfarer-first-standing-hug-bound-for-cascadia",
-                                    "word_count": 1395,
+                                    "word_count": 1426,
                                     "reading_minutes": 6,
                                     "path_id": "virginia-dominion-trio",
                                     "date": "2006-05-14",
@@ -10736,7 +12288,7 @@
         "two-coast-plan-mainline": {
             "id": "two-coast-plan-mainline",
             "crossroads_id": "senior-college-fork-2002",
-            "label": "Accept the Two-Year Plan: Chlo\u00e9 to Seattle, Alex at CCHR",
+            "label": "Accept the Two-Year Plan: Chlo\u00e9 to NPU in Seattle, Alex at CCHR",
             "subtitle": "Promise daily video calls and every holiday break home while Chlo\u00e9 establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.",
             "entry_part": "e006/c004/p001.md",
             "entry_url": "/alex-chloe/seniors-rule-the-school/a-different-kind-of-anchor/a-quiet-hurt-a-simple-offer",
@@ -11141,7 +12693,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-accept-sarah-cchr-anchor",
                     "illustration_count": 3,
-                    "word_count": 20389,
+                    "word_count": 20454,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -11178,14 +12730,14 @@
                             "chap_title": "The Final Semester",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-final-semester",
                             "illustration_count": 1,
-                            "word_count": 2927,
+                            "word_count": 2992,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Power Couple of Campus & Graduation Day",
                                     "file_path": "e010/c002/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-final-semester/the-power-couple-of-campus-graduation-day",
-                                    "word_count": 2927,
+                                    "word_count": 2992,
                                     "reading_minutes": 12,
                                     "date": "2006-03-15",
                                     "start_time": "14:00",
@@ -11654,7 +13206,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-megan-intercepts-vera",
                     "illustration_count": 3,
-                    "word_count": 20389,
+                    "word_count": 20454,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -11691,14 +13243,14 @@
                             "chap_title": "The Final Semester",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-final-semester",
                             "illustration_count": 1,
-                            "word_count": 2927,
+                            "word_count": 2992,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Power Couple of Campus & Graduation Day",
                                     "file_path": "e010/c002/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-final-semester/the-power-couple-of-campus-graduation-day",
-                                    "word_count": 2927,
+                                    "word_count": 2992,
                                     "reading_minutes": 12,
                                     "date": "2006-03-15",
                                     "start_time": "14:00",
@@ -11956,7 +13508,7 @@
                 "portsmouth-overnight-2003": "portsmouth-trap-mainline"
             },
             "part_count": 12,
-            "word_count": 34281,
+            "word_count": 34400,
             "reading_minutes": 138,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg",
             "eras": [
@@ -11965,7 +13517,7 @@
                     "era_title": "Separate Coast, Separate Lives",
                     "era_url": "/raggiesoft-books/books/alex-chloe/separate-coast-separate-lives",
                     "illustration_count": 2,
-                    "word_count": 34281,
+                    "word_count": 34400,
                     "chapters": [
                         {
                             "chap_num": 2,
@@ -12056,7 +13608,7 @@
                             "chap_title": "The VDU Open House",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/separate-coast-separate-lives/the-vdu-open-house",
                             "illustration_count": 1,
-                            "word_count": 13382,
+                            "word_count": 13501,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -12081,7 +13633,7 @@
                                     "part_title": "Part 2: A Night of Healing & The Campus Tour",
                                     "file_path": "e008/c004/p002.md",
                                     "url": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-2-a-night-of-healing-the-campus-tour",
-                                    "word_count": 3588,
+                                    "word_count": 3707,
                                     "reading_minutes": 15,
                                     "date": "2003-10-24",
                                     "start_time": "20:00",
@@ -12529,7 +14081,7 @@
                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
             },
             "part_count": 33,
-            "word_count": 78006,
+            "word_count": 78071,
             "reading_minutes": 313,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
             "eras": [
@@ -13160,7 +14712,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds",
                     "illustration_count": 3,
-                    "word_count": 20389,
+                    "word_count": 20454,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -13197,14 +14749,14 @@
                             "chap_title": "The Final Semester",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-final-semester",
                             "illustration_count": 1,
-                            "word_count": 2927,
+                            "word_count": 2992,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Power Couple of Campus & Graduation Day",
                                     "file_path": "e010/c002/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-final-semester/the-power-couple-of-campus-graduation-day",
-                                    "word_count": 2927,
+                                    "word_count": 2992,
                                     "reading_minutes": 12,
                                     "date": "2006-03-15",
                                     "start_time": "14:00",
@@ -13626,7 +15178,7 @@
                     "era_title": "Our Real Beginning",
                     "era_url": "/raggiesoft-books/books/alex-chloe/our-real-beginning#rejoin-usa-overtime-upset-2010",
                     "illustration_count": 2,
-                    "word_count": 18985,
+                    "word_count": 18983,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -13717,7 +15269,7 @@
                             "chap_title": "Le Grand Jour (The Big Day)",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/our-real-beginning/le-grand-jour-the-big-day",
                             "illustration_count": 1,
-                            "word_count": 7931,
+                            "word_count": 7929,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -13757,7 +15309,7 @@
                                     "part_title": "Part 3: Bonus Scene: A View from Portsmouth",
                                     "file_path": "e014/c004/p003.md",
                                     "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-3-bonus-scene-a-view-from-portsmouth",
-                                    "word_count": 815,
+                                    "word_count": 813,
                                     "reading_minutes": 4,
                                     "date": "2010-10-08",
                                     "start_time": "17:00",
@@ -14094,7 +15646,7 @@
                 "golden-goal-bet-2010": "canada-golden-goal-mainline"
             },
             "part_count": 25,
-            "word_count": 52930,
+            "word_count": 52928,
             "reading_minutes": 212,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
             "eras": [
@@ -14251,7 +15803,7 @@
                     "era_title": "Our Real Beginning",
                     "era_url": "/raggiesoft-books/books/alex-chloe/our-real-beginning",
                     "illustration_count": 2,
-                    "word_count": 18985,
+                    "word_count": 18983,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -14342,7 +15894,7 @@
                             "chap_title": "Le Grand Jour (The Big Day)",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/our-real-beginning/le-grand-jour-the-big-day",
                             "illustration_count": 1,
-                            "word_count": 7931,
+                            "word_count": 7929,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -14382,7 +15934,7 @@
                                     "part_title": "Part 3: Bonus Scene: A View from Portsmouth",
                                     "file_path": "e014/c004/p003.md",
                                     "url": "/alex-chloe/our-real-beginning/le-grand-jour-the-big-day/part-3-bonus-scene-a-view-from-portsmouth",
-                                    "word_count": 815,
+                                    "word_count": 813,
                                     "reading_minutes": 4,
                                     "date": "2010-10-08",
                                     "start_time": "17:00",
@@ -15225,5 +16777,5 @@
             ]
         }
     },
-    "content_revision": "1278dfc321f0"
+    "content_revision": "66a4c3fb7368"
 }

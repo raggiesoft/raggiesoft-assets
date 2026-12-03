@@ -3,14 +3,46 @@
         {
             "id": "senior-college-fork-2002",
             "trigger_part": "e006/c003/p001.md",
-            "kicker": "Story Crossroads • Sunday, October 27, 2002, 7:10 PM — Lisa Court, Virginia Beach",
-            "title": "The 'What's Next?' Meeting: Keep the Team Together in Tidewater or Try Two Years Across a Continent?",
-            "prompt": "All four parents have just laid out a practical two-step college plan that sends Chloé three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Inside Chloé's canvas backpack sits a folded set of brochures for Virginia Dominion University in Norfolk—twenty minutes down the interstate, where cousin Megan is already an upperclassman.",
+            "kicker": "Story Crossroads • Sunday, October 27, 2002, 7:10 PM — Lisa Court, Virginia Beach (4-Way Crossroads)",
+            "title": "The 'What's Next?' Meeting: Stay Together at CCHR, Enroll Together at VDU, Split Tidewater Commutes, or Try Two Coasts?",
+            "prompt": "All four parents have just laid out a two-step college plan sending Chloé three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Chloé knows Alex better than anyone outside his family—she sees how devastated he would be, and between CCHR ten minutes away, Virginia Dominion University's local commuter freshman exemption on Lisa Court, and cousin Megan ready to move into the spare bedroom, there are four real roads ahead.",
             "options": [
                 {
+                    "id": "chloe-stays-at-cchr-together",
+                    "label": "Stubbornly Inseparable: Chloé Refuses to Leave & Enrolls Beside Alex at CCHR",
+                    "subtitle": "Refuse any campus separation flat-out—enrolling side by side at CCHR Virginia Beach ten minutes from Lisa Court, claiming the chair right beside Alex on Day One so Vera never gets a foothold, and waiting until both of them are ready for a four-year university together.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/chloe-stays-at-cchr-together",
+                    "entry_part": "paths/chloe-stays-at-cchr-together/e006/c004/p001.md",
+                    "rejoin_part": "e010/c001/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder",
+                        "Maple Avenue",
+                        "Aunt Carol",
+                        "Kent, Washington",
+                        "boardwalk fries"
+                    ]
+                },
+                {
+                    "id": "both-enroll-at-vdu-together",
+                    "label": "Both Enroll Directly at VDU: Lisa Court Commuters & Alex's OEA Car Exemption",
+                    "subtitle": "Apply together as freshmen to Virginia Dominion University under the local Tidewater commuter exemption—with Megan canceling her dorm contract to move into Lisa Court's spare bedroom, OEA issuing Alex a disability freshman car exemption, and Megan and Chloé taking turns driving.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/both-enroll-at-vdu-together",
+                    "entry_part": "paths/both-enroll-at-vdu-together/e006/c004/p001.md",
+                    "rejoin_part": "e011/c001/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder",
+                        "Maple Avenue",
+                        "Aunt Carol",
+                        "Kent, Washington",
+                        "boardwalk fries"
+                    ]
+                },
+                {
                     "id": "virginia-dominion-trio",
-                    "label": "Pitch the Tidewater Trio Plan: VDU & CCHR Side by Side",
-                    "subtitle": "Pull the Virginia Dominion University brochures from Chloé's backpack right now—enrolling Chloé in Applied Linguistics at VDU Monarch Commons alongside Megan while Alex dual-enrolls between CCHR and VDU, keeping the three musketeers unbroken on the East Coast until they drive west together.",
+                    "label": "Tidewater Split-Campus Trio: Chloé at VDU (Megan Driving) & Alex at CCHR",
+                    "subtitle": "Keep Chloé on Lisa Court under VDU's local commuter exemption while Alex starts at CCHR—with Megan canceling on-campus housing before the deadline to move into the Lisa Court spare bedroom and drive freshman Chloé to VDU.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/virginia-dominion-trio",
                     "entry_part": "paths/virginia-dominion-trio/e006/c004/p001.md",
@@ -19,12 +51,13 @@
                         "Pathfinder",
                         "Maple Avenue",
                         "Aunt Carol",
-                        "Kent, Washington"
+                        "Kent, Washington",
+                        "boardwalk fries"
                     ]
                 },
                 {
                     "id": "two-coast-plan-mainline",
-                    "label": "Accept the Two-Year Plan: Chloé to Seattle, Alex at CCHR",
+                    "label": "Accept the Two-Year Plan: Chloé to NPU in Seattle, Alex at CCHR",
                     "subtitle": "Promise daily video calls and every holiday break home while Chloé establishes their future foothold at NPU in Seattle and Alex begins his degree in Virginia Beach.",
                     "source_type": "inline_continuation",
                     "entry_part": "e006/c004/p001.md",
