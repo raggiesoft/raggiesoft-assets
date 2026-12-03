@@ -33,8 +33,41 @@
             ]
         },
         {
-            "id": "portsmouth-overnight-2003",
+            "id": "sarah-library-lifeline-2003",
             "trigger_part": "e008/c001/p002.md",
+            "kicker": "Story Crossroads • Wednesday, September 10, 2003, 2:15 PM — CCHR Library Study Carrel, Virginia Beach",
+            "title": "Sarah's Lifeline in the Library: Stay & Spend CCHR Days With Sarah, or Walk Back Out to Vera?",
+            "prompt": "Inside a quiet CCHR library carrel, Megan's childhood best friend Sarah Jenkins has just asked Alex if everything is really okay—hearing his honest 'No' and offering a warm, zero-drama friend hug and safe harbor whenever he needs it. As Vera's check-in text buzzes in his pocket, Alex knows Sarah has cherished his bond with Megan since kindergarten and wholeheartedly respects his devotion to Chloé.",
+            "options": [
+                {
+                    "id": "accept-sarah-cchr-anchor",
+                    "label": "Accept Sarah's Promise — Stay in the Carrel & Spend CCHR Days With Sarah",
+                    "subtitle": "Trust the friend who has known 'Team Megan' since age five—confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship until Chloé unveils her joyful Christmas surprise.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/accept-sarah-cchr-anchor",
+                    "entry_part": "paths/accept-sarah-cchr-anchor/e008/c001/p003.md",
+                    "rejoin_part": "e010/c001/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder",
+                        "Maple Avenue",
+                        "Aunt Carol",
+                        "Kent, Washington",
+                        "boardwalk fries"
+                    ]
+                },
+                {
+                    "id": "walk-back-to-vera-mainline",
+                    "label": "Gather His Books — Hurry Out to Meet Vera & Keep the Peace",
+                    "subtitle": "Thank Sarah quietly, pack up his backpack so Vera won't grow suspicious, and step back out into the gathering current toward next week's presentation and Friday afternoon's Portsmouth invitation.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e008/c001/p003.md",
+                    "forbidden_terms": []
+                }
+            ]
+        },
+        {
+            "id": "portsmouth-overnight-2003",
+            "trigger_part": "e008/c001/p003.md",
             "kicker": "Story Crossroads • Friday, September 19, 2003, 4:30 PM — CCHR Virginia Beach & Lisa Court",
             "title": "Vera's Empty-Apartment Invitation: Does Sarah Tip Off Megan Before 6:15 PM, or Stay Quiet?",
             "prompt": "With Chloé three thousand miles away in Lynnwood, older classmate Vera Kowalski has just invited eighteen-year-old Alex to pack an overnight bag for a weekend alone at her Portsmouth apartment. Across the CCHR courtyard, Megan's childhood best friend Sarah Jenkins holds her flip phone open over Megan's VDU number after seeing the quiet dread in Alex's eyes.",

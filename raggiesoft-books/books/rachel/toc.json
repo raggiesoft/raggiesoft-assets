@@ -17,15 +17,15 @@
         "pdf_bytes": 87032287,
         "text_epub_bytes": 1245630,
         "text_pdf_bytes": 3435000,
-        "package_7z_bytes": 862551
+        "package_7z_bytes": 862544
     },
     "illustration_count": 137,
     "word_stats": {
         "story_word_count": 516238,
-        "lore_word_count": 93133,
-        "combined_word_count": 609371,
+        "lore_word_count": 93472,
+        "combined_word_count": 609710,
         "story_page_count": 1877,
-        "combined_page_count": 2216,
+        "combined_page_count": 2217,
         "reading_hours": 34.4,
         "reading_minutes": 2065,
         "novel_equivalent": 5.7,
@@ -5587,7 +5587,7 @@
             "kicker": "Story Crossroads \u2022 Thursday, November 25, 2004, 2:05 PM \u2014 Portsmouth, Virginia",
             "title": "The Naked Kitchen Ambush: Pull Guardian Rank Right Now or Hold the Peace Through Dinner?",
             "prompt": "Eleven weeks into nineteen-year-old Michael's relationship with Delores, she walks into the Portsmouth apartment kitchen naked from the waist up ten feet from visiting Jessica and seventeen-year-old minor Rachel. Feeling Rachel tremble against Michael's arm, does Jessica pull rank immediately as Rachel's guardian\u2014packing all three siblings out of Portsmouth and flying Michael west to Washington\u2014or defuse the stove with calm safety logic and leave the door open for later?",
-            "required_choices": [],
+            "required_choices": {},
             "options": [
                 {
                     "id": "pull-rank-thanksgiving-2004",
@@ -5776,7 +5776,7 @@
             "entry_part": "e001/c001/p001.md",
             "entry_url": "/rachel/the-delaney-street-years/the-sabertooth-kitty/the-sensory-avalanche",
             "next_crossroads_id": "portsmouth-thanksgiving-2004",
-            "required_choices": [],
+            "required_choices": {},
             "part_count": 111,
             "word_count": 286434,
             "reading_minutes": 1146,
@@ -32059,5 +32059,5 @@
             ]
         }
     },
-    "content_revision": "68ce7ab212b6"
+    "content_revision": "4bf445e9e54f"
 }

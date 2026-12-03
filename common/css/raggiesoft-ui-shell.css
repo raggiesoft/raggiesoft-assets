@@ -98,6 +98,7 @@ rs-ui-shell,
 }
 
 /* Explicit Daylight / Light Mode Override (Book Reader & Interactive Playground) */
+body.theme-light rs-ui-shell,
 [data-theme="light"] rs-ui-shell,
 [data-theme="daylight"] rs-ui-shell,
 rs-ui-shell[data-rs-shell-theme="light"],
@@ -121,6 +122,7 @@ rs-ui-shell[data-rs-shell-theme="light"],
 }
 
 /* Explicit Sepia Reading Palette Support (`books.raggiesoft.com` & `BookReader.exe`) */
+body.theme-sepia rs-ui-shell,
 [data-theme="sepia"] rs-ui-shell,
 rs-ui-shell[data-rs-shell-theme="sepia"] {
   --rs-shell-menubar-bg: #efe5d0;
@@ -141,6 +143,8 @@ rs-ui-shell[data-rs-shell-theme="sepia"] {
 }
 
 /* Explicit Dark Override (e.g. toggling Dark inside the Showcase while OS is Light) */
+body.theme-dark rs-ui-shell,
+body.theme-dark-sepia rs-ui-shell,
 [data-theme="dark"] rs-ui-shell,
 [data-theme="night"] rs-ui-shell,
 [data-theme="warm-night"] rs-ui-shell,
