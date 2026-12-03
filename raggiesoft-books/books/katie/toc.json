@@ -13,21 +13,21 @@
         "text_epub": "732 KB",
         "text_pdf": "1.9 MB",
         "package_7z": "553 KB",
-        "epub_bytes": 65216552,
-        "pdf_bytes": 63772245,
-        "text_epub_bytes": 749367,
-        "text_pdf_bytes": 2037744,
-        "package_7z_bytes": 565888
+        "epub_bytes": 65216611,
+        "pdf_bytes": 63772790,
+        "text_epub_bytes": 749441,
+        "text_pdf_bytes": 2037706,
+        "package_7z_bytes": 565953
     },
     "illustration_count": 135,
     "word_stats": {
-        "story_word_count": 304107,
-        "lore_word_count": 123363,
-        "combined_word_count": 427470,
+        "story_word_count": 304164,
+        "lore_word_count": 123390,
+        "combined_word_count": 427554,
         "story_page_count": 1106,
-        "combined_page_count": 1554,
+        "combined_page_count": 1555,
         "reading_hours": 20.3,
-        "reading_minutes": 1216,
+        "reading_minutes": 1217,
         "novel_equivalent": 3.4,
         "scale_category": "Multi-Volume Epic Omnibus",
         "scale_badge": "Multi-Volume Omnibus",
@@ -3138,7 +3138,7 @@
             "era_title": "Seventeen, Senior Year, Greenway Court, & The Ten-Campus Summer Tour",
             "era_url": "/raggiesoft-books/books/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour",
             "illustration_count": 16,
-            "word_count": 32553,
+            "word_count": 32610,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -3350,14 +3350,14 @@
                     "chap_title": "Apartment A6 on Greenway Court & Familiar Neighbors Across the Hall",
                     "chap_url": "/raggiesoft-books/books/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour/apartment-a6-on-greenway-court-familiar-neighbors-across-the-hall",
                     "illustration_count": 1,
-                    "word_count": 1670,
+                    "word_count": 1713,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Apartment A6 on Greenway Court, Dad's Microwave Cart, & Across-the-Hall Neighbors",
                             "file_path": "e004/c003/p001.md",
                             "url": "/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour/apartment-a6-on-greenway-court-familiar-neighbors-across-the-hall/apartment-a6-on-greenway-court-dad-s-microwave-cart-across-the-hall-neighbors",
-                            "word_count": 1670,
+                            "word_count": 1713,
                             "reading_minutes": 7,
                             "date": "2003-07-16",
                             "start_time": "07:40",
@@ -3446,7 +3446,7 @@
                     "chap_title": "Brenda in the Back Alley, The Square Closet Sanctuary, & Hurricane Isabel",
                     "chap_url": "/raggiesoft-books/books/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour/brenda-in-the-back-alley-the-square-closet-sanctuary-hurricane-isabel",
                     "illustration_count": 2,
-                    "word_count": 6558,
+                    "word_count": 6572,
                     "parts": [
                         {
                             "part_num": 1,
@@ -3474,7 +3474,7 @@
                             "part_title": "Part 2: Hurricane Isabel, Two Layers of Sandbags at Greenway Court, & Two Weeks at Dad's House on Arvin Road",
                             "file_path": "e004/c005/p002.md",
                             "url": "/katie/seventeen-senior-year-greenway-court-the-ten-campus-summer-tour/brenda-in-the-back-alley-the-square-closet-sanctuary-hurricane-isabel/part-2-hurricane-isabel-two-layers-of-sandbags-at-greenway-court-two-weeks-at-dad-s-house-on-arvin-road",
-                            "word_count": 5439,
+                            "word_count": 5453,
                             "reading_minutes": 22,
                             "date": "2003-09-17",
                             "start_time": "15:15",
@@ -5686,5 +5686,5 @@
             ]
         }
     ],
-    "content_revision": "15fe1e04df96"
+    "content_revision": "a0a27aa41cef"
 }
