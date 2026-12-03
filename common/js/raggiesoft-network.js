@@ -2469,6 +2469,11 @@
     ensureNetworkStylesInjected();
     ensureEcosystemJsonLdInjected();
     ensureStandaloneExternalLinkRouting();
+    /* Bind `[data-rs-mobile-toggle]` -> `#header-navigation-panel` BEFORE the standalone
+       PWA early-return below so every installed Home Screen / Desktop PWA (`books.`,
+       `backstage.`, `launcher.`, `storetrainer.`, etc.) still opens its own in-app
+       mobile drawer cleanly when tapped! */
+    ensureUniversalMobileHeaderToggle();
     if (!document.body) return;
 
     /* Native PWA Immersion Guard: hide network bar & skip mobile network grid when running as an installed PWA */

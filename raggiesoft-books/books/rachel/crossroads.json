@@ -51,6 +51,63 @@
             ]
         },
         {
+            "id": "roper-phone-number-2004",
+            "trigger_part": "e014/c001/p001.md",
+            "kicker": "Story Crossroads • Thursday, September 2, 2004, 9:00 PM — CCHR Roper Performing Arts Center, Downtown Norfolk",
+            "title": "The Pen & The Minivan Offer: Keep Your Number Private Out of Respect for Ashley, or Trade Numbers?",
+            "prompt": "As the credits roll on Celsius 9/11 and the house lights come up inside the Roper Performing Arts Center, Robyn Peterson nudges her daughter forward and Delores pulls a pen from her purse asking solo nineteen-year-old Michael for his phone number—followed by Robyn offering a minivan ride toward the Midtown Tunnel. Having just spent the entire summer living together with Ashley Raybourn in Unit A5 before she left a week ago for Shenandoah Valley University, does Michael politely decline giving out his number out of unspoken respect for Ashley and catch CVTA Route 2 home, or trade numbers and climb into the minivan?",
+            "options": [
+                {
+                    "id": "decline-delores-roper-2004",
+                    "label": "Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home",
+                    "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride—keeping Unit A5 and Ashley's anchor intact, flying west at Jessica's holiday invitation with Ashley's blessing, and meeting Kristin on Route 212A.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/decline-delores-roper-2004",
+                    "entry_part": "paths/decline-delores-roper-2004/e014/c001/p001.md",
+                    "rejoin_part": "e017/c006/p001.md",
+                    "forbidden_terms": [
+                        {
+                            "term": "Delores",
+                            "allow_in": [
+                                "e014/c001/p001.md",
+                                "paths/decline-delores-roper-2004/e014/c001/p001.md",
+                                "paths/decline-delores-roper-2004/e014/c001/p002.md"
+                            ]
+                        },
+                        {
+                            "term": "Portsmouth",
+                            "allow_in": [
+                                "paths/decline-delores-roper-2004/e014/c001/p001.md"
+                            ]
+                        },
+                        "Westbreeze",
+                        "Aunt Lynne",
+                        "Brandi",
+                        "ghost of Kent",
+                        "locked rooms in Kent",
+                        "RCW 9A.44.050",
+                        "Rape in the second degree",
+                        "Route 159",
+                        "on a 159",
+                        "onto the 159",
+                        "left for dead",
+                        "left me for dead",
+                        "welt across my"
+                    ]
+                },
+                {
+                    "id": "trade-numbers-roper-2004",
+                    "label": "Trade Phone Numbers & Accept Robyn's Minivan Ride Through the Midtown Tunnel",
+                    "subtitle": "Treat the invitation as harmless classmate etiquette and a convenient logistical bypass for tired legs—leading to Greenway Court's deep-pressure hug, Friday morning's call, and Portsmouth.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e014/c001/p002.md",
+                    "forbidden_terms": [
+                        "I don't really give my phone number out"
+                    ]
+                }
+            ]
+        },
+        {
             "id": "portsmouth-thanksgiving-2004",
             "trigger_part": "e014/c003/p001.md",
             "kicker": "Story Crossroads • Thursday, November 25, 2004, 2:05 PM — Portsmouth, Virginia",
@@ -82,12 +139,57 @@
                 },
                 {
                     "id": "endure-thanksgiving-2004",
-                    "label": "Critique Thermal Safety, Endure Dinner & Set Up a Future Lifeline",
-                    "subtitle": "Force Delores back into a robe with executive composure, retreat to a Portsmouth hotel after dinner—and when December's solo Christmas flight collapses, teach Michael the five-foot-seven Rachel hoodie-size tripwire.",
+                    "label": "Critique Thermal Safety, Endure Dinner & Slip Emergency Airport-Hotel Cash",
+                    "subtitle": "Force Delores back into a robe with executive composure, retreat to a Portsmouth hotel after dinner, and tuck two hundred dollars in emergency hotel-and-bus cash into Michael's bag ahead of December.",
                     "source_type": "inline_continuation",
                     "entry_part": "e014/c003/p002.md",
                     "forbidden_terms": [
                         "Three seats confirmed through to SeaTac"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "portsmouth-christmas-flight-2004",
+            "trigger_part": "e014/c003/p002.md",
+            "kicker": "Story Crossroads • Monday, December 20, 2004, 6:15 PM — Portsmouth, Virginia",
+            "title": "Thirty Minutes Before the Last Weekday Route 85: Beg Jessica for a One-Way Ticket or Cancel Christmas?",
+            "prompt": "Fifteen weeks into dating Delores—not yet trapped beneath years of isolation—she spends Saturday, Sunday, and Monday raging that if nineteen-year-old Michael boards Jessica's paid Christmas flight to see his sisters without her, he shouldn't bother coming back. Standing two blocks down the freezing Portsmouth sidewalk at 6:15 PM on Monday evening—thirty minutes before weekday-only CVTA Route 85 runs its final 6:45 PM trip of the night—does Michael draw the line over his sisters, beg Jessica for a one-way ticket, and ride five buses to an airport hotel on Military Highway, or fold to keep the peace?",
+            "options": [
+                {
+                    "id": "one-way-christmas-flight-2004",
+                    "label": "Draw the Line Over Your Sisters, Ask for a One-Way Ticket & Catch the 6:45 PM Route 85",
+                    "subtitle": "Refuse to let anyone cut you off from Jessica and Rachel—catching the last 6:45 PM Route 85 to Churchland Square's 7:00 PM Route 47, the 7:30 PM Route 45 to Norfolk, the 8:20 PM Route 20 to Glenrock Mall, and the 8:45 PM Route 15 to the Leisure Inn Norfolk Airport for Tuesday morning's shuttle to ORF.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/one-way-christmas-flight-2004",
+                    "entry_part": "paths/one-way-christmas-flight-2004/e014/c003/p001.md",
+                    "rejoin_part": "e017/c006/p001.md",
+                    "forbidden_terms": [
+                        "what size hoodie",
+                        "Middletown",
+                        "RCW 9A.44.050",
+                        "Rape in the second degree",
+                        "Route 159",
+                        "on a 159",
+                        "onto the 159",
+                        "left for dead",
+                        "left me for dead",
+                        "welt across my",
+                        "Aunt Lynne",
+                        "Brandi",
+                        "ghost of Kent",
+                        "locked rooms in Kent"
+                    ]
+                },
+                {
+                    "id": "cancel-christmas-flight-2004",
+                    "label": "Cancel the Christmas Trip to Keep the Peace & Memorize the Hoodie Lifeline",
+                    "subtitle": "Worn down after seventy-two hours of slammed doors five days before Christmas, let the final 6:45 PM bus pass and walk back inside carrying AtlasQuest Find Me and Jessica's sixteen-word hoodie code.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e014/c003/p003.md",
+                    "forbidden_terms": [
+                        "Leisure Inn Norfolk Airport",
+                        "Churchland Square"
                     ]
                 }
             ]
