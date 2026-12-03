@@ -1,6 +1,56 @@
 {
     "crossroads": [
         {
+            "id": "delaney-custody-clause-2001",
+            "trigger_part": "e008/c001/p003.md",
+            "kicker": "Story Crossroads • Monday Night, August 13, 2001 — Rich Court & Delaney Street, Virginia Beach",
+            "title": "Before the Separation Papers Dry: Lock In Non-Severable Sibling Custody or Trust the 'Across Town' Assumption?",
+            "prompt": "Camping out together in Ashley's giant bed on Rich Court after surviving their parents' band-camp blowup, sixteen-year-old Michael and fourteen-year-old Rachel know they have to pedal home tomorrow to face the legal separation agreement. When Ellen reviews the draft paperwork at the dining room table—assuming Tom's 'suitable housing' clause just means an apartment ten minutes across Virginia Beach—do Michael, Rachel, and Ellen spot the missing Newport, Rhode Island geographic loophole and lock both siblings permanently together under one roof, or sign the one-and-one split?",
+            "options": [
+                {
+                    "id": "keep-siblings-together-2001",
+                    "label": "Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody",
+                    "subtitle": "Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone—keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, accepting Jessica's 2005 invitation to Puget Sound, and meeting Kristin on Route 212A.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/keep-siblings-together-2001",
+                    "entry_part": "paths/keep-siblings-together-2001/e009/c001/p001.md",
+                    "rejoin_part": "e017/c006/p001.md",
+                    "forbidden_terms": [
+                        {
+                            "term": "Delores",
+                            "allow_in": [
+                                "paths/keep-siblings-together-2001/e009/c001/p002.md"
+                            ]
+                        },
+                        "Portsmouth",
+                        "Aunt Lynne",
+                        "Brandi",
+                        "ghost of Kent",
+                        "locked rooms in Kent",
+                        "RCW 9A.44.050",
+                        "Rape in the second degree",
+                        "Route 159",
+                        "on a 159",
+                        "onto the 159",
+                        "left for dead",
+                        "left me for dead",
+                        "welt across my",
+                        "when Jessica tried to visit you in Vancouver"
+                    ]
+                },
+                {
+                    "id": "accept-across-town-assumption-2001",
+                    "label": "Assume Dad Will Just Rent an Apartment Across Town & Sign the Split Agreement",
+                    "subtitle": "Trust the quiet lawyer's-office assumption that 'suitable housing' means staying in Virginia Beach—leading into the two-week August reprieve, Dad's sudden Vancouver call, and the mainline journey.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e009/c001/p001.md",
+                    "forbidden_terms": [
+                        "Tonight is brother-sister night"
+                    ]
+                }
+            ]
+        },
+        {
             "id": "portsmouth-thanksgiving-2004",
             "trigger_part": "e014/c003/p001.md",
             "kicker": "Story Crossroads • Thursday, November 25, 2004, 2:05 PM — Portsmouth, Virginia",
