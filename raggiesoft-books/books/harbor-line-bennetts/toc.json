@@ -1,0 +1,96 @@
+{
+    "series_title": "Harbor Line",
+    "series_slug": "harbor-line-bennetts",
+    "series_theme": "great-beyond",
+    "library": "great-beyond",
+    "earthly_books": [
+        {
+            "slug": "nichole",
+            "title": "Nichole",
+            "relationship": "Where Fraternal Twins Patrick & Nichole Bennett Lived in Life"
+        }
+    ],
+    "series_short_description": "Arriving together on February 14, 2058, twins Patrick and Nichole Bennett open a harborfront workshop forever.",
+    "series_description": "Moments after closing their eyes together in Portsmouth, Rhode Island on Valentine's Day 2058, seventy-two-year-old fraternal twins Patrick and Nichole Bennett wake side by side aboard a whisper-quiet brass-and-mahogany sleeper train gliding into Grand Concourse Zero\u2014every trace of heart failure, shallow lungs, oxygen tubing, and seventy-two years of bodily wear gone before the brakes even sigh. Stepping into the stained-glass Main Lobby to check in with The Timekeeper, the twins find their wishes already known: clocks wound back to twenty-eight, Patrick's back and hands steady as forged steel, and Nichole seated pain-free in her cherished brushed-titanium manual chair with effortless breath, zero spasticity, and an upgraded brass-and-glass Apex ConvertiBook resting lightly on her lap. Boarding the accessible Harbor Line ferry across mirror-calm starlit water, the Bennett Machine opens a waterfront workshop cottage where nothing ever breaks down unless they feel like tinkering with it.",
+    "series_description_long": "---\ntitle: \"Harbor Line\"\ntheme: \"great-beyond\"\n---\nMoments after closing their eyes together in Portsmouth, Rhode Island on February 14, 2058, fraternal twins Patrick and Nichole Bennett glide into Grand Concourse Zero aboard a whisper-quiet sleeper railcar\u2014every trace of oxygen tubing, heart failure, and cellular exhaustion already lifted. Restored to twenty-eight at The Timekeeper's Check-In Pavilion with Nichole's cherished titanium manual chair and voice bond completely pain-free, the twins board the accessible Harbor Line ferry to open an eternal waterfront workshop in The Harbor Quarter.\n",
+    "series_image": "/raggiesoft-books/images/covers/2x3/harbor-line-bennetts.jpg",
+    "next_series_url": "",
+    "ebook_sizes": {
+        "epub": "672 KB",
+        "pdf": "494 KB",
+        "text_epub": "8.1 KB",
+        "text_pdf": "23 KB",
+        "package_7z": "4.5 KB",
+        "epub_bytes": 688516,
+        "pdf_bytes": 506275,
+        "text_epub_bytes": 8333,
+        "text_pdf_bytes": 23473,
+        "package_7z_bytes": 4656
+    },
+    "illustration_count": 2,
+    "word_stats": {
+        "story_word_count": 744,
+        "lore_word_count": 240,
+        "combined_word_count": 984,
+        "story_page_count": 3,
+        "combined_page_count": 4,
+        "reading_hours": 0,
+        "reading_minutes": 3,
+        "novel_equivalent": 0.01,
+        "scale_category": "Short Fiction & Novelette",
+        "scale_badge": "Short Fiction",
+        "benchmark_note": "Short story / novelette companion (< 17,500 words)",
+        "era_count": 1,
+        "chapter_count": 1,
+        "part_count": 1,
+        "illustration_count": 2,
+        "story_arc_count": 0
+    },
+    "story_arcs": [],
+    "eras": [
+        {
+            "era_num": 1,
+            "era_title": "Episode 1: The Closed Loop",
+            "era_url": "/raggiesoft-books/books/harbor-line-bennetts/episode-1-the-closed-loop",
+            "illustration_count": 2,
+            "word_count": 744,
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "Zero Friction on Pier Four",
+                    "chap_url": "/raggiesoft-books/books/harbor-line-bennetts/episode-1-the-closed-loop/zero-friction-on-pier-four",
+                    "illustration_count": 2,
+                    "word_count": 744,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Protocol Check at Grand Concourse Zero",
+                            "file_path": "e001/c001/p001.md",
+                            "url": "/harbor-line-bennetts/episode-1-the-closed-loop/zero-friction-on-pier-four/protocol-check-at-grand-concourse-zero",
+                            "word_count": 744,
+                            "reading_minutes": 3,
+                            "date": "2058-02-14",
+                            "start_time": "23:45",
+                            "location": "Outer Rail Platforms, Main Lobby & The Harbor Quarter, The Great Beyond",
+                            "excerpt": "The rhythmic, mechanical hum of the Portsmouth oxygen concentrator was gone. That was the very first variable Nichole registered as her eyes opened inside the warm mahogany sleeper compartment\u2014not silence\u2026",
+                            "image": "/raggiesoft-books/images/scenes/harbor-line-bennetts/e001-c001-p001-arrivals-platform-feb-2058.jpg",
+                            "image_alt": "Handcrafted stop-motion miniature diorama of the outer arrivals platforms at Grand Concourse Zero beneath backlit stained-glass canopies: on the left, a burnished-brass and mahogany sleeper train rests flush at a zero-gap stone platform as an elder brother and his twin sister in a manual wheelchair roll peacefully toward the warm golden doorway marked TO MAIN LOBBY.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/harbor-line-bennetts/e001-c001-p001-arrivals-platform-feb-2058.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama of the outer arrivals platforms at Grand Concourse Zero beneath backlit stained-glass canopies: on the left, a burnished-brass and mahogany sleeper train rests flush at a zero-gap stone platform as an elder brother and his twin sister in a manual wheelchair roll peacefully toward the warm golden doorway marked TO MAIN LOBBY."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/harbor-line-bennetts/e001-c001-p001-patrick-nichole-harbor-ferry-workshop.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama of The Harbor Quarter beneath a starry indigo sky and distant lighthouse: a midnight-teal and cream Harbor Line ferry extends a wide brass level-boarding gangway onto a timber pier beside a wheelchair rider and cedar waterfront workshop cottages."
+                                }
+                            ],
+                            "image_count": 2
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "content_revision": "06b0327bd931"
+}

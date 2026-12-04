@@ -1,7 +1,9 @@
 {
     "series_title": "The Uncharted Waystation",
     "series_slug": "waystation",
-    "series_theme": "",
+    "series_theme": "vaeloria-waystation",
+    "library": "story-crossroads",
+    "earthly_books": [],
     "series_short_description": "Pulled barefoot from Studio 205 into Vaeloria, Nolan (24), Gwen (19), and Mallory (24) build a life under twin moons.",
     "series_description": "Orphaned at ages six and one by a blinding Afton Mountain fog pileup and raised in Chesapeake by their retired Navy machinist grandfather Walter Lennox\u2014who pulled a city permit to adapt his entire first floor, saw Gwen through childhood leg-surgery casts on the family-room sofa bed, and taught both kids never to smoke\u2014verbal autistic retail associate Nolan Lennox (5'7\") and his six-foot-one younger sister Gwen share an unbreakable bond. At twenty-one, Nolan missed every hidden signal when polite, five-foot-tall Tammy puffed out her chest over a Day-1 lunch at the Emerald Creek Mall food court and told him she was ready for everything\u2014soon finding himself rushed into her un-air-conditioned trailer near Robert Hall. Two years and two breakups later, when Tammy impulsively drags twenty-three-year-old Nolan to the Norfolk Pathfinder terminal for a surprise ninety-nine-dollar Seattle trip without calling forty-eight hours ahead for a wheelchair lift, an interactive Story Crossroads places Nolan's fate in your hands: lock both wheelchair brakes in public and ride home to Emerald Creek, or endure the cross-country Pathfinder route until sister Gwen (6'1\") and Shift Supervisor Mallory Walsh race west to bring him home. Across every Earth route, Nolan and Gwen rebuild together inside tiny rectangular Studio 205 at Norfolk's Harborview Towers with devoted girlfriend Mallory at Nolan's side\u2014until a Friday-night amber rift pulls Nolan, Gwen, and Mallory barefoot into twin-moon Vaeloria to wake the Three-Ring Bronze Astrolabe and build an unhurried life together.",
     "series_description_long": "",
@@ -17,7 +19,7 @@
         "pdf_bytes": 23443728,
         "text_epub_bytes": 535924,
         "text_pdf_bytes": 1272903,
-        "package_7z_bytes": 288917
+        "package_7z_bytes": 288935
     },
     "illustration_count": 84,
     "word_stats": {
@@ -25297,5 +25299,5 @@
             ]
         }
     },
-    "content_revision": "3f911707f37b"
+    "content_revision": "6255742663d7"
 }

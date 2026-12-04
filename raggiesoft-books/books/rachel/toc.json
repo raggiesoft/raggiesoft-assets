@@ -2,28 +2,30 @@
     "series_title": "The Rachel Narrative",
     "series_slug": "rachel",
     "series_theme": "",
+    "library": "story-crossroads",
+    "earthly_books": [],
     "series_short_description": "A complex, multi-generational story tracking the life, challenges, and growth of Rachel and her brother Michael.",
     "series_description": "The Rachel Narrative is a sweeping, multi-generational family epic that tracks the complex lives, immense challenges, and profound growth of Rachel and her brother Michael. From chaotic Saturday mornings filled with cousins and cartoons to the heavy responsibilities of adulthood, this series is a beautiful, intricate tapestry of family history and enduring love.",
     "series_description_long": "---\ntitle: \"Rachel\"\n---\n*The Rachel Narrative* is a sweeping, multi-generational family epic that tracks the complex lives, immense challenges, and profound growth of Rachel and her brother Michael. From chaotic Saturday mornings filled with cousins and cartoons to the heavy responsibilities of adulthood, this series is a beautiful, intricate tapestry of family history and enduring love.",
     "series_image": "/raggiesoft-books/images/covers/2x3/rachel.jpg",
     "next_series_url": "",
     "ebook_sizes": {
-        "epub": "78.3 MB",
-        "pdf": "83.1 MB",
+        "epub": "78.9 MB",
+        "pdf": "83.4 MB",
         "text_epub": "1.2 MB",
         "text_pdf": "3.4 MB",
         "package_7z": "868 KB",
-        "epub_bytes": 82069821,
-        "pdf_bytes": 87151703,
-        "text_epub_bytes": 1293644,
-        "text_pdf_bytes": 3556663,
-        "package_7z_bytes": 888350
+        "epub_bytes": 82719222,
+        "pdf_bytes": 87433333,
+        "text_epub_bytes": 1293658,
+        "text_pdf_bytes": 3557035,
+        "package_7z_bytes": 888770
     },
-    "illustration_count": 137,
+    "illustration_count": 139,
     "word_stats": {
-        "story_word_count": 526649,
+        "story_word_count": 526655,
         "lore_word_count": 93464,
-        "combined_word_count": 620113,
+        "combined_word_count": 620119,
         "story_page_count": 1915,
         "combined_page_count": 2255,
         "reading_hours": 35.1,
@@ -35,7 +37,7 @@
         "era_count": 26,
         "chapter_count": 129,
         "part_count": 248,
-        "illustration_count": 137,
+        "illustration_count": 139,
         "story_arc_count": 2
     },
     "story_arcs": [
@@ -1262,8 +1264,8 @@
             "era_num": 3,
             "era_title": "Base Camp",
             "era_url": "/raggiesoft-books/books/rachel/base-camp",
-            "illustration_count": 6,
-            "word_count": 50146,
+            "illustration_count": 8,
+            "word_count": 50152,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -1733,8 +1735,8 @@
                     "chap_num": 15,
                     "chap_title": "The Blizzard of \u201996 & The Ultimate Cuddle \u2013 Saturday, January 6, 1996",
                     "chap_url": "/raggiesoft-books/books/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996",
-                    "illustration_count": 0,
-                    "word_count": 1498,
+                    "illustration_count": 1,
+                    "word_count": 1504,
                     "parts": [
                         {
                             "part_num": 1,
@@ -1752,11 +1754,20 @@
                             "part_title": "Part 2: The First Embrace Since August",
                             "file_path": "e003/c015/p002.md",
                             "url": "/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-2-the-first-embrace-since-august",
-                            "word_count": 853,
+                            "word_count": 859,
                             "reading_minutes": 4,
                             "date": "1996-01-06",
                             "start_time": "17:00",
-                            "excerpt": "Understanding the moment didn't belong to spectators, Dad quietly picked up his coffee mug and steered Mom and Grandma Loretta into the dining room to check on the pot of chicken noodle soup simmering on the\u2026"
+                            "excerpt": "During the Blizzard of '96, with the three-pillow barrier finally retired after twenty weeks, ten-year-old Michael and eight-year-old Rachel share their first real embrace since August 1995.",
+                            "image": "/raggiesoft-books/images/scenes/rachel/b003/blizzard_first_embrace_since_august_1996.jpg",
+                            "image_alt": "Inside the warm wood-paneled Delaney Street living room Base Camp during the Blizzard of '96, with the three-pillow barrier gone and an oak fire glowing in the brick fireplace while snow swirls outside the window, ten-year-old Michael in navy plaid flannel pajamas and eight-year-old Rachel in burgundy flannel pajamas hug each other tightly in the center of the pull-out sofa bed beneath one shared royal-blue fleece throw and floral patchwork quilt while black Labs Baby and one-eyed Archie rest on either side of the mattress",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rachel/b003/blizzard_first_embrace_since_august_1996.jpg",
+                                    "alt": "Inside the warm wood-paneled Delaney Street living room Base Camp during the Blizzard of '96, with the three-pillow barrier gone and an oak fire glowing in the brick fireplace while snow swirls outside the window, ten-year-old Michael in navy plaid flannel pajamas and eight-year-old Rachel in burgundy flannel pajamas hug each other tightly in the center of the pull-out sofa bed beneath one shared royal-blue fleece throw and floral patchwork quilt while black Labs Baby and one-eyed Archie rest on either side of the mattress"
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 },
@@ -1764,7 +1775,7 @@
                     "chap_num": 16,
                     "chap_title": "The Stairs Refusal \u2013 Friday, January 26, 1996",
                     "chap_url": "/raggiesoft-books/books/rachel/base-camp/the-stairs-refusal-friday-january-26-1996",
-                    "illustration_count": 0,
+                    "illustration_count": 1,
                     "word_count": 588,
                     "parts": [
                         {
@@ -1776,7 +1787,16 @@
                             "reading_minutes": 3,
                             "date": "1996-01-26",
                             "start_time": "17:30",
-                            "excerpt": "Three Fridays after the Blizzard of '96\u2014following three steady weeks of empty-hallway transitions at Northwood Elementary and three Friday afternoon dobok sessions on the living room carpet with Master April\u2014Dr\u2026"
+                            "excerpt": "Cleared to climb stairs again in late January 1996, ten-year-old Michael and eight-year-old Rachel choose to keep sleeping together on the living-room pull-out sofa Base Camp.",
+                            "image": "/raggiesoft-books/images/scenes/rachel/b003/keeping_base_camp_stairs_1996.jpg",
+                            "image_alt": "Inside the wood-paneled Delaney Street living room in late January 1996, ten-year-old Michael and eight-year-old Rachel stand side by side holding hands at the bottom of the blue-carpeted staircase beside black Labs Baby and one-eyed Archie while their father carries Michael's starry lamp and wooden supply caddy downstairs beside their smiling mother to keep the pull-out sofa Base Camp open",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rachel/b003/keeping_base_camp_stairs_1996.jpg",
+                                    "alt": "Inside the wood-paneled Delaney Street living room in late January 1996, ten-year-old Michael and eight-year-old Rachel stand side by side holding hands at the bottom of the blue-carpeted staircase beside black Labs Baby and one-eyed Archie while their father carries Michael's starry lamp and wooden supply caddy downstairs beside their smiling mother to keep the pull-out sofa Base Camp open"
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 }
@@ -6169,7 +6189,7 @@
             "next_crossroads_id": "delaney-custody-clause-2001",
             "required_choices": [],
             "part_count": 88,
-            "word_count": 215966,
+            "word_count": 215972,
             "reading_minutes": 864,
             "image": "/raggiesoft-books/images/scenes/rachel/b001/stone_age_sports_1990.jpg",
             "eras": [
@@ -6708,8 +6728,8 @@
                     "era_num": 3,
                     "era_title": "Base Camp",
                     "era_url": "/raggiesoft-books/books/rachel/base-camp",
-                    "illustration_count": 6,
-                    "word_count": 50146,
+                    "illustration_count": 8,
+                    "word_count": 50152,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -7179,8 +7199,8 @@
                             "chap_num": 15,
                             "chap_title": "The Blizzard of \u201996 & The Ultimate Cuddle \u2013 Saturday, January 6, 1996",
                             "chap_url": "/raggiesoft-books/books/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996",
-                            "illustration_count": 0,
-                            "word_count": 1498,
+                            "illustration_count": 1,
+                            "word_count": 1504,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -7198,11 +7218,20 @@
                                     "part_title": "Part 2: The First Embrace Since August",
                                     "file_path": "e003/c015/p002.md",
                                     "url": "/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-2-the-first-embrace-since-august",
-                                    "word_count": 853,
+                                    "word_count": 859,
                                     "reading_minutes": 4,
                                     "date": "1996-01-06",
                                     "start_time": "17:00",
-                                    "excerpt": "Understanding the moment didn't belong to spectators, Dad quietly picked up his coffee mug and steered Mom and Grandma Loretta into the dining room to check on the pot of chicken noodle soup simmering on the\u2026"
+                                    "excerpt": "During the Blizzard of '96, with the three-pillow barrier finally retired after twenty weeks, ten-year-old Michael and eight-year-old Rachel share their first real embrace since August 1995.",
+                                    "image": "/raggiesoft-books/images/scenes/rachel/b003/blizzard_first_embrace_since_august_1996.jpg",
+                                    "image_alt": "Inside the warm wood-paneled Delaney Street living room Base Camp during the Blizzard of '96, with the three-pillow barrier gone and an oak fire glowing in the brick fireplace while snow swirls outside the window, ten-year-old Michael in navy plaid flannel pajamas and eight-year-old Rachel in burgundy flannel pajamas hug each other tightly in the center of the pull-out sofa bed beneath one shared royal-blue fleece throw and floral patchwork quilt while black Labs Baby and one-eyed Archie rest on either side of the mattress",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/rachel/b003/blizzard_first_embrace_since_august_1996.jpg",
+                                            "alt": "Inside the warm wood-paneled Delaney Street living room Base Camp during the Blizzard of '96, with the three-pillow barrier gone and an oak fire glowing in the brick fireplace while snow swirls outside the window, ten-year-old Michael in navy plaid flannel pajamas and eight-year-old Rachel in burgundy flannel pajamas hug each other tightly in the center of the pull-out sofa bed beneath one shared royal-blue fleece throw and floral patchwork quilt while black Labs Baby and one-eyed Archie rest on either side of the mattress"
+                                        }
+                                    ],
+                                    "image_count": 1
                                 }
                             ]
                         },
@@ -7210,7 +7239,7 @@
                             "chap_num": 16,
                             "chap_title": "The Stairs Refusal \u2013 Friday, January 26, 1996",
                             "chap_url": "/raggiesoft-books/books/rachel/base-camp/the-stairs-refusal-friday-january-26-1996",
-                            "illustration_count": 0,
+                            "illustration_count": 1,
                             "word_count": 588,
                             "parts": [
                                 {
@@ -7222,7 +7251,16 @@
                                     "reading_minutes": 3,
                                     "date": "1996-01-26",
                                     "start_time": "17:30",
-                                    "excerpt": "Three Fridays after the Blizzard of '96\u2014following three steady weeks of empty-hallway transitions at Northwood Elementary and three Friday afternoon dobok sessions on the living room carpet with Master April\u2014Dr\u2026"
+                                    "excerpt": "Cleared to climb stairs again in late January 1996, ten-year-old Michael and eight-year-old Rachel choose to keep sleeping together on the living-room pull-out sofa Base Camp.",
+                                    "image": "/raggiesoft-books/images/scenes/rachel/b003/keeping_base_camp_stairs_1996.jpg",
+                                    "image_alt": "Inside the wood-paneled Delaney Street living room in late January 1996, ten-year-old Michael and eight-year-old Rachel stand side by side holding hands at the bottom of the blue-carpeted staircase beside black Labs Baby and one-eyed Archie while their father carries Michael's starry lamp and wooden supply caddy downstairs beside their smiling mother to keep the pull-out sofa Base Camp open",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/rachel/b003/keeping_base_camp_stairs_1996.jpg",
+                                            "alt": "Inside the wood-paneled Delaney Street living room in late January 1996, ten-year-old Michael and eight-year-old Rachel stand side by side holding hands at the bottom of the blue-carpeted staircase beside black Labs Baby and one-eyed Archie while their father carries Michael's starry lamp and wooden supply caddy downstairs beside their smiling mother to keep the pull-out sofa Base Camp open"
+                                        }
+                                    ],
+                                    "image_count": 1
                                 }
                             ]
                         }
@@ -25618,8 +25656,8 @@
             "era_num": 3,
             "era_title": "Base Camp",
             "era_url": "/raggiesoft-books/books/rachel/base-camp",
-            "illustration_count": 6,
-            "word_count": 50146,
+            "illustration_count": 8,
+            "word_count": 50152,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -26089,8 +26127,8 @@
                     "chap_num": 15,
                     "chap_title": "The Blizzard of \u201996 & The Ultimate Cuddle \u2013 Saturday, January 6, 1996",
                     "chap_url": "/raggiesoft-books/books/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996",
-                    "illustration_count": 0,
-                    "word_count": 1498,
+                    "illustration_count": 1,
+                    "word_count": 1504,
                     "parts": [
                         {
                             "part_num": 1,
@@ -26108,11 +26146,20 @@
                             "part_title": "Part 2: The First Embrace Since August",
                             "file_path": "e003/c015/p002.md",
                             "url": "/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-2-the-first-embrace-since-august",
-                            "word_count": 853,
+                            "word_count": 859,
                             "reading_minutes": 4,
                             "date": "1996-01-06",
                             "start_time": "17:00",
-                            "excerpt": "Understanding the moment didn't belong to spectators, Dad quietly picked up his coffee mug and steered Mom and Grandma Loretta into the dining room to check on the pot of chicken noodle soup simmering on the\u2026"
+                            "excerpt": "During the Blizzard of '96, with the three-pillow barrier finally retired after twenty weeks, ten-year-old Michael and eight-year-old Rachel share their first real embrace since August 1995.",
+                            "image": "/raggiesoft-books/images/scenes/rachel/b003/blizzard_first_embrace_since_august_1996.jpg",
+                            "image_alt": "Inside the warm wood-paneled Delaney Street living room Base Camp during the Blizzard of '96, with the three-pillow barrier gone and an oak fire glowing in the brick fireplace while snow swirls outside the window, ten-year-old Michael in navy plaid flannel pajamas and eight-year-old Rachel in burgundy flannel pajamas hug each other tightly in the center of the pull-out sofa bed beneath one shared royal-blue fleece throw and floral patchwork quilt while black Labs Baby and one-eyed Archie rest on either side of the mattress",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rachel/b003/blizzard_first_embrace_since_august_1996.jpg",
+                                    "alt": "Inside the warm wood-paneled Delaney Street living room Base Camp during the Blizzard of '96, with the three-pillow barrier gone and an oak fire glowing in the brick fireplace while snow swirls outside the window, ten-year-old Michael in navy plaid flannel pajamas and eight-year-old Rachel in burgundy flannel pajamas hug each other tightly in the center of the pull-out sofa bed beneath one shared royal-blue fleece throw and floral patchwork quilt while black Labs Baby and one-eyed Archie rest on either side of the mattress"
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 },
@@ -26120,7 +26167,7 @@
                     "chap_num": 16,
                     "chap_title": "The Stairs Refusal \u2013 Friday, January 26, 1996",
                     "chap_url": "/raggiesoft-books/books/rachel/base-camp/the-stairs-refusal-friday-january-26-1996",
-                    "illustration_count": 0,
+                    "illustration_count": 1,
                     "word_count": 588,
                     "parts": [
                         {
@@ -26132,7 +26179,16 @@
                             "reading_minutes": 3,
                             "date": "1996-01-26",
                             "start_time": "17:30",
-                            "excerpt": "Three Fridays after the Blizzard of '96\u2014following three steady weeks of empty-hallway transitions at Northwood Elementary and three Friday afternoon dobok sessions on the living room carpet with Master April\u2014Dr\u2026"
+                            "excerpt": "Cleared to climb stairs again in late January 1996, ten-year-old Michael and eight-year-old Rachel choose to keep sleeping together on the living-room pull-out sofa Base Camp.",
+                            "image": "/raggiesoft-books/images/scenes/rachel/b003/keeping_base_camp_stairs_1996.jpg",
+                            "image_alt": "Inside the wood-paneled Delaney Street living room in late January 1996, ten-year-old Michael and eight-year-old Rachel stand side by side holding hands at the bottom of the blue-carpeted staircase beside black Labs Baby and one-eyed Archie while their father carries Michael's starry lamp and wooden supply caddy downstairs beside their smiling mother to keep the pull-out sofa Base Camp open",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rachel/b003/keeping_base_camp_stairs_1996.jpg",
+                                    "alt": "Inside the wood-paneled Delaney Street living room in late January 1996, ten-year-old Michael and eight-year-old Rachel stand side by side holding hands at the bottom of the blue-carpeted staircase beside black Labs Baby and one-eyed Archie while their father carries Michael's starry lamp and wooden supply caddy downstairs beside their smiling mother to keep the pull-out sofa Base Camp open"
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 }
@@ -43992,5 +44048,5 @@
             ]
         }
     },
-    "content_revision": "8745a4c1bafe"
+    "content_revision": "a9d781b8a694"
 }

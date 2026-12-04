@@ -1,0 +1,116 @@
+{
+    "series_title": "The Early Train Home",
+    "series_slug": "early-train-home",
+    "series_theme": "great-beyond",
+    "library": "great-beyond",
+    "earthly_books": [
+        {
+            "slug": "waystation",
+            "title": "The Uncharted Waystation",
+            "relationship": "Where Grandpa Walter, Grandma Maggie, Arthur & Claire Lennox Lived in Life"
+        },
+        {
+            "slug": "katie",
+            "title": "Katie & Nathaniel",
+            "relationship": "Where Transit Engineer David Prairie Lived in Life"
+        },
+        {
+            "slug": "drew",
+            "title": "The Drew Narrative",
+            "relationship": "Where Drew & Maggie's Father Lived in Life"
+        },
+        {
+            "slug": "aubrie",
+            "title": "The Eleventh Child",
+            "relationship": "Where Uncle Richard Jenkins Lived in Life"
+        },
+        {
+            "slug": "bob-emily",
+            "title": "The Heart-Hum",
+            "relationship": "Supporting Family Ties Across the Ocean View Archives"
+        }
+    ],
+    "series_short_description": "At Grand Concourse Zero, beloved parents and grandparents build homes, tend workshops, and keep cocoa warm.",
+    "series_description": "Long before the kids they raised ever finish their mortal chapters, the parents, grandparents, aunts, and uncles who left too soon step off low-floor coaches and sleeper trains at Grand Concourse Zero to begin the quietest, proudest work in The Great Beyond: getting home ready. Anchored by retired Chesapeake Navy machinist Walter Lennox reuniting at the Main Lobby Waiting Bench with his beloved wife Maggie and their son Arthur and daughter-in-law Claire, The Early Train Home follows the guardians across the RaggieSoft universe\u2014including Uncle Richard Jenkins, Drew and Maggie's father, and transit engineer David Prairie\u2014as they set up woodworking and coach-restoration benches in The Infinite Archive, share stovetop hot chocolate on the Departures Promenade, rest easy knowing The Timekeeper's unbreakable Sanctuary Firewall keeps every survivor's family forever untouched by harm, and savor every single unhurried decade while their kids live full, joyful lives down below.",
+    "series_description_long": "---\ntitle: \"The Early Train Home\"\ntheme: \"great-beyond\"\n---\nLong before the children and grandchildren they fiercely loved ever finish their mortal chapters, the parents, grandparents, and uncles who caught an early train step into Grand Concourse Zero to get forever ready. Anchored by Chesapeake Navy machinist Walter Lennox reuniting with Maggie, Arthur, and Claire Lennox\u2014alongside Uncle Richard Jenkins, Drew and Maggie's father, and transit engineer David Prairie\u2014*The Early Train Home* celebrates the quiet joy of the Waiting Bench, the maker workbenches of The Infinite Archive, and The Timekeeper's unbreakable promise that every family's sanctuary is safe forever.\n",
+    "series_image": "/raggiesoft-books/images/covers/2x3/early-train-home.jpg",
+    "next_series_url": "",
+    "ebook_sizes": {
+        "epub": "728 KB",
+        "pdf": "333 KB",
+        "text_epub": "7.8 KB",
+        "text_pdf": "19 KB",
+        "package_7z": "4.3 KB",
+        "epub_bytes": 745056,
+        "pdf_bytes": 340948,
+        "text_epub_bytes": 8010,
+        "text_pdf_bytes": 19167,
+        "package_7z_bytes": 4409
+    },
+    "illustration_count": 2,
+    "word_stats": {
+        "story_word_count": 681,
+        "lore_word_count": 254,
+        "combined_word_count": 935,
+        "story_page_count": 2,
+        "combined_page_count": 3,
+        "reading_hours": 0,
+        "reading_minutes": 3,
+        "novel_equivalent": 0.01,
+        "scale_category": "Short Fiction & Novelette",
+        "scale_badge": "Short Fiction",
+        "benchmark_note": "Short story / novelette companion (< 17,500 words)",
+        "era_count": 1,
+        "chapter_count": 1,
+        "part_count": 1,
+        "illustration_count": 2,
+        "story_arc_count": 0
+    },
+    "story_arcs": [],
+    "eras": [
+        {
+            "era_num": 1,
+            "era_title": "Episode 1: Voices of the Waiting Bench",
+            "era_url": "/raggiesoft-books/books/early-train-home/episode-1-voices-of-the-waiting-bench",
+            "illustration_count": 2,
+            "word_count": 681,
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "The Machinist's Bench and the Cocoa Table",
+                    "chap_url": "/raggiesoft-books/books/early-train-home/episode-1-voices-of-the-waiting-bench/the-machinist-s-bench-and-the-cocoa-table",
+                    "illustration_count": 2,
+                    "word_count": 681,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "No Rush on Either Side of the Clock",
+                            "file_path": "e001/c001/p001.md",
+                            "url": "/early-train-home/episode-1-voices-of-the-waiting-bench/the-machinist-s-bench-and-the-cocoa-table/no-rush-on-either-side-of-the-clock",
+                            "word_count": 681,
+                            "reading_minutes": 3,
+                            "date": "2031-10-19",
+                            "start_time": "17:10",
+                            "location": "The Infinite Archive & District Departures Promenade, The Great Beyond",
+                            "excerpt": "Shavings of sweet aromatic cedar curled cleanly off Walter Lennox's hand plane, dropping onto a workshop floor that smelled just like his old Chesapeake garage on a crisp October afternoon\u2014minus the damp\u2026",
+                            "image": "/raggiesoft-books/images/scenes/early-train-home/e001-c001-p001-waiting-bench-and-maker-archive.jpg",
+                            "image_alt": "Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather with ceramic cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden machinist workbench, and a glass conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain river viaduct.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/early-train-home/e001-c001-p001-waiting-bench-and-maker-archive.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather with ceramic cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden machinist workbench, and a glass conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain river viaduct."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_promenade_cocoa_and_streetcar.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama on the District Departures Promenade beyond Check-In: reunited loved ones share steaming ceramic mugs of stovetop hot chocolate beside the carved mahogany kiosk and the level-boarding Orchard District streetcar."
+                                }
+                            ],
+                            "image_count": 2
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "content_revision": "9550b6e534ac"
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="gb-compass-title gb-compass-desc">
+  <title id="gb-compass-title">Grand Concourse Zero Compass and Chronometer Emblem</title>
+  <desc id="gb-compass-desc">Burnished brass pocket-watch crown and eight-point stationmaster compass rose set inside a midnight-teal medallion.</desc>
+  <defs>
+    <radialGradient id="gbTealDisc" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#17657a"/>
+      <stop offset="68%" stop-color="#0f4c5c"/>
+      <stop offset="100%" stop-color="#092d38"/>
+    </radialGradient>
+    <linearGradient id="gbBrassRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6d89e"/>
+      <stop offset="50%" stop-color="#e3b27c"/>
+      <stop offset="100%" stop-color="#b88346"/>
+    </linearGradient>
+  </defs>
+  <!-- Pocket-watch top bow and crown -->
+  <circle cx="128" cy="22" r="14" fill="none" stroke="url(#gbBrassRim)" stroke-width="5"/>
+  <rect x="118" y="30" width="20" height="12" rx="4" fill="url(#gbBrassRim)"/>
+  <!-- Outer brass casing and midnight-teal dial -->
+  <circle cx="128" cy="136" r="100" fill="url(#gbTealDisc)" stroke="url(#gbBrassRim)" stroke-width="8"/>
+  <circle cx="128" cy="136" r="86" fill="none" stroke="#e3b27c" stroke-width="2" stroke-dasharray="4 6" opacity="0.85"/>
+  <circle cx="128" cy="136" r="76" fill="none" stroke="#e3b27c" stroke-width="1.5" opacity="0.7"/>
+  <!-- Twelve brass chronometer hour ticks -->
+  <g stroke="#f6d89e" stroke-width="3" stroke-linecap="round">
+    <line x1="128" y1="48" x2="128" y2="58"/>
+    <line x1="128" y1="214" x2="128" y2="224"/>
+    <line x1="40" y1="136" x2="50" y2="136"/>
+    <line x1="206" y1="136" x2="216" y2="136"/>
+  </g>
+  <!-- Secondary ordinal compass points -->
+  <polygon points="128,82 138,126 182,136 138,146 128,190 118,146 74,136 118,126" fill="#c79559" opacity="0.82" transform="rotate(45 128 136)"/>
+  <!-- Primary cardinal compass rose needles -->
+  <polygon points="128,64 139,125 200,136 139,147 128,208 117,147 56,136 117,125" fill="url(#gbBrassRim)"/>
+  <!-- Center brass pivot jewel -->
+  <circle cx="128" cy="136" r="13" fill="#092d38" stroke="url(#gbBrassRim)" stroke-width="4"/>
+  <circle cx="128" cy="136" r="5" fill="#f6d89e"/>
+</svg>

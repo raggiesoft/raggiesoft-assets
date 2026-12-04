@@ -2,6 +2,8 @@
     "series_title": "Paige",
     "series_slug": "paige",
     "series_theme": "",
+    "library": "ocean-view-archives",
+    "earthly_books": [],
     "series_short_description": "A story of camaraderie and ambition forged amidst grueling computer science deadlines and late-night debugging.",
     "series_description": "A compelling story of camaraderie and ambition set amidst the grueling deadlines and late-night coding sessions of university life. Paige and Freddie navigate the high-pressure environment of their computer science program, forging a bond built on shared struggles, late-night debugging, and mutual respect. Their journey highlights the power of friendship and teamwork in overcoming seemingly insurmountable academic challenges.",
     "series_description_long": "---\ntitle: \"Paige\"\n---\n# Paige\n\nA compelling story of camaraderie and ambition set amidst the grueling deadlines and late-night coding sessions of university life. Paige and Freddie navigate the high-pressure environment of their computer science program, forging a bond built on shared struggles, late-night debugging, and mutual respect. Their journey highlights the power of friendship and teamwork in overcoming seemingly insurmountable academic challenges.",
@@ -17,7 +19,7 @@
         "pdf_bytes": 1444112,
         "text_epub_bytes": 507229,
         "text_pdf_bytes": 1444112,
-        "package_7z_bytes": 370518
+        "package_7z_bytes": 370545
     },
     "illustration_count": 0,
     "word_stats": {
@@ -1182,5 +1184,5 @@
             ]
         }
     ],
-    "content_revision": "1d07639867f8"
+    "content_revision": "f236a2d19cad"
 }
