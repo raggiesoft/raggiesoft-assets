@@ -358,6 +358,7 @@
     { id: 'dev-hub', href: 'https://raggiesoft.dev', host: 'raggiesoft.dev', icon: '💻', label: 'Developer Hub' },
     { id: 'nebulae', href: 'https://nebulae.raggiesoft.com', host: 'nebulae.raggiesoft.com', icon: '🌌', label: 'Nebulae Atlas' },
     { id: 'books', href: 'https://books.raggiesoft.com', host: 'books.raggiesoft.com', icon: '📚', label: 'Ocean View Archives' },
+    { id: 'greatbeyond', href: 'https://greatbeyond.raggiesoft.com', host: 'greatbeyond.raggiesoft.com', icon: '🚂', label: 'The Great Beyond' },
     { id: 'crossroads', href: 'https://crossroads.raggiesoft.com', host: 'crossroads.raggiesoft.com', icon: '🧭', label: 'Story Crossroads' },
     { id: 'cedarrun', href: 'https://cedarrun.raggiesoft.com', host: 'cedarrun.raggiesoft.com', icon: '🌲', label: 'Cedar Run' },
     { id: 'backstage', href: 'https://backstage.raggiesoft.com', host: 'backstage.raggiesoft.com', icon: '🎬', label: 'RaggieSoft Backstage' },
@@ -416,6 +417,13 @@
       href: 'https://books.raggiesoft.com/aethel-saga',
       pathPrefix: '/aethel',
       icon: '⚔️'
+    },
+    {
+      id: 'great-beyond',
+      name: 'The Great Beyond (Grand Concourse Zero)',
+      href: 'https://greatbeyond.raggiesoft.com',
+      pathPrefix: '/great-beyond',
+      icon: '🚂'
     },
     {
       id: 'lore-archive',
@@ -536,35 +544,35 @@
   var PRODUCT_ITEMS = [
     {
       id: 'studio-suite',
-      name: 'RaggieSoft Studio Suite (v0.9.3)',
+      name: 'RaggieSoft Studio Suite',
       mobileLabel: 'Studio Suite',
       href: 'https://raggiesoftstudio.com',
       icon: '🛠️'
     },
     {
       id: 'installer-studio',
-      name: 'RaggieSoft Installer Studio (v0.9.3)',
+      name: 'RaggieSoft Installer Studio',
       mobileLabel: 'Installer Studio',
       href: 'https://raggiesoftstudio.com/installer-studio',
       icon: '🧰'
     },
     {
       id: 'help-studio',
-      name: 'RaggieSoft Help Studio (v0.8)',
+      name: 'RaggieSoft Help Studio',
       mobileLabel: 'Help Studio',
       href: 'https://raggiesoftstudio.com/help-studio',
       icon: '📖'
     },
     {
       id: 'showcase-studio',
-      name: 'RaggieSoft Showcase Studio (v0.6)',
+      name: 'RaggieSoft Showcase Studio',
       mobileLabel: 'Showcase Studio',
       href: 'https://raggiesoftstudio.com/showcase-studio',
       icon: '💿'
     },
     {
       id: 'publishing-studio',
-      name: 'RaggieSoft Publishing Studio (v1.0)',
+      name: 'RaggieSoft Publishing Studio',
       mobileLabel: 'Publishing Studio',
       href: 'https://raggiesoftstudio.com/publishing-studio',
       icon: '🖋️'
@@ -1363,6 +1371,7 @@
     var isWaystationActive = currentHost === 'waystation.raggiesoft.com';
     var isJessicaActive = currentHost === 'jessica.raggiesoft.com';
     var isUpdatesActive = currentHost === 'updates.raggiesoft.com';
+    var isGreatBeyondActive = currentHost === 'greatbeyond.raggiesoft.com';
 
     var links = [
       '<li><a href="https://raggiesoft.com"' +
@@ -1371,6 +1380,9 @@
       '<li><a href="https://updates.raggiesoft.com"' +
         (isUpdatesActive ? ' aria-current="page" class="is-active"' : '') +
         ' data-no-spa="true">📰 Updates</a></li>',
+      '<li><a href="https://greatbeyond.raggiesoft.com"' +
+        (isGreatBeyondActive ? ' aria-current="page" class="is-active"' : '') +
+        ' data-no-spa="true">🚂 Great Beyond</a></li>',
       '<li><a href="https://jessica.raggiesoft.com"' +
         (isJessicaActive ? ' aria-current="page" class="is-active"' : '') +
         ' data-no-spa="true">🛡️ Jessica</a></li>',
@@ -2398,6 +2410,7 @@
               'https://raggiesoft.dev',
               'https://nebulae.raggiesoft.com',
               'https://books.raggiesoft.com',
+              'https://greatbeyond.raggiesoft.com',
               'https://crossroads.raggiesoft.com',
               'https://cedarrun.raggiesoft.com',
               'https://waystation.raggiesoft.com',
@@ -2443,6 +2456,7 @@
               { '@type': 'WebPage', name: 'In Memoriam: Sir Patrick Stewart', url: 'https://raggiesoft.com/in-memoriam' },
               { '@type': 'WebPage', name: 'RaggieSoft Nebulae (Caelum-IV Survey)', url: 'https://nebulae.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Book Reader (Ocean View Archives)', url: 'https://books.raggiesoft.com/' },
+              { '@type': 'WebPage', name: 'The Great Beyond — Grand Concourse Zero (The Timekeeper)', url: 'https://greatbeyond.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Story Crossroads Imprint', url: 'https://crossroads.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'Cedar Run (Story Crossroads Wilderness Launchpad)', url: 'https://cedarrun.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'The Uncharted Waystation (Global RaggieSoft Directory)', url: 'https://waystation.raggiesoft.com/' },
