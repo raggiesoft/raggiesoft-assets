@@ -597,6 +597,7 @@ html[data-color-scheme="light"] .rs-network-bar {
   top: calc(100% + 0.2rem);
   left: 0;
   min-width: 250px;
+  box-sizing: border-box !important;
   background-color: #0b1120;
   color: #f8fafc;
   border: 1px solid rgba(56, 189, 248, 0.45);
@@ -606,6 +607,87 @@ html[data-color-scheme="light"] .rs-network-bar {
   list-style: none !important;
   margin: 0 !important;
   z-index: 2000;
+}
+
+/* Two-Column Split Menu Modifier (`.rs-network-dropdown-menu--split`):
+ * Used by `📦 Products ▾` to present `🏠 RaggieSoft Home` (everyday consumer apps)
+ * and `🛠️ RaggieSoft Studio` (developer, compliance & creator suite) side-by-side
+ * without adding extra top-level buttons to `.rs-network-bar`! */
+@media (min-width: 768px) {
+  .rs-network-bar .rs-network-dropdown-menu.rs-network-dropdown-menu--split,
+  .rs-network-dropdown-menu.rs-network-dropdown-menu--split {
+    min-width: 500px;
+    width: max-content;
+    max-width: calc(100vw - 2rem);
+    padding: 0.5rem 0.55rem;
+  }
+}
+
+.rs-network-dropdown-columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .rs-network-dropdown-columns {
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+    gap: 0.55rem;
+  }
+
+  .rs-network-dropdown-col + .rs-network-dropdown-col {
+    border-left: 1px solid rgba(148, 163, 184, 0.24);
+    padding-left: 0.55rem;
+  }
+}
+
+.rs-network-dropdown-col {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.rs-network-dropdown-list {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 0.06rem;
+}
+
+.rs-network-dropdown-list > li {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Accessible micro-subtitle beneath each product-line header (`#cbd5e1` on `#0b1120` = 11.6:1 contrast). */
+.rs-network-dropdown-sub {
+  font-size: 0.67rem;
+  font-weight: 500;
+  color: #cbd5e1 !important;
+  padding: 0 0.55rem 0.3rem;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+/* Full-width bottom strip inside `.rs-network-dropdown-menu--split` for cross-suite downloads & open-source engines. */
+.rs-network-dropdown-footer {
+  margin-top: 0.4rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.24);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.2rem;
+}
+
+@media (min-width: 640px) {
+  .rs-network-dropdown-footer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
 }
 
 /* 100-Level UI Polish Trick — The Invisible Hover Bridge (`::before`):
@@ -682,6 +764,7 @@ html[data-color-scheme="light"] .rs-network-bar {
   align-items: center;
   gap: 0.45rem;
   width: 100%;
+  box-sizing: border-box !important;
   padding: 0.38rem 0.6rem !important;
   border-radius: 0.38rem;
   font-size: 0.76rem !important;

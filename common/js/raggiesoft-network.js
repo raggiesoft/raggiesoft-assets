@@ -538,72 +538,18 @@
   ];
 
   /**
-   * Software Products & Applications listed below the separator inside `📦 Products ▾`
-   * (with `🚀 RaggieSoft Launcher` rendered first above the separator).
+   * 1. RaggieSoft Home (`RAGGIESOFT_HOME_ITEMS`):
+   *    Everyday consumer applications for reading books, listening to albums,
+   *    exploring behind-the-scenes extras, playing classic PC games, and tidy
+   *    shared-computer cleanup — intentionally free of version numbers and developer jargon!
    */
-  var PRODUCT_ITEMS = [
+  var RAGGIESOFT_HOME_ITEMS = [
     {
-      id: 'studio-suite',
-      name: 'RaggieSoft Studio Suite',
-      mobileLabel: 'Studio Suite',
-      href: 'https://raggiesoftstudio.com',
-      icon: '🛠️'
-    },
-    {
-      id: 'installer-studio',
-      name: 'RaggieSoft Installer Studio',
-      mobileLabel: 'Installer Studio',
-      href: 'https://raggiesoftstudio.com/installer-studio',
-      icon: '🧰'
-    },
-    {
-      id: 'help-studio',
-      name: 'RaggieSoft Help Studio',
-      mobileLabel: 'Help Studio',
-      href: 'https://raggiesoftstudio.com/help-studio',
-      icon: '📖'
-    },
-    {
-      id: 'showcase-studio',
-      name: 'RaggieSoft Showcase Studio',
-      mobileLabel: 'Showcase Studio',
-      href: 'https://raggiesoftstudio.com/showcase-studio',
-      icon: '💿'
-    },
-    {
-      id: 'publishing-studio',
-      name: 'RaggieSoft Publishing Studio',
-      mobileLabel: 'Publishing Studio',
-      href: 'https://raggiesoftstudio.com/publishing-studio',
-      icon: '🖋️'
-    },
-    {
-      id: 'a11y-studio',
-      name: 'RaggieSoft Accessibility Studio',
-      mobileLabel: 'Accessibility Studio',
-      href: 'https://raggiesoftstudio.com/accessibility-studio',
-      icon: '♿'
-    },
-    {
-      id: 'training-studio',
-      name: 'RaggieSoft Training Studio',
-      mobileLabel: 'Training Studio',
-      href: 'https://raggiesoftstudio.com/training-studio',
-      icon: '🎓'
-    },
-    {
-      id: 'launcher-studio',
-      name: 'RaggieSoft Launcher Studio',
-      mobileLabel: 'Launcher Studio',
-      href: 'https://raggiesoftstudio.com/launcher-studio',
+      id: 'launcher',
+      name: 'RaggieSoft Launcher',
+      mobileLabel: 'RaggieSoft Launcher',
+      href: 'https://launcher.raggiesoft.com',
       icon: '🚀'
-    },
-    {
-      id: 'backstage-app',
-      name: 'RaggieSoft Backstage',
-      mobileLabel: 'RaggieSoft Backstage',
-      href: 'https://backstage.raggiesoft.com',
-      icon: '🎬'
     },
     {
       id: 'book-reader-app',
@@ -613,13 +559,6 @@
       icon: '📚'
     },
     {
-      id: 'storetrainer-app',
-      name: 'RaggieSoft StoreTrainer',
-      mobileLabel: 'StoreTrainer',
-      href: 'https://storetrainer.raggiesoft.com',
-      icon: '💾'
-    },
-    {
       id: 'listening-room-app',
       name: 'The Listening Room',
       mobileLabel: 'The Listening Room',
@@ -627,18 +566,140 @@
       icon: '🎧'
     },
     {
+      id: 'backstage-app',
+      name: 'RaggieSoft Backstage',
+      mobileLabel: 'RaggieSoft Backstage',
+      href: 'https://backstage.raggiesoft.com',
+      icon: '🎬'
+    },
+    {
+      id: 'storetrainer-app',
+      name: 'RaggieSoft StoreTrainer',
+      mobileLabel: 'StoreTrainer',
+      href: 'https://storetrainer.raggiesoft.com',
+      icon: '💾'
+    },
+    {
+      id: 'cleanup-utility',
+      name: 'RaggieSoft Cleanup',
+      mobileLabel: 'RaggieSoft Cleanup',
+      href: 'https://launcher.raggiesoft.com/cleanup',
+      icon: '🧹'
+    },
+    {
+      id: 'signal-decryptor',
+      name: 'Signal Decryptor',
+      mobileLabel: 'Signal Decryptor',
+      href: 'https://raggiesoft.com/apps/cipher',
+      icon: '🔐'
+    }
+  ];
+
+  /**
+   * 2. RaggieSoft Studio (`RAGGIESOFT_STUDIO_ITEMS`):
+   *    Complete 10-tool developer, accessibility/compliance, and independent creator
+   *    authoring suite at `https://raggiesoftstudio.com` (kept version-free in the
+   *    Network Bar so point releases never leave stale version badges in menus).
+   */
+  var RAGGIESOFT_STUDIO_ITEMS = [
+    {
+      id: 'studio-suite',
+      name: 'RaggieSoft Studio Suite',
+      mobileLabel: 'Studio Suite',
+      href: 'https://raggiesoftstudio.com',
+      icon: '🛠️'
+    },
+    {
+      id: 'installer-studio',
+      name: 'Installer Studio',
+      mobileLabel: 'Installer Studio',
+      href: 'https://raggiesoftstudio.com/installer-studio',
+      icon: '🧰'
+    },
+    {
+      id: 'a11y-studio',
+      name: 'Accessibility Studio',
+      mobileLabel: 'Accessibility Studio',
+      href: 'https://raggiesoftstudio.com/accessibility-studio',
+      icon: '♿'
+    },
+    {
+      id: 'training-studio',
+      name: 'Training Studio',
+      mobileLabel: 'Training Studio',
+      href: 'https://raggiesoftstudio.com/training-studio',
+      icon: '🎓'
+    },
+    {
+      id: 'help-studio',
+      name: 'Help Studio',
+      mobileLabel: 'Help Studio',
+      href: 'https://raggiesoftstudio.com/help-studio',
+      icon: '📖'
+    },
+    {
+      id: 'document-studio',
+      name: 'Document Studio',
+      mobileLabel: 'Document Studio',
+      href: 'https://raggiesoftstudio.com/document-studio',
+      icon: '📄'
+    },
+    {
+      id: 'localization-studio',
+      name: 'Localization Studio',
+      mobileLabel: 'Localization Studio',
+      href: 'https://raggiesoftstudio.com/localization-studio',
+      icon: '🌐'
+    },
+    {
+      id: 'launcher-studio',
+      name: 'Launcher Studio',
+      mobileLabel: 'Launcher Studio',
+      href: 'https://raggiesoftstudio.com/launcher-studio',
+      icon: '🚀'
+    },
+    {
+      id: 'showcase-studio',
+      name: 'Showcase Studio',
+      mobileLabel: 'Showcase Studio',
+      href: 'https://raggiesoftstudio.com/showcase-studio',
+      icon: '💿'
+    },
+    {
+      id: 'publishing-studio',
+      name: 'Publishing Studio',
+      mobileLabel: 'Publishing Studio',
+      href: 'https://raggiesoftstudio.com/publishing-studio',
+      icon: '🖋️'
+    },
+    {
+      id: 'audio-studio',
+      name: 'Audio Studio',
+      mobileLabel: 'Audio Studio',
+      href: 'https://raggiesoftstudio.com/audio-studio',
+      icon: '🎚️'
+    }
+  ];
+
+  /**
+   * 3. Cross-Suite Downloads & Open-Source Web Engine (`RAGGIESOFT_PLATFORM_ITEMS`):
+   *    Rendered in the bottom footer bar of `📦 Products ▾` on desktop and inside
+   *    the Studio accordion on mobile.
+   */
+  var RAGGIESOFT_PLATFORM_ITEMS = [
+    {
+      id: 'studio-downloads',
+      name: 'Studio Downloads Hub',
+      mobileLabel: 'Studio Downloads',
+      href: 'https://raggiesoftstudio.com/download',
+      icon: '📥'
+    },
+    {
       id: 'stardust-cms',
       name: 'Stardust Engine CMS',
       mobileLabel: 'Stardust Engine CMS',
       href: 'https://corporate.raggiesoft.com/projects/stardust-engine-cms',
       icon: '⚡'
-    },
-    {
-      id: 'signal-decryptor',
-      name: 'Signal Decryptor (Cipher)',
-      mobileLabel: 'Signal Decryptor',
-      href: 'https://raggiesoft.com/apps/cipher',
-      icon: '🔐'
     }
   ];
 
@@ -782,10 +843,22 @@
     );
   }
 
-  /* Checks whether the visitor is currently viewing one of the software products in `PRODUCT_ITEMS`. */
+  /* Checks whether the visitor is currently viewing one of the software products in RaggieSoft Home or RaggieSoft Studio. */
   function isProductItemActive(product, currentHost, currentPath) {
+    if (product.id === 'launcher') {
+      return currentHost === 'launcher.raggiesoft.com' && currentPath.indexOf('/cleanup') !== 0;
+    }
+    if (product.id === 'cleanup-utility') {
+      return currentHost === 'launcher.raggiesoft.com' && currentPath.indexOf('/cleanup') === 0;
+    }
     if (product.id === 'studio-suite') {
-      return currentHost === 'raggiesoftstudio.com' && currentPath === '/';
+      return (
+        currentHost === 'raggiesoftstudio.com' &&
+        (currentPath === '/' || currentPath === '/editions' || currentPath === '/raggiescript')
+      );
+    }
+    if (product.id === 'studio-downloads') {
+      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/download') === 0;
     }
     if (product.id === 'installer-studio') {
       return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/installer-studio') === 0;
@@ -796,20 +869,29 @@
         (currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/accessibility-studio') === 0)
       );
     }
+    if (product.id === 'training-studio') {
+      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/training-studio') === 0;
+    }
     if (product.id === 'help-studio') {
       return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/help-studio') === 0;
     }
-    if (product.id === 'publishing-studio') {
-      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/publishing-studio') === 0;
+    if (product.id === 'document-studio') {
+      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/document-studio') === 0;
     }
-    if (product.id === 'training-studio') {
-      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/training-studio') === 0;
+    if (product.id === 'localization-studio') {
+      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/localization-studio') === 0;
     }
     if (product.id === 'launcher-studio') {
       return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/launcher-studio') === 0;
     }
     if (product.id === 'showcase-studio') {
       return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/showcase-studio') === 0;
+    }
+    if (product.id === 'publishing-studio') {
+      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/publishing-studio') === 0;
+    }
+    if (product.id === 'audio-studio') {
+      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/audio-studio') === 0;
     }
     if (product.id === 'backstage-app') return currentHost === 'backstage.raggiesoft.com';
     if (product.id === 'book-reader-app') return currentHost === 'books.raggiesoft.com';
@@ -933,7 +1015,16 @@
       '.rs-network-dropdown-toggle.is-active { background-color: rgba(56, 189, 248, 0.2) !important; color: #38bdf8 !important; border-color: rgba(56, 189, 248, 0.65) !important; font-weight: 700; }',
       '.rs-network-caret { font-size: 0.65rem; opacity: 0.85; transition: transform 0.15s ease; }',
       '.rs-network-dropdown.is-open .rs-network-caret { transform: rotate(180deg); }',
-      '.rs-network-bar .rs-network-dropdown-menu, .rs-network-dropdown-menu { display: none; position: absolute; top: calc(100% + 0.2rem); left: 0; min-width: 255px; background-color: #0b1120 !important; color: #f8fafc !important; border: 1px solid rgba(56, 189, 248, 0.45) !important; border-radius: 0.55rem; padding: 0.4rem; box-shadow: 0 16px 36px rgba(0, 0, 0, 0.65); list-style: none !important; margin: 0 !important; z-index: 2000; }',
+      '.rs-network-bar .rs-network-dropdown-menu, .rs-network-dropdown-menu { display: none; position: absolute; top: calc(100% + 0.2rem); left: 0; min-width: 255px; box-sizing: border-box !important; background-color: #0b1120 !important; color: #f8fafc !important; border: 1px solid rgba(56, 189, 248, 0.45) !important; border-radius: 0.55rem; padding: 0.4rem; box-shadow: 0 16px 36px rgba(0, 0, 0, 0.65); list-style: none !important; margin: 0 !important; z-index: 2000; }',
+      '@media (min-width: 768px) { .rs-network-bar .rs-network-dropdown-menu.rs-network-dropdown-menu--split, .rs-network-dropdown-menu.rs-network-dropdown-menu--split { min-width: 500px; width: max-content; max-width: calc(100vw - 2rem); padding: 0.5rem 0.55rem; } }',
+      '.rs-network-dropdown-columns { display: grid; grid-template-columns: 1fr; gap: 0.5rem; }',
+      '@media (min-width: 640px) { .rs-network-dropdown-columns { grid-template-columns: repeat(2, minmax(220px, 1fr)); gap: 0.55rem; } .rs-network-dropdown-col + .rs-network-dropdown-col { border-left: 1px solid rgba(148, 163, 184, 0.24); padding-left: 0.55rem; } }',
+      '.rs-network-dropdown-col { display: flex; flex-direction: column; min-width: 0; box-sizing: border-box; }',
+      '.rs-network-dropdown-list { list-style: none !important; margin: 0 !important; padding: 0 !important; display: flex; flex-direction: column; gap: 0.06rem; }',
+      '.rs-network-dropdown-list > li { list-style: none !important; margin: 0 !important; padding: 0 !important; }',
+      '.rs-network-dropdown-sub { font-size: 0.67rem; font-weight: 500; color: #cbd5e1 !important; padding: 0 0.55rem 0.3rem; line-height: 1.25; white-space: nowrap; }',
+      '.rs-network-dropdown-footer { margin-top: 0.4rem; padding-top: 0.35rem; border-top: 1px solid rgba(148, 163, 184, 0.24); display: grid; grid-template-columns: 1fr; gap: 0.2rem; }',
+      '@media (min-width: 640px) { .rs-network-dropdown-footer { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem; } }',
       '@media (min-width: 768px) { .rs-network-bar .rs-network-dropdown:last-child > .rs-network-dropdown-menu, .rs-network-bar .rs-network-dropdown[data-rs-dropdown="portfolio"] > .rs-network-dropdown-menu, .rs-network-bar .rs-network-dropdown[data-rs-dropdown="products"] > .rs-network-dropdown-menu, .rs-network-bar .rs-network-dropdown[data-rs-dropdown="governance"] > .rs-network-dropdown-menu, .rs-network-dropdown:last-child > .rs-network-dropdown-menu, .rs-network-dropdown[data-rs-dropdown="portfolio"] > .rs-network-dropdown-menu, .rs-network-dropdown[data-rs-dropdown="products"] > .rs-network-dropdown-menu, .rs-network-dropdown[data-rs-dropdown="governance"] > .rs-network-dropdown-menu { left: auto !important; right: 0 !important; } }',
       '.rs-network-dropdown-menu::before { content: ""; position: absolute; top: -0.65rem; left: -0.75rem; right: -0.75rem; height: 0.75rem; background: transparent; }',
       '.rs-network-bar .rs-network-dropdown.is-open > .rs-network-dropdown-menu, .rs-network-dropdown.is-open > .rs-network-dropdown-menu { display: block !important; }',
@@ -941,7 +1032,7 @@
       '.rs-network-dropdown-menu > li { list-style: none !important; margin: 0 !important; padding: 0 !important; }',
       '.rs-network-dropdown-header { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.64rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #fbbf24 !important; padding: 0.35rem 0.55rem 0.2rem; }',
       '.rs-network-dropdown-divider { height: 1px; background-color: rgba(148, 163, 184, 0.25); margin: 0.3rem 0.25rem; }',
-      '.rs-network-dropdown-menu a { display: flex !important; align-items: center; gap: 0.45rem; width: 100%; padding: 0.38rem 0.6rem !important; border-radius: 0.38rem; font-size: 0.76rem !important; font-weight: 600; color: #f1f5f9 !important; background-color: transparent !important; text-decoration: none !important; border: 1px solid transparent !important; white-space: nowrap; }',
+      '.rs-network-dropdown-menu a { display: flex !important; align-items: center; gap: 0.45rem; width: 100%; box-sizing: border-box !important; padding: 0.38rem 0.6rem !important; border-radius: 0.38rem; font-size: 0.76rem !important; font-weight: 600; color: #f1f5f9 !important; background-color: transparent !important; text-decoration: none !important; border: 1px solid transparent !important; white-space: nowrap; }',
       '.rs-network-dropdown-menu a:hover, .rs-network-dropdown-menu a:focus-visible { background-color: #1e293b !important; color: #38bdf8 !important; border-color: rgba(56, 189, 248, 0.45) !important; }',
       '.rs-network-dropdown-menu a.is-active, .rs-network-dropdown-menu a[aria-current="page"] { background-color: rgba(56, 189, 248, 0.2) !important; color: #38bdf8 !important; border-color: rgba(56, 189, 248, 0.6) !important; font-weight: 700; }',
       '.rs-mobile-network-section { display: none; width: 100%; margin-top: 0.75rem; padding-top: 0.75rem; padding-bottom: 0.5rem; border-top: 1px solid rgba(148, 163, 184, 0.28); }',
@@ -1235,15 +1326,16 @@
   }
 
   /**
-   * 4. Builds the HTML for the `📦 Products ▾` dropdown `<li>` item on `.rs-network-bar`:
-   *    - First item: `🚀 RaggieSoft Launcher` (`https://launcher.raggiesoft.com`)
-   *    - Separator (`<li class="rs-network-dropdown-divider">`)
-   *    - Rest of RaggieSoft software products (`PRODUCT_ITEMS`)
+   * 4. Builds the HTML for the Two-Column `📦 Products ▾` dropdown `<li>` item on `.rs-network-bar`:
+   *    - Left Column (`🏠 RaggieSoft Home`): Everyday consumer apps for reading, music,
+   *      behind-the-scenes bonus features, classic PC gaming, and portable cleanup.
+   *    - Right Column (`🛠️ RaggieSoft Studio`): Complete 10-tool developer, compliance,
+   *      and independent publisher suite (`https://raggiesoftstudio.com`).
+   *    - Bottom Footer Strip: Studio Downloads Hub + Stardust Engine CMS.
    */
   function buildProductsDropdownLiHtml(currentHost, currentPath) {
-    var isLauncherActive = currentHost === 'launcher.raggiesoft.com';
     var isProductsGroupActive =
-      isLauncherActive ||
+      currentHost === 'launcher.raggiesoft.com' ||
       currentHost === 'raggiesoftstudio.com' ||
       currentHost === 'a11y.raggiesoft.com' ||
       currentHost === 'storetrainer.raggiesoft.com' ||
@@ -1251,17 +1343,45 @@
         currentPath.indexOf('/projects/stardust-engine-cms') === 0) ||
       (currentHost === 'raggiesoft.com' && currentPath.indexOf('/apps/cipher') === 0);
 
-    var productsHtml = PRODUCT_ITEMS.map(function (prod) {
-      var active = isProductItemActive(prod, currentHost, currentPath);
+    var renderProductLiList = function (items) {
+      return items
+        .map(function (prod) {
+          var active = isProductItemActive(prod, currentHost, currentPath);
+          return (
+            '<li>' +
+            '<a href="' +
+            prod.href +
+            '"' +
+            (active ? ' class="is-active" aria-current="page"' : '') +
+            ' data-no-spa="true">' +
+            '<span aria-hidden="true">' +
+            prod.icon +
+            '</span>' +
+            '<span>' +
+            prod.name +
+            '</span>' +
+            '</a>' +
+            '</li>'
+          );
+        })
+        .join('');
+    };
+
+    var footerLinksHtml = RAGGIESOFT_PLATFORM_ITEMS.map(function (item) {
+      var active = isProductItemActive(item, currentHost, currentPath);
       return (
-        '<li>' +
-        '<a href="' + prod.href + '"' +
+        '<a href="' +
+        item.href +
+        '"' +
         (active ? ' class="is-active" aria-current="page"' : '') +
         ' data-no-spa="true">' +
-        '<span aria-hidden="true">' + prod.icon + '</span>' +
-        '<span>' + prod.name + '</span>' +
-        '</a>' +
-        '</li>'
+        '<span aria-hidden="true">' +
+        item.icon +
+        '</span>' +
+        '<span>' +
+        item.name +
+        '</span>' +
+        '</a>'
       );
     }).join('');
 
@@ -1274,19 +1394,27 @@
       '<span>Products</span>' +
       '<span class="rs-network-caret" aria-hidden="true">▾</span>' +
       '</button>' +
-      '<ul id="rs-dropdown-products" class="rs-network-dropdown-menu" aria-label="RaggieSoft Launcher & Software Products">' +
-      '<li>' +
-      '<a href="https://launcher.raggiesoft.com"' +
-      (isLauncherActive ? ' class="is-active" aria-current="page"' : '') +
-      ' data-no-spa="true">' +
-      '<span aria-hidden="true">🚀</span>' +
-      '<span>RaggieSoft Launcher</span>' +
-      '</a>' +
-      '</li>' +
-      '<li class="rs-network-dropdown-divider" aria-hidden="true"></li>' +
-      '<li class="rs-network-dropdown-header" aria-hidden="true">✦ Software &amp; Apps</li>' +
-      productsHtml +
+      '<div id="rs-dropdown-products" class="rs-network-dropdown-menu rs-network-dropdown-menu--split" role="region" aria-label="RaggieSoft Home and RaggieSoft Studio Products">' +
+      '<div class="rs-network-dropdown-columns">' +
+      '<div class="rs-network-dropdown-col">' +
+      '<div class="rs-network-dropdown-header">🏠 RaggieSoft Home</div>' +
+      '<div class="rs-network-dropdown-sub">Everyday Reading, Music &amp; Games</div>' +
+      '<ul class="rs-network-dropdown-list" aria-label="RaggieSoft Home Apps">' +
+      renderProductLiList(RAGGIESOFT_HOME_ITEMS) +
       '</ul>' +
+      '</div>' +
+      '<div class="rs-network-dropdown-col">' +
+      '<div class="rs-network-dropdown-header">🛠️ RaggieSoft Studio</div>' +
+      '<div class="rs-network-dropdown-sub">Developer, Compliance &amp; Creator Suite</div>' +
+      '<ul class="rs-network-dropdown-list" aria-label="RaggieSoft Studio Suite">' +
+      renderProductLiList(RAGGIESOFT_STUDIO_ITEMS) +
+      '</ul>' +
+      '</div>' +
+      '</div>' +
+      '<div class="rs-network-dropdown-footer">' +
+      footerLinksHtml +
+      '</div>' +
+      '</div>' +
       '</li>'
     );
   }
@@ -1806,30 +1934,28 @@
       );
     }).join('');
 
-    var isLauncherMobileActive = currentHost === 'launcher.raggiesoft.com';
-    var launcherMobileItem =
-      '<li>' +
-      '<a href="https://launcher.raggiesoft.com" class="rs-mobile-network-link' + (isLauncherMobileActive ? ' is-active' : '') + '"' +
-      (isLauncherMobileActive ? ' aria-current="page"' : '') +
-      ' data-no-spa="true">' +
-      '<span class="rs-mobile-network-icon" aria-hidden="true">🚀</span>' +
-      '<span class="rs-mobile-network-text">RaggieSoft Launcher</span>' +
-      '</a>' +
-      '</li>';
+    var renderMobileProductList = function (items) {
+      return items
+        .map(function (prod) {
+          var active = isProductItemActive(prod, currentHost, currentPath);
+          return (
+            '<li>' +
+            '<a href="' + prod.href + '" class="rs-mobile-network-link' + (active ? ' is-active' : '') + '"' +
+            (active ? ' aria-current="page"' : '') +
+            ' data-no-spa="true">' +
+            '<span class="rs-mobile-network-icon" aria-hidden="true">' + prod.icon + '</span>' +
+            '<span class="rs-mobile-network-text">' + prod.mobileLabel + '</span>' +
+            '</a>' +
+            '</li>'
+          );
+        })
+        .join('');
+    };
 
-    var productsMobileHtml = PRODUCT_ITEMS.map(function (prod) {
-      var active = isProductItemActive(prod, currentHost, currentPath);
-      return (
-        '<li>' +
-        '<a href="' + prod.href + '" class="rs-mobile-network-link' + (active ? ' is-active' : '') + '"' +
-        (active ? ' aria-current="page"' : '') +
-        ' data-no-spa="true">' +
-        '<span class="rs-mobile-network-icon" aria-hidden="true">' + prod.icon + '</span>' +
-        '<span class="rs-mobile-network-text">' + prod.mobileLabel + '</span>' +
-        '</a>' +
-        '</li>'
-      );
-    }).join('');
+    var homeProductsMobileHtml = renderMobileProductList(RAGGIESOFT_HOME_ITEMS);
+    var studioProductsMobileHtml =
+      renderMobileProductList(RAGGIESOFT_STUDIO_ITEMS) +
+      renderMobileProductList(RAGGIESOFT_PLATFORM_ITEMS);
 
     var governanceMobileHtml = GOVERNANCE_ITEMS.map(function (gov) {
       var active = isGovernanceItemActive(gov, currentHost, currentPath);
@@ -1857,14 +1983,24 @@
       '</ul>' +
       '<div class="rs-mobile-submenus">' +
       '<div class="rs-mobile-submenu">' +
-      '<button type="button" class="rs-mobile-submenu-summary" aria-expanded="false" aria-controls="rs-mob-prod-' + uid + '">' +
-      '<span>📦 RaggieSoft Products — Launcher &amp; Apps</span>' +
+      '<button type="button" class="rs-mobile-submenu-summary" aria-expanded="false" aria-controls="rs-mob-home-' + uid + '">' +
+      '<span>🏠 RaggieSoft Home — Reading, Music &amp; Games</span>' +
       '<span class="rs-mobile-submenu-caret" aria-hidden="true">▾</span>' +
       '</button>' +
-      '<div id="rs-mob-prod-' + uid + '" class="rs-mobile-submenu-body" hidden>' +
+      '<div id="rs-mob-home-' + uid + '" class="rs-mobile-submenu-body" hidden>' +
       '<ul class="rs-mobile-network-grid">' +
-      launcherMobileItem +
-      productsMobileHtml +
+      homeProductsMobileHtml +
+      '</ul>' +
+      '</div>' +
+      '</div>' +
+      '<div class="rs-mobile-submenu">' +
+      '<button type="button" class="rs-mobile-submenu-summary" aria-expanded="false" aria-controls="rs-mob-studio-' + uid + '">' +
+      '<span>🛠️ RaggieSoft Studio — 10-Tool Suite</span>' +
+      '<span class="rs-mobile-submenu-caret" aria-hidden="true">▾</span>' +
+      '</button>' +
+      '<div id="rs-mob-studio-' + uid + '" class="rs-mobile-submenu-body" hidden>' +
+      '<ul class="rs-mobile-network-grid">' +
+      studioProductsMobileHtml +
       '</ul>' +
       '</div>' +
       '</div>' +
@@ -2394,7 +2530,13 @@
             '@type': 'Organization',
             '@id': 'https://raggiesoft.com/#organization',
             name: 'RaggieSoft',
-            alternateName: ['RaggieSoft Media', 'Engine Room Records', 'Ocean View Archives'],
+            alternateName: [
+              'RaggieSoft Home',
+              'RaggieSoft Studio',
+              'RaggieSoft Media',
+              'Engine Room Records',
+              'Ocean View Archives'
+            ],
             url: 'https://raggiesoft.com',
             logo: 'https://assets.raggiesoft.com/raggiesoft-corporate/images/logo/raggiesoft-logo.png',
             founder: {
@@ -2446,8 +2588,8 @@
             name: 'RaggieSoft Ecosystem Network Navigation',
             hasPart: [
               { '@type': 'WebPage', name: 'RaggieSoft Hub', url: 'https://raggiesoft.com/' },
-              { '@type': 'WebPage', name: 'RaggieSoft Launcher (Desktop App Hub)', url: 'https://launcher.raggiesoft.com/' },
-              { '@type': 'WebPage', name: 'RaggieSoft Studio (Installer, Accessibility, Launcher & Showcase Suite)', url: 'https://raggiesoftstudio.com/' },
+              { '@type': 'WebPage', name: 'RaggieSoft Home — Launcher & Everyday Apps', url: 'https://launcher.raggiesoft.com/' },
+              { '@type': 'WebPage', name: 'RaggieSoft Studio — 10-Tool Developer, Compliance & Creator Suite', url: 'https://raggiesoftstudio.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Developer Hub', url: 'https://raggiesoft.dev/' },
               { '@type': 'WebPage', name: 'RaggieSoft Accessibility Studio', url: 'https://raggiesoftstudio.com/accessibility-studio' },
               { '@type': 'WebPage', name: 'RaggieSoft Privacy Policy', url: 'https://raggiesoft.com/about/privacy' },
@@ -2461,7 +2603,7 @@
               { '@type': 'WebPage', name: 'Cedar Run (Story Crossroads Wilderness Launchpad)', url: 'https://cedarrun.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'The Uncharted Waystation (Global RaggieSoft Directory)', url: 'https://waystation.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'Jessica — Stories Behind Every RaggieSoft Project', url: 'https://jessica.raggiesoft.com/' },
-              { '@type': 'WebPage', name: 'RaggieSoft Studio Updates — Apartment 3B Dispatch Desk', url: 'https://updates.raggiesoft.com/' },
+              { '@type': 'WebPage', name: 'RaggieSoft Studio Updates — Cloudbrook Hollow Dispatch Desk', url: 'https://updates.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'Escape Velocity: Ad Astra Book Series', url: 'https://books.raggiesoft.com/ad-astra' },
               { '@type': 'WebPage', name: 'RaggieSoft Lore Graph', url: 'https://lore.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Backstage', url: 'https://backstage.raggiesoft.com/' },
