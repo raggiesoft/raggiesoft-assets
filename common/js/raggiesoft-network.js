@@ -597,18 +597,12 @@
 
   /**
    * 2. RaggieSoft Studio (`RAGGIESOFT_STUDIO_ITEMS`):
-   *    Complete 10-tool developer, accessibility/compliance, and independent creator
-   *    authoring suite at `https://raggiesoftstudio.com` (kept version-free in the
-   *    Network Bar so point releases never leave stale version badges in menus).
+   *    The 10 individual products inside the **RaggieSoft Studio** umbrella suite
+   *    (`https://raggiesoftstudio.com` — RaggieSoft Studio itself is the umbrella
+   *    line, just like Office is the umbrella for Word/Excel, so it renders as the
+   *    clickable column header rather than an 11th product item!).
    */
   var RAGGIESOFT_STUDIO_ITEMS = [
-    {
-      id: 'studio-suite',
-      name: 'RaggieSoft Studio Suite',
-      mobileLabel: 'Studio Suite',
-      href: 'https://raggiesoftstudio.com',
-      icon: '🛠️'
-    },
     {
       id: 'installer-studio',
       name: 'Installer Studio',
@@ -851,12 +845,6 @@
     if (product.id === 'cleanup-utility') {
       return currentHost === 'launcher.raggiesoft.com' && currentPath.indexOf('/cleanup') === 0;
     }
-    if (product.id === 'studio-suite') {
-      return (
-        currentHost === 'raggiesoftstudio.com' &&
-        (currentPath === '/' || currentPath === '/editions' || currentPath === '/raggiescript')
-      );
-    }
     if (product.id === 'studio-downloads') {
       return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/download') === 0;
     }
@@ -1035,6 +1023,9 @@
       '.rs-network-dropdown-menu a { display: flex !important; align-items: center; gap: 0.45rem; width: 100%; box-sizing: border-box !important; padding: 0.38rem 0.6rem !important; border-radius: 0.38rem; font-size: 0.76rem !important; font-weight: 600; color: #f1f5f9 !important; background-color: transparent !important; text-decoration: none !important; border: 1px solid transparent !important; white-space: nowrap; }',
       '.rs-network-dropdown-menu a:hover, .rs-network-dropdown-menu a:focus-visible { background-color: #1e293b !important; color: #38bdf8 !important; border-color: rgba(56, 189, 248, 0.45) !important; }',
       '.rs-network-dropdown-menu a.is-active, .rs-network-dropdown-menu a[aria-current="page"] { background-color: rgba(56, 189, 248, 0.2) !important; color: #38bdf8 !important; border-color: rgba(56, 189, 248, 0.6) !important; font-weight: 700; }',
+      '.rs-network-dropdown-menu a.rs-network-dropdown-brand-link { justify-content: space-between; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important; font-size: 0.66rem !important; font-weight: 800 !important; text-transform: uppercase; letter-spacing: 0.07em; color: #fbbf24 !important; padding: 0.34rem 0.55rem 0.22rem !important; }',
+      '.rs-network-dropdown-menu a.rs-network-dropdown-brand-link:hover, .rs-network-dropdown-menu a.rs-network-dropdown-brand-link:focus-visible { background-color: rgba(251, 191, 36, 0.14) !important; color: #fde68a !important; border-color: rgba(251, 191, 36, 0.5) !important; }',
+      '.rs-network-dropdown-menu a.rs-network-dropdown-brand-link.is-active, .rs-network-dropdown-menu a.rs-network-dropdown-brand-link[aria-current="page"] { background-color: rgba(251, 191, 36, 0.18) !important; color: #fde68a !important; border-color: rgba(251, 191, 36, 0.65) !important; }',
       '.rs-mobile-network-section { display: none; width: 100%; margin-top: 0.75rem; padding-top: 0.75rem; padding-bottom: 0.5rem; border-top: 1px solid rgba(148, 163, 184, 0.28); }',
       '.rs-mobile-network-title { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #fbbf24; margin-bottom: 0.5rem; padding: 0 0.25rem; display: flex; align-items: center; gap: 0.35rem; }',
       '[data-bs-theme="light"] .rs-mobile-network-title, [data-theme="light"] .rs-mobile-network-title, [data-color-scheme="light"] .rs-mobile-network-title, html.light .rs-mobile-network-title { color: #854d0e !important; }',
@@ -1343,6 +1334,10 @@
         currentPath.indexOf('/projects/stardust-engine-cms') === 0) ||
       (currentHost === 'raggiesoft.com' && currentPath.indexOf('/apps/cipher') === 0);
 
+    var isStudioUmbrellaHomeActive =
+      currentHost === 'raggiesoftstudio.com' &&
+      (currentPath === '/' || currentPath === '/editions' || currentPath === '/raggiescript');
+
     var renderProductLiList = function (items) {
       return items
         .map(function (prod) {
@@ -1397,16 +1392,24 @@
       '<div id="rs-dropdown-products" class="rs-network-dropdown-menu rs-network-dropdown-menu--split" role="region" aria-label="RaggieSoft Home and RaggieSoft Studio Products">' +
       '<div class="rs-network-dropdown-columns">' +
       '<div class="rs-network-dropdown-col">' +
-      '<div class="rs-network-dropdown-header">🏠 RaggieSoft Home</div>' +
+      '<a href="https://launcher.raggiesoft.com" class="rs-network-dropdown-brand-link" data-no-spa="true">' +
+      '<span>🏠 RaggieSoft Home</span><span aria-hidden="true">&rarr;</span>' +
+      '</a>' +
       '<div class="rs-network-dropdown-sub">Everyday Reading, Music &amp; Games</div>' +
-      '<ul class="rs-network-dropdown-list" aria-label="RaggieSoft Home Apps">' +
+      '<ul class="rs-network-dropdown-list" aria-label="RaggieSoft Home Products">' +
       renderProductLiList(RAGGIESOFT_HOME_ITEMS) +
       '</ul>' +
       '</div>' +
       '<div class="rs-network-dropdown-col">' +
-      '<div class="rs-network-dropdown-header">🛠️ RaggieSoft Studio</div>' +
+      '<a href="https://raggiesoftstudio.com" class="rs-network-dropdown-brand-link' +
+      (isStudioUmbrellaHomeActive ? ' is-active' : '') +
+      '"' +
+      (isStudioUmbrellaHomeActive ? ' aria-current="page"' : '') +
+      ' data-no-spa="true">' +
+      '<span>🛠️ RaggieSoft Studio</span><span aria-hidden="true">&rarr;</span>' +
+      '</a>' +
       '<div class="rs-network-dropdown-sub">Developer, Compliance &amp; Creator Suite</div>' +
-      '<ul class="rs-network-dropdown-list" aria-label="RaggieSoft Studio Suite">' +
+      '<ul class="rs-network-dropdown-list" aria-label="RaggieSoft Studio Products">' +
       renderProductLiList(RAGGIESOFT_STUDIO_ITEMS) +
       '</ul>' +
       '</div>' +
@@ -1995,7 +1998,7 @@
       '</div>' +
       '<div class="rs-mobile-submenu">' +
       '<button type="button" class="rs-mobile-submenu-summary" aria-expanded="false" aria-controls="rs-mob-studio-' + uid + '">' +
-      '<span>🛠️ RaggieSoft Studio — 10-Tool Suite</span>' +
+      '<span>🛠️ RaggieSoft Studio — All 10 Products</span>' +
       '<span class="rs-mobile-submenu-caret" aria-hidden="true">▾</span>' +
       '</button>' +
       '<div id="rs-mob-studio-' + uid + '" class="rs-mobile-submenu-body" hidden>' +

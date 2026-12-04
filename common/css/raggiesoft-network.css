@@ -790,6 +790,34 @@ html[data-color-scheme="light"] .rs-network-bar {
   font-weight: 700;
 }
 
+/* Clickable Umbrella Brand Header Link (`🏠 RaggieSoft Home →` & `🛠️ RaggieSoft Studio →`):
+ * Distinguishes the umbrella suite/line link (warm gold `#fbbf24`, >10:1 contrast on `#0b1120`)
+ * from the individual product items listed beneath it. */
+.rs-network-dropdown-menu a.rs-network-dropdown-brand-link {
+  justify-content: space-between;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  font-size: 0.66rem !important;
+  font-weight: 800 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #fbbf24 !important;
+  padding: 0.34rem 0.55rem 0.22rem !important;
+}
+
+.rs-network-dropdown-menu a.rs-network-dropdown-brand-link:hover,
+.rs-network-dropdown-menu a.rs-network-dropdown-brand-link:focus-visible {
+  background-color: rgba(251, 191, 36, 0.14) !important;
+  color: #fde68a !important;
+  border-color: rgba(251, 191, 36, 0.5) !important;
+}
+
+.rs-network-dropdown-menu a.rs-network-dropdown-brand-link.is-active,
+.rs-network-dropdown-menu a.rs-network-dropdown-brand-link[aria-current="page"] {
+  background-color: rgba(251, 191, 36, 0.18) !important;
+  color: #fde68a !important;
+  border-color: rgba(251, 191, 36, 0.65) !important;
+}
+
 /* ==========================================================================
    1B. Mobile Single-Hamburger Unification, Scroll Containment & 2-Column Grid
    ==========================================================================
