@@ -394,6 +394,70 @@
   }
 
   /**
+   * Canonical Cross-Platform Menu Bar Ordering (Apple HIG + Microsoft Windows UX +
+   * Linux GNOME/KDE HIG + IBM SAA/CUA):
+   *   10 : File
+   *   12 : Library / Catalog / Music (primary leftmost menu in zero-jargon consumer apps)
+   *   20 : Edit
+   *   25 : Selection
+   *   30 : View (Appearance aliases into View; always before domain/Tools/Window/Help!)
+   *   40 : Go / Navigate
+   *   50 : Application-specific domain menus (preserved in declaration order)
+   *   70 : Tools / Terminal / Extensions / Editions
+   *   80 : Settings / Options / Preferences
+   *   90 : Window / Windows
+   *  100 : Help (STRICTLY RIGHTMOST — nothing may ever render after Help!)
+   */
+  function canonicalMenuOrderRank(rawTitle) {
+    var clean = String(rawTitle || '').replace(/&/g, '').trim().toLowerCase();
+    if (clean === 'file') return 10;
+    if (clean === 'library' || clean === 'catalog' || clean === 'music') return 12;
+    if (clean === 'edit') return 20;
+    if (clean === 'selection') return 25;
+    if (clean === 'view' || clean === 'appearance') return 30;
+    if (clean === 'go' || clean === 'navigate') return 40;
+    if (clean === 'tools' || clean === 'terminal' || clean === 'extensions' || clean === 'editions') return 70;
+    if (clean === 'settings' || clean === 'options' || clean === 'preferences') return 80;
+    if (clean === 'window' || clean === 'windows') return 90;
+    if (clean === 'help') return 100;
+    return 50;
+  }
+
+  function buildCanonicalMenuGroups(commands) {
+    var groups = [];
+    var map = {};
+    var cmds = Array.isArray(commands) ? commands : [];
+    for (var i = 0; i < cmds.length; i++) {
+      var c = cmds[i];
+      if (!c || !c.menu) continue;
+      var rawMenu = String(c.menu).trim();
+      var lower = rawMenu.replace(/&/g, '').trim().toLowerCase();
+      /* Consolidate `Appearance` into standard `View` so View is never duplicated or displaced */
+      var normalizedTitle = lower === 'appearance' ? 'View' : rawMenu;
+      var key = normalizedTitle.replace(/&/g, '').trim().toLowerCase();
+      if (!map[key]) {
+        map[key] = { title: normalizedTitle, items: [], _seq: groups.length };
+        groups.push(map[key]);
+      }
+      map[key].items.push(c);
+    }
+    if (!map.view) {
+      map.view = { title: 'View', items: [], _seq: groups.length };
+      groups.push(map.view);
+    }
+    groups.sort(function (a, b) {
+      var ra = canonicalMenuOrderRank(a.title);
+      var rb = canonicalMenuOrderRank(b.title);
+      if (ra !== rb) return ra - rb;
+      return a._seq - b._seq;
+    });
+    for (var g = 0; g < groups.length; g++) {
+      delete groups[g]._seq;
+    }
+    return groups;
+  }
+
+  /**
    * --------------------------------------------------------------------------
    * SECTION 4: `<rs-ui-shell>` CUSTOM ELEMENT IMPLEMENTATION
    * --------------------------------------------------------------------------
@@ -567,24 +631,7 @@
       }
 
       _buildMenus() {
-        var groups = [];
-        var map = {};
-        var cmds = this._config.commands || [];
-        for (var i = 0; i < cmds.length; i++) {
-          var c = cmds[i];
-          if (!c.menu) continue;
-          var key = c.menu.toLowerCase();
-          if (!map[key]) {
-            map[key] = { title: c.menu, items: [] };
-            groups.push(map[key]);
-          }
-          map[key].items.push(c);
-        }
-        if (!map.view) {
-          map.view = { title: 'View', items: [] };
-          groups.push(map.view);
-        }
-        return groups;
+        return buildCanonicalMenuGroups(this._config.commands || []);
       }
 
       _buildRibbonTabs() {
@@ -1261,6 +1308,9 @@
     VALID_MODES: VALID_MODES.slice(),
     COPY_BY_FAMILY: COPY_BY_FAMILY,
     renderIconSvg: renderIconSvg,
+    canonicalMenuOrderRank: canonicalMenuOrderRank,
+    buildCanonicalMenuGroups: buildCanonicalMenuGroups,
+    loadPrefs: loadPrefs,
     loadPreferences: loadPrefs,
     savePreferences: function (prefs) { saveAndBroadcastPrefs(prefs, true); },
     mount: function (target, config) {
