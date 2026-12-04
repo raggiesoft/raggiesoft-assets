@@ -8,34 +8,34 @@
     "series_image": "/raggiesoft-books/images/covers/2x3/alex-chloe.jpg",
     "next_series_url": "",
     "ebook_sizes": {
-        "epub": "33.1 MB",
-        "pdf": "38.4 MB",
-        "text_epub": "820 KB",
-        "text_pdf": "2 MB",
-        "package_7z": "",
-        "epub_bytes": 34728004,
-        "pdf_bytes": 40293562,
-        "text_epub_bytes": 839484,
-        "text_pdf_bytes": 2144812,
-        "package_7z_bytes": 0
+        "epub": "36 MB",
+        "pdf": "39.7 MB",
+        "text_epub": "823 KB",
+        "text_pdf": "2.1 MB",
+        "package_7z": "557 KB",
+        "epub_bytes": 37710690,
+        "pdf_bytes": 41650364,
+        "text_epub_bytes": 843066,
+        "text_pdf_bytes": 2152787,
+        "package_7z_bytes": 570076
     },
-    "illustration_count": 46,
+    "illustration_count": 59,
     "word_stats": {
-        "story_word_count": 309704,
+        "story_word_count": 310907,
         "lore_word_count": 5831,
-        "combined_word_count": 315535,
-        "story_page_count": 1126,
-        "combined_page_count": 1147,
-        "reading_hours": 20.6,
-        "reading_minutes": 1239,
-        "novel_equivalent": 3.4,
+        "combined_word_count": 316738,
+        "story_page_count": 1131,
+        "combined_page_count": 1152,
+        "reading_hours": 20.7,
+        "reading_minutes": 1244,
+        "novel_equivalent": 3.5,
         "scale_category": "Multi-Volume Epic Omnibus",
         "scale_badge": "Multi-Volume Omnibus",
-        "benchmark_note": "3.4\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
+        "benchmark_note": "3.5\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
         "era_count": 19,
         "chapter_count": 93,
         "part_count": 148,
-        "illustration_count": 46,
+        "illustration_count": 59,
         "story_arc_count": 3
     },
     "story_arcs": [
@@ -624,9 +624,9 @@
             "part_count": 23,
             "backstage_count": 1,
             "stop_count": 24,
-            "word_count": 54074,
-            "reading_minutes": 217,
-            "reading_hours": 3.6,
+            "word_count": 54868,
+            "reading_minutes": 220,
+            "reading_hours": 3.7,
             "stops": [
                 {
                     "stop_num": 1,
@@ -1057,13 +1057,13 @@
                     "era_title": "The Final Chapter",
                     "chap_title": "Forever Yours",
                     "date": "2057-02-03",
-                    "location": "The Great Beyond & The Orchard District",
-                    "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood, his body whole and free, his legs steady beneath him, his lungs filling with an easy, unlabored breath. He felt\u2026 light. But\u2026",
-                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
+                    "location": "Grand Concourse Zero & The Cathedral of Transit, The Great Beyond",
+                    "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood on the polished terrazzo compass rose of the Main Lobby, his body whole and free, his legs steady beneath him, his lungs\u2026",
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
                     "url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
                     "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger?arc=two-beanies-and-a-toque-cross-border-saga",
-                    "word_count": 829,
-                    "reading_minutes": 4
+                    "word_count": 1178,
+                    "reading_minutes": 5
                 },
                 {
                     "stop_num": 24,
@@ -1076,13 +1076,13 @@
                     "era_title": "The Final Chapter",
                     "chap_title": "Forever Yours",
                     "date": "2057-02-03",
-                    "location": "The Great Beyond",
-                    "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chlo\u00e9's hands and placed it on his own head. \"Nope,\" he said. \"Beanie.\" Megan, standing right\u2026",
-                    "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
+                    "location": "District Departures Promenade & The Orchard District, The Great Beyond",
+                    "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chlo\u00e9's hands and placed it squarely on his own head. \"Nope,\" he said. \"Beanie.\"\u2026",
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg",
                     "url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition",
                     "arc_url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition?arc=two-beanies-and-a-toque-cross-border-saga",
-                    "word_count": 129,
-                    "reading_minutes": 1
+                    "word_count": 574,
+                    "reading_minutes": 3
                 }
             ]
         },
@@ -4071,15 +4071,15 @@
             "era_num": 19,
             "era_title": "The Final Chapter",
             "era_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter",
-            "illustration_count": 1,
-            "word_count": 4034,
+            "illustration_count": 10,
+            "word_count": 4828,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Forever Yours",
                     "chap_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter/forever-yours",
-                    "illustration_count": 1,
-                    "word_count": 4034,
+                    "illustration_count": 10,
+                    "word_count": 4828,
                     "parts": [
                         {
                             "part_num": 1,
@@ -4110,33 +4110,74 @@
                             "part_title": "Part 3: Epilogue: The Timekeeper's Ledger",
                             "file_path": "e019/c001/p003.md",
                             "url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
-                            "word_count": 829,
-                            "reading_minutes": 4,
+                            "word_count": 1178,
+                            "reading_minutes": 5,
                             "date": "2057-02-03",
                             "start_time": "16:00",
-                            "location": "The Great Beyond & The Orchard District",
-                            "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood, his body whole and free, his legs steady beneath him, his lungs filling with an easy, unlabored breath. He felt\u2026 light. But\u2026",
-                            "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
-                            "image_alt": "In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chlo\u00e9 Mason in her red-and-white Montr\u00e9al Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie.",
+                            "location": "Grand Concourse Zero & The Cathedral of Transit, The Great Beyond",
+                            "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood on the polished terrazzo compass rose of the Main Lobby, his body whole and free, his legs steady beneath him, his lungs\u2026",
+                            "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
+                            "image_alt": "Handcrafted stop-motion miniature diorama inside the stained-glass Cathedral of Transit at Grand Concourse Zero: having rolled peacefully in from BUS BAYS, seventy-one-year-old silver-haired Alex Miller sits pain-free in his matte-black power wheelchair beside the mahogany Check-In Pavilion while the towering seven-foot skeletal Timekeeper smiles warmly in a midnight-teal waistcoat and writes in the glowing Cosmic Ledger as golden-amber ribbons of clock-setting light swirl gently around Alex.",
                             "images": [
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
-                                    "alt": "In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chlo\u00e9 Mason in her red-and-white Montr\u00e9al Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie."
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama inside the stained-glass Cathedral of Transit at Grand Concourse Zero: having rolled peacefully in from BUS BAYS, seventy-one-year-old silver-haired Alex Miller sits pain-free in his matte-black power wheelchair beside the mahogany Check-In Pavilion while the towering seven-foot skeletal Timekeeper smiles warmly in a midnight-teal waistcoat and writes in the glowing Cosmic Ledger as golden-amber ribbons of clock-setting light swirl gently around Alex."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat2_alex_waiting_at_25.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama at true cathedral scale: restored to twenty-five and standing whole on his own two feet beside the Check-In Pavilion counter, Alex Miller gestures anxiously toward the empty arrivals archway while looking up at the patient seven-foot skeletal Timekeeper."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat3_chloe_megan_rail_arrival.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama inside the Cathedral of Transit: twenty-five-year-old Alex spins in pure joy on the left as the grinning seven-foot skeletal Timekeeper points toward RAIL PLATFORMS, where peaceful, pain-free seventy-one-year-old silver-haired Chlo\u00e9 Mason holding her red-and-white striped pom-pom toque and seventy-four-year-old Megan Carter holding her black-and-gold striped beanie step happily into the Main Lobby."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat4_patience_clockset_shimmer.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama at the Check-In Pavilion: eager twenty-five-year-old Alex leans forward on the left while the towering seven-foot skeletal Timekeeper raises an open vertical bony palm to hold him back and writes with a fountain pen in the Cosmic Ledger on the right, sending a warm golden-amber clockwork ribbon swirling around Megan and Chlo\u00e9 to wind their clocks back to twenty-eight and twenty-five."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat5_three_way_reunion_hug.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama in front of the Check-In Pavilion: check-in complete, radiant twenty-five-year-old coppery-haired Chlo\u00e9, twenty-five-year-old standing Alex, and twenty-eight-year-old dark-haired Megan crash together into a joyous three-way reunion hug while the towering seven-foot skeletal Timekeeper clasps their bony hands proudly behind them."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_outer_arrivals_platforms.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama of the outer intermodal arrivals platforms at Grand Concourse Zero beneath backlit stained-glass canopies and a starry indigo sky: on the left, a burnished-brass and mahogany sleeper train rests flush at a zero-gap stone platform, while on the right a midnight-teal and cream 00 low-floor transit coach kneels with its right-side ramp deployed onto the sidewalk outside the warm golden doorway marked TO MAIN LOBBY."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 6
                         },
                         {
                             "part_num": 4,
                             "part_title": "Part 4: The Final Word (Canadian Edition)",
                             "file_path": "e019/c001/p004.md",
                             "url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition",
-                            "word_count": 129,
-                            "reading_minutes": 1,
+                            "word_count": 574,
+                            "reading_minutes": 3,
                             "date": "2057-02-03",
                             "start_time": "16:30",
-                            "location": "The Great Beyond",
-                            "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chlo\u00e9's hands and placed it on his own head. \"Nope,\" he said. \"Beanie.\" Megan, standing right\u2026"
+                            "location": "District Departures Promenade & The Orchard District, The Great Beyond",
+                            "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chlo\u00e9's hands and placed it squarely on his own head. \"Nope,\" he said. \"Beanie.\"\u2026",
+                            "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg",
+                            "image_alt": "Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: coppery-haired Chlo\u00e9 Mason grins triumphantly with her red-and-white striped pom-pom toque reclaimed atop her curls as she walks arm-in-arm along a smooth flagstone lane with bareheaded twenty-five-year-old Alex Miller laughing in the middle and twenty-eight-year-old Megan Carter in her black-and-gold beanie on the right, passing brick-and-cedar cottages with step-free porch ramps, blossoming orchard trees, a sapphire-and-gold lake, and a midnight-teal streetcar on a stone arch bridge.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: coppery-haired Chlo\u00e9 Mason grins triumphantly with her red-and-white striped pom-pom toque reclaimed atop her curls as she walks arm-in-arm along a smooth flagstone lane with bareheaded twenty-five-year-old Alex Miller laughing in the middle and twenty-eight-year-old Megan Carter in her black-and-gold beanie on the right, passing brick-and-cedar cottages with step-free porch ramps, blossoming orchard trees, a sapphire-and-gold lake, and a midnight-teal streetcar on a stone arch bridge."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_promenade_cocoa_and_streetcar.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama on the sunlit-meets-starlight District Departures Promenade beyond Check-In: standing between the carved mahogany Hot Cocoa caf\u00e9 kiosk and the level-boarding Orchard District interurban streetcar, twenty-five-year-old Alex, coppery-haired Chlo\u00e9, and Megan in her black-and-gold beanie joyfully clink three steaming ceramic mugs of hot chocolate together."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_starlight_amphitheater.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama of The Starlight Amphitheater and Ironstone Green beneath a starry indigo-and-gold nebula sky: a five-piece synth-rock band featuring a guitarist in a manual wheelchair performs under an Art-Nouveau stained-glass acoustic shell surrounded by curved step-free ramps, companion terraces, Acoustic Jam Barns, and Late-Night Cocoa pavilions."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_infinite_archive_excursion.jpg",
+                                    "alt": "Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather around a wooden board game with cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden electronics workbench, and a glass turtle conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain stone viaduct."
+                                }
+                            ],
+                            "image_count": 4
                         }
                     ]
                 }
@@ -4461,9 +4502,9 @@
                         "townships-retirement-2030": "memphremagog-homestead-mainline"
                     },
                     "part_count": 4,
-                    "word_count": 4931,
-                    "reading_minutes": 20,
-                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg"
+                    "word_count": 5280,
+                    "reading_minutes": 22,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg"
                 },
                 {
                     "id": "cascadia-townships-bridge",
@@ -4502,9 +4543,9 @@
                         "border-shelf-edition-2057": "united-states-edition-beanie"
                     },
                     "part_count": 1,
-                    "word_count": 115,
-                    "reading_minutes": 1,
-                    "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                    "word_count": 524,
+                    "reading_minutes": 3,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg"
                 },
                 {
                     "id": "canadian-edition-toque",
@@ -4517,9 +4558,9 @@
                         "border-shelf-edition-2057": "canadian-edition-toque"
                     },
                     "part_count": 1,
-                    "word_count": 129,
-                    "reading_minutes": 1,
-                    "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg"
+                    "word_count": 574,
+                    "reading_minutes": 3,
+                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg"
                 }
             ]
         }
@@ -10710,15 +10751,15 @@
                     "era_num": 19,
                     "era_title": "The Final Chapter",
                     "era_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter#rejoin-cascadia-townships-bridge",
-                    "illustration_count": 1,
-                    "word_count": 3905,
+                    "illustration_count": 6,
+                    "word_count": 4254,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Forever Yours",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter/forever-yours",
-                            "illustration_count": 1,
-                            "word_count": 3905,
+                            "illustration_count": 6,
+                            "word_count": 4254,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -10749,21 +10790,41 @@
                                     "part_title": "Part 3: Epilogue: The Timekeeper's Ledger",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
-                                    "word_count": 829,
-                                    "reading_minutes": 4,
+                                    "word_count": 1178,
+                                    "reading_minutes": 5,
                                     "date": "2057-02-03",
                                     "start_time": "16:00",
-                                    "location": "The Great Beyond & The Orchard District",
-                                    "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood, his body whole and free, his legs steady beneath him, his lungs filling with an easy, unlabored breath. He felt\u2026 light. But\u2026",
-                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
-                                    "image_alt": "In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chlo\u00e9 Mason in her red-and-white Montr\u00e9al Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie.",
+                                    "location": "Grand Concourse Zero & The Cathedral of Transit, The Great Beyond",
+                                    "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood on the polished terrazzo compass rose of the Main Lobby, his body whole and free, his legs steady beneath him, his lungs\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
+                                    "image_alt": "Handcrafted stop-motion miniature diorama inside the stained-glass Cathedral of Transit at Grand Concourse Zero: having rolled peacefully in from BUS BAYS, seventy-one-year-old silver-haired Alex Miller sits pain-free in his matte-black power wheelchair beside the mahogany Check-In Pavilion while the towering seven-foot skeletal Timekeeper smiles warmly in a midnight-teal waistcoat and writes in the glowing Cosmic Ledger as golden-amber ribbons of clock-setting light swirl gently around Alex.",
                                     "images": [
                                         {
-                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
-                                            "alt": "In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chlo\u00e9 Mason in her red-and-white Montr\u00e9al Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie."
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside the stained-glass Cathedral of Transit at Grand Concourse Zero: having rolled peacefully in from BUS BAYS, seventy-one-year-old silver-haired Alex Miller sits pain-free in his matte-black power wheelchair beside the mahogany Check-In Pavilion while the towering seven-foot skeletal Timekeeper smiles warmly in a midnight-teal waistcoat and writes in the glowing Cosmic Ledger as golden-amber ribbons of clock-setting light swirl gently around Alex."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat2_alex_waiting_at_25.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama at true cathedral scale: restored to twenty-five and standing whole on his own two feet beside the Check-In Pavilion counter, Alex Miller gestures anxiously toward the empty arrivals archway while looking up at the patient seven-foot skeletal Timekeeper."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat3_chloe_megan_rail_arrival.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside the Cathedral of Transit: twenty-five-year-old Alex spins in pure joy on the left as the grinning seven-foot skeletal Timekeeper points toward RAIL PLATFORMS, where peaceful, pain-free seventy-one-year-old silver-haired Chlo\u00e9 Mason holding her red-and-white striped pom-pom toque and seventy-four-year-old Megan Carter holding her black-and-gold striped beanie step happily into the Main Lobby."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat4_patience_clockset_shimmer.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama at the Check-In Pavilion: eager twenty-five-year-old Alex leans forward on the left while the towering seven-foot skeletal Timekeeper raises an open vertical bony palm to hold him back and writes with a fountain pen in the Cosmic Ledger on the right, sending a warm golden-amber clockwork ribbon swirling around Megan and Chlo\u00e9 to wind their clocks back to twenty-eight and twenty-five."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat5_three_way_reunion_hug.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama in front of the Check-In Pavilion: check-in complete, radiant twenty-five-year-old coppery-haired Chlo\u00e9, twenty-five-year-old standing Alex, and twenty-eight-year-old dark-haired Megan crash together into a joyous three-way reunion hug while the towering seven-foot skeletal Timekeeper clasps their bony hands proudly behind them."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_outer_arrivals_platforms.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of the outer intermodal arrivals platforms at Grand Concourse Zero beneath backlit stained-glass canopies and a starry indigo sky: on the left, a burnished-brass and mahogany sleeper train rests flush at a zero-gap stone platform, while on the right a midnight-teal and cream 00 low-floor transit coach kneels with its right-side ramp deployed onto the sidewalk outside the warm golden doorway marked TO MAIN LOBBY."
                                         }
                                     ],
-                                    "image_count": 1
+                                    "image_count": 6
                                 }
                             ]
                         }
@@ -10783,9 +10844,9 @@
                 "townships-retirement-2030": "memphremagog-homestead-mainline"
             },
             "part_count": 4,
-            "word_count": 4931,
-            "reading_minutes": 20,
-            "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
+            "word_count": 5280,
+            "reading_minutes": 22,
+            "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
             "eras": [
                 {
                     "era_num": 18,
@@ -10833,15 +10894,15 @@
                     "era_num": 19,
                     "era_title": "The Final Chapter",
                     "era_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter",
-                    "illustration_count": 1,
-                    "word_count": 3905,
+                    "illustration_count": 6,
+                    "word_count": 4254,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Forever Yours",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter/forever-yours",
-                            "illustration_count": 1,
-                            "word_count": 3905,
+                            "illustration_count": 6,
+                            "word_count": 4254,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -10872,21 +10933,41 @@
                                     "part_title": "Part 3: Epilogue: The Timekeeper's Ledger",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
-                                    "word_count": 829,
-                                    "reading_minutes": 4,
+                                    "word_count": 1178,
+                                    "reading_minutes": 5,
                                     "date": "2057-02-03",
                                     "start_time": "16:00",
-                                    "location": "The Great Beyond & The Orchard District",
-                                    "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood, his body whole and free, his legs steady beneath him, his lungs filling with an easy, unlabored breath. He felt\u2026 light. But\u2026",
-                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
-                                    "image_alt": "In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chlo\u00e9 Mason in her red-and-white Montr\u00e9al Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie.",
+                                    "location": "Grand Concourse Zero & The Cathedral of Transit, The Great Beyond",
+                                    "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood on the polished terrazzo compass rose of the Main Lobby, his body whole and free, his legs steady beneath him, his lungs\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
+                                    "image_alt": "Handcrafted stop-motion miniature diorama inside the stained-glass Cathedral of Transit at Grand Concourse Zero: having rolled peacefully in from BUS BAYS, seventy-one-year-old silver-haired Alex Miller sits pain-free in his matte-black power wheelchair beside the mahogany Check-In Pavilion while the towering seven-foot skeletal Timekeeper smiles warmly in a midnight-teal waistcoat and writes in the glowing Cosmic Ledger as golden-amber ribbons of clock-setting light swirl gently around Alex.",
                                     "images": [
                                         {
-                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
-                                            "alt": "In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chlo\u00e9 Mason in her red-and-white Montr\u00e9al Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie."
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside the stained-glass Cathedral of Transit at Grand Concourse Zero: having rolled peacefully in from BUS BAYS, seventy-one-year-old silver-haired Alex Miller sits pain-free in his matte-black power wheelchair beside the mahogany Check-In Pavilion while the towering seven-foot skeletal Timekeeper smiles warmly in a midnight-teal waistcoat and writes in the glowing Cosmic Ledger as golden-amber ribbons of clock-setting light swirl gently around Alex."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat2_alex_waiting_at_25.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama at true cathedral scale: restored to twenty-five and standing whole on his own two feet beside the Check-In Pavilion counter, Alex Miller gestures anxiously toward the empty arrivals archway while looking up at the patient seven-foot skeletal Timekeeper."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat3_chloe_megan_rail_arrival.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside the Cathedral of Transit: twenty-five-year-old Alex spins in pure joy on the left as the grinning seven-foot skeletal Timekeeper points toward RAIL PLATFORMS, where peaceful, pain-free seventy-one-year-old silver-haired Chlo\u00e9 Mason holding her red-and-white striped pom-pom toque and seventy-four-year-old Megan Carter holding her black-and-gold striped beanie step happily into the Main Lobby."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat4_patience_clockset_shimmer.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama at the Check-In Pavilion: eager twenty-five-year-old Alex leans forward on the left while the towering seven-foot skeletal Timekeeper raises an open vertical bony palm to hold him back and writes with a fountain pen in the Cosmic Ledger on the right, sending a warm golden-amber clockwork ribbon swirling around Megan and Chlo\u00e9 to wind their clocks back to twenty-eight and twenty-five."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat5_three_way_reunion_hug.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama in front of the Check-In Pavilion: check-in complete, radiant twenty-five-year-old coppery-haired Chlo\u00e9, twenty-five-year-old standing Alex, and twenty-eight-year-old dark-haired Megan crash together into a joyous three-way reunion hug while the towering seven-foot skeletal Timekeeper clasps their bony hands proudly behind them."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_outer_arrivals_platforms.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of the outer intermodal arrivals platforms at Grand Concourse Zero beneath backlit stained-glass canopies and a starry indigo sky: on the left, a burnished-brass and mahogany sleeper train rests flush at a zero-gap stone platform, while on the right a midnight-teal and cream 00 low-floor transit coach kneels with its right-side ramp deployed onto the sidewalk outside the warm golden doorway marked TO MAIN LOBBY."
                                         }
                                     ],
-                                    "image_count": 1
+                                    "image_count": 6
                                 }
                             ]
                         }
@@ -10906,36 +10987,57 @@
                 "border-shelf-edition-2057": "united-states-edition-beanie"
             },
             "part_count": 1,
-            "word_count": 115,
-            "reading_minutes": 1,
-            "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg",
+            "word_count": 524,
+            "reading_minutes": 3,
+            "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg",
             "eras": [
                 {
                     "era_num": 19,
                     "era_title": "The Final Chapter",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/united-states-edition-beanie/the-final-chapter",
-                    "illustration_count": 0,
-                    "word_count": 115,
+                    "illustration_count": 4,
+                    "word_count": 524,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Forever Yours (United States Edition)",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition",
-                            "illustration_count": 0,
-                            "word_count": 115,
+                            "illustration_count": 4,
+                            "word_count": 524,
                             "parts": [
                                 {
                                     "part_num": 4,
                                     "part_title": "Part 4: The Final Word (United States Edition)",
                                     "file_path": "paths/united-states-edition-beanie/e019/c001/p004.md",
                                     "url": "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition/part-4-the-final-word-united-states-edition",
-                                    "word_count": 115,
-                                    "reading_minutes": 1,
+                                    "word_count": 524,
+                                    "reading_minutes": 3,
                                     "path_id": "united-states-edition-beanie",
                                     "date": "2057-02-03",
                                     "start_time": "16:30",
-                                    "location": "The Great Beyond",
-                                    "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chlo\u00e9's hands and placed it on his own head. \"Nope,\" he said. \"Beanie.\" Megan, standing right\u2026",
+                                    "location": "District Departures Promenade & The Orchard District, The Great Beyond",
+                                    "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chlo\u00e9's hands and placed it squarely on his own head. \"Nope,\" he said. \"Beanie.\"\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg",
+                                    "image_alt": "Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: twenty-five-year-old Alex Miller proudly wears Chlo\u00e9's red-and-white striped knit hat on his head as he walks arm-in-arm along a smooth flagstone lane between laughing coppery-haired Chlo\u00e9 Mason and twenty-eight-year-old Megan Carter in her black-and-gold beanie past brick-and-cedar cottages with step-free wooden porch ramps, blossoming apple and cherry trees, a sapphire-and-gold lake, and a midnight-teal streetcar crossing a stone arch bridge.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: twenty-five-year-old Alex Miller proudly wears Chlo\u00e9's red-and-white striped knit hat on his head as he walks arm-in-arm along a smooth flagstone lane between laughing coppery-haired Chlo\u00e9 Mason and twenty-eight-year-old Megan Carter in her black-and-gold beanie past brick-and-cedar cottages with step-free wooden porch ramps, blossoming apple and cherry trees, a sapphire-and-gold lake, and a midnight-teal streetcar crossing a stone arch bridge."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_promenade_cocoa_and_streetcar.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama on the sunlit-meets-starlight District Departures Promenade beyond Check-In: standing between the carved mahogany Hot Cocoa caf\u00e9 kiosk and the level-boarding Orchard District interurban streetcar, twenty-five-year-old Alex, coppery-haired Chlo\u00e9, and Megan in her black-and-gold beanie joyfully clink three steaming ceramic mugs of hot chocolate together."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_starlight_amphitheater.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of The Starlight Amphitheater and Ironstone Green beneath a starry indigo-and-gold nebula sky: a five-piece synth-rock band featuring a guitarist in a manual wheelchair performs under an Art-Nouveau stained-glass acoustic shell surrounded by curved step-free ramps, companion terraces, Acoustic Jam Barns, and Late-Night Cocoa pavilions."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_infinite_archive_excursion.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather around a wooden board game with cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden electronics workbench, and a glass turtle conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain stone viaduct."
+                                        }
+                                    ],
+                                    "image_count": 4,
                                     "required_choices": {
                                         "border-shelf-edition-2057": "united-states-edition-beanie"
                                     }
@@ -10966,35 +11068,56 @@
                 "border-shelf-edition-2057": "canadian-edition-toque"
             },
             "part_count": 1,
-            "word_count": 129,
-            "reading_minutes": 1,
-            "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg",
+            "word_count": 574,
+            "reading_minutes": 3,
+            "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg",
             "eras": [
                 {
                     "era_num": 19,
                     "era_title": "The Final Chapter",
                     "era_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter",
-                    "illustration_count": 0,
-                    "word_count": 129,
+                    "illustration_count": 4,
+                    "word_count": 574,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Forever Yours",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter/forever-yours",
-                            "illustration_count": 0,
-                            "word_count": 129,
+                            "illustration_count": 4,
+                            "word_count": 574,
                             "parts": [
                                 {
                                     "part_num": 4,
                                     "part_title": "Part 4: The Final Word (Canadian Edition)",
                                     "file_path": "e019/c001/p004.md",
                                     "url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition",
-                                    "word_count": 129,
-                                    "reading_minutes": 1,
+                                    "word_count": 574,
+                                    "reading_minutes": 3,
                                     "date": "2057-02-03",
                                     "start_time": "16:30",
-                                    "location": "The Great Beyond",
-                                    "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chlo\u00e9's hands and placed it on his own head. \"Nope,\" he said. \"Beanie.\" Megan, standing right\u2026",
+                                    "location": "District Departures Promenade & The Orchard District, The Great Beyond",
+                                    "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chlo\u00e9's hands and placed it squarely on his own head. \"Nope,\" he said. \"Beanie.\"\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg",
+                                    "image_alt": "Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: coppery-haired Chlo\u00e9 Mason grins triumphantly with her red-and-white striped pom-pom toque reclaimed atop her curls as she walks arm-in-arm along a smooth flagstone lane with bareheaded twenty-five-year-old Alex Miller laughing in the middle and twenty-eight-year-old Megan Carter in her black-and-gold beanie on the right, passing brick-and-cedar cottages with step-free porch ramps, blossoming orchard trees, a sapphire-and-gold lake, and a midnight-teal streetcar on a stone arch bridge.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: coppery-haired Chlo\u00e9 Mason grins triumphantly with her red-and-white striped pom-pom toque reclaimed atop her curls as she walks arm-in-arm along a smooth flagstone lane with bareheaded twenty-five-year-old Alex Miller laughing in the middle and twenty-eight-year-old Megan Carter in her black-and-gold beanie on the right, passing brick-and-cedar cottages with step-free porch ramps, blossoming orchard trees, a sapphire-and-gold lake, and a midnight-teal streetcar on a stone arch bridge."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_promenade_cocoa_and_streetcar.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama on the sunlit-meets-starlight District Departures Promenade beyond Check-In: standing between the carved mahogany Hot Cocoa caf\u00e9 kiosk and the level-boarding Orchard District interurban streetcar, twenty-five-year-old Alex, coppery-haired Chlo\u00e9, and Megan in her black-and-gold beanie joyfully clink three steaming ceramic mugs of hot chocolate together."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_starlight_amphitheater.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of The Starlight Amphitheater and Ironstone Green beneath a starry indigo-and-gold nebula sky: a five-piece synth-rock band featuring a guitarist in a manual wheelchair performs under an Art-Nouveau stained-glass acoustic shell surrounded by curved step-free ramps, companion terraces, Acoustic Jam Barns, and Late-Night Cocoa pavilions."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_infinite_archive_excursion.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather around a wooden board game with cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden electronics workbench, and a glass turtle conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain stone viaduct."
+                                        }
+                                    ],
+                                    "image_count": 4,
                                     "path_id": "canadian-edition-toque",
                                     "required_choices": {
                                         "border-shelf-edition-2057": "canadian-edition-toque"
@@ -17186,15 +17309,15 @@
                     "era_num": 19,
                     "era_title": "The Final Chapter",
                     "era_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter#rejoin-cascadia-townships-bridge",
-                    "illustration_count": 1,
-                    "word_count": 3905,
+                    "illustration_count": 6,
+                    "word_count": 4254,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Forever Yours",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter/forever-yours",
-                            "illustration_count": 1,
-                            "word_count": 3905,
+                            "illustration_count": 6,
+                            "word_count": 4254,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -17225,21 +17348,41 @@
                                     "part_title": "Part 3: Epilogue: The Timekeeper's Ledger",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
-                                    "word_count": 829,
-                                    "reading_minutes": 4,
+                                    "word_count": 1178,
+                                    "reading_minutes": 5,
                                     "date": "2057-02-03",
                                     "start_time": "16:00",
-                                    "location": "The Great Beyond & The Orchard District",
-                                    "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood, his body whole and free, his legs steady beneath him, his lungs filling with an easy, unlabored breath. He felt\u2026 light. But\u2026",
-                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
-                                    "image_alt": "In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chlo\u00e9 Mason in her red-and-white Montr\u00e9al Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie.",
+                                    "location": "Grand Concourse Zero & The Cathedral of Transit, The Great Beyond",
+                                    "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood on the polished terrazzo compass rose of the Main Lobby, his body whole and free, his legs steady beneath him, his lungs\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
+                                    "image_alt": "Handcrafted stop-motion miniature diorama inside the stained-glass Cathedral of Transit at Grand Concourse Zero: having rolled peacefully in from BUS BAYS, seventy-one-year-old silver-haired Alex Miller sits pain-free in his matte-black power wheelchair beside the mahogany Check-In Pavilion while the towering seven-foot skeletal Timekeeper smiles warmly in a midnight-teal waistcoat and writes in the glowing Cosmic Ledger as golden-amber ribbons of clock-setting light swirl gently around Alex.",
                                     "images": [
                                         {
-                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
-                                            "alt": "In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chlo\u00e9 Mason in her red-and-white Montr\u00e9al Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie."
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside the stained-glass Cathedral of Transit at Grand Concourse Zero: having rolled peacefully in from BUS BAYS, seventy-one-year-old silver-haired Alex Miller sits pain-free in his matte-black power wheelchair beside the mahogany Check-In Pavilion while the towering seven-foot skeletal Timekeeper smiles warmly in a midnight-teal waistcoat and writes in the glowing Cosmic Ledger as golden-amber ribbons of clock-setting light swirl gently around Alex."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat2_alex_waiting_at_25.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama at true cathedral scale: restored to twenty-five and standing whole on his own two feet beside the Check-In Pavilion counter, Alex Miller gestures anxiously toward the empty arrivals archway while looking up at the patient seven-foot skeletal Timekeeper."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat3_chloe_megan_rail_arrival.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside the Cathedral of Transit: twenty-five-year-old Alex spins in pure joy on the left as the grinning seven-foot skeletal Timekeeper points toward RAIL PLATFORMS, where peaceful, pain-free seventy-one-year-old silver-haired Chlo\u00e9 Mason holding her red-and-white striped pom-pom toque and seventy-four-year-old Megan Carter holding her black-and-gold striped beanie step happily into the Main Lobby."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat4_patience_clockset_shimmer.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama at the Check-In Pavilion: eager twenty-five-year-old Alex leans forward on the left while the towering seven-foot skeletal Timekeeper raises an open vertical bony palm to hold him back and writes with a fountain pen in the Cosmic Ledger on the right, sending a warm golden-amber clockwork ribbon swirling around Megan and Chlo\u00e9 to wind their clocks back to twenty-eight and twenty-five."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat5_three_way_reunion_hug.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama in front of the Check-In Pavilion: check-in complete, radiant twenty-five-year-old coppery-haired Chlo\u00e9, twenty-five-year-old standing Alex, and twenty-eight-year-old dark-haired Megan crash together into a joyous three-way reunion hug while the towering seven-foot skeletal Timekeeper clasps their bony hands proudly behind them."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_outer_arrivals_platforms.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of the outer intermodal arrivals platforms at Grand Concourse Zero beneath backlit stained-glass canopies and a starry indigo sky: on the left, a burnished-brass and mahogany sleeper train rests flush at a zero-gap stone platform, while on the right a midnight-teal and cream 00 low-floor transit coach kneels with its right-side ramp deployed onto the sidewalk outside the warm golden doorway marked TO MAIN LOBBY."
                                         }
                                     ],
-                                    "image_count": 1
+                                    "image_count": 6
                                 }
                             ]
                         }
@@ -17259,9 +17402,9 @@
                 "townships-retirement-2030": "memphremagog-homestead-mainline"
             },
             "part_count": 4,
-            "word_count": 4931,
-            "reading_minutes": 20,
-            "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
+            "word_count": 5280,
+            "reading_minutes": 22,
+            "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
             "eras": [
                 {
                     "era_num": 18,
@@ -17309,15 +17452,15 @@
                     "era_num": 19,
                     "era_title": "The Final Chapter",
                     "era_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter",
-                    "illustration_count": 1,
-                    "word_count": 3905,
+                    "illustration_count": 6,
+                    "word_count": 4254,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Forever Yours",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter/forever-yours",
-                            "illustration_count": 1,
-                            "word_count": 3905,
+                            "illustration_count": 6,
+                            "word_count": 4254,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -17348,21 +17491,41 @@
                                     "part_title": "Part 3: Epilogue: The Timekeeper's Ledger",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger",
-                                    "word_count": 829,
-                                    "reading_minutes": 4,
+                                    "word_count": 1178,
+                                    "reading_minutes": 5,
                                     "date": "2057-02-03",
                                     "start_time": "16:00",
-                                    "location": "The Great Beyond & The Orchard District",
-                                    "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood, his body whole and free, his legs steady beneath him, his lungs filling with an easy, unlabored breath. He felt\u2026 light. But\u2026",
-                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
-                                    "image_alt": "In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chlo\u00e9 Mason in her red-and-white Montr\u00e9al Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie.",
+                                    "location": "Grand Concourse Zero & The Cathedral of Transit, The Great Beyond",
+                                    "excerpt": "The world, if it could be called that, was a soft, warm, and gentle light. Alex stood on the polished terrazzo compass rose of the Main Lobby, his body whole and free, his legs steady beneath him, his lungs\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
+                                    "image_alt": "Handcrafted stop-motion miniature diorama inside the stained-glass Cathedral of Transit at Grand Concourse Zero: having rolled peacefully in from BUS BAYS, seventy-one-year-old silver-haired Alex Miller sits pain-free in his matte-black power wheelchair beside the mahogany Check-In Pavilion while the towering seven-foot skeletal Timekeeper smiles warmly in a midnight-teal waistcoat and writes in the glowing Cosmic Ledger as golden-amber ribbons of clock-setting light swirl gently around Alex.",
                                     "images": [
                                         {
-                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beanies_and_toque_reunion.jpg",
-                                            "alt": "In a luminous golden-hour blossoming orchard overlooking tranquil water in The Great Beyond, Alex Miller stands whole and unaided on his own two feet embracing Chlo\u00e9 Mason in her red-and-white Montr\u00e9al Voyageurs toque and Megan Carter in her black-and-gold Boston Brawlers beanie."
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat1_alex_elder_checkin_clockset.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside the stained-glass Cathedral of Transit at Grand Concourse Zero: having rolled peacefully in from BUS BAYS, seventy-one-year-old silver-haired Alex Miller sits pain-free in his matte-black power wheelchair beside the mahogany Check-In Pavilion while the towering seven-foot skeletal Timekeeper smiles warmly in a midnight-teal waistcoat and writes in the glowing Cosmic Ledger as golden-amber ribbons of clock-setting light swirl gently around Alex."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat2_alex_waiting_at_25.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama at true cathedral scale: restored to twenty-five and standing whole on his own two feet beside the Check-In Pavilion counter, Alex Miller gestures anxiously toward the empty arrivals archway while looking up at the patient seven-foot skeletal Timekeeper."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat3_chloe_megan_rail_arrival.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside the Cathedral of Transit: twenty-five-year-old Alex spins in pure joy on the left as the grinning seven-foot skeletal Timekeeper points toward RAIL PLATFORMS, where peaceful, pain-free seventy-one-year-old silver-haired Chlo\u00e9 Mason holding her red-and-white striped pom-pom toque and seventy-four-year-old Megan Carter holding her black-and-gold striped beanie step happily into the Main Lobby."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat4_patience_clockset_shimmer.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama at the Check-In Pavilion: eager twenty-five-year-old Alex leans forward on the left while the towering seven-foot skeletal Timekeeper raises an open vertical bony palm to hold him back and writes with a fountain pen in the Cosmic Ledger on the right, sending a warm golden-amber clockwork ribbon swirling around Megan and Chlo\u00e9 to wind their clocks back to twenty-eight and twenty-five."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_beat5_three_way_reunion_hug.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama in front of the Check-In Pavilion: check-in complete, radiant twenty-five-year-old coppery-haired Chlo\u00e9, twenty-five-year-old standing Alex, and twenty-eight-year-old dark-haired Megan crash together into a joyous three-way reunion hug while the towering seven-foot skeletal Timekeeper clasps their bony hands proudly behind them."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_outer_arrivals_platforms.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of the outer intermodal arrivals platforms at Grand Concourse Zero beneath backlit stained-glass canopies and a starry indigo sky: on the left, a burnished-brass and mahogany sleeper train rests flush at a zero-gap stone platform, while on the right a midnight-teal and cream 00 low-floor transit coach kneels with its right-side ramp deployed onto the sidewalk outside the warm golden doorway marked TO MAIN LOBBY."
                                         }
                                     ],
-                                    "image_count": 1
+                                    "image_count": 6
                                 }
                             ]
                         }
@@ -17382,36 +17545,57 @@
                 "border-shelf-edition-2057": "united-states-edition-beanie"
             },
             "part_count": 1,
-            "word_count": 115,
-            "reading_minutes": 1,
-            "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg",
+            "word_count": 524,
+            "reading_minutes": 3,
+            "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg",
             "eras": [
                 {
                     "era_num": 19,
                     "era_title": "The Final Chapter",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/united-states-edition-beanie/the-final-chapter",
-                    "illustration_count": 0,
-                    "word_count": 115,
+                    "illustration_count": 4,
+                    "word_count": 524,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Forever Yours (United States Edition)",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition",
-                            "illustration_count": 0,
-                            "word_count": 115,
+                            "illustration_count": 4,
+                            "word_count": 524,
                             "parts": [
                                 {
                                     "part_num": 4,
                                     "part_title": "Part 4: The Final Word (United States Edition)",
                                     "file_path": "paths/united-states-edition-beanie/e019/c001/p004.md",
                                     "url": "/alex-chloe/paths/united-states-edition-beanie/the-final-chapter/forever-yours-united-states-edition/part-4-the-final-word-united-states-edition",
-                                    "word_count": 115,
-                                    "reading_minutes": 1,
+                                    "word_count": 524,
+                                    "reading_minutes": 3,
                                     "path_id": "united-states-edition-beanie",
                                     "date": "2057-02-03",
                                     "start_time": "16:30",
-                                    "location": "The Great Beyond",
-                                    "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chlo\u00e9's hands and placed it on his own head. \"Nope,\" he said. \"Beanie.\" Megan, standing right\u2026",
+                                    "location": "District Departures Promenade & The Orchard District, The Great Beyond",
+                                    "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chlo\u00e9's hands and placed it squarely on his own head. \"Nope,\" he said. \"Beanie.\"\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg",
+                                    "image_alt": "Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: twenty-five-year-old Alex Miller proudly wears Chlo\u00e9's red-and-white striped knit hat on his head as he walks arm-in-arm along a smooth flagstone lane between laughing coppery-haired Chlo\u00e9 Mason and twenty-eight-year-old Megan Carter in her black-and-gold beanie past brick-and-cedar cottages with step-free wooden porch ramps, blossoming apple and cherry trees, a sapphire-and-gold lake, and a midnight-teal streetcar crossing a stone arch bridge.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_us_beanie.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: twenty-five-year-old Alex Miller proudly wears Chlo\u00e9's red-and-white striped knit hat on his head as he walks arm-in-arm along a smooth flagstone lane between laughing coppery-haired Chlo\u00e9 Mason and twenty-eight-year-old Megan Carter in her black-and-gold beanie past brick-and-cedar cottages with step-free wooden porch ramps, blossoming apple and cherry trees, a sapphire-and-gold lake, and a midnight-teal streetcar crossing a stone arch bridge."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_promenade_cocoa_and_streetcar.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama on the sunlit-meets-starlight District Departures Promenade beyond Check-In: standing between the carved mahogany Hot Cocoa caf\u00e9 kiosk and the level-boarding Orchard District interurban streetcar, twenty-five-year-old Alex, coppery-haired Chlo\u00e9, and Megan in her black-and-gold beanie joyfully clink three steaming ceramic mugs of hot chocolate together."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_starlight_amphitheater.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of The Starlight Amphitheater and Ironstone Green beneath a starry indigo-and-gold nebula sky: a five-piece synth-rock band featuring a guitarist in a manual wheelchair performs under an Art-Nouveau stained-glass acoustic shell surrounded by curved step-free ramps, companion terraces, Acoustic Jam Barns, and Late-Night Cocoa pavilions."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_infinite_archive_excursion.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather around a wooden board game with cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden electronics workbench, and a glass turtle conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain stone viaduct."
+                                        }
+                                    ],
+                                    "image_count": 4,
                                     "required_choices": {
                                         "border-shelf-edition-2057": "united-states-edition-beanie"
                                     }
@@ -17442,35 +17626,56 @@
                 "border-shelf-edition-2057": "canadian-edition-toque"
             },
             "part_count": 1,
-            "word_count": 129,
-            "reading_minutes": 1,
-            "image": "/raggiesoft-books/images/covers/og/alex-chloe.jpg",
+            "word_count": 574,
+            "reading_minutes": 3,
+            "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg",
             "eras": [
                 {
                     "era_num": 19,
                     "era_title": "The Final Chapter",
                     "era_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter",
-                    "illustration_count": 0,
-                    "word_count": 129,
+                    "illustration_count": 4,
+                    "word_count": 574,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Forever Yours",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/the-final-chapter/forever-yours",
-                            "illustration_count": 0,
-                            "word_count": 129,
+                            "illustration_count": 4,
+                            "word_count": 574,
                             "parts": [
                                 {
                                     "part_num": 4,
                                     "part_title": "Part 4: The Final Word (Canadian Edition)",
                                     "file_path": "e019/c001/p004.md",
                                     "url": "/alex-chloe/the-final-chapter/forever-yours/part-4-the-final-word-canadian-edition",
-                                    "word_count": 129,
-                                    "reading_minutes": 1,
+                                    "word_count": 574,
+                                    "reading_minutes": 3,
                                     "date": "2057-02-03",
                                     "start_time": "16:30",
-                                    "location": "The Great Beyond",
-                                    "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the hat from Chlo\u00e9's hands and placed it on his own head. \"Nope,\" he said. \"Beanie.\" Megan, standing right\u2026",
+                                    "location": "District Departures Promenade & The Orchard District, The Great Beyond",
+                                    "excerpt": "He just grinned, the sound of his real, genuine laughter filling the space around them. He gently took the red and white hat from Chlo\u00e9's hands and placed it squarely on his own head. \"Nope,\" he said. \"Beanie.\"\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg",
+                                    "image_alt": "Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: coppery-haired Chlo\u00e9 Mason grins triumphantly with her red-and-white striped pom-pom toque reclaimed atop her curls as she walks arm-in-arm along a smooth flagstone lane with bareheaded twenty-five-year-old Alex Miller laughing in the middle and twenty-eight-year-old Megan Carter in her black-and-gold beanie on the right, passing brick-and-cedar cottages with step-free porch ramps, blossoming orchard trees, a sapphire-and-gold lake, and a midnight-teal streetcar on a stone arch bridge.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_orchard_district_canadian_toque.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of The Orchard District in warm golden-hour light: coppery-haired Chlo\u00e9 Mason grins triumphantly with her red-and-white striped pom-pom toque reclaimed atop her curls as she walks arm-in-arm along a smooth flagstone lane with bareheaded twenty-five-year-old Alex Miller laughing in the middle and twenty-eight-year-old Megan Carter in her black-and-gold beanie on the right, passing brick-and-cedar cottages with step-free porch ramps, blossoming orchard trees, a sapphire-and-gold lake, and a midnight-teal streetcar on a stone arch bridge."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_promenade_cocoa_and_streetcar.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama on the sunlit-meets-starlight District Departures Promenade beyond Check-In: standing between the carved mahogany Hot Cocoa caf\u00e9 kiosk and the level-boarding Orchard District interurban streetcar, twenty-five-year-old Alex, coppery-haired Chlo\u00e9, and Megan in her black-and-gold beanie joyfully clink three steaming ceramic mugs of hot chocolate together."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_starlight_amphitheater.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama of The Starlight Amphitheater and Ironstone Green beneath a starry indigo-and-gold nebula sky: a five-piece synth-rock band featuring a guitarist in a manual wheelchair performs under an Art-Nouveau stained-glass acoustic shell surrounded by curved step-free ramps, companion terraces, Acoustic Jam Barns, and Late-Night Cocoa pavilions."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2057_great_beyond_infinite_archive_excursion.jpg",
+                                            "alt": "Handcrafted stop-motion miniature diorama inside The Infinite Archive and Maker Observatory: friends gather around a wooden board game with cocoa mugs beside curved mahogany bookshelves, a brass cage elevator, a wooden electronics workbench, and a glass turtle conservatory looking out onto a midnight-teal glass-dome scenic excursion train crossing a mountain stone viaduct."
+                                        }
+                                    ],
+                                    "image_count": 4,
                                     "path_id": "canadian-edition-toque",
                                     "required_choices": {
                                         "border-shelf-edition-2057": "canadian-edition-toque"
@@ -17491,5 +17696,5 @@
             ]
         }
     },
-    "content_revision": "a941c86215f1"
+    "content_revision": "66ed503cf49e"
 }
