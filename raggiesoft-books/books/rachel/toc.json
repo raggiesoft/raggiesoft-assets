@@ -14,30 +14,30 @@
         "pdf": "83.4 MB",
         "text_epub": "1.2 MB",
         "text_pdf": "3.4 MB",
-        "package_7z": "868 KB",
-        "epub_bytes": 82708468,
-        "pdf_bytes": 87431682,
-        "text_epub_bytes": 1293801,
-        "text_pdf_bytes": 3557369,
-        "package_7z_bytes": 888908
+        "package_7z": "873 KB",
+        "epub_bytes": 82719027,
+        "pdf_bytes": 87462125,
+        "text_epub_bytes": 1304164,
+        "text_pdf_bytes": 3586633,
+        "package_7z_bytes": 893594
     },
-    "illustration_count": 139,
+    "illustration_count": 140,
     "word_stats": {
-        "story_word_count": 526674,
+        "story_word_count": 531397,
         "lore_word_count": 93464,
-        "combined_word_count": 620138,
-        "story_page_count": 1915,
-        "combined_page_count": 2255,
-        "reading_hours": 35.1,
-        "reading_minutes": 2107,
+        "combined_word_count": 624861,
+        "story_page_count": 1932,
+        "combined_page_count": 2272,
+        "reading_hours": 35.4,
+        "reading_minutes": 2126,
         "novel_equivalent": 5.9,
         "scale_category": "Multi-Volume Epic Omnibus",
         "scale_badge": "Multi-Volume Omnibus",
         "benchmark_note": "5.9\u00d7 a standard 90,000-word contemporary novel (~6-volume print series)",
         "era_count": 26,
         "chapter_count": 129,
-        "part_count": 248,
-        "illustration_count": 139,
+        "part_count": 250,
+        "illustration_count": 140,
         "story_arc_count": 2
     },
     "story_arcs": [
@@ -55,7 +55,7 @@
             "part_count": 15,
             "backstage_count": 4,
             "stop_count": 19,
-            "word_count": 28974,
+            "word_count": 28955,
             "reading_minutes": 116,
             "reading_hours": 1.9,
             "stops": [
@@ -208,7 +208,7 @@
                     "image": "/raggiesoft-books/images/covers/2x3/rachel.jpg",
                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
                     "arc_url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce?arc=bear-and-bug-to-code-susquehanna",
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "reading_minutes": 6
                 },
                 {
@@ -4009,7 +4009,7 @@
             "era_title": "A Few Small Repairs",
             "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs",
             "illustration_count": 5,
-            "word_count": 43301,
+            "word_count": 43282,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -4266,14 +4266,14 @@
                     "chap_title": "Christmas on the FM Dial",
                     "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                     "illustration_count": 0,
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                             "file_path": "e017/c006/p001.md",
                             "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "reading_minutes": 6,
                             "date": "2006-12-24",
                             "start_time": "14:15",
@@ -4289,22 +4289,22 @@
             "era_title": "The Shallow End",
             "era_url": "/raggiesoft-books/books/rachel/the-shallow-end",
             "illustration_count": 19,
-            "word_count": 28007,
+            "word_count": 28342,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "The Foundation",
                     "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                     "illustration_count": 1,
-                    "word_count": 1791,
+                    "word_count": 2126,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                             "file_path": "e018/c001/p001.md",
                             "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                            "word_count": 1791,
-                            "reading_minutes": 8,
+                            "word_count": 2126,
+                            "reading_minutes": 9,
                             "date": "2007-03-30",
                             "start_time": "22:15",
                             "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -4669,14 +4669,14 @@
             "era_title": "The Eastern Anchor",
             "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor",
             "illustration_count": 6,
-            "word_count": 14238,
+            "word_count": 14233,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "The Passcode & The Blackwater Extraction",
                     "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                     "illustration_count": 3,
-                    "word_count": 9020,
+                    "word_count": 9015,
                     "parts": [
                         {
                             "part_num": 1,
@@ -4723,7 +4723,7 @@
                             "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                             "file_path": "e019/c001/p003.md",
                             "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                            "word_count": 3069,
+                            "word_count": 3064,
                             "reading_minutes": 13,
                             "date": "2009-05-11",
                             "start_time": "22:30",
@@ -5833,16 +5833,16 @@
                     "id": "keep-siblings-together-2001",
                     "crossroads_id": "delaney-custody-clause-2001",
                     "label": "Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody",
-                    "subtitle": "Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone\u2014keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.",
+                    "subtitle": "Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone\u2014enjoying a carefree two-week vacation at Emerald Creek Mall and Delaney Street, staying side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.",
                     "entry_part": "paths/keep-siblings-together-2001/e009/c001/p001.md",
-                    "entry_url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody-dad-s-solo-call",
+                    "entry_url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody",
                     "required_choices": {
                         "delaney-custody-clause-2001": "keep-siblings-together-2001"
                     },
-                    "part_count": 4,
-                    "word_count": 4710,
-                    "reading_minutes": 19,
-                    "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
+                    "part_count": 6,
+                    "word_count": 9212,
+                    "reading_minutes": 37,
+                    "image": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg"
                 },
                 {
                     "id": "accept-across-town-assumption-2001",
@@ -5876,7 +5876,7 @@
                     "id": "decline-delores-roper-2004",
                     "crossroads_id": "roper-phone-number-2004",
                     "label": "Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home",
-                    "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.",
+                    "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.",
                     "entry_part": "paths/decline-delores-roper-2004/e014/c001/p001.md",
                     "entry_url": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-1-respecting-the-sentinel-the-route-2-home",
                     "required_choices": {
@@ -5884,7 +5884,7 @@
                         "roper-phone-number-2004": "decline-delores-roper-2004"
                     },
                     "part_count": 2,
-                    "word_count": 1927,
+                    "word_count": 1891,
                     "reading_minutes": 8,
                     "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                 },
@@ -5931,7 +5931,7 @@
                         "portsmouth-thanksgiving-2004": "pull-rank-thanksgiving-2004"
                     },
                     "part_count": 2,
-                    "word_count": 1530,
+                    "word_count": 1524,
                     "reading_minutes": 7,
                     "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                 },
@@ -5981,7 +5981,7 @@
                         "portsmouth-christmas-flight-2004": "one-way-christmas-flight-2004"
                     },
                     "part_count": 2,
-                    "word_count": 1805,
+                    "word_count": 1797,
                     "reading_minutes": 8,
                     "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                 },
@@ -6034,7 +6034,7 @@
                         "middletown-christmas-2005": "coded-hoodie-christmas-2005"
                     },
                     "part_count": 3,
-                    "word_count": 2585,
+                    "word_count": 2580,
                     "reading_minutes": 11,
                     "image": "/raggiesoft-books/images/covers/og/rachel.jpg"
                 },
@@ -6090,7 +6090,7 @@
                         "kent-bathroom-2006": "bathroom-showerhead-plan"
                     },
                     "part_count": 2,
-                    "word_count": 1900,
+                    "word_count": 1896,
                     "reading_minutes": 8,
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                 },
@@ -6110,8 +6110,8 @@
                         "kent-bathroom-2006": "bathroom-gentle-canon"
                     },
                     "part_count": 97,
-                    "word_count": 203869,
-                    "reading_minutes": 816,
+                    "word_count": 204180,
+                    "reading_minutes": 817,
                     "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg"
                 }
             ]
@@ -6149,7 +6149,7 @@
                         "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
                     },
                     "part_count": 2,
-                    "word_count": 3410,
+                    "word_count": 3379,
                     "reading_minutes": 14,
                     "image": "/raggiesoft-books/images/scenes/rachel/b017/jessica-office-sofa.jpg"
                 },
@@ -7985,43 +7985,43 @@
             "id": "keep-siblings-together-2001",
             "crossroads_id": "delaney-custody-clause-2001",
             "label": "Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody",
-            "subtitle": "Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone\u2014keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.",
+            "subtitle": "Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone\u2014enjoying a carefree two-week vacation at Emerald Creek Mall and Delaney Street, staying side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.",
             "entry_part": "paths/keep-siblings-together-2001/e009/c001/p001.md",
-            "entry_url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody-dad-s-solo-call",
+            "entry_url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody",
             "next_crossroads_id": null,
             "required_choices": {
                 "delaney-custody-clause-2001": "keep-siblings-together-2001"
             },
-            "part_count": 4,
-            "word_count": 4710,
-            "reading_minutes": 19,
-            "image": "/raggiesoft-books/images/covers/og/rachel.jpg",
+            "part_count": 6,
+            "word_count": 9212,
+            "reading_minutes": 37,
+            "image": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg",
             "eras": [
                 {
                     "era_num": 9,
                     "era_title": "Unbroken Perimeter",
                     "era_url": "/raggiesoft-books/books/rachel/paths/keep-siblings-together-2001/unbroken-perimeter",
-                    "illustration_count": 0,
-                    "word_count": 4710,
+                    "illustration_count": 1,
+                    "word_count": 9212,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Newport Loophole & Four Tidewater Years",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years",
-                            "illustration_count": 0,
-                            "word_count": 2619,
+                            "illustration_count": 1,
+                            "word_count": 7142,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Part 1: The Newport Loophole, Non-Severable Custody, & Dad's Solo Call",
+                                    "part_title": "Part 1: The Newport Loophole & Non-Severable Custody",
                                     "file_path": "paths/keep-siblings-together-2001/e009/c001/p001.md",
-                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody-dad-s-solo-call",
-                                    "word_count": 1646,
-                                    "reading_minutes": 7,
+                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody",
+                                    "word_count": 1203,
+                                    "reading_minutes": 5,
                                     "path_id": "keep-siblings-together-2001",
                                     "date": "2001-08-14",
                                     "start_time": "18:15",
-                                    "location": "Delaney Street & Emerald Creek Mall, Virginia Beach & Chesapeake, Virginia",
+                                    "location": "Delaney Street, Virginia Beach, Virginia",
                                     "excerpt": "Ice cubes clinked softly against three tall glasses of water on the Delaney Street dining room table while the late-afternoon Virginia humidity pressed against the closed kitchen blinds. Rachel and I were still\u2026",
                                     "required_choices": {
                                         "delaney-custody-clause-2001": "keep-siblings-together-2001"
@@ -8029,16 +8029,57 @@
                                 },
                                 {
                                     "part_num": 2,
-                                    "part_title": "Part 2: Unbroken Tidewater Seasons & Brother-Sister Night at the Roper",
+                                    "part_title": "Part 2: Vacation from Parents & Up All Night Party",
                                     "file_path": "paths/keep-siblings-together-2001/e009/c001/p002.md",
-                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-unbroken-tidewater-seasons-brother-sister-night-at-the-roper",
-                                    "word_count": 973,
+                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-vacation-from-parents-up-all-night-party",
+                                    "word_count": 3102,
+                                    "reading_minutes": 13,
+                                    "path_id": "keep-siblings-together-2001",
+                                    "date": "2001-08-17",
+                                    "start_time": "10:30",
+                                    "location": "Norfolk International Airport, Emerald Creek Mall, & Delaney Street, Virginia",
+                                    "excerpt": "The heavy trunk of the sedan slammed shut, the metallic thud echoing over the roar of jet engines at the Norfolk International Airport drop-off curb. \"Now remember, you two,\" Mom said, pulling the handle of her\u2026",
+                                    "required_choices": {
+                                        "delaney-custody-clause-2001": "keep-siblings-together-2001"
+                                    }
+                                },
+                                {
+                                    "part_num": 3,
+                                    "part_title": "Part 3: The Elephant in the Room & Dad's Solo Call",
+                                    "file_path": "paths/keep-siblings-together-2001/e009/c001/p003.md",
+                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-3-the-elephant-in-the-room-dad-s-solo-call",
+                                    "word_count": 1885,
+                                    "reading_minutes": 8,
+                                    "path_id": "keep-siblings-together-2001",
+                                    "date": "2001-08-18",
+                                    "start_time": "08:30",
+                                    "location": "Delaney Street, Virginia Beach, Virginia",
+                                    "excerpt": "I woke up to the heavy, rhythmic thumping of a dog's tail hitting the side of the sofa bed. Opening my eyes slowly, I took in the dim living room lit only by thin golden slivers of Saturday sunlight filtering\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg",
+                                    "image_alt": "Sixteen-year-old Michael and fourteen-year-old Rachel sitting side-by-side under a patchwork quilt on the pull-out sofa bed on Delaney Street during their two-week vacation from parents, flanked by their purebred black Labs Baby and Archie.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg",
+                                            "alt": "Sixteen-year-old Michael and fourteen-year-old Rachel sitting side-by-side under a patchwork quilt on the pull-out sofa bed on Delaney Street during their two-week vacation from parents, flanked by their purebred black Labs Baby and Archie."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "delaney-custody-clause-2001": "keep-siblings-together-2001"
+                                    }
+                                },
+                                {
+                                    "part_num": 4,
+                                    "part_title": "Part 4: Unbroken Tidewater Seasons & Brother-Sister Night at the Roper",
+                                    "file_path": "paths/keep-siblings-together-2001/e009/c001/p004.md",
+                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-4-unbroken-tidewater-seasons-brother-sister-night-at-the-roper",
+                                    "word_count": 952,
                                     "reading_minutes": 4,
                                     "path_id": "keep-siblings-together-2001",
                                     "date": "2004-09-02",
                                     "start_time": "18:45",
                                     "location": "CCHR Roper Performing Arts Center, Downtown Norfolk, Virginia",
-                                    "excerpt": "Warm early-September air spilled in through the brass-trimmed front doors of the CCHR Roper Performing Arts Center as Friday evening's crowd packed the historic Downtown Norfolk lobby wall to wall. Standing near\u2026",
+                                    "excerpt": "Warm early-September air spilled in through the brass-trimmed front doors of the CCHR Roper Performing Arts Center as Thursday evening's crowd packed the historic Downtown Norfolk lobby wall to wall. Standing\u2026",
                                     "required_choices": {
                                         "delaney-custody-clause-2001": "keep-siblings-together-2001"
                                     }
@@ -8054,14 +8095,14 @@
                             "chap_title": "Invited West, Route 212A, & The Clarity Command Center",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center",
                             "illustration_count": 0,
-                            "word_count": 2091,
+                            "word_count": 2070,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Invited West by Jessica, Route 212A, & The Side-Door Elevator",
                                     "file_path": "paths/keep-siblings-together-2001/e009/c002/p001.md",
                                     "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center/part-1-invited-west-by-jessica-route-212a-the-side-door-elevator",
-                                    "word_count": 1193,
+                                    "word_count": 1178,
                                     "reading_minutes": 5,
                                     "path_id": "keep-siblings-together-2001",
                                     "date": "2005-09-12",
@@ -8081,7 +8122,7 @@
                                     "part_title": "Part 2: Chambers Creek Estates, Monday Night War, & The Early Clarity Rig",
                                     "file_path": "paths/keep-siblings-together-2001/e009/c002/p002.md",
                                     "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center/part-2-chambers-creek-estates-monday-night-war-the-early-clarity-rig",
-                                    "word_count": 898,
+                                    "word_count": 892,
                                     "reading_minutes": 4,
                                     "path_id": "keep-siblings-together-2001",
                                     "date": "2006-11-25",
@@ -8109,21 +8150,21 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-keep-siblings-together-2001",
                     "illustration_count": 0,
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -8139,22 +8180,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-keep-siblings-together-2001",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -8519,14 +8560,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-keep-siblings-together-2001",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -8573,7 +8614,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -10649,7 +10690,7 @@
             "id": "decline-delores-roper-2004",
             "crossroads_id": "roper-phone-number-2004",
             "label": "Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home",
-            "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.",
+            "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.",
             "entry_part": "paths/decline-delores-roper-2004/e014/c001/p001.md",
             "entry_url": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-1-respecting-the-sentinel-the-route-2-home",
             "next_crossroads_id": null,
@@ -10658,7 +10699,7 @@
                 "roper-phone-number-2004": "decline-delores-roper-2004"
             },
             "part_count": 2,
-            "word_count": 1927,
+            "word_count": 1891,
             "reading_minutes": 8,
             "image": "/raggiesoft-books/images/covers/og/rachel.jpg",
             "eras": [
@@ -10667,21 +10708,21 @@
                     "era_title": "The Sentinel's Standard",
                     "era_url": "/raggiesoft-books/books/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard",
                     "illustration_count": 0,
-                    "word_count": 1927,
+                    "word_count": 1891,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Spoken For on Greenway Court",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court",
                             "illustration_count": 0,
-                            "word_count": 1927,
+                            "word_count": 1891,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Respecting the Sentinel & The Route 2 Home",
                                     "file_path": "paths/decline-delores-roper-2004/e014/c001/p001.md",
                                     "url": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-1-respecting-the-sentinel-the-route-2-home",
-                                    "word_count": 1096,
+                                    "word_count": 1082,
                                     "reading_minutes": 5,
                                     "path_id": "decline-delores-roper-2004",
                                     "date": "2004-09-02",
@@ -10698,13 +10739,13 @@
                                     "part_title": "Part 2: Invited West by Choice, Route 212A, & Two Peaceful Years",
                                     "file_path": "paths/decline-delores-roper-2004/e014/c001/p002.md",
                                     "url": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-2-invited-west-by-choice-route-212a-two-peaceful-years",
-                                    "word_count": 831,
+                                    "word_count": 809,
                                     "reading_minutes": 4,
                                     "path_id": "decline-delores-roper-2004",
                                     "date": "2006-11-25",
                                     "start_time": "05:00",
                                     "location": "Virginia Beach, Virginia & Lakewood, Renton, and Redmond, Washington",
-                                    "excerpt": "Because nobody ever stepped inside Unit A5 to rewrite my routines or isolate my phone book, the autumn of 2004 unfolded along clean, steady rails across Norfolk and Virginia Beach. Every weekday morning I rode\u2026",
+                                    "excerpt": "With Unit A5 running on its established West Ghent rhythm, the autumn of 2004 unfolded along clean, steady rails across Norfolk and Virginia Beach. Every weekday morning I rode CVTA Route 2 downtown to my\u2026",
                                     "required_choices": {
                                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
                                         "roper-phone-number-2004": "decline-delores-roper-2004"
@@ -10729,21 +10770,21 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-decline-delores-roper-2004",
                     "illustration_count": 0,
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -10759,22 +10800,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-decline-delores-roper-2004",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -11139,14 +11180,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-decline-delores-roper-2004",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -11193,7 +11234,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -12440,7 +12481,7 @@
                 "portsmouth-thanksgiving-2004": "pull-rank-thanksgiving-2004"
             },
             "part_count": 2,
-            "word_count": 1530,
+            "word_count": 1524,
             "reading_minutes": 7,
             "image": "/raggiesoft-books/images/covers/og/rachel.jpg",
             "eras": [
@@ -12449,14 +12490,14 @@
                     "era_title": "Delores",
                     "era_url": "/raggiesoft-books/books/rachel/paths/pull-rank-thanksgiving-2004/delores",
                     "illustration_count": 0,
-                    "word_count": 1530,
+                    "word_count": 1524,
                     "chapters": [
                         {
                             "chap_num": 3,
                             "chap_title": "The First Fracture",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/pull-rank-thanksgiving-2004/delores/the-first-fracture",
                             "illustration_count": 0,
-                            "word_count": 1530,
+                            "word_count": 1524,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -12484,7 +12525,7 @@
                                     "part_title": "Part 2: Two Peaceful Years on Puget Sound & The Clarity Build",
                                     "file_path": "paths/pull-rank-thanksgiving-2004/e014/c003/p002.md",
                                     "url": "/rachel/paths/pull-rank-thanksgiving-2004/delores/the-first-fracture/part-2-two-peaceful-years-on-puget-sound-the-clarity-build",
-                                    "word_count": 634,
+                                    "word_count": 628,
                                     "reading_minutes": 3,
                                     "path_id": "pull-rank-thanksgiving-2004",
                                     "date": "2006-11-25",
@@ -12518,21 +12559,21 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-pull-rank-thanksgiving-2004",
                     "illustration_count": 0,
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -12548,22 +12589,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-pull-rank-thanksgiving-2004",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -12928,14 +12969,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-pull-rank-thanksgiving-2004",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -12982,7 +13023,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -14162,7 +14203,7 @@
                 "portsmouth-christmas-flight-2004": "one-way-christmas-flight-2004"
             },
             "part_count": 2,
-            "word_count": 1805,
+            "word_count": 1797,
             "reading_minutes": 8,
             "image": "/raggiesoft-books/images/covers/og/rachel.jpg",
             "eras": [
@@ -14171,14 +14212,14 @@
                     "era_title": "Delores",
                     "era_url": "/raggiesoft-books/books/rachel/paths/one-way-christmas-flight-2004/delores",
                     "illustration_count": 0,
-                    "word_count": 1805,
+                    "word_count": 1797,
                     "chapters": [
                         {
                             "chap_num": 3,
                             "chap_title": "The First Fracture",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture",
                             "illustration_count": 0,
-                            "word_count": 1805,
+                            "word_count": 1797,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -14207,7 +14248,7 @@
                                     "part_title": "Part 2: Christmas at SeaTac, Route 212A, & Two Peaceful Years",
                                     "file_path": "paths/one-way-christmas-flight-2004/e014/c003/p002.md",
                                     "url": "/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture/part-2-christmas-at-seatac-route-212a-two-peaceful-years",
-                                    "word_count": 595,
+                                    "word_count": 587,
                                     "reading_minutes": 3,
                                     "path_id": "one-way-christmas-flight-2004",
                                     "date": "2006-11-25",
@@ -14244,21 +14285,21 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-one-way-christmas-flight-2004",
                     "illustration_count": 0,
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -14274,22 +14315,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-one-way-christmas-flight-2004",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -14654,14 +14695,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-one-way-christmas-flight-2004",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -14708,7 +14749,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -15931,7 +15972,7 @@
                 "middletown-christmas-2005": "coded-hoodie-christmas-2005"
             },
             "part_count": 3,
-            "word_count": 2585,
+            "word_count": 2580,
             "reading_minutes": 11,
             "image": "/raggiesoft-books/images/covers/og/rachel.jpg",
             "eras": [
@@ -15940,14 +15981,14 @@
                     "era_title": "Delores",
                     "era_url": "/raggiesoft-books/books/rachel/paths/coded-hoodie-christmas-2005/delores",
                     "illustration_count": 0,
-                    "word_count": 2585,
+                    "word_count": 2580,
                     "chapters": [
                         {
                             "chap_num": 4,
                             "chap_title": "West Main Road",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/coded-hoodie-christmas-2005/delores/west-main-road",
                             "illustration_count": 0,
-                            "word_count": 2585,
+                            "word_count": 2580,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -15997,7 +16038,7 @@
                                     "part_title": "Part 3: The Lift Shuttle, Route 574 to SeaTac, & A Year of Peace",
                                     "file_path": "paths/coded-hoodie-christmas-2005/e014/c004/p003.md",
                                     "url": "/rachel/paths/coded-hoodie-christmas-2005/delores/west-main-road/part-3-the-lift-shuttle-route-574-to-seatac-a-year-of-peace",
-                                    "word_count": 616,
+                                    "word_count": 611,
                                     "reading_minutes": 3,
                                     "path_id": "coded-hoodie-christmas-2005",
                                     "date": "2005-12-27",
@@ -16037,21 +16078,21 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-coded-hoodie-christmas-2005",
                     "illustration_count": 0,
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -16067,22 +16108,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-coded-hoodie-christmas-2005",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -16447,14 +16488,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-coded-hoodie-christmas-2005",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -16501,7 +16542,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -17957,7 +17998,7 @@
                 "kent-bathroom-2006": "bathroom-showerhead-plan"
             },
             "part_count": 2,
-            "word_count": 1900,
+            "word_count": 1896,
             "reading_minutes": 8,
             "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg",
             "eras": [
@@ -17966,7 +18007,7 @@
                     "era_title": "The End of Hell",
                     "era_url": "/raggiesoft-books/books/rachel/paths/bathroom-showerhead-plan/the-end-of-hell",
                     "illustration_count": 1,
-                    "word_count": 1900,
+                    "word_count": 1896,
                     "chapters": [
                         {
                             "chap_num": 5,
@@ -18015,14 +18056,14 @@
                             "chap_title": "The Escape Route",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route",
                             "illustration_count": 1,
-                            "word_count": 1066,
+                            "word_count": 1062,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Out of the House ASAP & Delores's Pitch",
                                     "file_path": "paths/bathroom-showerhead-plan/e015/c006/p001.md",
                                     "url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/out-of-the-house-asap-delores-s-pitch",
-                                    "word_count": 1066,
+                                    "word_count": 1062,
                                     "reading_minutes": 5,
                                     "path_id": "bathroom-showerhead-plan",
                                     "date": "2006-11-15",
@@ -18089,7 +18130,7 @@
                 "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
             },
             "part_count": 2,
-            "word_count": 3410,
+            "word_count": 3379,
             "reading_minutes": 14,
             "image": "/raggiesoft-books/images/scenes/rachel/b017/jessica-office-sofa.jpg",
             "eras": [
@@ -18098,14 +18139,14 @@
                     "era_title": "The End of Hell",
                     "era_url": "/raggiesoft-books/books/rachel/paths/board-train-with-jessica-2006/the-end-of-hell",
                     "illustration_count": 2,
-                    "word_count": 3410,
+                    "word_count": 3379,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "The Quantum Sanctuary",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/board-train-with-jessica-2006/the-end-of-hell/the-quantum-sanctuary",
                             "illustration_count": 2,
-                            "word_count": 3410,
+                            "word_count": 3379,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -18146,7 +18187,7 @@
                                     "part_title": "Part 2: Home to Edmonds Avenue & Seeing Rachel in Lakewood",
                                     "file_path": "paths/board-train-with-jessica-2006/e015/c006/p002.md",
                                     "url": "/rachel/paths/board-train-with-jessica-2006/the-end-of-hell/the-quantum-sanctuary/part-2-home-to-edmonds-avenue-seeing-rachel-in-lakewood",
-                                    "word_count": 1222,
+                                    "word_count": 1191,
                                     "reading_minutes": 5,
                                     "path_id": "board-train-with-jessica-2006",
                                     "date": "2006-11-15",
@@ -18554,7 +18595,7 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-board-train-with-jessica-2006",
                     "illustration_count": 5,
-                    "word_count": 43301,
+                    "word_count": 43282,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -18811,14 +18852,14 @@
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -18834,22 +18875,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-board-train-with-jessica-2006",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -19214,14 +19255,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-board-train-with-jessica-2006",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -19268,7 +19309,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -20918,7 +20959,7 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-fold-to-delores-pitch-2006",
                     "illustration_count": 5,
-                    "word_count": 43301,
+                    "word_count": 43282,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -21175,14 +21216,14 @@
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -21198,22 +21239,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-fold-to-delores-pitch-2006",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -21578,14 +21619,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-fold-to-delores-pitch-2006",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -21632,7 +21673,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -22746,8 +22787,8 @@
                 "kent-bathroom-2006": "bathroom-gentle-canon"
             },
             "part_count": 97,
-            "word_count": 203869,
-            "reading_minutes": 816,
+            "word_count": 204180,
+            "reading_minutes": 817,
             "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg",
             "eras": [
                 {
@@ -23308,7 +23349,7 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs",
                     "illustration_count": 5,
-                    "word_count": 43301,
+                    "word_count": 43282,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -23565,14 +23606,14 @@
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -23588,22 +23629,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -23968,14 +24009,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -24022,7 +24063,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -26913,43 +26954,43 @@
             "id": "keep-siblings-together-2001",
             "crossroads_id": "delaney-custody-clause-2001",
             "label": "Spot the Grandma Helen / Newport Loophole & Lock In Non-Severable Sibling Custody",
-            "subtitle": "Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone\u2014keeping Michael and Rachel side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.",
+            "subtitle": "Slash the one-and-one split before Thursday's notary stamp so Tom flies west alone\u2014enjoying a carefree two-week vacation at Emerald Creek Mall and Delaney Street, staying side by side through Northwood High, politely brushing past Delores on brother-sister movie night at the Roper, exploring Puget Sound with Jessica and Kristin on Route 212A, navigating CCHR's Route 25 loop back home, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.",
             "entry_part": "paths/keep-siblings-together-2001/e009/c001/p001.md",
-            "entry_url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody-dad-s-solo-call",
+            "entry_url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody",
             "next_crossroads_id": null,
             "required_choices": {
                 "delaney-custody-clause-2001": "keep-siblings-together-2001"
             },
-            "part_count": 4,
-            "word_count": 4710,
-            "reading_minutes": 19,
-            "image": "/raggiesoft-books/images/covers/og/rachel.jpg",
+            "part_count": 6,
+            "word_count": 9212,
+            "reading_minutes": 37,
+            "image": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg",
             "eras": [
                 {
                     "era_num": 9,
                     "era_title": "Unbroken Perimeter",
                     "era_url": "/raggiesoft-books/books/rachel/paths/keep-siblings-together-2001/unbroken-perimeter",
-                    "illustration_count": 0,
-                    "word_count": 4710,
+                    "illustration_count": 1,
+                    "word_count": 9212,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Newport Loophole & Four Tidewater Years",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years",
-                            "illustration_count": 0,
-                            "word_count": 2619,
+                            "illustration_count": 1,
+                            "word_count": 7142,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Part 1: The Newport Loophole, Non-Severable Custody, & Dad's Solo Call",
+                                    "part_title": "Part 1: The Newport Loophole & Non-Severable Custody",
                                     "file_path": "paths/keep-siblings-together-2001/e009/c001/p001.md",
-                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody-dad-s-solo-call",
-                                    "word_count": 1646,
-                                    "reading_minutes": 7,
+                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-1-the-newport-loophole-non-severable-custody",
+                                    "word_count": 1203,
+                                    "reading_minutes": 5,
                                     "path_id": "keep-siblings-together-2001",
                                     "date": "2001-08-14",
                                     "start_time": "18:15",
-                                    "location": "Delaney Street & Emerald Creek Mall, Virginia Beach & Chesapeake, Virginia",
+                                    "location": "Delaney Street, Virginia Beach, Virginia",
                                     "excerpt": "Ice cubes clinked softly against three tall glasses of water on the Delaney Street dining room table while the late-afternoon Virginia humidity pressed against the closed kitchen blinds. Rachel and I were still\u2026",
                                     "required_choices": {
                                         "delaney-custody-clause-2001": "keep-siblings-together-2001"
@@ -26957,16 +26998,57 @@
                                 },
                                 {
                                     "part_num": 2,
-                                    "part_title": "Part 2: Unbroken Tidewater Seasons & Brother-Sister Night at the Roper",
+                                    "part_title": "Part 2: Vacation from Parents & Up All Night Party",
                                     "file_path": "paths/keep-siblings-together-2001/e009/c001/p002.md",
-                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-unbroken-tidewater-seasons-brother-sister-night-at-the-roper",
-                                    "word_count": 973,
+                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-2-vacation-from-parents-up-all-night-party",
+                                    "word_count": 3102,
+                                    "reading_minutes": 13,
+                                    "path_id": "keep-siblings-together-2001",
+                                    "date": "2001-08-17",
+                                    "start_time": "10:30",
+                                    "location": "Norfolk International Airport, Emerald Creek Mall, & Delaney Street, Virginia",
+                                    "excerpt": "The heavy trunk of the sedan slammed shut, the metallic thud echoing over the roar of jet engines at the Norfolk International Airport drop-off curb. \"Now remember, you two,\" Mom said, pulling the handle of her\u2026",
+                                    "required_choices": {
+                                        "delaney-custody-clause-2001": "keep-siblings-together-2001"
+                                    }
+                                },
+                                {
+                                    "part_num": 3,
+                                    "part_title": "Part 3: The Elephant in the Room & Dad's Solo Call",
+                                    "file_path": "paths/keep-siblings-together-2001/e009/c001/p003.md",
+                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-3-the-elephant-in-the-room-dad-s-solo-call",
+                                    "word_count": 1885,
+                                    "reading_minutes": 8,
+                                    "path_id": "keep-siblings-together-2001",
+                                    "date": "2001-08-18",
+                                    "start_time": "08:30",
+                                    "location": "Delaney Street, Virginia Beach, Virginia",
+                                    "excerpt": "I woke up to the heavy, rhythmic thumping of a dog's tail hitting the side of the sofa bed. Opening my eyes slowly, I took in the dim living room lit only by thin golden slivers of Saturday sunlight filtering\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg",
+                                    "image_alt": "Sixteen-year-old Michael and fourteen-year-old Rachel sitting side-by-side under a patchwork quilt on the pull-out sofa bed on Delaney Street during their two-week vacation from parents, flanked by their purebred black Labs Baby and Archie.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg",
+                                            "alt": "Sixteen-year-old Michael and fourteen-year-old Rachel sitting side-by-side under a patchwork quilt on the pull-out sofa bed on Delaney Street during their two-week vacation from parents, flanked by their purebred black Labs Baby and Archie."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "delaney-custody-clause-2001": "keep-siblings-together-2001"
+                                    }
+                                },
+                                {
+                                    "part_num": 4,
+                                    "part_title": "Part 4: Unbroken Tidewater Seasons & Brother-Sister Night at the Roper",
+                                    "file_path": "paths/keep-siblings-together-2001/e009/c001/p004.md",
+                                    "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/the-newport-loophole-four-tidewater-years/part-4-unbroken-tidewater-seasons-brother-sister-night-at-the-roper",
+                                    "word_count": 952,
                                     "reading_minutes": 4,
                                     "path_id": "keep-siblings-together-2001",
                                     "date": "2004-09-02",
                                     "start_time": "18:45",
                                     "location": "CCHR Roper Performing Arts Center, Downtown Norfolk, Virginia",
-                                    "excerpt": "Warm early-September air spilled in through the brass-trimmed front doors of the CCHR Roper Performing Arts Center as Friday evening's crowd packed the historic Downtown Norfolk lobby wall to wall. Standing near\u2026",
+                                    "excerpt": "Warm early-September air spilled in through the brass-trimmed front doors of the CCHR Roper Performing Arts Center as Thursday evening's crowd packed the historic Downtown Norfolk lobby wall to wall. Standing\u2026",
                                     "required_choices": {
                                         "delaney-custody-clause-2001": "keep-siblings-together-2001"
                                     }
@@ -26982,14 +27064,14 @@
                             "chap_title": "Invited West, Route 212A, & The Clarity Command Center",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center",
                             "illustration_count": 0,
-                            "word_count": 2091,
+                            "word_count": 2070,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Invited West by Jessica, Route 212A, & The Side-Door Elevator",
                                     "file_path": "paths/keep-siblings-together-2001/e009/c002/p001.md",
                                     "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center/part-1-invited-west-by-jessica-route-212a-the-side-door-elevator",
-                                    "word_count": 1193,
+                                    "word_count": 1178,
                                     "reading_minutes": 5,
                                     "path_id": "keep-siblings-together-2001",
                                     "date": "2005-09-12",
@@ -27009,7 +27091,7 @@
                                     "part_title": "Part 2: Chambers Creek Estates, Monday Night War, & The Early Clarity Rig",
                                     "file_path": "paths/keep-siblings-together-2001/e009/c002/p002.md",
                                     "url": "/rachel/paths/keep-siblings-together-2001/unbroken-perimeter/invited-west-route-212a-the-clarity-command-center/part-2-chambers-creek-estates-monday-night-war-the-early-clarity-rig",
-                                    "word_count": 898,
+                                    "word_count": 892,
                                     "reading_minutes": 4,
                                     "path_id": "keep-siblings-together-2001",
                                     "date": "2006-11-25",
@@ -27037,21 +27119,21 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-keep-siblings-together-2001",
                     "illustration_count": 0,
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -27067,22 +27149,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-keep-siblings-together-2001",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -27447,14 +27529,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-keep-siblings-together-2001",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -27501,7 +27583,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -29577,7 +29659,7 @@
             "id": "decline-delores-roper-2004",
             "crossroads_id": "roper-phone-number-2004",
             "label": "Keep Your Number Private Out of Respect for Ashley & Catch CVTA Route 2 Home",
-            "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming an unbroken Ashley onto Canadian Arch and Moosewood Drive free of David Lawson.",
+            "subtitle": "Without needing to explain your private relationship to two strangers, politely decline both the number swap and the minivan ride\u2014keeping Ashley's bond unbroken through SVU graduation, flying west at Jessica's invitation to meet Kristin on Route 212A, returning to CCHR's Route 25 loop, and welcoming Ashley home from Shenandoah Valley University onto Canadian Arch and Moosewood Drive.",
             "entry_part": "paths/decline-delores-roper-2004/e014/c001/p001.md",
             "entry_url": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-1-respecting-the-sentinel-the-route-2-home",
             "next_crossroads_id": null,
@@ -29586,7 +29668,7 @@
                 "roper-phone-number-2004": "decline-delores-roper-2004"
             },
             "part_count": 2,
-            "word_count": 1927,
+            "word_count": 1891,
             "reading_minutes": 8,
             "image": "/raggiesoft-books/images/covers/og/rachel.jpg",
             "eras": [
@@ -29595,21 +29677,21 @@
                     "era_title": "The Sentinel's Standard",
                     "era_url": "/raggiesoft-books/books/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard",
                     "illustration_count": 0,
-                    "word_count": 1927,
+                    "word_count": 1891,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Spoken For on Greenway Court",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court",
                             "illustration_count": 0,
-                            "word_count": 1927,
+                            "word_count": 1891,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Respecting the Sentinel & The Route 2 Home",
                                     "file_path": "paths/decline-delores-roper-2004/e014/c001/p001.md",
                                     "url": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-1-respecting-the-sentinel-the-route-2-home",
-                                    "word_count": 1096,
+                                    "word_count": 1082,
                                     "reading_minutes": 5,
                                     "path_id": "decline-delores-roper-2004",
                                     "date": "2004-09-02",
@@ -29626,13 +29708,13 @@
                                     "part_title": "Part 2: Invited West by Choice, Route 212A, & Two Peaceful Years",
                                     "file_path": "paths/decline-delores-roper-2004/e014/c001/p002.md",
                                     "url": "/rachel/paths/decline-delores-roper-2004/the-sentinel-s-standard/spoken-for-on-greenway-court/part-2-invited-west-by-choice-route-212a-two-peaceful-years",
-                                    "word_count": 831,
+                                    "word_count": 809,
                                     "reading_minutes": 4,
                                     "path_id": "decline-delores-roper-2004",
                                     "date": "2006-11-25",
                                     "start_time": "05:00",
                                     "location": "Virginia Beach, Virginia & Lakewood, Renton, and Redmond, Washington",
-                                    "excerpt": "Because nobody ever stepped inside Unit A5 to rewrite my routines or isolate my phone book, the autumn of 2004 unfolded along clean, steady rails across Norfolk and Virginia Beach. Every weekday morning I rode\u2026",
+                                    "excerpt": "With Unit A5 running on its established West Ghent rhythm, the autumn of 2004 unfolded along clean, steady rails across Norfolk and Virginia Beach. Every weekday morning I rode CVTA Route 2 downtown to my\u2026",
                                     "required_choices": {
                                         "delaney-custody-clause-2001": "accept-across-town-assumption-2001",
                                         "roper-phone-number-2004": "decline-delores-roper-2004"
@@ -29657,21 +29739,21 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-decline-delores-roper-2004",
                     "illustration_count": 0,
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -29687,22 +29769,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-decline-delores-roper-2004",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -30067,14 +30149,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-decline-delores-roper-2004",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -30121,7 +30203,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -31368,7 +31450,7 @@
                 "portsmouth-thanksgiving-2004": "pull-rank-thanksgiving-2004"
             },
             "part_count": 2,
-            "word_count": 1530,
+            "word_count": 1524,
             "reading_minutes": 7,
             "image": "/raggiesoft-books/images/covers/og/rachel.jpg",
             "eras": [
@@ -31377,14 +31459,14 @@
                     "era_title": "Delores",
                     "era_url": "/raggiesoft-books/books/rachel/paths/pull-rank-thanksgiving-2004/delores",
                     "illustration_count": 0,
-                    "word_count": 1530,
+                    "word_count": 1524,
                     "chapters": [
                         {
                             "chap_num": 3,
                             "chap_title": "The First Fracture",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/pull-rank-thanksgiving-2004/delores/the-first-fracture",
                             "illustration_count": 0,
-                            "word_count": 1530,
+                            "word_count": 1524,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -31412,7 +31494,7 @@
                                     "part_title": "Part 2: Two Peaceful Years on Puget Sound & The Clarity Build",
                                     "file_path": "paths/pull-rank-thanksgiving-2004/e014/c003/p002.md",
                                     "url": "/rachel/paths/pull-rank-thanksgiving-2004/delores/the-first-fracture/part-2-two-peaceful-years-on-puget-sound-the-clarity-build",
-                                    "word_count": 634,
+                                    "word_count": 628,
                                     "reading_minutes": 3,
                                     "path_id": "pull-rank-thanksgiving-2004",
                                     "date": "2006-11-25",
@@ -31446,21 +31528,21 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-pull-rank-thanksgiving-2004",
                     "illustration_count": 0,
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -31476,22 +31558,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-pull-rank-thanksgiving-2004",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -31856,14 +31938,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-pull-rank-thanksgiving-2004",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -31910,7 +31992,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -33090,7 +33172,7 @@
                 "portsmouth-christmas-flight-2004": "one-way-christmas-flight-2004"
             },
             "part_count": 2,
-            "word_count": 1805,
+            "word_count": 1797,
             "reading_minutes": 8,
             "image": "/raggiesoft-books/images/covers/og/rachel.jpg",
             "eras": [
@@ -33099,14 +33181,14 @@
                     "era_title": "Delores",
                     "era_url": "/raggiesoft-books/books/rachel/paths/one-way-christmas-flight-2004/delores",
                     "illustration_count": 0,
-                    "word_count": 1805,
+                    "word_count": 1797,
                     "chapters": [
                         {
                             "chap_num": 3,
                             "chap_title": "The First Fracture",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture",
                             "illustration_count": 0,
-                            "word_count": 1805,
+                            "word_count": 1797,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -33135,7 +33217,7 @@
                                     "part_title": "Part 2: Christmas at SeaTac, Route 212A, & Two Peaceful Years",
                                     "file_path": "paths/one-way-christmas-flight-2004/e014/c003/p002.md",
                                     "url": "/rachel/paths/one-way-christmas-flight-2004/delores/the-first-fracture/part-2-christmas-at-seatac-route-212a-two-peaceful-years",
-                                    "word_count": 595,
+                                    "word_count": 587,
                                     "reading_minutes": 3,
                                     "path_id": "one-way-christmas-flight-2004",
                                     "date": "2006-11-25",
@@ -33172,21 +33254,21 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-one-way-christmas-flight-2004",
                     "illustration_count": 0,
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -33202,22 +33284,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-one-way-christmas-flight-2004",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -33582,14 +33664,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-one-way-christmas-flight-2004",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -33636,7 +33718,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -34859,7 +34941,7 @@
                 "middletown-christmas-2005": "coded-hoodie-christmas-2005"
             },
             "part_count": 3,
-            "word_count": 2585,
+            "word_count": 2580,
             "reading_minutes": 11,
             "image": "/raggiesoft-books/images/covers/og/rachel.jpg",
             "eras": [
@@ -34868,14 +34950,14 @@
                     "era_title": "Delores",
                     "era_url": "/raggiesoft-books/books/rachel/paths/coded-hoodie-christmas-2005/delores",
                     "illustration_count": 0,
-                    "word_count": 2585,
+                    "word_count": 2580,
                     "chapters": [
                         {
                             "chap_num": 4,
                             "chap_title": "West Main Road",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/coded-hoodie-christmas-2005/delores/west-main-road",
                             "illustration_count": 0,
-                            "word_count": 2585,
+                            "word_count": 2580,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -34925,7 +35007,7 @@
                                     "part_title": "Part 3: The Lift Shuttle, Route 574 to SeaTac, & A Year of Peace",
                                     "file_path": "paths/coded-hoodie-christmas-2005/e014/c004/p003.md",
                                     "url": "/rachel/paths/coded-hoodie-christmas-2005/delores/west-main-road/part-3-the-lift-shuttle-route-574-to-seatac-a-year-of-peace",
-                                    "word_count": 616,
+                                    "word_count": 611,
                                     "reading_minutes": 3,
                                     "path_id": "coded-hoodie-christmas-2005",
                                     "date": "2005-12-27",
@@ -34965,21 +35047,21 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-coded-hoodie-christmas-2005",
                     "illustration_count": 0,
-                    "word_count": 1448,
+                    "word_count": 1429,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -34995,22 +35077,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-coded-hoodie-christmas-2005",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -35375,14 +35457,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-coded-hoodie-christmas-2005",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -35429,7 +35511,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -36885,7 +36967,7 @@
                 "kent-bathroom-2006": "bathroom-showerhead-plan"
             },
             "part_count": 2,
-            "word_count": 1900,
+            "word_count": 1896,
             "reading_minutes": 8,
             "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg",
             "eras": [
@@ -36894,7 +36976,7 @@
                     "era_title": "The End of Hell",
                     "era_url": "/raggiesoft-books/books/rachel/paths/bathroom-showerhead-plan/the-end-of-hell",
                     "illustration_count": 1,
-                    "word_count": 1900,
+                    "word_count": 1896,
                     "chapters": [
                         {
                             "chap_num": 5,
@@ -36943,14 +37025,14 @@
                             "chap_title": "The Escape Route",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route",
                             "illustration_count": 1,
-                            "word_count": 1066,
+                            "word_count": 1062,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Out of the House ASAP & Delores's Pitch",
                                     "file_path": "paths/bathroom-showerhead-plan/e015/c006/p001.md",
                                     "url": "/rachel/paths/bathroom-showerhead-plan/the-end-of-hell/the-escape-route/out-of-the-house-asap-delores-s-pitch",
-                                    "word_count": 1066,
+                                    "word_count": 1062,
                                     "reading_minutes": 5,
                                     "path_id": "bathroom-showerhead-plan",
                                     "date": "2006-11-15",
@@ -37017,7 +37099,7 @@
                 "kent-station-delores-pitch-2006": "board-train-with-jessica-2006"
             },
             "part_count": 2,
-            "word_count": 3410,
+            "word_count": 3379,
             "reading_minutes": 14,
             "image": "/raggiesoft-books/images/scenes/rachel/b017/jessica-office-sofa.jpg",
             "eras": [
@@ -37026,14 +37108,14 @@
                     "era_title": "The End of Hell",
                     "era_url": "/raggiesoft-books/books/rachel/paths/board-train-with-jessica-2006/the-end-of-hell",
                     "illustration_count": 2,
-                    "word_count": 3410,
+                    "word_count": 3379,
                     "chapters": [
                         {
                             "chap_num": 6,
                             "chap_title": "The Quantum Sanctuary",
                             "chap_url": "/raggiesoft-books/books/rachel/paths/board-train-with-jessica-2006/the-end-of-hell/the-quantum-sanctuary",
                             "illustration_count": 2,
-                            "word_count": 3410,
+                            "word_count": 3379,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -37074,7 +37156,7 @@
                                     "part_title": "Part 2: Home to Edmonds Avenue & Seeing Rachel in Lakewood",
                                     "file_path": "paths/board-train-with-jessica-2006/e015/c006/p002.md",
                                     "url": "/rachel/paths/board-train-with-jessica-2006/the-end-of-hell/the-quantum-sanctuary/part-2-home-to-edmonds-avenue-seeing-rachel-in-lakewood",
-                                    "word_count": 1222,
+                                    "word_count": 1191,
                                     "reading_minutes": 5,
                                     "path_id": "board-train-with-jessica-2006",
                                     "date": "2006-11-15",
@@ -37482,7 +37564,7 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-board-train-with-jessica-2006",
                     "illustration_count": 5,
-                    "word_count": 43301,
+                    "word_count": 43282,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -37739,14 +37821,14 @@
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -37762,22 +37844,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-board-train-with-jessica-2006",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -38142,14 +38224,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-board-train-with-jessica-2006",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -38196,7 +38278,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -39846,7 +39928,7 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs#rejoin-fold-to-delores-pitch-2006",
                     "illustration_count": 5,
-                    "word_count": 43301,
+                    "word_count": 43282,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -40103,14 +40185,14 @@
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -40126,22 +40208,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end#rejoin-fold-to-delores-pitch-2006",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -40506,14 +40588,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor#rejoin-fold-to-delores-pitch-2006",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -40560,7 +40642,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -41674,8 +41756,8 @@
                 "kent-bathroom-2006": "bathroom-gentle-canon"
             },
             "part_count": 97,
-            "word_count": 203869,
-            "reading_minutes": 816,
+            "word_count": 204180,
+            "reading_minutes": 817,
             "image": "/raggiesoft-books/images/scenes/rachel/b015/delores-polo-reaction.jpg",
             "eras": [
                 {
@@ -42236,7 +42318,7 @@
                     "era_title": "A Few Small Repairs",
                     "era_url": "/raggiesoft-books/books/rachel/a-few-small-repairs",
                     "illustration_count": 5,
-                    "word_count": 43301,
+                    "word_count": 43282,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -42493,14 +42575,14 @@
                             "chap_title": "Christmas on the FM Dial",
                             "chap_url": "/raggiesoft-books/books/rachel/a-few-small-repairs/christmas-on-the-fm-dial",
                             "illustration_count": 0,
-                            "word_count": 1448,
+                            "word_count": 1429,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Bargain Aisle Broadcast & The Christmas Truce",
                                     "file_path": "e017/c006/p001.md",
                                     "url": "/rachel/a-few-small-repairs/christmas-on-the-fm-dial/the-bargain-aisle-broadcast-the-christmas-truce",
-                                    "word_count": 1448,
+                                    "word_count": 1429,
                                     "reading_minutes": 6,
                                     "date": "2006-12-24",
                                     "start_time": "14:15",
@@ -42516,22 +42598,22 @@
                     "era_title": "The Shallow End",
                     "era_url": "/raggiesoft-books/books/rachel/the-shallow-end",
                     "illustration_count": 19,
-                    "word_count": 28007,
+                    "word_count": 28342,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Foundation",
                             "chap_url": "/raggiesoft-books/books/rachel/the-shallow-end/the-foundation",
                             "illustration_count": 1,
-                            "word_count": 1791,
+                            "word_count": 2126,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Tarmac and the Tear & The Decoy Protocol",
                                     "file_path": "e018/c001/p001.md",
                                     "url": "/rachel/the-shallow-end/the-foundation/the-tarmac-and-the-tear-the-decoy-protocol",
-                                    "word_count": 1791,
-                                    "reading_minutes": 8,
+                                    "word_count": 2126,
+                                    "reading_minutes": 9,
                                     "date": "2007-03-30",
                                     "start_time": "22:15",
                                     "excerpt": "Landing at Norfolk International Airport in March 2007, Michael and Rachel return home to Virginia Beach to rebuild their sanctuary.",
@@ -42896,14 +42978,14 @@
                     "era_title": "The Eastern Anchor",
                     "era_url": "/raggiesoft-books/books/rachel/the-eastern-anchor",
                     "illustration_count": 6,
-                    "word_count": 14238,
+                    "word_count": 14233,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Passcode & The Blackwater Extraction",
                             "chap_url": "/raggiesoft-books/books/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction",
                             "illustration_count": 3,
-                            "word_count": 9020,
+                            "word_count": 9015,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -42950,7 +43032,7 @@
                                     "part_title": "Part 3: The Legal Definition & The Weight of the Anchor",
                                     "file_path": "e019/c001/p003.md",
                                     "url": "/rachel/the-eastern-anchor/the-passcode-the-blackwater-extraction/part-3-the-legal-definition-the-weight-of-the-anchor",
-                                    "word_count": 3069,
+                                    "word_count": 3064,
                                     "reading_minutes": 13,
                                     "date": "2009-05-11",
                                     "start_time": "22:30",
@@ -44048,5 +44130,5 @@
             ]
         }
     },
-    "content_revision": "509f4582b24d"
+    "content_revision": "c816df4bce95"
 }
