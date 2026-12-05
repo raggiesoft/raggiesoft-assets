@@ -1,4 +1,4 @@
 ---
 title: "Samantha"
 ---
-*Samantha* is a heart-pounding, relentless thriller that begins with a terrifying abduction and quickly transforms into a story of absolute, unbreakable sibling devotion. When Samantha refuses to let her sister be taken alone, she sets off a chain of events that will test their courage, their resilience, and their desperate determination to survive against impossible odds.
+*Samantha* begins with a terrifying July 1997 abduction across the Appalachian Mountains and unfolds into a story of unbreakable sibling devotion and fiercely guarded sanctuary. When Samantha Mercer refuses to let her younger brother Toby be taken alone, she leaves a desperate trail of payphone breadcrumbs that brings their towering maternal cousins Abbey and Sarah Callahan crashing through the storm—forging an impenetrable Virginia Beach matriarchy with Grandmother Eleanor Whitmore that follows Samantha and Toby all the way to the Northwood High School front ensemble.
