@@ -10,18 +10,18 @@
     "series_image": "/raggiesoft-books/images/covers/2x3/samantha.jpg",
     "next_series_url": "",
     "ebook_sizes": {
-        "epub": "76 KB",
-        "pdf": "214 KB",
+        "epub": "3.4 MB",
+        "pdf": "1.6 MB",
         "text_epub": "76 KB",
         "text_pdf": "214 KB",
-        "package_7z": "57 KB",
-        "epub_bytes": 77832,
-        "pdf_bytes": 219134,
-        "text_epub_bytes": 77831,
+        "package_7z": "59 KB",
+        "epub_bytes": 3523486,
+        "pdf_bytes": 1686016,
+        "text_epub_bytes": 77836,
         "text_pdf_bytes": 219134,
-        "package_7z_bytes": 58840
+        "package_7z_bytes": 60591
     },
-    "illustration_count": 0,
+    "illustration_count": 13,
     "word_stats": {
         "story_word_count": 28966,
         "lore_word_count": 1691,
@@ -37,7 +37,7 @@
         "era_count": 4,
         "chapter_count": 9,
         "part_count": 13,
-        "illustration_count": 0,
+        "illustration_count": 13,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -46,14 +46,14 @@
             "era_num": 1,
             "era_title": "Book 1: Toby\u2019s 6th Grade",
             "era_url": "/raggiesoft-books/books/samantha/book-1-toby-s-6th-grade",
-            "illustration_count": 0,
+            "illustration_count": 6,
             "word_count": 16186,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: The Father and the Uncle (Sunday, July 12, 1998)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998",
-                    "illustration_count": 0,
+                    "illustration_count": 1,
                     "word_count": 2999,
                     "parts": [
                         {
@@ -66,7 +66,16 @@
                             "date": "1998-07-12",
                             "start_time": "14:40",
                             "location": "Interstate 81, Virginia & Fern Lake, Kentucky",
-                            "excerpt": "The suffocating heat of the car was absolute. I was shoved into the far corner of the backseat, my body rigid, my muscles locked in a constant, vibrating state of terror. In the front seats, Richard and\u2026"
+                            "excerpt": "The suffocating heat of the car was absolute. I was shoved into the far corner of the backseat, my body rigid, my muscles locked in a constant, vibrating state of terror. In the front seats, Richard and\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e001-c001-p001-payphone-breadcrumbs.jpg",
+                            "image_alt": "Outside a weathered red-brick rural Appalachian convenience store against green forested mountains on a sunny July 1998 afternoon, fourteen-year-old Samantha Mercer in a light-blue t-shirt and rectangular glasses urgently dials a wall-mounted metal payphone while looking vigilantly back over her shoulder toward a parked sedan.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e001-c001-p001-payphone-breadcrumbs.jpg",
+                                    "alt": "Outside a weathered red-brick rural Appalachian convenience store against green forested mountains on a sunny July 1998 afternoon, fourteen-year-old Samantha Mercer in a light-blue t-shirt and rectangular glasses urgently dials a wall-mounted metal payphone while looking vigilantly back over her shoulder toward a parked sedan."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 },
@@ -74,7 +83,7 @@
                     "chap_num": 2,
                     "chap_title": "Chapter 2: The Extraction (Monday, July 13, 1998)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998",
-                    "illustration_count": 0,
+                    "illustration_count": 4,
                     "word_count": 12382,
                     "parts": [
                         {
@@ -87,7 +96,16 @@
                             "date": "1998-07-13",
                             "start_time": "00:05",
                             "location": "Fern Lake, KY to Hampton Roads, VA (US-25E, US-58, I-81, & I-64)",
-                            "excerpt": "The heavy wooden door to the cellar shut with a sickening thud, permanently sealing my father and my uncle in the dark. I couldn't stop crying. The tears were blinding, burning my eyes and soaking my face. My\u2026"
+                            "excerpt": "The heavy wooden door to the cellar shut with a sickening thud, permanently sealing my father and my uncle in the dark. I couldn't stop crying. The tears were blinding, burning my eyes and soaking my face. My\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e001-c002-p001-hard-reset-billboard-sanctuary.jpg",
+                            "image_alt": "Inside a warm sedan traveling eastbound in the right-hand lane of Interstate 81 at pre-dawn in July 1998, Samantha Mercer wraps both arms protectively around twelve-year-old Toby in the backseat behind the broad-shouldered silhouettes of towering twins Abbey and Sarah Callahan as an illuminated billboard for The Stardust Engine glows above the right highway shoulder.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e001-c002-p001-hard-reset-billboard-sanctuary.jpg",
+                                    "alt": "Inside a warm sedan traveling eastbound in the right-hand lane of Interstate 81 at pre-dawn in July 1998, Samantha Mercer wraps both arms protectively around twelve-year-old Toby in the backseat behind the broad-shouldered silhouettes of towering twins Abbey and Sarah Callahan as an illuminated billboard for The Stardust Engine glows above the right highway shoulder."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 2,
@@ -99,7 +117,16 @@
                             "date": "1998-07-13",
                             "start_time": "09:45",
                             "location": "Virginia Beach, VA (Grandmother Eleanor's House)",
-                            "excerpt": "We emerged from the Hampton Roads Bridge-Tunnel, bursting out of the tiled, fluorescent descent and back into the gray, overcast daylight of the Norfolk side. The rain had completely stopped, leaving the coastal\u2026"
+                            "excerpt": "We emerged from the Hampton Roads Bridge-Tunnel, bursting out of the tiled, fluorescent descent and back into the gray, overcast daylight of the Norfolk side. The rain had completely stopped, leaving the coastal\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e001-c002-p002-living-room-mattress-fortress.jpg",
+                            "image_alt": "In soft morning light inside Grandmother Eleanor Whitmore's Virginia Beach living room, Toby and Samantha sleep safely in the center of two pushed-together queen mattresses under patchwork quilts while six-foot-four twins Abbey and Sarah Callahan keep watch on the outer edges and silver-haired Eleanor knits blue yarn in her wooden rocking chair.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e001-c002-p002-living-room-mattress-fortress.jpg",
+                                    "alt": "In soft morning light inside Grandmother Eleanor Whitmore's Virginia Beach living room, Toby and Samantha sleep safely in the center of two pushed-together queen mattresses under patchwork quilts while six-foot-four twins Abbey and Sarah Callahan keep watch on the outer edges and silver-haired Eleanor knits blue yarn in her wooden rocking chair."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 3,
@@ -111,7 +138,16 @@
                             "date": "1998-07-13",
                             "start_time": "19:30",
                             "location": "Virginia Beach, VA (Grandmother Eleanor's House & Emergency Trauma Unit)",
-                            "excerpt": "After the staggering amount of food we had just consumed, the house settled into a heavy, quiet lull. But Abbey and Sarah weren't built to simply sit still. Abbey pushed my custom manual wheelchair through the\u2026"
+                            "excerpt": "After the staggering amount of food we had just consumed, the house settled into a heavy, quiet lull. But Abbey and Sarah weren't built to simply sit still. Abbey pushed my custom manual wheelchair through the\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e001-c002-p003-garage-iron-sanctuary.jpg",
+                            "image_alt": "Inside the rubber-floored home garage weight room under shop lights, five-foot-five Samantha Mercer gently guides seated Toby's hand over a cloth to wipe down a flat bench while six-foot-four identical twins Abbey and Sarah Callahan wipe down cast-iron barbell plates behind them.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e001-c002-p003-garage-iron-sanctuary.jpg",
+                                    "alt": "Inside the rubber-floored home garage weight room under shop lights, five-foot-five Samantha Mercer gently guides seated Toby's hand over a cloth to wipe down a flat bench while six-foot-four identical twins Abbey and Sarah Callahan wipe down cast-iron barbell plates behind them."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 4,
@@ -123,7 +159,16 @@
                             "date": "1998-07-13",
                             "start_time": "23:30",
                             "location": "Virginia Beach, VA (Pediatric Trauma & Recovery Unit)",
-                            "excerpt": "Coming up from the twilight sedation was slow and heavy. There was no sudden jolt of awareness, just a gradual, soft return to the bright lights of the trauma bay. The first thing I noticed was the absolute\u2026"
+                            "excerpt": "Coming up from the twilight sedation was slow and heavy. There was no sudden jolt of awareness, just a gradual, soft return to the bright lights of the trauma bay. The first thing I noticed was the absolute\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e001-c002-p004-pediatric-recovery-perimeter.jpg",
+                            "image_alt": "In a softly lit pediatric recovery room at night, Toby rests comfortably propped on pillows under a warm blanket while Samantha holds his hand beside the bed, silver-haired Grandmother Eleanor Whitmore stands composed with her navy legal binder, and six-foot-four twins Abbey and Sarah Callahan stand sentry with arms crossed by the closed door.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e001-c002-p004-pediatric-recovery-perimeter.jpg",
+                                    "alt": "In a softly lit pediatric recovery room at night, Toby rests comfortably propped on pillows under a warm blanket while Samantha holds his hand beside the bed, silver-haired Grandmother Eleanor Whitmore stands composed with her navy legal binder, and six-foot-four twins Abbey and Sarah Callahan stand sentry with arms crossed by the closed door."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 },
@@ -131,7 +176,7 @@
                     "chap_num": 3,
                     "chap_title": "Chapter 3: The Night Watch (Tuesday, July 14, 1998)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-1-toby-s-6th-grade/chapter-3-the-night-watch-tuesday-july-14-1998",
-                    "illustration_count": 0,
+                    "illustration_count": 1,
                     "word_count": 805,
                     "parts": [
                         {
@@ -144,7 +189,16 @@
                             "date": "1998-07-14",
                             "start_time": "01:55",
                             "location": "Virginia Beach, VA (Pediatric Recovery Unit)",
-                            "excerpt": "The heavy, narcotic sleep was dreamless, acting as a thick chemical wall between my brain and the trauma of the day. As the heavy sedatives began to cycle through my system, the distant hum of the hospital\u2026"
+                            "excerpt": "The heavy, narcotic sleep was dreamless, acting as a thick chemical wall between my brain and the trauma of the day. As the heavy sedatives began to cycle through my system, the distant hum of the hospital\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e001-c003-p001-eleanor-night-watch.jpg",
+                            "image_alt": "In a dim two-o'clock-in-the-morning hospital room lit only by bedside monitor glow, silver-haired Grandmother Eleanor Whitmore leans calmly over the lowered bedrail placing both steady hands on Toby's blanket while an overnight nurse gently checks a pulse-oximeter clip on his finger.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e001-c003-p001-eleanor-night-watch.jpg",
+                                    "alt": "In a dim two-o'clock-in-the-morning hospital room lit only by bedside monitor glow, silver-haired Grandmother Eleanor Whitmore leans calmly over the lowered bedrail placing both steady hands on Toby's blanket while an overnight nurse gently checks a pulse-oximeter clip on his finger."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 }
@@ -154,14 +208,14 @@
             "era_num": 2,
             "era_title": "Book 2: Toby\u2019s 8th Grade Year",
             "era_url": "/raggiesoft-books/books/samantha/book-2-toby-s-8th-grade-year",
-            "illustration_count": 0,
+            "illustration_count": 4,
             "word_count": 6698,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: The Matrix Anomaly (Tuesday, April 25, 2000)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-2-toby-s-8th-grade-year/chapter-1-the-matrix-anomaly-tuesday-april-25-2000",
-                    "illustration_count": 0,
+                    "illustration_count": 1,
                     "word_count": 2688,
                     "parts": [
                         {
@@ -174,7 +228,16 @@
                             "date": "2000-04-25",
                             "start_time": "13:15",
                             "location": "Virginia Beach, VA (Morrison Middle School & Grandmother Eleanor's House)",
-                            "excerpt": "The intercom speaker mounted high on the cinderblock wall crackled. I felt the sharp burst of static in my teeth a split second before the administrative voice actually spoke. \"Pardon the interruption. Will\u2026"
+                            "excerpt": "The intercom speaker mounted high on the cinderblock wall crackled. I felt the sharp burst of static in my teeth a split second before the administrative voice actually spoke. \"Pardon the interruption. Will\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e002-c001-p001-morrison-dismissal-phalanx.jpg",
+                            "image_alt": "Outside the brick main entrance doors of Morrison Middle School during a sunny Spring 2000 afternoon dismissal, eighth-grade students with backpacks part respectfully on both sides of the concrete walkway as six-foot-four identical twins Abbey and Sarah Callahan guide fourteen-year-old Toby Mercer's manual wheelchair.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e002-c001-p001-morrison-dismissal-phalanx.jpg",
+                                    "alt": "Outside the brick main entrance doors of Morrison Middle School during a sunny Spring 2000 afternoon dismissal, eighth-grade students with backpacks part respectfully on both sides of the concrete walkway as six-foot-four identical twins Abbey and Sarah Callahan guide fourteen-year-old Toby Mercer's manual wheelchair."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 },
@@ -182,7 +245,7 @@
                     "chap_num": 2,
                     "chap_title": "Chapter 2: The Intent to Enroll (Friday, April 28, 2000)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-2-toby-s-8th-grade-year/chapter-2-the-intent-to-enroll-friday-april-28-2000",
-                    "illustration_count": 0,
+                    "illustration_count": 1,
                     "word_count": 778,
                     "parts": [
                         {
@@ -195,7 +258,16 @@
                             "date": "2000-04-28",
                             "start_time": "16:30",
                             "location": "Virginia Beach, VA (Grandmother Eleanor's House)",
-                            "excerpt": "Sarah walked through the front door, the heavy deadbolt immediately clicking shut behind her to secure the perimeter. In her massive hand, she held a small stack of Friday mail, dominated entirely by a thick\u2026"
+                            "excerpt": "Sarah walked through the front door, the heavy deadbolt immediately clicking shut behind her to secure the perimeter. In her massive hand, she held a small stack of Friday mail, dominated entirely by a thick\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e002-c002-p001-intent-to-enroll-no.jpg",
+                            "image_alt": "Around the sunlit wooden kitchen table in Virginia Beach, silver-haired Grandmother Eleanor Whitmore marks NO on the district Intent to Enroll form with her fountain pen beside a manila envelope and brochure while Toby sits in his wheelchair behind his lap-tray speech board with Samantha's hand on his shoulder, flanked by towering twins Abbey and Sarah Callahan.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e002-c002-p001-intent-to-enroll-no.jpg",
+                                    "alt": "Around the sunlit wooden kitchen table in Virginia Beach, silver-haired Grandmother Eleanor Whitmore marks NO on the district Intent to Enroll form with her fountain pen beside a manila envelope and brochure while Toby sits in his wheelchair behind his lap-tray speech board with Samantha's hand on his shoulder, flanked by towering twins Abbey and Sarah Callahan."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 },
@@ -203,7 +275,7 @@
                     "chap_num": 3,
                     "chap_title": "Chapter 3: The Bureaucratic Disbelief (Wednesday, May 3, 2000)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-2-toby-s-8th-grade-year/chapter-3-the-bureaucratic-disbelief-wednesday-may-3-2000",
-                    "illustration_count": 0,
+                    "illustration_count": 1,
                     "word_count": 581,
                     "parts": [
                         {
@@ -216,7 +288,16 @@
                             "date": "2000-05-03",
                             "start_time": "10:15",
                             "location": "Virginia Beach, VA (Grandmother Eleanor's House)",
-                            "excerpt": "The wall-mounted telephone in the kitchen rang, shattering the mid-morning quiet of the house. Abbey, who was at the counter prepping a massive caloric meal for herself and Sarah, wiped her hands on a towel and\u2026"
+                            "excerpt": "The wall-mounted telephone in the kitchen rang, shattering the mid-morning quiet of the house. Abbey, who was at the counter prepping a massive caloric meal for herself and Sarah, wiped her hands on a towel and\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e002-c003-p001-abbey-kitchen-wall-phone.jpg",
+                            "image_alt": "In the sunlit Virginia Beach kitchen, six-foot-four Abbey Callahan leans her broad shoulder against the doorway frame\u2014her head clearing the top lintel by inches\u2014speaking calmly into the corded wall telephone while her identical twin Sarah cooks sliced steak and bell peppers in two cast-iron skillets behind her.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e002-c003-p001-abbey-kitchen-wall-phone.jpg",
+                                    "alt": "In the sunlit Virginia Beach kitchen, six-foot-four Abbey Callahan leans her broad shoulder against the doorway frame\u2014her head clearing the top lintel by inches\u2014speaking calmly into the corded wall telephone while her identical twin Sarah cooks sliced steak and bell peppers in two cast-iron skillets behind her."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 },
@@ -224,7 +305,7 @@
                     "chap_num": 4,
                     "chap_title": "Chapter 4: The Morrison Stand-Off (Thursday, May 11, 2000)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000",
-                    "illustration_count": 0,
+                    "illustration_count": 1,
                     "word_count": 2651,
                     "parts": [
                         {
@@ -237,7 +318,16 @@
                             "date": "2000-05-11",
                             "start_time": "15:05",
                             "location": "Virginia Beach, VA (Morrison Middle School & Ocean Lakes High School)",
-                            "excerpt": "The final bell had rung twenty minutes ago. The chaotic tide of eighth graders had already washed out of the building, leaving the main lobby of Morrison Middle School echoing and mostly empty. I sat in my\u2026"
+                            "excerpt": "The final bell had rung twenty minutes ago. The chaotic tide of eighth graders had already washed out of the building, leaving the main lobby of Morrison Middle School echoing and mostly empty. I sat in my\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e002-c004-p001-morrison-conference-flagpole.jpg",
+                            "image_alt": "Inside a cinderblock conference room at Morrison Middle School, fourteen-year-old Toby Mercer sits in his wheelchair tapping his lap-tray speech board across the laminate table from three speechless school-district administrators in suits while Grandmother Eleanor Whitmore, Samantha, and six-foot-four twins Abbey and Sarah Callahan stand behind him in an unbroken five-person phalanx.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e002-c004-p001-morrison-conference-flagpole.jpg",
+                                    "alt": "Inside a cinderblock conference room at Morrison Middle School, fourteen-year-old Toby Mercer sits in his wheelchair tapping his lap-tray speech board across the laminate table from three speechless school-district administrators in suits while Grandmother Eleanor Whitmore, Samantha, and six-foot-four twins Abbey and Sarah Callahan stand behind him in an unbroken five-person phalanx."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 }
@@ -247,14 +337,14 @@
             "era_num": 3,
             "era_title": "Book 3: The Environmental Doctrine",
             "era_url": "/raggiesoft-books/books/samantha/book-3-the-environmental-doctrine",
-            "illustration_count": 0,
+            "illustration_count": 1,
             "word_count": 2265,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: The Cosmic Collapse (Tuesday, July 11, 2000)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-3-the-environmental-doctrine/chapter-1-the-cosmic-collapse-tuesday-july-11-2000",
-                    "illustration_count": 0,
+                    "illustration_count": 1,
                     "word_count": 2265,
                     "parts": [
                         {
@@ -267,7 +357,16 @@
                             "date": "2000-07-11",
                             "start_time": "10:15",
                             "location": "Virginia Beach, VA (Galaxy Fitness)",
-                            "excerpt": "We arrived in the sprawling asphalt of the strip mall parking lot. Abbey cut the engine of her sedan. I could feel the vibrations of the car fade, replaced immediately by the tight, familiar hum of my own locked\u2026"
+                            "excerpt": "We arrived in the sprawling asphalt of the strip mall parking lot. Abbey cut the engine of her sedan. I could feel the vibrations of the car fade, replaced immediately by the tight, familiar hum of my own locked\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e003-c001-p001-galaxy-fitness-floor-tour.jpg",
+                            "image_alt": "Inside the purple-and-yellow Galaxy Fitness strip-mall gym, five-foot-five Samantha Mercer pushes Toby's manual wheelchair while six-foot-four identical twins Abbey and Sarah Callahan look calmly down at a small rack of purple rubberized dumbbells beside a lanky young attendant holding a tour brochure.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e003-c001-p001-galaxy-fitness-floor-tour.jpg",
+                                    "alt": "Inside the purple-and-yellow Galaxy Fitness strip-mall gym, five-foot-five Samantha Mercer pushes Toby's manual wheelchair while six-foot-four identical twins Abbey and Sarah Callahan look calmly down at a small rack of purple rubberized dumbbells beside a lanky young attendant holding a tour brochure."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 }
@@ -277,14 +376,14 @@
             "era_num": 4,
             "era_title": "Book 4: Silent Whispers",
             "era_url": "/raggiesoft-books/books/samantha/book-4-silent-whispers",
-            "illustration_count": 0,
+            "illustration_count": 2,
             "word_count": 3817,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Zero-Eight-Hundred (Monday, August 13, 2001)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-4-silent-whispers/chapter-1-zero-eight-hundred-monday-august-13-2001",
-                    "illustration_count": 0,
+                    "illustration_count": 2,
                     "word_count": 3817,
                     "parts": [
                         {
@@ -297,7 +396,16 @@
                             "date": "2001-08-13",
                             "start_time": "07:30",
                             "location": "Northwood High School, Virginia Beach, VA (Band Room & Practice Field)",
-                            "excerpt": "The heavy trunk lid of Samantha's used sedan clicked open in the humid Virginia Beach morning, and the familiar metallic clack of my folding wheelchair frame locking into place cut cleanly through the cicada\u2026"
+                            "excerpt": "The heavy trunk lid of Samantha's used sedan clicked open in the humid Virginia Beach morning, and the familiar metallic clack of my folding wheelchair frame locking into place cut cleanly through the cicada\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e004-c001-p001-northwood-pit-captain-samantha-morning-2001.jpg",
+                            "image_alt": "Inside the Northwood High School band room on the morning of August 13, 2001 near the open rear double doors, seventeen-year-old Senior Pit Captain Samantha Mercer stands with her worn wooden clipboard beside copper timpani and fifteen-year-old Toby Mercer in his wheelchair at a lowered vibraphone, directing Michael Ragsdale, Rachel Ragsdale, and Ashley Raybourn beside their marimba and vibraphone.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e004-c001-p001-northwood-pit-captain-samantha-morning-2001.jpg",
+                                    "alt": "Inside the Northwood High School band room on the morning of August 13, 2001 near the open rear double doors, seventeen-year-old Senior Pit Captain Samantha Mercer stands with her worn wooden clipboard beside copper timpani and fifteen-year-old Toby Mercer in his wheelchair at a lowered vibraphone, directing Michael Ragsdale, Rachel Ragsdale, and Ashley Raybourn beside their marimba and vibraphone."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 2,
@@ -309,12 +417,21 @@
                             "date": "2001-08-13",
                             "start_time": "12:00",
                             "location": "Northwood High School & Rueger Street, Virginia Beach, VA",
-                            "excerpt": "The twelve o'clock whistle cleared the practice field in less than ninety seconds, sending forty sweaty drummers and color guard members bolting for parent minivans at the curb. Samantha and I followed our own\u2026"
+                            "excerpt": "The twelve o'clock whistle cleared the practice field in less than ninety seconds, sending forty sweaty drummers and color guard members bolting for parent minivans at the curb. Samantha and I followed our own\u2026",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e004-c001-p002-northwood-pit-captain-samantha-muscle-memory-2001.jpg",
+                            "image_alt": "On the sunny green grass front sideline of the Northwood High School marching band practice field on August 13, 2001, Senior Pit Captain Samantha Mercer adjusts her rectangular glasses with her clipboard under one arm while pointing out marimba spatial geometry to freshman Rachel Ragsdale alongside Michael Ragsdale, Ashley Raybourn, and Toby Mercer seated in his wheelchair at his lowered vibraphone.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e004-c001-p002-northwood-pit-captain-samantha-muscle-memory-2001.jpg",
+                                    "alt": "On the sunny green grass front sideline of the Northwood High School marching band practice field on August 13, 2001, Senior Pit Captain Samantha Mercer adjusts her rectangular glasses with her clipboard under one arm while pointing out marimba spatial geometry to freshman Rachel Ragsdale alongside Michael Ragsdale, Ashley Raybourn, and Toby Mercer seated in his wheelchair at his lowered vibraphone."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 }
             ]
         }
     ],
-    "content_revision": "11c64f0aff09"
+    "content_revision": "3a12cfbfc007"
 }
