@@ -4,11 +4,13 @@
     "series_theme": "",
     "library": "ocean-view-archives",
     "earthly_books": [],
+    "great_beyond_books": [],
     "series_short_description": "Follow Drew and his twin sister Maggie as they summon the enduring strength to rebuild life after the Dojang.",
     "series_description": "Welcome to Drew's story. This narrative explores the life of Drew, his twin sister Maggie, and the profound, enduring strength it takes to navigate a world forever changed by the events of the Dojang.",
     "series_description_long": "---\ntitle: \"The Drew Narrative\"\ndate: \"2026-10-07\"\n---\nWelcome to Drew's story. This narrative explores the life of Drew, his twin sister Maggie, and the profound, enduring strength it takes to navigate a world forever changed by the events of the Dojang.\n\n",
     "series_image": "/raggiesoft-books/images/covers/2x3/drew.jpg",
     "next_series_url": "",
+    "next_series_text": "",
     "ebook_sizes": {
         "epub": "72 KB",
         "pdf": "201 KB",
@@ -19,7 +21,7 @@
         "pdf_bytes": 206039,
         "text_epub_bytes": 74019,
         "text_pdf_bytes": 206039,
-        "package_7z_bytes": 57834
+        "package_7z_bytes": 57838
     },
     "illustration_count": 0,
     "word_stats": {
@@ -493,5 +495,5 @@
             ]
         }
     ],
-    "content_revision": "0c945b08eeb8"
+    "content_revision": "8df77e2b1afb"
 }

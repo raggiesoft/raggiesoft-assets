@@ -4,11 +4,13 @@
     "series_theme": "",
     "library": "ocean-view-archives",
     "earthly_books": [],
+    "great_beyond_books": [],
     "series_short_description": "An epic fantasy saga set in a world of twin suns, ancient magic, and the endless struggle between Order and Chaos.",
     "series_description": "Welcome to the world of Aethel, an epic fantasy saga where twin suns illuminate a continent fractured by ancient magic and modern political intrigue. As the fragile balance between Order and Chaos is threatened, unlikely heroes must rise to secure the legendary Silver Gauntlet. This series explores vast kingdoms, intricate magic systems, and the deeply human cost of war and destiny.",
     "series_description_long": "---\ntitle: \"Aethel\"\n---\nWelcome to the world of Aethel, an epic fantasy saga where twin suns illuminate a continent fractured by ancient magic and modern political intrigue. As the fragile balance between Order and Chaos is threatened, unlikely heroes must rise to secure the legendary Silver Gauntlet. This series explores vast kingdoms, intricate magic systems, and the deeply human cost of war and destiny.",
     "series_image": "/raggiesoft-books/images/covers/2x3/aethel.jpg",
     "next_series_url": "",
+    "next_series_text": "",
     "ebook_sizes": {
         "epub": "295 KB",
         "pdf": "838 KB",
@@ -19,7 +21,7 @@
         "pdf_bytes": 858099,
         "text_epub_bytes": 301659,
         "text_pdf_bytes": 858099,
-        "package_7z_bytes": 228970
+        "package_7z_bytes": 228978
     },
     "illustration_count": 0,
     "word_stats": {
@@ -520,5 +522,5 @@
             ]
         }
     ],
-    "content_revision": "225403a4ec30"
+    "content_revision": "5bdfa7ea62e7"
 }

@@ -252,34 +252,6 @@
                     ]
                 }
             ]
-        },
-        {
-            "id": "border-shelf-edition-2057",
-            "trigger_part": "e019/c001/p003.md",
-            "kicker": "Final Story Crossroads • Two Unmarked Copies Straddling the Border Line",
-            "title": "Pull a Copy From the Split-Nation Library Shelf: United States Edition or Canadian Edition?",
-            "prompt": "Just like the split-nation library on Rue Canusa straddling Derby Line, Vermont and Stanstead, Québec—where two identical, unmarked editions of Beyond Words sit side by side without telling you which is which—which side of the black line gets the very last word of eternity?",
-            "options": [
-                {
-                    "id": "united-states-edition-beanie",
-                    "label": "Open the United States Edition (South of the Line — 'Beanie')",
-                    "subtitle": "Read the American edition where Alex pulls the red-and-white knit hat onto his head, Megan stands in Bostonian solidarity, and 'beanie' holds the final word for all eternity.",
-                    "source_type": "paths_dir",
-                    "source_dir": "paths/united-states-edition-beanie",
-                    "entry_part": "paths/united-states-edition-beanie/e019/c001/p004.md",
-                    "forbidden_terms": [
-                        "here in Canada, it was, and always will be, a toque"
-                    ]
-                },
-                {
-                    "id": "canadian-edition-toque",
-                    "label": "Open the Canadian Edition (North of the Line — 'Toque')",
-                    "subtitle": "Read the Canadian edition where—even after Alex and Megan outvote Chloé two-to-one—the narrator sets the record straight north of the 45th Parallel one last time.",
-                    "source_type": "inline_continuation",
-                    "entry_part": "e019/c001/p004.md",
-                    "forbidden_terms": []
-                }
-            ]
         }
     ]
 }

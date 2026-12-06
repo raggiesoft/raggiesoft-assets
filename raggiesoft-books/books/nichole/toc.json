@@ -4,28 +4,36 @@
     "series_theme": "",
     "library": "story-crossroads",
     "earthly_books": [],
+    "great_beyond_books": [
+        {
+            "slug": "harbor-line-bennetts",
+            "title": "Harbor Line",
+            "relationship": "Continue Patrick & Nichole's Journey in The Harbor Quarter"
+        }
+    ],
     "series_short_description": "An unbreakable Story Crossroads chronicle of twins Nichole and Patrick Bennett\u2014the indivisible Bennett Machine.",
     "series_description": "A sixty-eight-year Story Crossroads interactive novel chronicling fraternal twins Nichole and Patrick Bennett\u2014the indivisible two-person operating unit known as the Bennett Machine. Across every single route on the map, Patrick and Nichole never separate: from childhood summers on Sherry and Aunt Carol's Shenandoah Valley farm to five life-shaping Crossroads combining full regional life horizons (Shenandoah Valley University on the Annex farm, Virginia Dominion University from Delaney Street, or Aunt Carol's step-free Raritan State condo) with Rhode Island diamond reconvergences (thirty-eight lively years in Uncle Mark's Portsmouth Fortress and turning Patrick's 1995 cutting-board keyboard into the global Cornerstone Voice tablet app).",
     "series_description_long": "---\ntitle: \"Nichole\"\n---\nA sixty-eight-year **RaggieSoft Story Crossroads** interactive novel chronicling fraternal twins Nichole and Patrick Bennett\u2014the indivisible two-person operating unit known as *The Bennett Machine*. Bound by one unbreakable rule across every branch on the map\u2014**Patrick and Nichole never, ever separate**\u2014you guide where and how their lifelong stronghold takes root across five Crossroads signposts: planting home permanently on Sherry\u2019s Shenandoah Valley farm thirty minutes south of Shenandoah Valley University, claiming Virginia Dominion University as local Tidewater commuters from Delaney Street, teaming up with Aunt Carol in a step-free New Brunswick garden condo at Raritan State, keeping Uncle Mark\u2019s adapted Portsmouth Fortress full of family life for thirty-eight years, and transforming ten-year-old Patrick\u2019s scratched black cutting-board keyboard into *Cornerstone Voice* for non-speaking children around the world.\n",
     "series_image": "/raggiesoft-books/images/covers/2x3/nichole.jpg",
-    "next_series_url": "",
+    "next_series_url": "/raggiesoft-books/books/harbor-line-bennetts",
+    "next_series_text": "Continue in Harbor Line",
     "ebook_sizes": {
         "epub": "12.1 MB",
         "pdf": "16.2 MB",
-        "text_epub": "519 KB",
+        "text_epub": "520 KB",
         "text_pdf": "1.4 MB",
         "package_7z": "367 KB",
-        "epub_bytes": 12723285,
-        "pdf_bytes": 17001644,
-        "text_epub_bytes": 531746,
-        "text_pdf_bytes": 1416882,
-        "package_7z_bytes": 376109
+        "epub_bytes": 12723662,
+        "pdf_bytes": 17002532,
+        "text_epub_bytes": 532120,
+        "text_pdf_bytes": 1417785,
+        "package_7z_bytes": 376275
     },
     "illustration_count": 40,
     "word_stats": {
-        "story_word_count": 200707,
+        "story_word_count": 200775,
         "lore_word_count": 242,
-        "combined_word_count": 200949,
+        "combined_word_count": 201017,
         "story_page_count": 730,
         "combined_page_count": 731,
         "reading_hours": 13.4,
@@ -1734,21 +1742,21 @@
             "era_title": "The End",
             "era_url": "/raggiesoft-books/books/nichole/the-end",
             "illustration_count": 1,
-            "word_count": 1762,
+            "word_count": 1779,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "The Synchronized Shutdown",
                     "chap_url": "/raggiesoft-books/books/nichole/the-end/the-synchronized-shutdown",
                     "illustration_count": 1,
-                    "word_count": 1762,
+                    "word_count": 1779,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Master Suite & The Legacy",
                             "file_path": "e013/c001/p001.md",
                             "url": "/nichole/the-end/the-synchronized-shutdown/the-master-suite-the-legacy",
-                            "word_count": 1762,
+                            "word_count": 1779,
                             "reading_minutes": 8,
                             "date": "2058-02-14",
                             "start_time": "21:00",
@@ -1798,7 +1806,7 @@
                         "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                     },
                     "part_count": 3,
-                    "word_count": 2258,
+                    "word_count": 2275,
                     "reading_minutes": 10,
                     "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg"
                 },
@@ -1842,7 +1850,7 @@
                         "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
                     },
                     "part_count": 3,
-                    "word_count": 1438,
+                    "word_count": 1455,
                     "reading_minutes": 6,
                     "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
                 },
@@ -1889,7 +1897,7 @@
                         "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
                     },
                     "part_count": 3,
-                    "word_count": 1512,
+                    "word_count": 1529,
                     "reading_minutes": 7,
                     "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
                 },
@@ -1998,7 +2006,7 @@
                         "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
                     },
                     "part_count": 3,
-                    "word_count": 4019,
+                    "word_count": 4036,
                     "reading_minutes": 17,
                     "image": "/raggiesoft-books/images/scenes/nichole/e012-c002-p001-portsmouth-shared-breath.jpg"
                 }
@@ -2723,7 +2731,7 @@
                 "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
             },
             "part_count": 3,
-            "word_count": 2258,
+            "word_count": 2275,
             "reading_minutes": 10,
             "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg",
             "eras": [
@@ -2850,21 +2858,21 @@
                     "era_title": "Blue Ridge Twilight: Fifty-Five Years on the Farm",
                     "era_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm",
                     "illustration_count": 2,
-                    "word_count": 637,
+                    "word_count": 654,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Cedar Barn & The Clover Horizon",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm/the-cedar-barn-the-clover-horizon",
                             "illustration_count": 2,
-                            "word_count": 637,
+                            "word_count": 654,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Blue Ridge Twilight & The Clover Horizon",
                                     "file_path": "paths/shenandoah-farm-and-svu/e012/c001/p001.md",
                                     "url": "/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm/the-cedar-barn-the-clover-horizon/blue-ridge-twilight-the-clover-horizon",
-                                    "word_count": 637,
+                                    "word_count": 654,
                                     "reading_minutes": 3,
                                     "path_id": "shenandoah-farm-and-svu",
                                     "date": "2058-02-14",
@@ -3040,7 +3048,7 @@
                 "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
             },
             "part_count": 3,
-            "word_count": 1438,
+            "word_count": 1455,
             "reading_minutes": 6,
             "image": "/raggiesoft-books/images/covers/og/nichole.jpg",
             "eras": [
@@ -3139,21 +3147,21 @@
                     "era_title": "Chesapeake Breeze: Fifty-Five Years by the Bay",
                     "era_url": "/raggiesoft-books/books/nichole/paths/claim-vdu-delaney-stronghold/chesapeake-breeze-fifty-five-years-by-the-bay",
                     "illustration_count": 0,
-                    "word_count": 477,
+                    "word_count": 494,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Shore Drive Sanctuary & Valentine's Tide",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/claim-vdu-delaney-stronghold/chesapeake-breeze-fifty-five-years-by-the-bay/shore-drive-sanctuary-valentine-s-tide",
                             "illustration_count": 0,
-                            "word_count": 477,
+                            "word_count": 494,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Chesapeake Breeze & The Delaney Harbor",
                                     "file_path": "paths/claim-vdu-delaney-stronghold/e012/c001/p001.md",
                                     "url": "/nichole/paths/claim-vdu-delaney-stronghold/chesapeake-breeze-fifty-five-years-by-the-bay/shore-drive-sanctuary-valentine-s-tide/chesapeake-breeze-the-delaney-harbor",
-                                    "word_count": 477,
+                                    "word_count": 494,
                                     "reading_minutes": 2,
                                     "path_id": "claim-vdu-delaney-stronghold",
                                     "date": "2058-02-14",
@@ -3398,7 +3406,7 @@
                 "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
             },
             "part_count": 3,
-            "word_count": 1512,
+            "word_count": 1529,
             "reading_minutes": 7,
             "image": "/raggiesoft-books/images/covers/og/nichole.jpg",
             "eras": [
@@ -3503,22 +3511,22 @@
                     "era_title": "Raritan Esplanade: Fifty-Five Years on the Corridor",
                     "era_url": "/raggiesoft-books/books/nichole/paths/accept-carol-raritan-condo/raritan-esplanade-fifty-five-years-on-the-corridor",
                     "illustration_count": 0,
-                    "word_count": 493,
+                    "word_count": 510,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Garden Courtyard & Valentine's Dusk",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/accept-carol-raritan-condo/raritan-esplanade-fifty-five-years-on-the-corridor/garden-courtyard-valentine-s-dusk",
                             "illustration_count": 0,
-                            "word_count": 493,
+                            "word_count": 510,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Northeast Corridor & The Garden Courtyard",
                                     "file_path": "paths/accept-carol-raritan-condo/e012/c001/p001.md",
                                     "url": "/nichole/paths/accept-carol-raritan-condo/raritan-esplanade-fifty-five-years-on-the-corridor/garden-courtyard-valentine-s-dusk/northeast-corridor-the-garden-courtyard",
-                                    "word_count": 493,
-                                    "reading_minutes": 2,
+                                    "word_count": 510,
+                                    "reading_minutes": 3,
                                     "path_id": "accept-carol-raritan-condo",
                                     "date": "2058-02-14",
                                     "start_time": "21:00",
@@ -5163,21 +5171,21 @@
                     "era_title": "The End",
                     "era_url": "/raggiesoft-books/books/nichole/the-end#rejoin-launch-cornerstone-voice-app",
                     "illustration_count": 1,
-                    "word_count": 1762,
+                    "word_count": 1779,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Synchronized Shutdown",
                             "chap_url": "/raggiesoft-books/books/nichole/the-end/the-synchronized-shutdown",
                             "illustration_count": 1,
-                            "word_count": 1762,
+                            "word_count": 1779,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Master Suite & The Legacy",
                                     "file_path": "e013/c001/p001.md",
                                     "url": "/nichole/the-end/the-synchronized-shutdown/the-master-suite-the-legacy",
-                                    "word_count": 1762,
+                                    "word_count": 1779,
                                     "reading_minutes": 8,
                                     "date": "2058-02-14",
                                     "start_time": "21:00",
@@ -5211,7 +5219,7 @@
                 "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
             },
             "part_count": 3,
-            "word_count": 4019,
+            "word_count": 4036,
             "reading_minutes": 17,
             "image": "/raggiesoft-books/images/scenes/nichole/e012-c002-p001-portsmouth-shared-breath.jpg",
             "eras": [
@@ -5280,21 +5288,21 @@
                     "era_title": "The End",
                     "era_url": "/raggiesoft-books/books/nichole/the-end",
                     "illustration_count": 1,
-                    "word_count": 1762,
+                    "word_count": 1779,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Synchronized Shutdown",
                             "chap_url": "/raggiesoft-books/books/nichole/the-end/the-synchronized-shutdown",
                             "illustration_count": 1,
-                            "word_count": 1762,
+                            "word_count": 1779,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Master Suite & The Legacy",
                                     "file_path": "e013/c001/p001.md",
                                     "url": "/nichole/the-end/the-synchronized-shutdown/the-master-suite-the-legacy",
-                                    "word_count": 1762,
+                                    "word_count": 1779,
                                     "reading_minutes": 8,
                                     "date": "2058-02-14",
                                     "start_time": "21:00",
@@ -6028,7 +6036,7 @@
                 "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
             },
             "part_count": 3,
-            "word_count": 2258,
+            "word_count": 2275,
             "reading_minutes": 10,
             "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg",
             "eras": [
@@ -6155,21 +6163,21 @@
                     "era_title": "Blue Ridge Twilight: Fifty-Five Years on the Farm",
                     "era_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm",
                     "illustration_count": 2,
-                    "word_count": 637,
+                    "word_count": 654,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Cedar Barn & The Clover Horizon",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm/the-cedar-barn-the-clover-horizon",
                             "illustration_count": 2,
-                            "word_count": 637,
+                            "word_count": 654,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Blue Ridge Twilight & The Clover Horizon",
                                     "file_path": "paths/shenandoah-farm-and-svu/e012/c001/p001.md",
                                     "url": "/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm/the-cedar-barn-the-clover-horizon/blue-ridge-twilight-the-clover-horizon",
-                                    "word_count": 637,
+                                    "word_count": 654,
                                     "reading_minutes": 3,
                                     "path_id": "shenandoah-farm-and-svu",
                                     "date": "2058-02-14",
@@ -6345,7 +6353,7 @@
                 "vdu-tidewater-homefront-2003": "claim-vdu-delaney-stronghold"
             },
             "part_count": 3,
-            "word_count": 1438,
+            "word_count": 1455,
             "reading_minutes": 6,
             "image": "/raggiesoft-books/images/covers/og/nichole.jpg",
             "eras": [
@@ -6444,21 +6452,21 @@
                     "era_title": "Chesapeake Breeze: Fifty-Five Years by the Bay",
                     "era_url": "/raggiesoft-books/books/nichole/paths/claim-vdu-delaney-stronghold/chesapeake-breeze-fifty-five-years-by-the-bay",
                     "illustration_count": 0,
-                    "word_count": 477,
+                    "word_count": 494,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Shore Drive Sanctuary & Valentine's Tide",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/claim-vdu-delaney-stronghold/chesapeake-breeze-fifty-five-years-by-the-bay/shore-drive-sanctuary-valentine-s-tide",
                             "illustration_count": 0,
-                            "word_count": 477,
+                            "word_count": 494,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Chesapeake Breeze & The Delaney Harbor",
                                     "file_path": "paths/claim-vdu-delaney-stronghold/e012/c001/p001.md",
                                     "url": "/nichole/paths/claim-vdu-delaney-stronghold/chesapeake-breeze-fifty-five-years-by-the-bay/shore-drive-sanctuary-valentine-s-tide/chesapeake-breeze-the-delaney-harbor",
-                                    "word_count": 477,
+                                    "word_count": 494,
                                     "reading_minutes": 2,
                                     "path_id": "claim-vdu-delaney-stronghold",
                                     "date": "2058-02-14",
@@ -6703,7 +6711,7 @@
                 "route-18-diner-aunt-carol-2003": "accept-carol-raritan-condo"
             },
             "part_count": 3,
-            "word_count": 1512,
+            "word_count": 1529,
             "reading_minutes": 7,
             "image": "/raggiesoft-books/images/covers/og/nichole.jpg",
             "eras": [
@@ -6808,22 +6816,22 @@
                     "era_title": "Raritan Esplanade: Fifty-Five Years on the Corridor",
                     "era_url": "/raggiesoft-books/books/nichole/paths/accept-carol-raritan-condo/raritan-esplanade-fifty-five-years-on-the-corridor",
                     "illustration_count": 0,
-                    "word_count": 493,
+                    "word_count": 510,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "Garden Courtyard & Valentine's Dusk",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/accept-carol-raritan-condo/raritan-esplanade-fifty-five-years-on-the-corridor/garden-courtyard-valentine-s-dusk",
                             "illustration_count": 0,
-                            "word_count": 493,
+                            "word_count": 510,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Northeast Corridor & The Garden Courtyard",
                                     "file_path": "paths/accept-carol-raritan-condo/e012/c001/p001.md",
                                     "url": "/nichole/paths/accept-carol-raritan-condo/raritan-esplanade-fifty-five-years-on-the-corridor/garden-courtyard-valentine-s-dusk/northeast-corridor-the-garden-courtyard",
-                                    "word_count": 493,
-                                    "reading_minutes": 2,
+                                    "word_count": 510,
+                                    "reading_minutes": 3,
                                     "path_id": "accept-carol-raritan-condo",
                                     "date": "2058-02-14",
                                     "start_time": "21:00",
@@ -8468,21 +8476,21 @@
                     "era_title": "The End",
                     "era_url": "/raggiesoft-books/books/nichole/the-end#rejoin-launch-cornerstone-voice-app",
                     "illustration_count": 1,
-                    "word_count": 1762,
+                    "word_count": 1779,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Synchronized Shutdown",
                             "chap_url": "/raggiesoft-books/books/nichole/the-end/the-synchronized-shutdown",
                             "illustration_count": 1,
-                            "word_count": 1762,
+                            "word_count": 1779,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Master Suite & The Legacy",
                                     "file_path": "e013/c001/p001.md",
                                     "url": "/nichole/the-end/the-synchronized-shutdown/the-master-suite-the-legacy",
-                                    "word_count": 1762,
+                                    "word_count": 1779,
                                     "reading_minutes": 8,
                                     "date": "2058-02-14",
                                     "start_time": "21:00",
@@ -8516,7 +8524,7 @@
                 "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
             },
             "part_count": 3,
-            "word_count": 4019,
+            "word_count": 4036,
             "reading_minutes": 17,
             "image": "/raggiesoft-books/images/scenes/nichole/e012-c002-p001-portsmouth-shared-breath.jpg",
             "eras": [
@@ -8585,21 +8593,21 @@
                     "era_title": "The End",
                     "era_url": "/raggiesoft-books/books/nichole/the-end",
                     "illustration_count": 1,
-                    "word_count": 1762,
+                    "word_count": 1779,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Synchronized Shutdown",
                             "chap_url": "/raggiesoft-books/books/nichole/the-end/the-synchronized-shutdown",
                             "illustration_count": 1,
-                            "word_count": 1762,
+                            "word_count": 1779,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Master Suite & The Legacy",
                                     "file_path": "e013/c001/p001.md",
                                     "url": "/nichole/the-end/the-synchronized-shutdown/the-master-suite-the-legacy",
-                                    "word_count": 1762,
+                                    "word_count": 1779,
                                     "reading_minutes": 8,
                                     "date": "2058-02-14",
                                     "start_time": "21:00",
@@ -8630,5 +8638,5 @@
             ]
         }
     },
-    "content_revision": "8710c3d7174e"
+    "content_revision": "416ae3e5438c"
 }

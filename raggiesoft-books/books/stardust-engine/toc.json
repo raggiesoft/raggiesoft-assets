@@ -4,11 +4,13 @@
     "series_theme": "",
     "library": "ocean-view-archives",
     "earthly_books": [],
+    "great_beyond_books": [],
     "series_short_description": "The forty-year rock-opera chronicle of The Stardust Engine (1978\u20132018), told through guitarist Ryan O'Connell's eyes.",
     "series_description": "The forty-year story of The Stardust Engine (1978\u20132018), told in third-person limited perspective through the eyes of lead guitarist Ryan O'Connell\u2014from the sonic frequencies of Blacksburg High School and Aunt Martha Wright's farmhouse on Progress Street NE, through the 1990 highway crash at Mile Marker 98 and the 1992 Friction catastrophe in Los Angeles, to the 2016 homecoming concert inside The Crucible and the 2018 Nine-Figure Refusal.",
     "series_description_long": "",
     "series_image": "/raggiesoft-books/images/covers/2x3/stardust-engine.jpg",
     "next_series_url": "",
+    "next_series_text": "",
     "ebook_sizes": {
         "epub": "17.1 MB",
         "pdf": "18.7 MB",
@@ -19,7 +21,7 @@
         "pdf_bytes": 19649287,
         "text_epub_bytes": 184651,
         "text_pdf_bytes": 533389,
-        "package_7z_bytes": 142510
+        "package_7z_bytes": 142520
     },
     "illustration_count": 25,
     "word_stats": {
@@ -1136,5 +1138,5 @@
             ]
         }
     ],
-    "content_revision": "8a11a0891185"
+    "content_revision": "bc3dc913e43c"
 }

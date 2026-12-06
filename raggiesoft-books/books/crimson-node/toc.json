@@ -4,11 +4,13 @@
     "series_theme": "",
     "library": "ocean-view-archives",
     "earthly_books": [],
+    "great_beyond_books": [],
     "series_short_description": "A gripping sci-fi thriller of corporate espionage, underground hacking, and the mysterious Crimson Node.",
     "series_description": "Dive into the dark, pulsating heart of the digital underground with Crimson Node. This gripping narrative explores the dangerous world of corporate espionage, high-stakes hacking, and the terrifying implications of a mysterious project known only as the Crimson Node. It's a thrilling ride through a world where data is the ultimate weapon.",
     "series_description_long": "---\ntitle: \"Crimson Node\"\n---\nDive into the dark, pulsating heart of the digital underground with *Crimson Node*. This gripping narrative explores the dangerous world of corporate espionage, high-stakes hacking, and the terrifying implications of a mysterious project known only as the Crimson Node. It's a thrilling ride through a world where data is the ultimate weapon.",
     "series_image": "/raggiesoft-books/images/covers/2x3/crimson-node.jpg",
     "next_series_url": "",
+    "next_series_text": "",
     "ebook_sizes": {
         "epub": "20 MB",
         "pdf": "20.2 MB",
@@ -19,7 +21,7 @@
         "pdf_bytes": 21143357,
         "text_epub_bytes": 55608,
         "text_pdf_bytes": 168226,
-        "package_7z_bytes": 45172
+        "package_7z_bytes": 45188
     },
     "illustration_count": 9,
     "word_stats": {
@@ -306,5 +308,5 @@
             ]
         }
     ],
-    "content_revision": "b3b9cbe7cd79"
+    "content_revision": "effac6264db3"
 }
