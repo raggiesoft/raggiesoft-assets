@@ -1,4 +1,4 @@
 ---
 title: "Samantha"
 ---
-*Samantha* begins with a terrifying July 1997 abduction across the Appalachian Mountains and unfolds into a story of unbreakable sibling devotion and fiercely guarded sanctuary. When Samantha Mercer refuses to let her younger brother Toby be taken alone, she leaves a desperate trail of payphone breadcrumbs that brings their towering maternal cousins Abbey and Sarah Callahan crashing through the storm—forging an impenetrable Virginia Beach matriarchy with Grandmother Eleanor Whitmore that follows Samantha and Toby all the way to the Northwood High School front ensemble.
+*Samantha* begins with a terrifying July 1998 abduction across the Appalachian Mountains and unfolds into a story of unbreakable sibling devotion and fiercely guarded sanctuary. When Samantha Mercer refuses to let her younger brother Toby be taken alone, she leaves a desperate trail of payphone breadcrumbs that brings their towering maternal cousins Abbey and Sarah Callahan crashing through the storm—forging an impenetrable Virginia Beach matriarchy with Grandmother Eleanor Whitmore that follows Samantha and Toby all the way to the Northwood High School front ensemble.

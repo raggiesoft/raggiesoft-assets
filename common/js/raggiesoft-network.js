@@ -380,7 +380,7 @@
       id: 'story-crossroads',
       name: 'RaggieSoft Story Crossroads',
       href: 'https://crossroads.raggiesoft.com',
-      pathPrefix: '/crossroads',
+      pathPrefix: '/story-crossroads',
       icon: '🧭'
     },
     {
