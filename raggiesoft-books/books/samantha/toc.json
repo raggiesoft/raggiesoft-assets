@@ -21,15 +21,15 @@
         "pdf_bytes": 2215784,
         "text_epub_bytes": 77836,
         "text_pdf_bytes": 219134,
-        "package_7z_bytes": 63336
+        "package_7z_bytes": 63326
     },
     "illustration_count": 18,
     "word_stats": {
         "story_word_count": 28966,
-        "lore_word_count": 4610,
-        "combined_word_count": 33576,
+        "lore_word_count": 4850,
+        "combined_word_count": 33816,
         "story_page_count": 105,
-        "combined_page_count": 122,
+        "combined_page_count": 123,
         "reading_hours": 1.9,
         "reading_minutes": 116,
         "novel_equivalent": 0.3,
@@ -57,8 +57,8 @@
             "part_count": 13,
             "backstage_count": 2,
             "stop_count": 15,
-            "word_count": 31351,
-            "reading_minutes": 126,
+            "word_count": 31591,
+            "reading_minutes": 127,
             "reading_hours": 2.1,
             "stops": [
                 {
@@ -96,8 +96,8 @@
                     "image": "/raggiesoft-books/images/scenes/samantha/e001-c001-p001-cellar-two-by-four-snap.jpg",
                     "url": "https://backstage.raggiesoft.com/books/samantha/zero-fulcrum-torque-and-the-fern-lake-cellar/",
                     "arc_url": "/samantha/book-1-toby-s-6th-grade/chapter-1-the-father-and-the-uncle-sunday-july-12-1998/the-father-and-the-uncle?arc=rueger-street-fortress-and-northwood-pit",
-                    "word_count": 1166,
-                    "reading_minutes": 5
+                    "word_count": 1406,
+                    "reading_minutes": 6
                 },
                 {
                     "stop_num": 3,
@@ -761,5 +761,5 @@
             ]
         }
     ],
-    "content_revision": "9ae877b129e7"
+    "content_revision": "8eca41dfb628"
 }
