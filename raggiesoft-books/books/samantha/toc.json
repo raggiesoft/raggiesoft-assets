@@ -10,18 +10,18 @@
     "series_image": "/raggiesoft-books/images/covers/2x3/samantha.jpg",
     "next_series_url": "",
     "ebook_sizes": {
-        "epub": "3.6 MB",
-        "pdf": "1.7 MB",
+        "epub": "4.6 MB",
+        "pdf": "2.1 MB",
         "text_epub": "76 KB",
         "text_pdf": "214 KB",
-        "package_7z": "59 KB",
-        "epub_bytes": 3765194,
-        "pdf_bytes": 1785021,
+        "package_7z": "60 KB",
+        "epub_bytes": 4798589,
+        "pdf_bytes": 2205995,
         "text_epub_bytes": 77834,
         "text_pdf_bytes": 219134,
-        "package_7z_bytes": 60798
+        "package_7z_bytes": 61470
     },
-    "illustration_count": 14,
+    "illustration_count": 18,
     "word_stats": {
         "story_word_count": 28966,
         "lore_word_count": 1691,
@@ -37,7 +37,7 @@
         "era_count": 4,
         "chapter_count": 9,
         "part_count": 13,
-        "illustration_count": 14,
+        "illustration_count": 18,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -46,7 +46,7 @@
             "era_num": 1,
             "era_title": "Book 1: Toby\u2019s 6th Grade",
             "era_url": "/raggiesoft-books/books/samantha/book-1-toby-s-6th-grade",
-            "illustration_count": 7,
+            "illustration_count": 11,
             "word_count": 16186,
             "chapters": [
                 {
@@ -87,7 +87,7 @@
                     "chap_num": 2,
                     "chap_title": "Chapter 2: The Extraction (Monday, July 13, 1998)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-1-toby-s-6th-grade/chapter-2-the-extraction-monday-july-13-1998",
-                    "illustration_count": 4,
+                    "illustration_count": 8,
                     "word_count": 12382,
                     "parts": [
                         {
@@ -101,15 +101,31 @@
                             "start_time": "00:05",
                             "location": "Fern Lake, KY to Hampton Roads, VA (US-25E, US-58, I-81, & I-64)",
                             "excerpt": "The heavy wooden door to the cellar shut with a sickening thud, permanently sealing my father and my uncle in the dark. I couldn't stop crying. The tears were blinding, burning my eyes and soaking my face. My\u2026",
-                            "image": "/raggiesoft-books/images/scenes/samantha/e001-c002-p001-hard-reset-billboard-sanctuary.jpg",
-                            "image_alt": "Inside a warm sedan traveling eastbound in the right-hand lane of Interstate 81 at pre-dawn in July 1998, Samantha Mercer wraps both arms protectively around twelve-year-old Toby in the backseat behind the broad-shouldered silhouettes of towering twins Abbey and Sarah Callahan as an illuminated billboard for The Stardust Engine glows above the right highway shoulder.",
+                            "image": "/raggiesoft-books/images/scenes/samantha/e001-c002-p001-midnight-storm-departure.jpg",
+                            "image_alt": "Seen through the rain-streaked windshield of a four-door family sedan during a midnight Kentucky thunderstorm, six-foot-four Sarah Callahan grips the steering wheel with focused precision while Abbey turns reassuringly from the passenger seat and Samantha wraps both arms tightly around twelve-year-old Toby in the forward-facing center backseat as lightning flashes behind the rear window.",
                             "images": [
                                 {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e001-c002-p001-midnight-storm-departure.jpg",
+                                    "alt": "Seen through the rain-streaked windshield of a four-door family sedan during a midnight Kentucky thunderstorm, six-foot-four Sarah Callahan grips the steering wheel with focused precision while Abbey turns reassuringly from the passenger seat and Samantha wraps both arms tightly around twelve-year-old Toby in the forward-facing center backseat as lightning flashes behind the rear window."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e001-c002-p001-wytheville-driver-swap.jpg",
+                                    "alt": "In the misty pre-dawn glow of a Virginia rest area parking lot at 4:30 AM, Sarah Callahan tosses the car keys in a clean arc over the roof of their closed four-door sedan to Abbey standing beside the driver's door while Samantha holds Toby safely inside the warm amber-lit backseat."
+                                },
+                                {
                                     "src": "/raggiesoft-books/images/scenes/samantha/e001-c002-p001-hard-reset-billboard-sanctuary.jpg",
-                                    "alt": "Inside a warm sedan traveling eastbound in the right-hand lane of Interstate 81 at pre-dawn in July 1998, Samantha Mercer wraps both arms protectively around twelve-year-old Toby in the backseat behind the broad-shouldered silhouettes of towering twins Abbey and Sarah Callahan as an illuminated billboard for The Stardust Engine glows above the right highway shoulder."
+                                    "alt": "Seen from behind the forward-facing rear bench seat of a four-door sedan cruising in the right-hand lane of Interstate 81 at 5:15 AM, Abbey Callahan steers at the wheel while Sarah rests in the reclined passenger seat and Toby leans his head onto Samantha's shoulder inside her protective arm as an illuminated billboard for The Stardust Engine \u2014 Hard Reset glows above the right highway shoulder."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e001-c002-p001-sunrise-breakfast-comfort.jpg",
+                                    "alt": "Bathed in warm golden Virginia sunrise light inside the four-door sedan, Abbey Callahan steers calmly while Sarah sleeps with muscular arms crossed in the reclined passenger seat and Samantha keeps one grounding arm around Toby in the backseat while gently feeding him a warm breakfast biscuit."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/samantha/e001-c002-p001-hrbt-morning-shift-home.jpg",
+                                    "alt": "In soft overcast morning daylight crossing the Chesapeake Bay causeway toward the Hampton Roads Bridge-Tunnel, Sarah Callahan steers the final shift home while tired Abbey turns warmly from the passenger seat and Toby sleeps soundly with his head resting on Samantha's shoulder inside her protective embrace."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 5
                         },
                         {
                             "part_num": 2,
@@ -437,5 +453,5 @@
             ]
         }
     ],
-    "content_revision": "a8ca94dcf4af"
+    "content_revision": "d96faa36434e"
 }
