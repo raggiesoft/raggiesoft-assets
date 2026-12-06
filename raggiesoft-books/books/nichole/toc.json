@@ -10,22 +10,22 @@
     "series_image": "/raggiesoft-books/images/covers/2x3/nichole.jpg",
     "next_series_url": "",
     "ebook_sizes": {
-        "epub": "7 MB",
-        "pdf": "7.6 MB",
+        "epub": "12.1 MB",
+        "pdf": "16.2 MB",
         "text_epub": "519 KB",
         "text_pdf": "1.4 MB",
-        "package_7z": "366 KB",
-        "epub_bytes": 7366814,
-        "pdf_bytes": 7946737,
-        "text_epub_bytes": 531691,
-        "text_pdf_bytes": 1416867,
-        "package_7z_bytes": 375044
+        "package_7z": "367 KB",
+        "epub_bytes": 12723285,
+        "pdf_bytes": 17001644,
+        "text_epub_bytes": 531746,
+        "text_pdf_bytes": 1416882,
+        "package_7z_bytes": 375995
     },
-    "illustration_count": 34,
+    "illustration_count": 40,
     "word_stats": {
-        "story_word_count": 200683,
+        "story_word_count": 200707,
         "lore_word_count": 242,
-        "combined_word_count": 200925,
+        "combined_word_count": 200949,
         "story_page_count": 730,
         "combined_page_count": 731,
         "reading_hours": 13.4,
@@ -37,7 +37,7 @@
         "era_count": 14,
         "chapter_count": 52,
         "part_count": 94,
-        "illustration_count": 34,
+        "illustration_count": 40,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -1786,9 +1786,9 @@
                         "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                     },
                     "part_count": 3,
-                    "word_count": 2234,
-                    "reading_minutes": 9,
-                    "image": "/raggiesoft-books/images/covers/og/nichole.jpg"
+                    "word_count": 2258,
+                    "reading_minutes": 10,
+                    "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg"
                 },
                 {
                     "id": "pack-for-tidewater-and-vermont-mainline",
@@ -2699,22 +2699,22 @@
                 "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
             },
             "part_count": 3,
-            "word_count": 2234,
-            "reading_minutes": 9,
-            "image": "/raggiesoft-books/images/covers/og/nichole.jpg",
+            "word_count": 2258,
+            "reading_minutes": 10,
+            "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg",
             "eras": [
                 {
                     "era_num": 6,
                     "era_title": "Shenandoah Sanctuary: The Farm & The Bluestone Quad",
                     "era_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/shenandoah-sanctuary-the-farm-the-bluestone-quad",
-                    "illustration_count": 0,
+                    "illustration_count": 2,
                     "word_count": 962,
                     "chapters": [
                         {
                             "chap_num": 3,
                             "chap_title": "Twenty-Eight Minutes Up the Valley",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/shenandoah-sanctuary-the-farm-the-bluestone-quad/twenty-eight-minutes-up-the-valley",
-                            "illustration_count": 0,
+                            "illustration_count": 2,
                             "word_count": 962,
                             "parts": [
                                 {
@@ -2729,6 +2729,19 @@
                                     "start_time": "11:15",
                                     "location": "Shenandoah Valley University, Harrisonburg & Sherry\u2019s Farmhouse, Annex, Virginia",
                                     "excerpt": "Nichole didn't wait for Patrick to pull out his legal pad. She reached across her tray, caught the sleeve of Sherry\u2019s flannel work shirt, and tapped the VocaLink speaker twice with her knuckle. Show. Us. Today\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg",
+                                    "image_alt": "On a sunny June afternoon along a wide, dead-level gray bluestone walkway across Shenandoah Valley University\u2019s native limestone campus quad with Massanutten Mountain rising in the background, Patrick effortlessly pushes eighteen-year-old Nichole in her purple manual wheelchair as Sherry in her straw sun hat gestures warmly toward the step-free buildings alongside Tom and Ellen Bennett.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg",
+                                            "alt": "On a sunny June afternoon along a wide, dead-level gray bluestone walkway across Shenandoah Valley University\u2019s native limestone campus quad with Massanutten Mountain rising in the background, Patrick effortlessly pushes eighteen-year-old Nichole in her purple manual wheelchair as Sherry in her straw sun hat gestures warmly toward the step-free buildings alongside Tom and Ellen Bennett."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-west-pasture-wing.jpg",
+                                            "alt": "At golden-hour sunset on the newly built step-free cedar deck outside the West Pasture Wing\u2019s open French doors on Sherry\u2019s Shenandoah farmhouse, eighteen-year-old Nichole pets orange tabby Barnaby curled on her purple manual wheelchair\u2019s clear lap tray beside Patrick at the railing, while Uncle Mark in his carpenter\u2019s toolbelt, Aunt Carol holding up her brass farmhouse key on red twine, and Sherry beam from the doorway and Otis, Buster, and Scout wait by the white pasture fence."
+                                        }
+                                    ],
+                                    "image_count": 2,
                                     "required_choices": {
                                         "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                                     }
@@ -2749,28 +2762,41 @@
                     "era_num": 8,
                     "era_title": "Valley Years: Bluestone, Haptics & First Editions",
                     "era_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions",
-                    "illustration_count": 0,
-                    "word_count": 635,
+                    "illustration_count": 2,
+                    "word_count": 659,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Valley Machine & Barnaby's Desk",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions/the-valley-machine-barnaby-s-desk",
-                            "illustration_count": 0,
-                            "word_count": 635,
+                            "illustration_count": 2,
+                            "word_count": 659,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Valley Machine & Barnaby's Desk",
                                     "file_path": "paths/shenandoah-farm-and-svu/e008/c001/p001.md",
                                     "url": "/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions/the-valley-machine-barnaby-s-desk/the-valley-machine-barnaby-s-desk",
-                                    "word_count": 635,
+                                    "word_count": 659,
                                     "reading_minutes": 3,
                                     "path_id": "shenandoah-farm-and-svu",
                                     "date": "2007-10-20",
                                     "start_time": "15:30",
                                     "location": "Shenandoah Valley University & Annex Farm, Augusta County, Virginia",
                                     "excerpt": "By their senior autumn at Shenandoah Valley University, the twenty-eight-minute morning run up Interstate 81 had become as effortless as breathing. With Patrick\u2019s Licensed Practical Nurse badge tucked inside his\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e008-c001-p001-barnaby-sage-study.jpg",
+                                    "image_alt": "Inside the sunlit sage-green West Pasture Wing study in October, twenty-two-year-old Nichole sits in her purple manual wheelchair rolled beneath an oak desk with her monitor on an articulating arm and senior orange cat Barnaby curled asleep beside her left hand, while Patrick inspects their brushed-aluminum haptic wristband at the adjoining workbench and gray donkey Otis grazes beyond the white pasture fence and autumn Blue Ridge Mountains.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e008-c001-p001-barnaby-sage-study.jpg",
+                                            "alt": "Inside the sunlit sage-green West Pasture Wing study in October, twenty-two-year-old Nichole sits in her purple manual wheelchair rolled beneath an oak desk with her monitor on an articulating arm and senior orange cat Barnaby curled asleep beside her left hand, while Patrick inspects their brushed-aluminum haptic wristband at the adjoining workbench and gray donkey Otis grazes beyond the white pasture fence and autumn Blue Ridge Mountains."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e008-c001-p001-apple-tree-graduation.jpg",
+                                            "alt": "Beneath sunlit Shenandoah apple trees in May 2008, twenty-three-year-old Nichole in her black commencement cap and gown feeds an apple slice from her purple manual wheelchair to twenty-two-year-old silver-muzzled gray donkey Otis across the white board fence while Barnaby perches atop the corner fence post, Patrick stands beside her in cap and gown with his silver nursing pin and diploma folder, senior Border Collies Buster and Scout sit by his boots, and the family toasts around farmhouse picnic tables."
+                                        }
+                                    ],
+                                    "image_count": 2,
                                     "required_choices": {
                                         "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                                     }
@@ -2791,14 +2817,14 @@
                     "era_num": 12,
                     "era_title": "Blue Ridge Twilight: Fifty-Five Years on the Farm",
                     "era_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm",
-                    "illustration_count": 0,
+                    "illustration_count": 2,
                     "word_count": 637,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Cedar Barn & The Clover Horizon",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm/the-cedar-barn-the-clover-horizon",
-                            "illustration_count": 0,
+                            "illustration_count": 2,
                             "word_count": 637,
                             "parts": [
                                 {
@@ -2813,6 +2839,19 @@
                                     "start_time": "20:30",
                                     "location": "The West Pasture Wing, Hermitage Road, Annex, Virginia",
                                     "excerpt": "For fifty-five unbroken years, the Bennett Machine ran on Blue Ridge mountain air. From their insulated cedar-and-glass studio overlooking the west pasture, Bennett Dynamics designed haptic caregiver sensors\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-blue-ridge-orchard-walk.jpg",
+                                    "image_alt": "In warm autumn sunset light along the paved orchard lane beside the white pasture fence on the Annex farm, sixty-two-year-old silver-streaked Nichole guides her purple-accented powerchair\u2014carrying two separate portable oxygen concentrators in Patrick\u2019s custom dual-bay rear cradle\u2014smiling back toward silver-haired Patrick walking two steps behind her with his clear cannula tethered to her chair while a Border Collie trots beside her wheel and a gray donkey grazes beneath the Blue Ridge Mountains.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-blue-ridge-orchard-walk.jpg",
+                                            "alt": "In warm autumn sunset light along the paved orchard lane beside the white pasture fence on the Annex farm, sixty-two-year-old silver-streaked Nichole guides her purple-accented powerchair\u2014carrying two separate portable oxygen concentrators in Patrick\u2019s custom dual-bay rear cradle\u2014smiling back toward silver-haired Patrick walking two steps behind her with his clear cannula tethered to her chair while a Border Collie trots beside her wheel and a gray donkey grazes beneath the Blue Ridge Mountains."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-valentines-snow-nightstand.jpg",
+                                            "alt": "Under warm brass bedside lamplight inside the West Pasture Wing as February twilight snow dusts the cedar deck railing, white pasture fence, and Blue Ridge Mountains beyond the French doors, Patrick\u2019s scratched 1995 black cutting-board Travel Keyboard leans beside Aunt Carol\u2019s tarnished brass farmhouse key on red kitchen twine and Nichole\u2019s stacked vintage laptop and modern glass tablet."
+                                        }
+                                    ],
+                                    "image_count": 2,
                                     "required_choices": {
                                         "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                                     }
@@ -5941,22 +5980,22 @@
                 "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
             },
             "part_count": 3,
-            "word_count": 2234,
-            "reading_minutes": 9,
-            "image": "/raggiesoft-books/images/covers/og/nichole.jpg",
+            "word_count": 2258,
+            "reading_minutes": 10,
+            "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg",
             "eras": [
                 {
                     "era_num": 6,
                     "era_title": "Shenandoah Sanctuary: The Farm & The Bluestone Quad",
                     "era_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/shenandoah-sanctuary-the-farm-the-bluestone-quad",
-                    "illustration_count": 0,
+                    "illustration_count": 2,
                     "word_count": 962,
                     "chapters": [
                         {
                             "chap_num": 3,
                             "chap_title": "Twenty-Eight Minutes Up the Valley",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/shenandoah-sanctuary-the-farm-the-bluestone-quad/twenty-eight-minutes-up-the-valley",
-                            "illustration_count": 0,
+                            "illustration_count": 2,
                             "word_count": 962,
                             "parts": [
                                 {
@@ -5971,6 +6010,19 @@
                                     "start_time": "11:15",
                                     "location": "Shenandoah Valley University, Harrisonburg & Sherry\u2019s Farmhouse, Annex, Virginia",
                                     "excerpt": "Nichole didn't wait for Patrick to pull out his legal pad. She reached across her tray, caught the sleeve of Sherry\u2019s flannel work shirt, and tapped the VocaLink speaker twice with her knuckle. Show. Us. Today\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg",
+                                    "image_alt": "On a sunny June afternoon along a wide, dead-level gray bluestone walkway across Shenandoah Valley University\u2019s native limestone campus quad with Massanutten Mountain rising in the background, Patrick effortlessly pushes eighteen-year-old Nichole in her purple manual wheelchair as Sherry in her straw sun hat gestures warmly toward the step-free buildings alongside Tom and Ellen Bennett.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg",
+                                            "alt": "On a sunny June afternoon along a wide, dead-level gray bluestone walkway across Shenandoah Valley University\u2019s native limestone campus quad with Massanutten Mountain rising in the background, Patrick effortlessly pushes eighteen-year-old Nichole in her purple manual wheelchair as Sherry in her straw sun hat gestures warmly toward the step-free buildings alongside Tom and Ellen Bennett."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-west-pasture-wing.jpg",
+                                            "alt": "At golden-hour sunset on the newly built step-free cedar deck outside the West Pasture Wing\u2019s open French doors on Sherry\u2019s Shenandoah farmhouse, eighteen-year-old Nichole pets orange tabby Barnaby curled on her purple manual wheelchair\u2019s clear lap tray beside Patrick at the railing, while Uncle Mark in his carpenter\u2019s toolbelt, Aunt Carol holding up her brass farmhouse key on red twine, and Sherry beam from the doorway and Otis, Buster, and Scout wait by the white pasture fence."
+                                        }
+                                    ],
+                                    "image_count": 2,
                                     "required_choices": {
                                         "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                                     }
@@ -5991,28 +6043,41 @@
                     "era_num": 8,
                     "era_title": "Valley Years: Bluestone, Haptics & First Editions",
                     "era_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions",
-                    "illustration_count": 0,
-                    "word_count": 635,
+                    "illustration_count": 2,
+                    "word_count": 659,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Valley Machine & Barnaby's Desk",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions/the-valley-machine-barnaby-s-desk",
-                            "illustration_count": 0,
-                            "word_count": 635,
+                            "illustration_count": 2,
+                            "word_count": 659,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "The Valley Machine & Barnaby's Desk",
                                     "file_path": "paths/shenandoah-farm-and-svu/e008/c001/p001.md",
                                     "url": "/nichole/paths/shenandoah-farm-and-svu/valley-years-bluestone-haptics-first-editions/the-valley-machine-barnaby-s-desk/the-valley-machine-barnaby-s-desk",
-                                    "word_count": 635,
+                                    "word_count": 659,
                                     "reading_minutes": 3,
                                     "path_id": "shenandoah-farm-and-svu",
                                     "date": "2007-10-20",
                                     "start_time": "15:30",
                                     "location": "Shenandoah Valley University & Annex Farm, Augusta County, Virginia",
                                     "excerpt": "By their senior autumn at Shenandoah Valley University, the twenty-eight-minute morning run up Interstate 81 had become as effortless as breathing. With Patrick\u2019s Licensed Practical Nurse badge tucked inside his\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e008-c001-p001-barnaby-sage-study.jpg",
+                                    "image_alt": "Inside the sunlit sage-green West Pasture Wing study in October, twenty-two-year-old Nichole sits in her purple manual wheelchair rolled beneath an oak desk with her monitor on an articulating arm and senior orange cat Barnaby curled asleep beside her left hand, while Patrick inspects their brushed-aluminum haptic wristband at the adjoining workbench and gray donkey Otis grazes beyond the white pasture fence and autumn Blue Ridge Mountains.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e008-c001-p001-barnaby-sage-study.jpg",
+                                            "alt": "Inside the sunlit sage-green West Pasture Wing study in October, twenty-two-year-old Nichole sits in her purple manual wheelchair rolled beneath an oak desk with her monitor on an articulating arm and senior orange cat Barnaby curled asleep beside her left hand, while Patrick inspects their brushed-aluminum haptic wristband at the adjoining workbench and gray donkey Otis grazes beyond the white pasture fence and autumn Blue Ridge Mountains."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e008-c001-p001-apple-tree-graduation.jpg",
+                                            "alt": "Beneath sunlit Shenandoah apple trees in May 2008, twenty-three-year-old Nichole in her black commencement cap and gown feeds an apple slice from her purple manual wheelchair to twenty-two-year-old silver-muzzled gray donkey Otis across the white board fence while Barnaby perches atop the corner fence post, Patrick stands beside her in cap and gown with his silver nursing pin and diploma folder, senior Border Collies Buster and Scout sit by his boots, and the family toasts around farmhouse picnic tables."
+                                        }
+                                    ],
+                                    "image_count": 2,
                                     "required_choices": {
                                         "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                                     }
@@ -6033,14 +6098,14 @@
                     "era_num": 12,
                     "era_title": "Blue Ridge Twilight: Fifty-Five Years on the Farm",
                     "era_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm",
-                    "illustration_count": 0,
+                    "illustration_count": 2,
                     "word_count": 637,
                     "chapters": [
                         {
                             "chap_num": 1,
                             "chap_title": "The Cedar Barn & The Clover Horizon",
                             "chap_url": "/raggiesoft-books/books/nichole/paths/shenandoah-farm-and-svu/blue-ridge-twilight-fifty-five-years-on-the-farm/the-cedar-barn-the-clover-horizon",
-                            "illustration_count": 0,
+                            "illustration_count": 2,
                             "word_count": 637,
                             "parts": [
                                 {
@@ -6055,6 +6120,19 @@
                                     "start_time": "20:30",
                                     "location": "The West Pasture Wing, Hermitage Road, Annex, Virginia",
                                     "excerpt": "For fifty-five unbroken years, the Bennett Machine ran on Blue Ridge mountain air. From their insulated cedar-and-glass studio overlooking the west pasture, Bennett Dynamics designed haptic caregiver sensors\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-blue-ridge-orchard-walk.jpg",
+                                    "image_alt": "In warm autumn sunset light along the paved orchard lane beside the white pasture fence on the Annex farm, sixty-two-year-old silver-streaked Nichole guides her purple-accented powerchair\u2014carrying two separate portable oxygen concentrators in Patrick\u2019s custom dual-bay rear cradle\u2014smiling back toward silver-haired Patrick walking two steps behind her with his clear cannula tethered to her chair while a Border Collie trots beside her wheel and a gray donkey grazes beneath the Blue Ridge Mountains.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-blue-ridge-orchard-walk.jpg",
+                                            "alt": "In warm autumn sunset light along the paved orchard lane beside the white pasture fence on the Annex farm, sixty-two-year-old silver-streaked Nichole guides her purple-accented powerchair\u2014carrying two separate portable oxygen concentrators in Patrick\u2019s custom dual-bay rear cradle\u2014smiling back toward silver-haired Patrick walking two steps behind her with his clear cannula tethered to her chair while a Border Collie trots beside her wheel and a gray donkey grazes beneath the Blue Ridge Mountains."
+                                        },
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-valentines-snow-nightstand.jpg",
+                                            "alt": "Under warm brass bedside lamplight inside the West Pasture Wing as February twilight snow dusts the cedar deck railing, white pasture fence, and Blue Ridge Mountains beyond the French doors, Patrick\u2019s scratched 1995 black cutting-board Travel Keyboard leans beside Aunt Carol\u2019s tarnished brass farmhouse key on red kitchen twine and Nichole\u2019s stacked vintage laptop and modern glass tablet."
+                                        }
+                                    ],
+                                    "image_count": 2,
                                     "required_choices": {
                                         "shenandoah-farm-sanctuary-2003": "shenandoah-farm-and-svu"
                                     }
@@ -8492,5 +8570,5 @@
             ]
         }
     },
-    "content_revision": "54b5ea31014f"
+    "content_revision": "b5b43bac4b9a"
 }
