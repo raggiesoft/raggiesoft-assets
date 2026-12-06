@@ -190,9 +190,9 @@ if body_start != -1 and body_end != -1:
             elif re.match(r"^</(a|code)\b", low):
                 in_code_or_a = max(0, in_code_or_a - 1)
         elif in_code_or_a == 0:
-            # Wrap ASCII hyphenated compounds (`Full-Stack`, `PDF/UA-1`'s `UA-1`, etc.)
+            # Wrap ASCII hyphenated compounds (`Full-Stack`, `UA-1`, etc.) plus `C++20` / `C#` so WeasyPrint never splits `C+` / `+20` across lines
             parts[idx] = re.sub(
-                r"\b([A-Za-z0-9]+(?:-[A-Za-z0-9]+)+)\b",
+                r"(?<!\w)([A-Za-z0-9]+(?:-[A-Za-z0-9]+)+|C\+\+[0-9]*|C#)",
                 r'<span class="nowrap-compound">\1</span>',
                 tok,
             )

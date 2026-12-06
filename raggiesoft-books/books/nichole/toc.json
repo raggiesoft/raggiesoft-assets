@@ -10,57 +10,159 @@
     "series_image": "/raggiesoft-books/images/covers/2x3/nichole.jpg",
     "next_series_url": "",
     "ebook_sizes": {
-        "epub": "5.1 MB",
-        "pdf": "5.8 MB",
-        "text_epub": "446 KB",
+        "epub": "6.8 MB",
+        "pdf": "7.3 MB",
+        "text_epub": "459 KB",
         "text_pdf": "1.2 MB",
-        "package_7z": "326 KB",
-        "epub_bytes": 5299248,
-        "pdf_bytes": 6132564,
-        "text_epub_bytes": 456200,
-        "text_pdf_bytes": 1274768,
-        "package_7z_bytes": 333554
+        "package_7z": "337 KB",
+        "epub_bytes": 7096439,
+        "pdf_bytes": 7630786,
+        "text_epub_bytes": 469593,
+        "text_pdf_bytes": 1310319,
+        "package_7z_bytes": 344850
     },
-    "illustration_count": 27,
+    "illustration_count": 33,
     "word_stats": {
-        "story_word_count": 187399,
+        "story_word_count": 192721,
         "lore_word_count": 133,
-        "combined_word_count": 187532,
-        "story_page_count": 681,
-        "combined_page_count": 682,
-        "reading_hours": 12.5,
-        "reading_minutes": 750,
+        "combined_word_count": 192854,
+        "story_page_count": 701,
+        "combined_page_count": 701,
+        "reading_hours": 12.8,
+        "reading_minutes": 771,
         "novel_equivalent": 2.1,
         "scale_category": "Epic Full-Length Novel",
         "scale_badge": "Epic Novel",
         "benchmark_note": "2.1\u00d7 a standard 90,000-word contemporary novel (Epic 110k\u2013200k tier)",
         "era_count": 14,
-        "chapter_count": 37,
-        "part_count": 73,
-        "illustration_count": 27,
+        "chapter_count": 39,
+        "part_count": 77,
+        "illustration_count": 33,
         "story_arc_count": 0
     },
     "story_arcs": [],
     "eras": [
         {
             "era_num": 1,
-            "era_title": "Elementary School",
-            "era_url": "/raggiesoft-books/books/nichole/elementary-school",
-            "illustration_count": 2,
-            "word_count": 12149,
+            "era_title": "Early Childhood & Elementary School",
+            "era_url": "/raggiesoft-books/books/nichole/early-childhood-elementary-school",
+            "illustration_count": 6,
+            "word_count": 16944,
             "chapters": [
                 {
                     "chap_num": 1,
+                    "chap_title": "The Farm in the Valley",
+                    "chap_url": "/raggiesoft-books/books/nichole/early-childhood-elementary-school/the-farm-in-the-valley",
+                    "illustration_count": 2,
+                    "word_count": 2822,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Part 1: White Fences & The Ramp",
+                            "file_path": "e001/c001/p001.md",
+                            "url": "/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-1-white-fences-the-ramp",
+                            "word_count": 1555,
+                            "reading_minutes": 7,
+                            "date": "1990-06-16",
+                            "start_time": "11:15",
+                            "location": "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
+                            "excerpt": "The white rails flickered past the van window like a picket drumbeat\u2014flash, green, flash, green\u2014under a tunnel of oak branches so wide their leaves brushed the roof rack. Five-year-old Nichole pressed her cheek\u2026",
+                            "image": "/raggiesoft-books/images/scenes/nichole/e001-c001-p001-childhood-farm-ramp.jpg",
+                            "image_alt": "On a sunlit June 1990 morning in the Shenandoah Valley, five-year-old Patrick Bennett leans into pushing his twin sister Nichole\u2019s black manual wheelchair up the freshly built pine ramp onto Aunt Carol and Sherry\u2019s wraparound farmhouse porch while Carol claps in denim overalls, Sherry holds the screen door open in her flour-dusted apron, and Ellen and Tom watch proudly from the gravel drive.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/nichole/e001-c001-p001-childhood-farm-ramp.jpg",
+                                    "alt": "On a sunlit June 1990 morning in the Shenandoah Valley, five-year-old Patrick Bennett leans into pushing his twin sister Nichole\u2019s black manual wheelchair up the freshly built pine ramp onto Aunt Carol and Sherry\u2019s wraparound farmhouse porch while Carol claps in denim overalls, Sherry holds the screen door open in her flour-dusted apron, and Ellen and Tom watch proudly from the gravel drive."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: Maggie, Otis & Cloud Ships",
+                            "file_path": "e001/c001/p002.md",
+                            "url": "/nichole/early-childhood-elementary-school/the-farm-in-the-valley/part-2-maggie-otis-cloud-ships",
+                            "word_count": 1267,
+                            "reading_minutes": 6,
+                            "date": "1990-06-16",
+                            "start_time": "15:30",
+                            "location": "The Clover Meadow, Hermitage Road Farmhouse, Annex, Virginia",
+                            "excerpt": "By mid-afternoon, the June heat softened under a steady breeze rolling off the Blue Ridge, carrying the sweet, green smell of bruised white clover up from the creek hollow. Out beyond the shade of the wraparound\u2026",
+                            "image": "/raggiesoft-books/images/scenes/nichole/e001-c001-p002-childhood-clover-meadow.jpg",
+                            "image_alt": "Five-year-old Patrick and Nichole Bennett sitting side-by-side on a plaid wool blanket in the white-clover meadow at Aunt Carol and Sherry\u2019s Shenandoah Valley farm with wise elder Border Collie Maggie beside Nichole\u2019s parked black manual wheelchair, while friendly gray guard donkey Otis leans over the white pasture fence in front of the grazing sheep.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/nichole/e001-c001-p002-childhood-clover-meadow.jpg",
+                                    "alt": "Five-year-old Patrick and Nichole Bennett sitting side-by-side on a plaid wool blanket in the white-clover meadow at Aunt Carol and Sherry\u2019s Shenandoah Valley farm with wise elder Border Collie Maggie beside Nichole\u2019s parked black manual wheelchair, while friendly gray guard donkey Otis leans over the white pasture fence in front of the grazing sheep."
+                                }
+                            ],
+                            "image_count": 1
+                        }
+                    ]
+                },
+                {
+                    "chap_num": 2,
+                    "chap_title": "The Apprentices & The Brass Key",
+                    "chap_url": "/raggiesoft-books/books/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key",
+                    "illustration_count": 2,
+                    "word_count": 1973,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Part 1: Puppy School & Old Otis",
+                            "file_path": "e001/c002/p001.md",
+                            "url": "/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-1-puppy-school-old-otis",
+                            "word_count": 968,
+                            "reading_minutes": 4,
+                            "date": "1993-08-14",
+                            "start_time": "13:30",
+                            "location": "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
+                            "excerpt": "Otis heard the wheelchair wheels whisper through the grass before any of the sheep even lifted their heads. Three summers had passed since Patrick first pushed Nichole up the pine porch ramp, and at eight years\u2026",
+                            "image": "/raggiesoft-books/images/scenes/nichole/e001-c002-p001-maggie-puppies-otis-1993.jpg",
+                            "image_alt": "On a sunny August 1993 afternoon by the white wooden pasture fence at Aunt Carol and Sherry\u2019s Shenandoah Valley farm, eight-year-old Nichole sits in her black manual wheelchair cradling tiny eight-week-old orange kitten Barnaby in her lap beside eight-year-old Patrick as gray guard donkey Otis leans over the white rail and silver-muzzled elder Border Collie Maggie teaches clumsy puppies Buster and Scout to sit gently beside Nichole\u2019s footrests.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/nichole/e001-c002-p001-maggie-puppies-otis-1993.jpg",
+                                    "alt": "On a sunny August 1993 afternoon by the white wooden pasture fence at Aunt Carol and Sherry\u2019s Shenandoah Valley farm, eight-year-old Nichole sits in her black manual wheelchair cradling tiny eight-week-old orange kitten Barnaby in her lap beside eight-year-old Patrick as gray guard donkey Otis leans over the white rail and silver-muzzled elder Border Collie Maggie teaches clumsy puppies Buster and Scout to sit gently beside Nichole\u2019s footrests."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: Boxes for Highland Park & The Brass Key",
+                            "file_path": "e001/c002/p002.md",
+                            "url": "/nichole/early-childhood-elementary-school/the-apprentices-the-brass-key/part-2-boxes-for-highland-park-the-brass-key",
+                            "word_count": 1005,
+                            "reading_minutes": 5,
+                            "date": "1993-08-14",
+                            "start_time": "17:45",
+                            "location": "Hermitage Road Farmhouse, Annex, Shenandoah Valley, Virginia",
+                            "excerpt": "Stacked in neat, squared-off columns along the shaded front wall of the wraparound porch stood fourteen brown cardboard boxes sealed with tan packing tape, each one lettered in Carol's crisp black marker: CAROL\u2026",
+                            "image": "/raggiesoft-books/images/scenes/nichole/e001-c002-p002-carol-sherry-farewell-1993.jpg",
+                            "image_alt": "In golden August 1993 late-afternoon light on the wraparound Shenandoah farmhouse porch beside neatly taped cardboard boxes marked HIGHLAND PARK NJ, Aunt Carol and Sherry embrace warmly as Sherry presses a brass farmhouse key on red kitchen twine into Carol\u2019s hand while eight-year-old Nichole in her black manual wheelchair, Patrick, Ellen, and Tom smile beside elder Border Collie Maggie and puppies Buster and Scout.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/nichole/e001-c002-p002-carol-sherry-farewell-1993.jpg",
+                                    "alt": "In golden August 1993 late-afternoon light on the wraparound Shenandoah farmhouse porch beside neatly taped cardboard boxes marked HIGHLAND PARK NJ, Aunt Carol and Sherry embrace warmly as Sherry presses a brass farmhouse key on red kitchen twine into Carol\u2019s hand while eight-year-old Nichole in her black manual wheelchair, Patrick, Ellen, and Tom smile beside elder Border Collie Maggie and puppies Buster and Scout."
+                                }
+                            ],
+                            "image_count": 1
+                        }
+                    ]
+                },
+                {
+                    "chap_num": 3,
                     "chap_title": "The Newport Vacation",
-                    "chap_url": "/raggiesoft-books/books/nichole/elementary-school/the-newport-vacation",
+                    "chap_url": "/raggiesoft-books/books/nichole/early-childhood-elementary-school/the-newport-vacation",
                     "illustration_count": 1,
                     "word_count": 11556,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Bachelor Pad & The Pitch",
-                            "file_path": "e001/c001/p001.md",
-                            "url": "/nichole/elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch",
+                            "file_path": "e001/c003/p001.md",
+                            "url": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-1-the-bachelor-pad-the-pitch",
                             "word_count": 2650,
                             "reading_minutes": 11,
                             "date": "1994-07-15",
@@ -80,8 +182,8 @@
                         {
                             "part_num": 2,
                             "part_title": "Part 2: The Circuit Barn & The Park Summit",
-                            "file_path": "e001/c001/p002.md",
-                            "url": "/nichole/elementary-school/the-newport-vacation/part-2-the-circuit-barn-the-park-summit",
+                            "file_path": "e001/c003/p002.md",
+                            "url": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-2-the-circuit-barn-the-park-summit",
                             "word_count": 3423,
                             "reading_minutes": 14,
                             "date": "1994-07-16",
@@ -92,8 +194,8 @@
                         {
                             "part_num": 3,
                             "part_title": "Part 3: The Quiet Convoy",
-                            "file_path": "e001/c001/p003.md",
-                            "url": "/nichole/elementary-school/the-newport-vacation/part-3-the-quiet-convoy",
+                            "file_path": "e001/c003/p003.md",
+                            "url": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-3-the-quiet-convoy",
                             "word_count": 2851,
                             "reading_minutes": 12,
                             "date": "1994-07-16",
@@ -104,8 +206,8 @@
                         {
                             "part_num": 4,
                             "part_title": "Part 4: BayFront Creamery & The Bennett Beacon",
-                            "file_path": "e001/c001/p004.md",
-                            "url": "/nichole/elementary-school/the-newport-vacation/part-4-bayfront-creamery-the-bennett-beacon",
+                            "file_path": "e001/c003/p004.md",
+                            "url": "/nichole/early-childhood-elementary-school/the-newport-vacation/part-4-bayfront-creamery-the-bennett-beacon",
                             "word_count": 2632,
                             "reading_minutes": 11,
                             "date": "1994-07-16",
@@ -116,17 +218,17 @@
                     ]
                 },
                 {
-                    "chap_num": 2,
+                    "chap_num": 4,
                     "chap_title": "Project Alpha",
-                    "chap_url": "/raggiesoft-books/books/nichole/elementary-school/project-alpha",
+                    "chap_url": "/raggiesoft-books/books/nichole/early-childhood-elementary-school/project-alpha",
                     "illustration_count": 1,
                     "word_count": 593,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Origin Story: Project Alpha",
-                            "file_path": "e001/c002/p001.md",
-                            "url": "/nichole/elementary-school/project-alpha/origin-story-project-alpha",
+                            "file_path": "e001/c004/p001.md",
+                            "url": "/nichole/early-childhood-elementary-school/project-alpha/origin-story-project-alpha",
                             "word_count": 593,
                             "reading_minutes": 3,
                             "date": "1995-05-14",
@@ -481,8 +583,8 @@
             "era_num": 6,
             "era_title": "College Tours",
             "era_url": "/raggiesoft-books/books/nichole/college-tours",
-            "illustration_count": 7,
-            "word_count": 68622,
+            "illustration_count": 9,
+            "word_count": 69149,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -509,15 +611,15 @@
                     "chap_num": 2,
                     "chap_title": "The Institution",
                     "chap_url": "/raggiesoft-books/books/nichole/college-tours/the-institution",
-                    "illustration_count": 5,
-                    "word_count": 12051,
+                    "illustration_count": 7,
+                    "word_count": 12572,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Valley of Hope & The Barracks",
                             "file_path": "e006/c002/p001.md",
                             "url": "/nichole/college-tours/the-institution/part-1-the-valley-of-hope-the-barracks",
-                            "word_count": 3537,
+                            "word_count": 3566,
                             "reading_minutes": 15,
                             "date": "2003-06-27",
                             "start_time": "10:00",
@@ -532,49 +634,57 @@
                                 },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/nichole/e006-c002-p001-rrc-bates-harding-lobby.jpg",
-                                    "alt": "Inside the sunken green-and-white terrazzo lobby of the Bates-Harding Building at Roosevelt Rehabilitation Center, showing the sliding-glass check-in counter, the terrazzo steps leading toward the Redmond Hall double doors, and the elevator set beside the load-bearing cinder-block corridor wall."
+                                    "alt": "Inside the sunken green-and-white terrazzo lobby of the Bates-Harding Building at Roosevelt Rehabilitation Center, showing the sliding-glass check-in counter, shallow terrazzo steps rising to the Redmond Hall corridor, and the solid cinder-block basement-to-hallway elevator shaft with a small elevated side hallway disappearing to the right behind the shaft where the rear elevator door opens out of view."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/nichole/e006-c002-p001-rrc-redmond-model-room.jpg",
+                                    "alt": "Inside Redmond Hall\u2019s sterile model room at Roosevelt Rehabilitation Center, eighteen-year-old Patrick Bennett clamps both hands protectively onto the push-handles of Nichole\u2019s purple manual wheelchair beside Tom and Ellen while Mr. Swayne pats the raised plastic side rails of two narrow hospital beds separated by an eight-foot chasm of linoleum, with Barton Hall visible across the quad."
                                 }
                             ],
-                            "image_count": 2
+                            "image_count": 3
                         },
                         {
                             "part_num": 2,
                             "part_title": "Part 2: The Rec Hall & The Safe House",
                             "file_path": "e006/c002/p002.md",
                             "url": "/nichole/college-tours/the-institution/part-2-the-rec-hall-the-safe-house",
-                            "word_count": 3354,
-                            "reading_minutes": 14,
+                            "word_count": 3577,
+                            "reading_minutes": 15,
                             "date": "2003-06-27",
                             "start_time": "13:40",
                             "location": "Roosevelt Rehabilitation Center & Shenandoah Valley Farmhouse, Fishersville, Virginia",
                             "excerpt": "They left the grim barracks of Barton Hall and headed across the quad. Mr. Swayne seemed to sense the growing hostility in the group, so he fell back on policy. \"Now, Patrick,\" Swayne said, his keys jingling\u2026",
-                            "image": "/raggiesoft-books/images/scenes/nichole/e006-c002-p002-sherry-farm-childhood-meadow.jpg",
-                            "image_alt": "Childhood memory at Aunt Sherry\u2019s Shenandoah Valley farm in Annex, Virginia: young Patrick sitting in the white clover with his arm around Nichole beside her parked black manual wheelchair and two gentle black-and-white Border Collies, with the white clapboard wraparound-porch farmhouse, wooden wheelchair ramp, white pasture fence, and grazing sheep behind them.",
+                            "image": "/raggiesoft-books/images/scenes/nichole/e006-c002-p002-sherry-farmhouse-porch-welcome.jpg",
+                            "image_alt": "On the shaded wraparound wooden porch at the top of Aunt Sherry\u2019s custom wooden wheelchair ramp in the Shenandoah Valley, flour-aproned Aunt Sherry welcomes eighteen-year-old Nichole in her purple manual wheelchair and kneeling Patrick as gentle Border Collies Buster and Scout greet them beside the white pasture fence and grazing sheep.",
                             "images": [
                                 {
+                                    "src": "/raggiesoft-books/images/scenes/nichole/e006-c002-p002-sherry-farmhouse-porch-welcome.jpg",
+                                    "alt": "On the shaded wraparound wooden porch at the top of Aunt Sherry\u2019s custom wooden wheelchair ramp in the Shenandoah Valley, flour-aproned Aunt Sherry welcomes eighteen-year-old Nichole in her purple manual wheelchair and kneeling Patrick as gentle Border Collies Buster and Scout greet them beside the white pasture fence and grazing sheep."
+                                },
+                                {
                                     "src": "/raggiesoft-books/images/scenes/nichole/e006-c002-p002-sherry-farm-childhood-meadow.jpg",
-                                    "alt": "Childhood memory at Aunt Sherry\u2019s Shenandoah Valley farm in Annex, Virginia: young Patrick sitting in the white clover with his arm around Nichole beside her parked black manual wheelchair and two gentle black-and-white Border Collies, with the white clapboard wraparound-porch farmhouse, wooden wheelchair ramp, white pasture fence, and grazing sheep behind them."
+                                    "alt": "Childhood memory at Aunt Carol and Sherry\u2019s Shenandoah Valley farm in Annex, Virginia: five-year-old Patrick sitting in the white clover with his arm around Nichole beside elder Border Collie Maggie and friendly gray guard donkey Otis leaning over the white pasture fence."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 2
                         },
                         {
                             "part_num": 3,
                             "part_title": "Part 3: The Pasture & The Night Watch",
                             "file_path": "e006/c002/p003.md",
                             "url": "/nichole/college-tours/the-institution/part-3-the-pasture-the-night-watch",
-                            "word_count": 3416,
-                            "reading_minutes": 14,
+                            "word_count": 3685,
+                            "reading_minutes": 15,
                             "date": "2003-06-27",
                             "start_time": "17:30",
                             "location": "Sherry\u2019s Farmhouse, Shenandoah Valley, Virginia",
                             "excerpt": "The afternoon sun began to dip, casting long, golden shadows across the Shenandoah Valley. The heat broke, replaced by a gentle breeze coming off the Blue Ridge that smelled of clover and damp earth. Sherry had\u2026",
                             "image": "/raggiesoft-books/images/scenes/nichole/e006-c002-p003-shenandoah-pasture.jpg",
-                            "image_alt": "Eighteen-year-old Nichole Bennett in her purple Titan AeroMotion manual wheelchair with Patrick standing beside her under a sugar maple tree by a split-rail pasture fence watching sheep graze at sunset against the Blue Ridge Mountains.",
+                            "image_alt": "In golden late-afternoon Shenandoah Valley light beneath the giant maple tree beside the pasture fence, eighteen-year-old silver-muzzled gray guard donkey Otis pitches his long ears forward in joyful recognition and presses his warm gray muzzle into Nichole\u2019s hand while Patrick smiles behind her purple manual wheelchair, adult Border Collies Buster and Scout guard her chair, and notched-ear orange tomcat Barnaby curls on her lap.",
                             "images": [
                                 {
                                     "src": "/raggiesoft-books/images/scenes/nichole/e006-c002-p003-shenandoah-pasture.jpg",
-                                    "alt": "Eighteen-year-old Nichole Bennett in her purple Titan AeroMotion manual wheelchair with Patrick standing beside her under a sugar maple tree by a split-rail pasture fence watching sheep graze at sunset against the Blue Ridge Mountains."
+                                    "alt": "In golden late-afternoon Shenandoah Valley light beneath the giant maple tree beside the pasture fence, eighteen-year-old silver-muzzled gray guard donkey Otis pitches his long ears forward in joyful recognition and presses his warm gray muzzle into Nichole\u2019s hand while Patrick smiles behind her purple manual wheelchair, adult Border Collies Buster and Scout guard her chair, and notched-ear orange tomcat Barnaby curls on her lap."
                                 }
                             ],
                             "image_count": 1
@@ -739,7 +849,7 @@
                     "chap_title": "An Ocean of an Idea",
                     "chap_url": "/raggiesoft-books/books/nichole/college-tours/an-ocean-of-an-idea",
                     "illustration_count": 0,
-                    "word_count": 7510,
+                    "word_count": 7516,
                     "parts": [
                         {
                             "part_num": 1,
@@ -758,7 +868,7 @@
                             "part_title": "Part 2: The Juggernaut & The Ocean State Option",
                             "file_path": "e006/c006/p002.md",
                             "url": "/nichole/college-tours/an-ocean-of-an-idea/part-2-the-juggernaut-the-ocean-state-option",
-                            "word_count": 3112,
+                            "word_count": 3118,
                             "reading_minutes": 13,
                             "date": "2003-07-05",
                             "start_time": "09:30",
@@ -1615,5 +1725,5 @@
             "chapters": []
         }
     ],
-    "content_revision": "e87a43020e50"
+    "content_revision": "0ca618ab3d8e"
 }
