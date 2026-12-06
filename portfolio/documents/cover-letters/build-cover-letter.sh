@@ -39,23 +39,43 @@ set -euo pipefail
 # Ensure Homebrew (`/opt/homebrew/bin`) and standard CLI locations are on `PATH`.
 export PATH="/opt/homebrew/bin:/usr/local/bin:/Library/TeX/texbin:$PATH"
 
+# Capture caller's working directory BEFORE `cd` so relative `.md` paths work from anywhere.
+CALLER_PWD="$(pwd)"
+
 # Move into `build-cover-letter.sh`'s own directory so relative paths (`../resume/...`
 # and `cover-letter-pdf-ua.css`) work from any caller directory.
 cd "$(dirname "$0")"
 
 # ------------------------------------------------------------------------------
-# 1. VALIDATE REQUIRED INPUT ARGUMENT & RESOLVE LOCAL OUTPUT PATHS
+# 1. VALIDATE REQUIRED INPUT ARGUMENT (`--portal` OPTIONAL) & LOCAL OUTPUT PATHS
 # ------------------------------------------------------------------------------
+PORTAL_MODE=false
+if [ "${1:-}" = "--portal" ]; then
+    PORTAL_MODE=true
+    shift
+fi
+
 # Cover letters don't have a single default filename, so require `$1` explicitly.
-MD_FILE="${1:-}"
-if [ -z "$MD_FILE" ]; then
+RAW_MD_ARG="${1:-}"
+if [ -z "$RAW_MD_ARG" ]; then
     echo "Error: Please provide a cover letter markdown file as an argument."
+    echo "Usage: ./build-cover-letter.sh [--portal] path/to/company-cover-letter.md"
+    exit 1
+fi
+
+if [ -f "$RAW_MD_ARG" ]; then
+    MD_FILE="$RAW_MD_ARG"
+elif [ -f "$CALLER_PWD/$RAW_MD_ARG" ]; then
+    MD_FILE="$CALLER_PWD/$RAW_MD_ARG"
+else
+    echo "Error: Cover letter Markdown file not found: $RAW_MD_ARG" >&2
     exit 1
 fi
 
 # Extract filename stem without `.md` and ensure local `_resume/cover-letters/` exists.
 BASENAME="$(basename "$MD_FILE" .md)"
 OUTPUT_DIR="$(cd ../../../../../_resume/cover-letters 2>/dev/null && pwd || echo "$(pwd)/../../../../../_resume/cover-letters")"
+PORTAL_PROFILE="$(cd ../../../../../_resume 2>/dev/null && pwd || echo "$(pwd)/../../../../../_resume")/portal-contact-profile.md"
 mkdir -p "$OUTPUT_DIR"
 
 PDF_FILE="$OUTPUT_DIR/${BASENAME}.pdf"
@@ -69,13 +89,42 @@ TMP_HTML="$TMP_DIR/${BASENAME}.html"
 STAGE_PDF="$TMP_DIR/${BASENAME}.pdf"
 STAGE_DOCX="$TMP_DIR/${BASENAME}.docx"
 
+SOURCE_MD="$MD_FILE"
+if [ "$PORTAL_MODE" = true ]; then
+    PORTAL_PHONE="757-289-1609"
+    if [ -f "$PORTAL_PROFILE" ]; then
+        EXTRACTED_PHONE="$(grep -Eo '[0-9]{3}-[0-9]{3}-[0-9]{4}' "$PORTAL_PROFILE" | head -n 1 || true)"
+        if [ -n "$EXTRACTED_PHONE" ]; then
+            PORTAL_PHONE="$EXTRACTED_PHONE"
+        fi
+    fi
+    SOURCE_MD="$TMP_DIR/${BASENAME}-portal.md"
+    PORTAL_PHONE="$PORTAL_PHONE" python3 - "$MD_FILE" "$SOURCE_MD" <<'PY'
+import os, pathlib, sys
+src = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")
+phone = os.environ["PORTAL_PHONE"]
+digits = "".join(ch for ch in phone if ch.isdigit())
+phone_md = f"[{phone}](tel:+1{digits})"
+if phone not in src:
+    if "[hello@michaelpragsdale.com](mailto:hello@michaelpragsdale.com)" in src:
+        src = src.replace(
+            "[hello@michaelpragsdale.com](mailto:hello@michaelpragsdale.com)",
+            f"[hello@michaelpragsdale.com](mailto:hello@michaelpragsdale.com) | {phone_md}",
+            1,
+        )
+    elif "hello@michaelpragsdale.com" in src:
+        src = src.replace("hello@michaelpragsdale.com", f"[hello@michaelpragsdale.com](mailto:hello@michaelpragsdale.com) | {phone_md}", 1)
+pathlib.Path(sys.argv[2]).write_text(src, encoding="utf-8")
+PY
+fi
+
 # ------------------------------------------------------------------------------
 # 2. STAGE A: PANDOC MARKDOWN -> SEMANTIC HTML5 CONVERSION
 # ------------------------------------------------------------------------------
 # Reuses the clean `../resume/pdf-ua-template.html` skeleton paired with the
 # formal business-letter print stylesheet (`cover-letter-pdf-ua.css`).
-echo "Building PDF/UA-1 & Section 508 Cover Letter: $PDF_FILE ..."
-pandoc "$MD_FILE" \
+echo "Building PDF/UA-1 & Section 508 Cover Letter (<= 1-Page Cap): $PDF_FILE ..."
+pandoc "$SOURCE_MD" \
     -f markdown \
     -t html5 \
     --standalone \
@@ -114,7 +163,7 @@ if body_start != -1 and body_end != -1:
                 in_code_or_a = max(0, in_code_or_a - 1)
         elif in_code_or_a == 0:
             parts[idx] = re.sub(
-                r"\b([A-Za-z0-9]+(?:-[A-Za-z0-9]+)+)\b",
+                r"(?<!\w)([A-Za-z0-9]+(?:-[A-Za-z0-9]+)+|C\+\+[0-9]*|C#)",
                 r'<span class="nowrap-compound">\1</span>',
                 tok,
             )
@@ -175,7 +224,7 @@ fi
 # ------------------------------------------------------------------------------
 # 5. STAGE D: ACCESSIBLE 1-PAGE WORD `.docx` GENERATION & SECTION 508 AUDIT
 # ------------------------------------------------------------------------------
-pandoc "$MD_FILE" \
+pandoc "$SOURCE_MD" \
     -f markdown \
     -t docx \
     --metadata title="$DOC_TITLE" \

@@ -50,6 +50,10 @@ set -euo pipefail
 # tools are on `PATH` even when invoked from an IDE button or non-login shell.
 export PATH="/opt/homebrew/bin:/usr/local/bin:/Library/TeX/texbin:$PATH"
 
+# Capture caller's working directory BEFORE `cd` so relative custom `.md` paths
+# (e.g. `./build-resume.sh ~/Developer/_resume/resumes/custom-role.md`) always resolve!
+CALLER_PWD="$(pwd)"
+
 # Change working directory (`cd`) to the exact folder containing `build-resume.sh` (`$0`)
 # so relative paths like `pdf-ua-template.html` and `./verify-pdf-508.py` always resolve.
 cd "$(dirname "$0")"
@@ -66,7 +70,16 @@ if [ "${1:-}" = "--portal" ]; then
     shift
 fi
 
-MD_FILE="${1:-mragsdale-resume.md}"
+RAW_MD_ARG="${1:-mragsdale-resume.md}"
+if [ -f "$RAW_MD_ARG" ]; then
+    MD_FILE="$RAW_MD_ARG"
+elif [ -f "$CALLER_PWD/$RAW_MD_ARG" ]; then
+    MD_FILE="$CALLER_PWD/$RAW_MD_ARG"
+else
+    echo "Error: Resume Markdown file not found: $RAW_MD_ARG" >&2
+    exit 1
+fi
+
 # `basename "mragsdale-resume.md" .md` strips folder path and `.md` suffix -> `mragsdale-resume`.
 BASENAME="$(basename "$MD_FILE" .md)"
 
@@ -76,10 +89,25 @@ OUTPUT_DIR="$(cd ../../../../../_resume/resumes 2>/dev/null && pwd || echo "$(pw
 PORTAL_PROFILE="$(cd ../../../../../_resume 2>/dev/null && pwd || echo "$(pwd)/../../../../../_resume")/portal-contact-profile.md"
 mkdir -p "$OUTPUT_DIR"
 
+# Dynamically read Line 2's bold headline (`**Headline**`) so tailored desk/analyst/tech
+# resumes stamp their exact role headline into PDF/UA-1 `/Title` and `.docx` metadata!
+DYNAMIC_HEADLINE="$(python3 - "$MD_FILE" <<'PY'
+import pathlib, re, sys
+for line in pathlib.Path(sys.argv[1]).read_text(encoding="utf-8").splitlines()[1:6]:
+    m = re.match(r"^\*\*([^*]+)\*\*", line.strip())
+    if m:
+        print(m.group(1).strip())
+        break
+PY
+)"
+if [ -z "$DYNAMIC_HEADLINE" ]; then
+    DYNAMIC_HEADLINE="Full-Stack Web Developer & Web Accessibility Engineer"
+fi
+
 # Document-level XMP & PDF Catalog metadata embedded into both the PDF and DOCX outputs.
-DOC_TITLE="Michael P. Ragsdale — Full-Stack Web Developer & Web Accessibility Engineer (Resume)"
+DOC_TITLE="Michael P. Ragsdale — ${DYNAMIC_HEADLINE} (Resume)"
 DOC_AUTHOR="Michael P. Ragsdale"
-DOC_DESC="Resume of Michael P. Ragsdale, Full-Stack Web Developer and Web Accessibility Engineer in Norfolk, VA specializing in TypeScript, PHP 8.5, Angular, React, C#/.NET, Win32 C++20, SwiftUI, RaggieSoft Studio, and code-level WCAG 2.1/2.2 AA & Section 508 web compliance."
+DOC_DESC="Resume of Michael P. Ragsdale (${DYNAMIC_HEADLINE}) in Norfolk / Virginia Beach, VA."
 
 # Create an isolated temporary directory in `/tmp` (or macOS `/var/folders/...`) for
 # intermediate HTML files. `trap ... EXIT` works like `try / finally` in JavaScript:
@@ -123,12 +151,17 @@ PY
     # stay strictly inside local `_resume/resumes/` (never synced to public CDN!).
     OUT_PDF="$OUTPUT_DIR/${BASENAME}-portal.pdf"
     OUT_DOCX="$OUTPUT_DIR/${BASENAME}-portal.docx"
-else
-    # Public mode writes `mragsdale-resume.pdf` into this public `raggiesoft-assets` folder,
-    # while keeping `.docx` strictly inside local `_resume/resumes/` so third-party
-    # recruiters cannot download and alter an editable Word file from the public web.
+elif [ "$BASENAME" = "mragsdale-resume" ]; then
+    # Public mode for the catch-all master resume ONLY: writes `mragsdale-resume.pdf` into
+    # this public `raggiesoft-assets` folder, while keeping `.docx` strictly inside local
+    # `_resume/resumes/` so third-party recruiters cannot download an editable Word file.
     OUT_PDF="${BASENAME}.pdf"
-    # DOCX is ALWAYS generated strictly in local `_resume/resumes/`, never in public `raggiesoft-assets/`
+    OUT_DOCX="$OUTPUT_DIR/${BASENAME}.docx"
+else
+    # Custom / Tailored Job-Specific Resume (`BASENAME != "mragsdale-resume"`):
+    # NEVER write employer-tailored resumes into public `raggiesoft-assets/`! Both `.pdf`
+    # and `.docx` stay strictly inside private local `_resume/resumes/`.
+    OUT_PDF="$OUTPUT_DIR/${BASENAME}.pdf"
     OUT_DOCX="$OUTPUT_DIR/${BASENAME}.docx"
 fi
 
@@ -329,17 +362,21 @@ cp "$STAGE_PDF" "$OUT_PDF"
 cp "$STAGE_DOCX" "$OUT_DOCX"
 
 if [ "$PORTAL_MODE" = false ]; then
-    # Mirror the verified public PDF into local `_resume/resumes/` alongside the `.docx`.
-    cp "$OUT_PDF" "$OUTPUT_DIR/"
-    echo "Done! Verified 2-page public PDF ($OUT_PDF) and mirrored PDF + local-only DOCX to $OUTPUT_DIR."
+    if [ "$BASENAME" = "mragsdale-resume" ]; then
+        # Mirror the verified public master PDF into local `_resume/resumes/` alongside the `.docx`.
+        cp "$OUT_PDF" "$OUTPUT_DIR/"
+        echo "Done! Verified 2-page public PDF ($OUT_PDF) and mirrored PDF + local-only DOCX to $OUTPUT_DIR."
+    else
+        echo "Done! Verified 2-page custom tailored PDF & DOCX in private $OUTPUT_DIR ($OUT_PDF)."
+    fi
 
     # Automatically build & verify the phone-included USAJOBS `--portal` edition too
     # (unless suppressed via `RS_SKIP_AUTO_PORTAL=1`) so adding the phone number can
-    # NEVER silently push `mragsdale-resume-portal.pdf` onto a 3rd page!
+    # NEVER silently push `<basename>-portal.pdf` onto a 3rd page!
     if [ "${RS_SKIP_AUTO_PORTAL:-0}" != "1" ]; then
         echo "Verifying USAJOBS / Portal phone-enabled edition (<= 2-page cap)..."
         RS_SKIP_AUTO_PORTAL=1 "$0" --portal "$MD_FILE"
     fi
 else
-    echo "Done! Verified 2-page portal-only PDF & DOCX (with phone) in $OUTPUT_DIR."
+    echo "Done! Verified 2-page portal-only PDF & DOCX (with phone) in $OUTPUT_DIR ($OUT_PDF)."
 fi
