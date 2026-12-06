@@ -16,30 +16,30 @@
         "pdf": "41 KB",
         "text_epub": "14 KB",
         "text_pdf": "41 KB",
-        "package_7z": "35 KB",
+        "package_7z": "44 KB",
         "epub_bytes": 14619,
         "pdf_bytes": 41824,
         "text_epub_bytes": 14621,
         "text_pdf_bytes": 41824,
-        "package_7z_bytes": 35592
+        "package_7z_bytes": 45322
     },
-    "illustration_count": 0,
+    "illustration_count": 8,
     "word_stats": {
-        "story_word_count": 14030,
+        "story_word_count": 18015,
         "lore_word_count": 1178,
-        "combined_word_count": 15208,
-        "story_page_count": 51,
-        "combined_page_count": 55,
-        "reading_hours": 0.9,
-        "reading_minutes": 56,
-        "novel_equivalent": 0.16,
-        "scale_category": "Short Fiction & Novelette",
-        "scale_badge": "Short Fiction",
-        "benchmark_note": "Short story / novelette companion (< 17,500 words)",
+        "combined_word_count": 19193,
+        "story_page_count": 66,
+        "combined_page_count": 70,
+        "reading_hours": 1.2,
+        "reading_minutes": 72,
+        "novel_equivalent": 0.2,
+        "scale_category": "Novella",
+        "scale_badge": "Novella",
+        "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
         "era_count": 2,
         "chapter_count": 5,
         "part_count": 29,
-        "illustration_count": 0,
+        "illustration_count": 8,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -48,63 +48,81 @@
             "era_num": 1,
             "era_title": "Era 1: The Era of the Crystal",
             "era_url": "/raggiesoft-books/books/runebreaker/era-1-the-era-of-the-crystal",
-            "illustration_count": 0,
-            "word_count": 13181,
+            "illustration_count": 8,
+            "word_count": 17166,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Insert Coin \u2013 28th Day of the Last Frost, Year 404 EC",
                     "chap_url": "/raggiesoft-books/books/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec",
-                    "illustration_count": 0,
-                    "word_count": 1876,
+                    "illustration_count": 2,
+                    "word_count": 3243,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: Main Theme (The Living Room)",
                             "file_path": "e001/c001/p001.md",
                             "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec/part-1-main-theme-the-living-room",
-                            "word_count": 465,
-                            "reading_minutes": 2,
+                            "word_count": 1061,
+                            "reading_minutes": 5,
                             "date": "1992-10-30",
                             "start_time": "20:15",
                             "location": "The Living Room",
-                            "excerpt": "Ocea tucked her bare feet underneath her faded denim jeans on the soft, worn living room carpet, leaning her shoulder against Tay's arm as the sixteen-bit fanfare of Super Pixel Plumbers chimed from the speakers\u2026"
+                            "excerpt": "\"Watch the wind-up on the third moving platform,\" Tay murmured, his right thumb hovering half a millimeter over the crimson jump button on Player One's grey plastic controller. \"Wait for the bass note to drop\u2026"
                         },
                         {
                             "part_num": 2,
                             "part_title": "Part 2: Insert Coin",
                             "file_path": "e001/c001/p002.md",
                             "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec/part-2-insert-coin",
-                            "word_count": 528,
+                            "word_count": 707,
                             "reading_minutes": 3,
                             "date": "1992-10-30",
                             "start_time": "20:45",
                             "location": "The Living Room",
-                            "excerpt": "\"Wait a second,\" Tay said, leaning forward on his knees toward the entertainment stand. \"Where did this one come from?\" Ocea sat up on the carpet, brushing a lock of hair behind her ear as Tay picked up a heavy\u2026"
+                            "excerpt": "\"Wait a second,\" Tay said, shifting forward onto his knees in front of the oak television stand. \"Where did this one come from? Did you stop by the rental shop on Elm after seventh period?\" \"No, I walked\u2026",
+                            "image": "/raggiesoft-books/images/scenes/runebreaker/e001-c001-p002-living-room-portal.jpg",
+                            "image_alt": "Cozy October 1992 wood-paneled living room at night where a curved-glass CRT television flares into a swirling golden and violet pixel portal above two retro wired controllers on a braided rug.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/runebreaker/e001-c001-p002-living-room-portal.jpg",
+                                    "alt": "Cozy October 1992 wood-paneled living room at night where a curved-glass CRT television flares into a swirling golden and violet pixel portal above two retro wired controllers on a braided rug."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 3,
                             "part_title": "Part 3: Static and Pixels",
                             "file_path": "e001/c001/p003.md",
                             "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec/part-3-static-and-pixels",
-                            "word_count": 451,
-                            "reading_minutes": 2,
+                            "word_count": 745,
+                            "reading_minutes": 3,
                             "realm_time": "28th Day of the Last Frost, Year 404 of the Era of the Crystal",
                             "start_time": "21:05",
                             "location": "The Digital Rift",
-                            "excerpt": "There was no floor, no ceiling, and no air\u2014only a roaring tunnel of static and pixels hurtling past at impossible speed. Ocea clung to Tay's hand with everything she had as they tumbled through the fractured\u2026"
+                            "excerpt": "There was no floor, no ceiling, and no gravity\u2014only a roaring vertical tunnel of static and pixels hurtling past them at impossible speed. Ocea clung to Tay's right hand with white-knuckled ferocity as they\u2026"
                         },
                         {
                             "part_num": 4,
                             "part_title": "Part 4: Ocea's Theme (Barefoot on the Crystal Grass)",
                             "file_path": "e001/c001/p004.md",
                             "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec/part-4-ocea-s-theme-barefoot-on-the-crystal-grass",
-                            "word_count": 432,
-                            "reading_minutes": 2,
+                            "word_count": 730,
+                            "reading_minutes": 3,
                             "realm_time": "28th Day of the Last Frost, Year 404 of the Era of the Crystal",
                             "start_time": "22:10",
                             "location": "Edge of the Crystal Plains",
-                            "excerpt": "Ocea woke to the sensation of cool, dewy blades of grass tickling the soles of her bare feet. She gasped, pushing herself up on her palms and blinking against a sky that could never have belonged to Earth\u2026"
+                            "excerpt": "Cool, dewy blades of grass tickled the arches of Ocea's bare feet. She sucked in a sharp, trembling breath that smelled of wild mint, wet limestone, and crisp mountain snowmelt, pushing herself up on her palms\u2026",
+                            "image": "/raggiesoft-books/images/scenes/runebreaker/ocea-quest.jpg",
+                            "image_alt": "Barefoot eighteen-year-old Ocea in her grey cotton t-shirt, crossbody tan satchel, and rolled-cuff blue jeans standing on a mossy cliff edge overlooking floating waterfall islands and a glowing crystal citadel under green and violet auroras.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/runebreaker/ocea-quest.jpg",
+                                    "alt": "Barefoot eighteen-year-old Ocea in her grey cotton t-shirt, crossbody tan satchel, and rolled-cuff blue jeans standing on a mossy cliff edge overlooking floating waterfall islands and a glowing crystal citadel under green and violet auroras."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 },
@@ -112,131 +130,185 @@
                     "chap_num": 2,
                     "chap_title": "Chapter 2: Half a Medallion \u2013 29th Day of the Last Frost, Year 404 EC",
                     "chap_url": "/raggiesoft-books/books/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec",
-                    "illustration_count": 0,
-                    "word_count": 2330,
+                    "illustration_count": 4,
+                    "word_count": 3957,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Crystal Plains",
                             "file_path": "e001/c002/p001.md",
                             "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-1-the-crystal-plains",
-                            "word_count": 368,
-                            "reading_minutes": 2,
+                            "word_count": 726,
+                            "reading_minutes": 3,
                             "realm_time": "29th Day of the Last Frost, Year 404 of the Era of the Crystal",
                             "start_time": "08:30",
                             "location": "The Crystal Plains",
-                            "excerpt": "Morning broke across the Dream Kingdom not with a single rising sun, but with a choir of prismatic light refracting through miles of towering, translucent quartz monoliths. Ocea shielded her eyes with her\u2026"
+                            "excerpt": "Morning broke across the Dream Kingdom not with a single blinding sun, but with a chorus of prismatic dawn light refracting through miles of towering, translucent turquoise quartz monoliths. Ocea shielded her\u2026",
+                            "image": "/raggiesoft-books/images/scenes/runebreaker/e001-c002-p001-crystal-plains.jpg",
+                            "image_alt": "Cobblestone path winding across the twilight Crystal Plains past giant glowing turquoise quartz clusters, cascading waterfalls, and lantern-lit stone arches beneath green northern lights.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/runebreaker/e001-c002-p001-crystal-plains.jpg",
+                                    "alt": "Cobblestone path winding across the twilight Crystal Plains past giant glowing turquoise quartz clusters, cascading waterfalls, and lantern-lit stone arches beneath green northern lights."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 2,
                             "part_title": "Part 2: Sanctuary Village",
                             "file_path": "e001/c002/p002.md",
                             "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-2-sanctuary-village",
-                            "word_count": 579,
-                            "reading_minutes": 3,
+                            "word_count": 956,
+                            "reading_minutes": 4,
                             "realm_time": "29th Day of the Last Frost, Year 404 of the Era of the Crystal",
                             "start_time": "11:15",
                             "location": "Sanctuary Village",
-                            "excerpt": "Stepping through the timber arch of Sanctuary Village felt like walking into the warmest town theme of an RPG after hours in the wilderness. The air smelled of fresh-baked hearth bread, roasted chestnuts, and\u2026"
+                            "excerpt": "Stepping beneath the lantern-hung stone arch of Sanctuary Village felt like walking straight into the safest, warmest town theme Ocea had ever heard after a long night in the dark. Sweet woodsmoke, crusty hearth\u2026",
+                            "image": "/raggiesoft-books/images/scenes/runebreaker/e001-c002-p002-sanctuary-village.jpg",
+                            "image_alt": "Twilight view of Sanctuary Village with warm lantern-lit half-timber cottages, an arched stone bridge over a crystal-lined stream, and the Crystal Sage's brass-domed observatory overlooking distant purple spires.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/runebreaker/e001-c002-p002-sanctuary-village.jpg",
+                                    "alt": "Twilight view of Sanctuary Village with warm lantern-lit half-timber cottages, an arched stone bridge over a crystal-lined stream, and the Crystal Sage's brass-domed observatory overlooking distant purple spires."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 3,
                             "part_title": "Part 3: The Crystal Sage",
                             "file_path": "e001/c002/p003.md",
                             "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-3-the-crystal-sage",
-                            "word_count": 577,
-                            "reading_minutes": 3,
+                            "word_count": 832,
+                            "reading_minutes": 4,
                             "realm_time": "29th Day of the Last Frost, Year 404 of the Era of the Crystal",
                             "start_time": "14:00",
-                            "location": "The Crystal Sage's Observatory",
-                            "excerpt": "The interior of the Crystal Sage's observatory looked like a cross between an medieval alchemist's tower and an electronics repair shop. Towering brass astrolabes and rotating quartz prisms shared workbench\u2026"
+                            "location": "The Crystal Sage's Astral Observatory",
+                            "excerpt": "Inside the domed heights of the Astral Observatory, gothic stone arches met retro-futuristic arcane engineering in a symphony of humming brass and turquoise light. At the center of the inlaid star-compass floor\u2026",
+                            "image": "/raggiesoft-books/images/scenes/runebreaker/e001-c002-p003-astral-observatory.jpg",
+                            "image_alt": "Interior of the Crystal Sage's domed Gothic astral observatory with a giant rotating golden brass armillary astrolabe, glowing rune tome on a stone lectern, and arched windows overlooking aurora-lit clouds.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/runebreaker/e001-c002-p003-astral-observatory.jpg",
+                                    "alt": "Interior of the Crystal Sage's domed Gothic astral observatory with a giant rotating golden brass armillary astrolabe, glowing rune tome on a stone lectern, and arched windows overlooking aurora-lit clouds."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 4,
                             "part_title": "Part 4: Half a Medallion",
                             "file_path": "e001/c002/p004.md",
                             "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-4-half-a-medallion",
-                            "word_count": 472,
-                            "reading_minutes": 2,
+                            "word_count": 851,
+                            "reading_minutes": 4,
                             "realm_time": "29th Day of the Last Frost, Year 404 of the Era of the Crystal",
                             "start_time": "15:20",
-                            "location": "The Crystal Sage's Observatory",
-                            "excerpt": "\"They always think the code is written in stone!\" the Crystal Sage laughed, practically dancing across the laboratory as he unlocked a heavy chest of polished star-metal. As he lifted the lid, a groovy\u2026"
+                            "location": "The Observatory Vault & Starlight Cavern",
+                            "excerpt": "\"Everybody keeps telling this Kingdom the code is carved in stone!\" the Crystal Sage crowed, practically two-stepping across the candlelit vault floor as a sudden, infectious sixteen-bit funk-rock groove\u2014all\u2026",
+                            "image": "/raggiesoft-books/images/scenes/runebreaker/e001-c002-p004-runebreaker-gauntlet.jpg",
+                            "image_alt": "Candlelit stone sanctuary inside the Crystal Sage's vault where the golden-and-turquoise Runebreaker gauntlet rests on a carved altar flanked by glowing amber and cyan crystals.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/runebreaker/e001-c002-p004-runebreaker-gauntlet.jpg",
+                                    "alt": "Candlelit stone sanctuary inside the Crystal Sage's vault where the golden-and-turquoise Runebreaker gauntlet rests on a carved altar flanked by glowing amber and cyan crystals."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 5,
                             "part_title": "Part 5: Sanctuary Inn",
                             "file_path": "e001/c002/p005.md",
                             "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-2-half-a-medallion-29th-day-of-the-last-frost-year-404-ec/part-5-sanctuary-inn",
-                            "word_count": 334,
-                            "reading_minutes": 2,
+                            "word_count": 592,
+                            "reading_minutes": 3,
                             "realm_time": "29th Day of the Last Frost, Year 404 of the Era of the Crystal",
                             "start_time": "21:30",
                             "location": "Sanctuary Inn",
-                            "excerpt": "That evening, the innkeeper of the Sanctuary Inn refused to accept a single coin for the corner room under the eaves, insisting that anyone brave enough to walk toward the Obsidian Spire deserved the softest\u2026"
+                            "excerpt": "Downstairs in the cedar-beamed common room of the Sanctuary Inn, a solo wooden flute and fingerpicked acoustic guitar wove a slow, tender sixteen-bit lullaby that drifted up through the warm oak floorboards\u2014the\u2026"
                         }
                     ]
                 },
                 {
                     "chap_num": 3,
-                    "chap_title": "Chapter 3: The Analog Jammer \u2013 30th Day of the Last Frost, Year 404 EC",
-                    "chap_url": "/raggiesoft-books/books/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec",
-                    "illustration_count": 0,
-                    "word_count": 3713,
+                    "chap_title": "Chapter 3: Across the Fractured Realm \u2013 30th Day of the Last Frost, Year 404 EC",
+                    "chap_url": "/raggiesoft-books/books/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec",
+                    "illustration_count": 2,
+                    "word_count": 4704,
                     "parts": [
                         {
                             "part_num": 1,
-                            "part_title": "Part 1: Glitch Phantoms",
+                            "part_title": "Part 1: The Sky-Waterfall Isles",
                             "file_path": "e001/c003/p001.md",
-                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-1-glitch-phantoms",
-                            "word_count": 395,
-                            "reading_minutes": 2,
+                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-1-the-sky-waterfall-isles",
+                            "word_count": 724,
+                            "reading_minutes": 3,
                             "realm_time": "30th Day of the Last Frost, Year 404 of the Era of the Crystal",
-                            "start_time": "13:15",
-                            "location": "The Jagged Wastes",
-                            "excerpt": "Five miles north of Sanctuary Village, the singing turquoise quartz of the plains abruptly gave way to the Jagged Wastes\u2014a scarred expanse of grey basalt and exposed copper cabling where the Grand Wizard's\u2026"
+                            "start_time": "06:45",
+                            "location": "The Sky-Waterfall Isles",
+                            "excerpt": "Cool turquoise mist sprayed upward across Ocea's bare ankles as she stood on the broken stone threshold of the Sky-Gate five hundred feet above Sanctuary Village. Ahead of her, there was no mountain road\u2014only\u2026",
+                            "image": "/raggiesoft-books/images/scenes/runebreaker/e001-c003-p001-sky-waterfall-isles.jpg",
+                            "image_alt": "Barefoot Ocea in her grey cotton t-shirt, crossbody satchel, and rolled-cuff blue jeans leaping across glowing golden pixel stepping-stones between mossy floating sky-islands and turquoise waterfalls beneath green and violet northern lights.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/runebreaker/e001-c003-p001-sky-waterfall-isles.jpg",
+                                    "alt": "Barefoot Ocea in her grey cotton t-shirt, crossbody satchel, and rolled-cuff blue jeans leaping across glowing golden pixel stepping-stones between mossy floating sky-islands and turquoise waterfalls beneath green and violet northern lights."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 2,
-                            "part_title": "Part 2: The Iron Sentinels",
+                            "part_title": "Part 2: Glitch Phantoms of the Jagged Wastes",
                             "file_path": "e001/c003/p002.md",
-                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-2-the-iron-sentinels",
-                            "word_count": 456,
-                            "reading_minutes": 2,
+                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-2-glitch-phantoms-of-the-jagged-wastes",
+                            "word_count": 769,
+                            "reading_minutes": 4,
                             "realm_time": "30th Day of the Last Frost, Year 404 of the Era of the Crystal",
-                            "start_time": "17:40",
-                            "location": "Outer Perimeter of the Obsidian Spire",
-                            "excerpt": "CLANG. CLANG. CLANG. The ground vibrated beneath Ocea's bare soles with the rigid, mechanical cadence of a marching drum machine. Guarding the sunken subterranean service grate at the base of the Obsidian Spire\u2026"
+                            "start_time": "11:30",
+                            "location": "The Jagged Wireframe Wastes",
+                            "excerpt": "Five miles north of the Sky-Waterfall cliffs, the singing turquoise quartz and emerald moss of the highlands stopped as abruptly as if someone had drawn a ruler across the map and pressed Delete. Before Ocea\u2026"
                         },
                         {
                             "part_num": 3,
-                            "part_title": "Part 3: Tay's Theme (The Hollow Apprentice)",
+                            "part_title": "Part 3: The Clockwork Causeway",
                             "file_path": "e001/c003/p003.md",
-                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-3-tay-s-theme-the-hollow-apprentice",
-                            "word_count": 526,
+                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-3-the-clockwork-causeway",
+                            "word_count": 613,
                             "reading_minutes": 3,
                             "realm_time": "30th Day of the Last Frost, Year 404 of the Era of the Crystal",
-                            "start_time": "19:30",
-                            "location": "The Subterranean Basement Closet",
-                            "excerpt": "Inside the windowless stone box that served as his quarters, Tay sat on the edge of the narrow wooden cot, staring without blinking at the cracked glass screen of a gutted scrying terminal on the floor. Beneath\u2026"
+                            "start_time": "15:10",
+                            "location": "The Clockwork Causeway",
+                            "excerpt": "Every stone arch of the Clockwork Causeway shuddered in time with a thirty-foot bronze clock-wheel grinding steadily above a river of liquid golden mana. Standing inside the western purple-rune archway where the\u2026",
+                            "image": "/raggiesoft-books/images/scenes/runebreaker/e001-c003-p003-clockwork-causeway.jpg",
+                            "image_alt": "Vast subterranean-and-gorge viaduct of giant interlocking bronze clockwork gears, arched stone bridges, glowing purple rune portals, and a river of golden molten mana far below.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/runebreaker/e001-c003-p003-clockwork-causeway.jpg",
+                                    "alt": "Vast subterranean-and-gorge viaduct of giant interlocking bronze clockwork gears, arched stone bridges, glowing purple rune portals, and a river of golden molten mana far below."
+                                }
+                            ],
+                            "image_count": 1
                         },
                         {
                             "part_num": 4,
-                            "part_title": "Part 4: The Grand Decree",
+                            "part_title": "Part 4: The Iron Sentinels",
                             "file_path": "e001/c003/p004.md",
-                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-4-the-grand-decree",
-                            "word_count": 536,
-                            "reading_minutes": 3,
+                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-4-the-iron-sentinels",
+                            "word_count": 798,
+                            "reading_minutes": 4,
                             "realm_time": "30th Day of the Last Frost, Year 404 of the Era of the Crystal",
-                            "start_time": "21:15",
-                            "location": "High Altar of the Obsidian Spire",
-                            "excerpt": "High atop the vaulted pinnacle of the Obsidian Spire, the Grand Wizard stood before the Great Directory\u2014a towering, thirty-foot wall of suspended purple runes and cascading hexadecimal crystal matrices that\u2026"
+                            "start_time": "17:40",
+                            "location": "Outer Perimeter of the Obsidian Spire",
+                            "excerpt": "CLANG. CLANG. CLANG. Every flagstone across the outer perimeter courtyard vibrated beneath Ocea's bare soles with the rigid, unforgiving cadence of an industrial drum machine. Directly ahead, sunken into an\u2026"
                         },
                         {
                             "part_num": 5,
                             "part_title": "Part 5: Golden Data",
                             "file_path": "e001/c003/p005.md",
-                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-5-golden-data",
+                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-5-golden-data",
                             "word_count": 498,
                             "reading_minutes": 2,
                             "realm_time": "30th Day of the Last Frost, Year 404 of the Era of the Crystal",
@@ -248,7 +320,7 @@
                             "part_num": 6,
                             "part_title": "Part 6: The Sabotaged Scroll",
                             "file_path": "e001/c003/p006.md",
-                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-6-the-sabotaged-scroll",
+                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-6-the-sabotaged-scroll",
                             "word_count": 827,
                             "reading_minutes": 4,
                             "realm_time": "30th Day of the Last Frost, Year 404 of the Era of the Crystal",
@@ -260,7 +332,7 @@
                             "part_num": 7,
                             "part_title": "Part 7: Fractures in the Armor",
                             "file_path": "e001/c003/p007.md",
-                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-the-analog-jammer-30th-day-of-the-last-frost-year-404-ec/part-7-fractures-in-the-armor",
+                            "url": "/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-7-fractures-in-the-armor",
                             "word_count": 475,
                             "reading_minutes": 2,
                             "realm_time": "30th Day of the Last Frost, Year 404 of the Era of the Crystal",
@@ -456,5 +528,5 @@
             ]
         }
     ],
-    "content_revision": "368ae8a3f76c"
+    "content_revision": "cb219e160b4d"
 }
