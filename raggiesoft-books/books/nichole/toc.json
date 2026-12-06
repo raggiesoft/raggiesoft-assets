@@ -10,18 +10,18 @@
     "series_image": "/raggiesoft-books/images/covers/2x3/nichole.jpg",
     "next_series_url": "",
     "ebook_sizes": {
-        "epub": "6.8 MB",
-        "pdf": "7.3 MB",
+        "epub": "7 MB",
+        "pdf": "7.5 MB",
         "text_epub": "459 KB",
         "text_pdf": "1.2 MB",
         "package_7z": "337 KB",
-        "epub_bytes": 7096439,
-        "pdf_bytes": 7630786,
+        "epub_bytes": 7304809,
+        "pdf_bytes": 7839522,
         "text_epub_bytes": 469593,
         "text_pdf_bytes": 1310319,
-        "package_7z_bytes": 344850
+        "package_7z_bytes": 344962
     },
-    "illustration_count": 33,
+    "illustration_count": 34,
     "word_stats": {
         "story_word_count": 192721,
         "lore_word_count": 133,
@@ -37,7 +37,7 @@
         "era_count": 14,
         "chapter_count": 39,
         "part_count": 77,
-        "illustration_count": 33,
+        "illustration_count": 34,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -583,7 +583,7 @@
             "era_num": 6,
             "era_title": "College Tours",
             "era_url": "/raggiesoft-books/books/nichole/college-tours",
-            "illustration_count": 9,
+            "illustration_count": 10,
             "word_count": 69149,
             "chapters": [
                 {
@@ -611,7 +611,7 @@
                     "chap_num": 2,
                     "chap_title": "The Institution",
                     "chap_url": "/raggiesoft-books/books/nichole/college-tours/the-institution",
-                    "illustration_count": 7,
+                    "illustration_count": 8,
                     "word_count": 12572,
                     "parts": [
                         {
@@ -685,9 +685,13 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/nichole/e006-c002-p003-shenandoah-pasture.jpg",
                                     "alt": "In golden late-afternoon Shenandoah Valley light beneath the giant maple tree beside the pasture fence, eighteen-year-old silver-muzzled gray guard donkey Otis pitches his long ears forward in joyful recognition and presses his warm gray muzzle into Nichole\u2019s hand while Patrick smiles behind her purple manual wheelchair, adult Border Collies Buster and Scout guard her chair, and notched-ear orange tomcat Barnaby curls on her lap."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/nichole/e006-c002-p003-farmhouse-scoop-carry.jpg",
+                                    "alt": "Inside Aunt Sherry\u2019s warm Shenandoah farmhouse after supper, eighteen-year-old Patrick effortlessly cradles Nichole in his arms beside her parked purple manual wheelchair to carry her through the narrow twenty-four-inch 1920s powder-room doorway while Sherry presses a hand to her chest in wide-eyed astonishment, Ellen smiles calmly, and Tom quietly sips his coffee at the oak table."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 2
                         },
                         {
                             "part_num": 4,
@@ -1725,5 +1729,5 @@
             "chapters": []
         }
     ],
-    "content_revision": "0ca618ab3d8e"
+    "content_revision": "1c91005cf153"
 }
