@@ -354,7 +354,7 @@
   var NETWORK_SITES = [
     { id: 'hub', href: 'https://raggiesoft.com', host: 'raggiesoft.com', icon: '🌐', label: 'RaggieSoft Hub' },
     { id: 'launcher', href: 'https://launcher.raggiesoft.com', host: 'launcher.raggiesoft.com', icon: '🚀', label: 'Desktop Launcher' },
-    { id: 'installer-studio', href: 'https://raggiesoftstudio.com', host: 'raggiesoftstudio.com', icon: '🧰', label: 'RaggieSoft Studio' },
+    { id: 'delivery-studio', href: 'https://raggiesoftstudio.com', host: 'raggiesoftstudio.com', icon: '🧰', label: 'RaggieSoft Studio' },
     { id: 'dev-hub', href: 'https://raggiesoft.dev', host: 'raggiesoft.dev', icon: '💻', label: 'Developer Hub' },
     { id: 'nebulae', href: 'https://nebulae.raggiesoft.com', host: 'nebulae.raggiesoft.com', icon: '🌌', label: 'Nebulae Atlas' },
     { id: 'books', href: 'https://books.raggiesoft.com', host: 'books.raggiesoft.com', icon: '📚', label: 'Ocean View Archives' },
@@ -597,32 +597,17 @@
 
   /**
    * 2. RaggieSoft Studio (`RAGGIESOFT_STUDIO_ITEMS`):
-   *    The 10 individual products inside the **RaggieSoft Studio** umbrella suite
-   *    (`https://raggiesoftstudio.com` — RaggieSoft Studio itself is the umbrella
-   *    line, just like Office is the umbrella for Word/Excel, so it renders as the
-   *    clickable column header rather than an 11th product item!).
+   *    The 8 individual products inside the **RaggieSoft Studio** umbrella suite
+   *    (`https://raggiesoftstudio.com` — organized in a balanced 4 x 2 pillar
+   *    layout: 6 Enterprise B2B workstations + 2 Free MIT Creator IDEs).
    */
   var RAGGIESOFT_STUDIO_ITEMS = [
     {
-      id: 'installer-studio',
-      name: 'Installer Studio',
-      mobileLabel: 'Installer Studio',
-      href: 'https://raggiesoftstudio.com/installer-studio',
+      id: 'delivery-studio',
+      name: 'Delivery Studio',
+      mobileLabel: 'Delivery Studio',
+      href: 'https://raggiesoftstudio.com/delivery-studio',
       icon: '🧰'
-    },
-    {
-      id: 'a11y-studio',
-      name: 'Accessibility Studio',
-      mobileLabel: 'Accessibility Studio',
-      href: 'https://raggiesoftstudio.com/accessibility-studio',
-      icon: '♿'
-    },
-    {
-      id: 'training-studio',
-      name: 'Training Studio',
-      mobileLabel: 'Training Studio',
-      href: 'https://raggiesoftstudio.com/training-studio',
-      icon: '🎓'
     },
     {
       id: 'help-studio',
@@ -632,6 +617,13 @@
       icon: '📖'
     },
     {
+      id: 'a11y-studio',
+      name: 'Accessibility Studio',
+      mobileLabel: 'Accessibility Studio',
+      href: 'https://raggiesoftstudio.com/accessibility-studio',
+      icon: '♿'
+    },
+    {
       id: 'document-studio',
       name: 'Document Studio',
       mobileLabel: 'Document Studio',
@@ -639,25 +631,18 @@
       icon: '📄'
     },
     {
+      id: 'training-studio',
+      name: 'Training Studio',
+      mobileLabel: 'Training Studio',
+      href: 'https://raggiesoftstudio.com/training-studio',
+      icon: '🎓'
+    },
+    {
       id: 'localization-studio',
       name: 'Localization Studio',
       mobileLabel: 'Localization Studio',
       href: 'https://raggiesoftstudio.com/localization-studio',
       icon: '🌐'
-    },
-    {
-      id: 'launcher-studio',
-      name: 'Launcher Studio',
-      mobileLabel: 'Launcher Studio',
-      href: 'https://raggiesoftstudio.com/launcher-studio',
-      icon: '🚀'
-    },
-    {
-      id: 'showcase-studio',
-      name: 'Showcase Studio',
-      mobileLabel: 'Showcase Studio',
-      href: 'https://raggiesoftstudio.com/showcase-studio',
-      icon: '💿'
     },
     {
       id: 'publishing-studio',
@@ -848,8 +833,8 @@
     if (product.id === 'studio-downloads') {
       return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/download') === 0;
     }
-    if (product.id === 'installer-studio') {
-      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/installer-studio') === 0;
+    if (product.id === 'delivery-studio') {
+      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/delivery-studio') === 0;
     }
     if (product.id === 'a11y-studio') {
       return (
@@ -868,12 +853,6 @@
     }
     if (product.id === 'localization-studio') {
       return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/localization-studio') === 0;
-    }
-    if (product.id === 'launcher-studio') {
-      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/launcher-studio') === 0;
-    }
-    if (product.id === 'showcase-studio') {
-      return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/showcase-studio') === 0;
     }
     if (product.id === 'publishing-studio') {
       return currentHost === 'raggiesoftstudio.com' && currentPath.indexOf('/publishing-studio') === 0;
@@ -1320,7 +1299,7 @@
    * 4. Builds the HTML for the Two-Column `📦 Products ▾` dropdown `<li>` item on `.rs-network-bar`:
    *    - Left Column (`🏠 RaggieSoft Home`): Everyday consumer apps for reading, music,
    *      behind-the-scenes bonus features, classic PC gaming, and portable cleanup.
-   *    - Right Column (`🛠️ RaggieSoft Studio`): Complete 10-tool developer, compliance,
+   *    - Right Column (`🛠️ RaggieSoft Studio`): Complete 8-tool developer, compliance,
    *      and independent publisher suite (`https://raggiesoftstudio.com`).
    *    - Bottom Footer Strip: Studio Downloads Hub + Stardust Engine CMS.
    */
@@ -1998,7 +1977,7 @@
       '</div>' +
       '<div class="rs-mobile-submenu">' +
       '<button type="button" class="rs-mobile-submenu-summary" aria-expanded="false" aria-controls="rs-mob-studio-' + uid + '">' +
-      '<span>🛠️ RaggieSoft Studio — All 10 Products</span>' +
+      '<span>🛠️ RaggieSoft Studio — All 8 Products</span>' +
       '<span class="rs-mobile-submenu-caret" aria-hidden="true">▾</span>' +
       '</button>' +
       '<div id="rs-mob-studio-' + uid + '" class="rs-mobile-submenu-body" hidden>' +
@@ -2592,7 +2571,8 @@
             hasPart: [
               { '@type': 'WebPage', name: 'RaggieSoft Hub', url: 'https://raggiesoft.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Home — Launcher & Everyday Apps', url: 'https://launcher.raggiesoft.com/' },
-              { '@type': 'WebPage', name: 'RaggieSoft Studio — 10-Tool Developer, Compliance & Creator Suite', url: 'https://raggiesoftstudio.com/' },
+              { '@type': 'WebPage', name: 'RaggieSoft Studio — 8-Tool Developer, Compliance & Creator Suite', url: 'https://raggiesoftstudio.com/' },
+              { '@type': 'WebPage', name: 'RaggieSoft Delivery Studio', url: 'https://raggiesoftstudio.com/delivery-studio' },
               { '@type': 'WebPage', name: 'RaggieSoft Developer Hub', url: 'https://raggiesoft.dev/' },
               { '@type': 'WebPage', name: 'RaggieSoft Accessibility Studio', url: 'https://raggiesoftstudio.com/accessibility-studio' },
               { '@type': 'WebPage', name: 'RaggieSoft Privacy Policy', url: 'https://raggiesoft.com/about/privacy' },

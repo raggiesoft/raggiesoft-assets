@@ -17,7 +17,7 @@
  *
  * WHAT INPUTS IT CONSUMES:
  *   1. Attributes on `<rs-ui-shell>`:
- *      - `app-slug`:  Unique slug (`"book-reader"`, `"installer-studio"`, etc.)
+ *      - `app-slug`:  Unique slug (`"book-reader"`, `"delivery-studio"`, etc.)
  *      - `app-name`:  Human product title (`"RaggieSoft Book Reader"`)
  *      - `family`:    `"consumer"` (strict zero jargon) or `"studio"` (B2B dev)
  *      - `brand-href`: Optional home URL (`"/"` or `"/library"`)

@@ -2877,9 +2877,22 @@ function initOceanViewReader() {
                 showShortcutToast(nextState.label);
             }
 
-            // Right Arrow / PageDown / Space: Turn Next Page in Book Pages mode (or Next Chapter on `N` / Scroll mode)
-            if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
-                if (typeof window.rsStepBookPage === 'function' && window.rsStepBookPage(1)) {
+            // Right / Down Arrow, PageDown, or Space: Turn Next Page in Book Pages mode
+            // (In Continuous Scroll mode, `rsStepBookPage` returns `false` so `ArrowDown`,
+            // `PageDown`, and `Space` perform native vertical scrolling while `ArrowRight`
+            // advances to the next chapter.)
+            if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === ' ') {
+                if (e.key === ' ' && active && (active.tagName === 'BUTTON' || active.tagName === 'A' || active.tagName === 'SUMMARY')) {
+                    return;
+                }
+                if ((e.key === 'ArrowRight' || e.key === 'ArrowDown') && active && active.closest && active.closest('#stardust-sidebar, rs-ui-shell')) {
+                    return;
+                }
+                const sel = window.getSelection ? window.getSelection() : null;
+                if ((e.key === 'ArrowRight' || e.key === 'ArrowDown') && sel && !sel.isCollapsed) {
+                    return;
+                }
+                if (typeof window.rsStepBookPage === 'function' && window.rsStepBookPage(1, { source: 'key' })) {
                     e.preventDefault();
                     return;
                 }
@@ -2893,9 +2906,17 @@ function initOceanViewReader() {
                 return;
             }
 
-            // Left Arrow / PageUp: Turn Previous Page in Book Pages mode (or Previous Chapter in Scroll mode)
-            if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
-                if (typeof window.rsStepBookPage === 'function' && window.rsStepBookPage(-1)) {
+            // Left / Up Arrow or PageUp: Turn Previous Page in Book Pages mode
+            // (In Continuous Scroll mode, `ArrowUp` and `PageUp` perform native vertical scrolling.)
+            if (e.key === 'ArrowLeft' || e.key === 'ArrowUp' || e.key === 'PageUp') {
+                if ((e.key === 'ArrowLeft' || e.key === 'ArrowUp') && active && active.closest && active.closest('#stardust-sidebar, rs-ui-shell')) {
+                    return;
+                }
+                const sel = window.getSelection ? window.getSelection() : null;
+                if ((e.key === 'ArrowLeft' || e.key === 'ArrowUp') && sel && !sel.isCollapsed) {
+                    return;
+                }
+                if (typeof window.rsStepBookPage === 'function' && window.rsStepBookPage(-1, { source: 'key' })) {
                     e.preventDefault();
                     return;
                 }
@@ -2907,6 +2928,14 @@ function initOceanViewReader() {
                     }
                 }
                 return;
+            }
+
+            // Home / End: Jump cleanly to the first or final spread of the active chapter in Book Pages mode
+            if (e.key === 'Home' || e.key === 'End') {
+                if (typeof window.rsJumpBookBoundary === 'function' && window.rsJumpBookBoundary(e.key === 'End' ? 'end' : 'start')) {
+                    e.preventDefault();
+                    return;
+                }
             }
 
             // N: Explicit Next Chapter shortcut
@@ -3207,6 +3236,9 @@ function initOceanViewReader() {
             colGap: 40,
             stridePx: 0,
             anchorParagraphIdx: 0,
+            boundaryArrivedAt: Date.now(),
+            edgePauseDir: 0,
+            edgePauseAt: 0,
             recalcTimer: null
         };
 
@@ -3330,7 +3362,19 @@ function initOceanViewReader() {
         const applySpreadTransform = (spreadIdx, animate = true) => {
             if (!pagedColumns || !pagedViewport) return;
             pagedViewport.scrollLeft = 0;
-            pgState.currentSpread = Math.max(0, Math.min(pgState.totalSpreads - 1, spreadIdx));
+            const prevSpread = pgState.currentSpread;
+            const clampedSpread = Math.max(0, Math.min(pgState.totalSpreads - 1, spreadIdx));
+            pgState.currentSpread = clampedSpread;
+            // Track when the reader freshly steps onto Spread 0 or the final Spread so
+            // Option A ("Boundary Pause") absorbs fast wheel/Magic Trackpad momentum at chapter edges
+            // instead of accidentally launching into the previous or next chapter!
+            if (clampedSpread !== prevSpread) {
+                pgState.edgePauseDir = 0;
+                pgState.edgePauseAt = 0;
+                if (clampedSpread === 0 || clampedSpread + 1 >= pgState.totalSpreads) {
+                    pgState.boundaryArrivedAt = Date.now();
+                }
+            }
             if (!animate || reduceMotion) {
                 pagedColumns.classList.add('no-page-anim');
             } else {
@@ -3437,21 +3481,65 @@ function initOceanViewReader() {
             return true;
         };
 
-        window.rsStepBookPage = (delta) => {
+        // Jump directly to first (`'start'`) or last (`'end'`) spread of the chapter (`Home` / `End` keys)
+        window.rsJumpBookBoundary = (which) => {
             if (!isPagedModeActive()) return false;
+            const target = (which === 'end') ? Math.max(0, pgState.totalSpreads - 1) : 0;
+            applySpreadTransform(target, true);
+            saveChapterProgressSnapshot();
+            return true;
+        };
+
+        // Turn spreads forward (`delta > 0`) or backward (`delta < 0`) with:
+        //   1. Unconditional Story Crossroads Hard Stop on the final spread (every input method!).
+        //   2. Option A Chapter-Boundary Pause (`source === 'wheel' | 'swipe'`) so Magic Trackpads,
+        //      Precision Touchpads, mouse scroll wheels, and touch swipes pause cleanly on Spread 1
+        //      or Spread N before a fresh deliberate gesture crosses into Previous / Next Chapter.
+        window.rsStepBookPage = (delta, opts = {}) => {
+            if (!isPagedModeActive()) return false;
+            const source = (opts && opts.source) ? opts.source : 'button';
+            const isGestureInput = (source === 'wheel' || source === 'swipe');
+            const now = Date.now();
+
             if (delta > 0) {
                 if (pgState.currentSpread + 1 < pgState.totalSpreads) {
                     applySpreadTransform(pgState.currentSpread + 1, true);
                     saveChapterProgressSnapshot();
                     return true;
                 }
-                // At final page of chapter: pause on Story Crossroads so reader never skips choosing a route!
-                if (document.getElementById('rs-story-crossroads')) {
+                // HARD STOP at Story Crossroads: NEVER skip past a branching choice on ANY input!
+                const crossroadsEl = document.getElementById('rs-story-crossroads');
+                if (crossroadsEl) {
+                    const cxSpread = getSpreadForElement(crossroadsEl);
+                    if (pgState.currentSpread !== cxSpread) {
+                        applySpreadTransform(cxSpread, true);
+                    }
+                    const firstChoice = crossroadsEl.querySelector('a, button');
+                    if (firstChoice && source === 'key' && typeof firstChoice.focus === 'function') {
+                        firstChoice.focus({ preventScroll: true });
+                    }
                     showShortcutToast('Choose your Story Crossroads path on this page');
                     return true;
                 }
                 const nextBtn = document.getElementById('reader-btn-next');
                 if (nextBtn && nextBtn.tagName === 'A' && nextBtn.href) {
+                    // Option A — Chapter-Boundary Pause for Mouse Wheel, Magic Trackpad, & Touch Swipes:
+                    // First arrival (< 600ms) or first scroll/swipe at the end of a chapter pauses cleanly
+                    // and prompts the reader; a deliberate second gesture after >= 450ms (within 4s) advances!
+                    if (isGestureInput) {
+                        const justArrived = pgState.boundaryArrivedAt && (now - pgState.boundaryArrivedAt < 600);
+                        if (justArrived || pgState.edgePauseDir !== 1 || (now - (pgState.edgePauseAt || 0) > 4000)) {
+                            pgState.edgePauseDir = 1;
+                            pgState.edgePauseAt = now;
+                            showShortcutToast('End of chapter \u2014 scroll or swipe again for Next Chapter \u2192');
+                            return true;
+                        }
+                        if (now - (pgState.edgePauseAt || 0) < 450) {
+                            return true;
+                        }
+                    }
+                    pgState.edgePauseDir = 0;
+                    pgState.edgePauseAt = 0;
                     showShortcutToast('Next Chapter \u2192');
                     nextBtn.click();
                     return true;
@@ -3466,6 +3554,20 @@ function initOceanViewReader() {
                 }
                 const prevBtn = document.getElementById('reader-btn-prev');
                 if (prevBtn && prevBtn.tagName === 'A' && prevBtn.href) {
+                    if (isGestureInput) {
+                        const justArrived = pgState.boundaryArrivedAt && (now - pgState.boundaryArrivedAt < 600);
+                        if (justArrived || pgState.edgePauseDir !== -1 || (now - (pgState.edgePauseAt || 0) > 4000)) {
+                            pgState.edgePauseDir = -1;
+                            pgState.edgePauseAt = now;
+                            showShortcutToast('Start of chapter \u2014 scroll or swipe again for \u2190 Previous Chapter');
+                            return true;
+                        }
+                        if (now - (pgState.edgePauseAt || 0) < 450) {
+                            return true;
+                        }
+                    }
+                    pgState.edgePauseDir = 0;
+                    pgState.edgePauseAt = 0;
                     try { sessionStorage.setItem('rs-open-at-last-page', '1'); } catch (e) {}
                     showShortcutToast('\u2190 Previous Chapter');
                     prevBtn.click();
@@ -3476,12 +3578,12 @@ function initOceanViewReader() {
             return false;
         };
 
-        // Bind footer buttons, scrubber, touch swipe, margin tap zones, image load, & ResizeObserver
+        // Bind footer buttons, scrubber, touch swipe, wheel/Magic Trackpad, margin tap zones, image load, & ResizeObserver
         if (pagePrevBtn) {
-            pagePrevBtn.addEventListener('click', () => window.rsStepBookPage(-1), { signal: audioSignal });
+            pagePrevBtn.addEventListener('click', () => window.rsStepBookPage(-1, { source: 'button' }), { signal: audioSignal });
         }
         if (pageNextBtn) {
-            pageNextBtn.addEventListener('click', () => window.rsStepBookPage(1), { signal: audioSignal });
+            pageNextBtn.addEventListener('click', () => window.rsStepBookPage(1, { source: 'button' }), { signal: audioSignal });
         }
         if (pageScrubber) {
             pageScrubber.addEventListener('input', () => {
@@ -3515,13 +3617,13 @@ function initOceanViewReader() {
                 const rect = pagedViewport.getBoundingClientRect();
                 const relX = e.clientX - rect.left;
                 if (relX >= 0 && relX <= rect.width * 0.18) {
-                    window.rsStepBookPage(-1);
+                    window.rsStepBookPage(-1, { source: 'tap' });
                 } else if (relX >= rect.width * 0.82 && relX <= rect.width) {
-                    window.rsStepBookPage(1);
+                    window.rsStepBookPage(1, { source: 'tap' });
                 }
             }, { signal: audioSignal });
 
-            // Horizontal swipe page turns for iOS/iPadOS/Android touchscreens
+            // Horizontal swipe page turns for iOS/iPadOS/Android touchscreens (uses Option A Boundary Pause!)
             let pgTouchX = null;
             let pgTouchY = null;
             pagedViewport.addEventListener('touchstart', (e) => {
@@ -3541,12 +3643,118 @@ function initOceanViewReader() {
                     const dx = e.changedTouches[0].clientX - pgTouchX;
                     const dy = e.changedTouches[0].clientY - pgTouchY;
                     if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.25) {
-                        window.rsStepBookPage(dx < 0 ? 1 : -1);
+                        window.rsStepBookPage(dx < 0 ? 1 : -1, { source: 'swipe' });
                     }
                 }
                 pgTouchX = null;
                 pgTouchY = null;
             }, { passive: true, signal: audioSignal });
+
+            // =========================================================================
+            // MOUSE SCROLL WHEEL + APPLE MAGIC TRACKPAD / PRECISION TOUCHPAD GESTURES
+            // =========================================================================
+            // Why a dedicated inertia-latching state machine is essential here:
+            //   1. Desktop trackpads (Apple Magic Trackpad, MacBook Force Touch, Magic Mouse,
+            //      and Windows Precision Touchpads) emit 60–120Hz `wheel` events (`deltaMode === 0`)
+            //      for BOTH two-finger horizontal swipes (`deltaX`) and vertical swipes (`deltaY`),
+            //      followed by 500–900ms of decaying momentum coasting after fingers lift off!
+            //   2. Calling `e.preventDefault()` (`{ passive: false }`) throughout the active gesture
+            //      stops macOS Chrome/Safari from triggering Browser Back/Forward swipe navigation.
+            //   3. Latching after 1 spread turn—and only unlatching when momentum goes quiet
+            //      (`> 140ms`), direction reverses, a notched mouse wheel clicks (`dt >= 55ms`),
+            //      or `|delta|` spikes sharply upward above the decaying minimum (`>= 2.15x + 6px`,
+            //      meaning the reader actively flicked two fingers a second time)—gives crisp
+            //      one-spread-per-flick page turns just like Apple Books!
+            const canInnerBoxScrollWheel = (targetEl, dx, dy) => {
+                let node = (targetEl && targetEl.nodeType === 1) ? targetEl : (targetEl ? targetEl.parentElement : null);
+                while (node && node !== pagedViewport && pagedViewport.contains(node)) {
+                    const cs = window.getComputedStyle ? window.getComputedStyle(node) : null;
+                    if (cs) {
+                        if (Math.abs(dy) >= Math.abs(dx) && (cs.overflowY === 'auto' || cs.overflowY === 'scroll') && node.scrollHeight > node.clientHeight + 2) {
+                            if ((dy > 0 && node.scrollTop + node.clientHeight < node.scrollHeight - 1) || (dy < 0 && node.scrollTop > 1)) {
+                                return true;
+                            }
+                        }
+                        if (Math.abs(dx) > Math.abs(dy) && (cs.overflowX === 'auto' || cs.overflowX === 'scroll') && node.scrollWidth > node.clientWidth + 2) {
+                            if ((dx > 0 && node.scrollLeft + node.clientWidth < node.scrollWidth - 1) || (dx < 0 && node.scrollLeft > 1)) {
+                                return true;
+                            }
+                        }
+                    }
+                    node = node.parentElement;
+                }
+                return false;
+            };
+
+            const wheelLatch = {
+                accumPx: 0,
+                lastEventAt: 0,
+                latched: false,
+                latchedDir: 0,
+                latchedAt: 0,
+                minAbsSinceTurn: Infinity
+            };
+
+            pagedViewport.addEventListener('wheel', (e) => {
+                if (!isPagedModeActive()) return;
+                // Never hijack browser pinch-to-zoom (`ctrlKey` on trackpads) or Cmd+Scroll!
+                if (e.ctrlKey || e.metaKey) return;
+                if (document.querySelector('dialog[open]')) return;
+
+                const modeScale = (e.deltaMode === 1) ? 28 : ((e.deltaMode === 2) ? 120 : 1);
+                const dx = (e.deltaX || 0) * modeScale;
+                const dy = (e.deltaY || 0) * modeScale;
+                if (dx === 0 && dy === 0) return;
+
+                // Allow scrollable code/log `<pre>` blocks inside a spread to scroll natively
+                if (canInnerBoxScrollWheel(e.target, dx, dy)) return;
+
+                // Block macOS horizontal two-finger Browser Back/Forward & vertical rubber-banding
+                e.preventDefault();
+
+                const primary = Math.abs(dx) >= Math.abs(dy) ? dx : dy;
+                const absDelta = Math.abs(primary);
+                const now = Date.now();
+                const dt = now - wheelLatch.lastEventAt;
+                const dir = primary > 0 ? 1 : -1;
+
+                if (dt > 140) {
+                    wheelLatch.latched = false;
+                    wheelLatch.accumPx = 0;
+                    wheelLatch.minAbsSinceTurn = Infinity;
+                } else if (wheelLatch.latched) {
+                    const reversedDirection = (dir !== wheelLatch.latchedDir && absDelta >= 4);
+                    const discreteMouseNotch = ((now - wheelLatch.latchedAt >= 110) && dt >= 55 && (e.deltaMode !== 0 || absDelta >= 52));
+                    const freshTrackpadFlick = ((now - wheelLatch.latchedAt >= 220) && absDelta >= Math.max(18, wheelLatch.minAbsSinceTurn * 2.15 + 6));
+                    if (reversedDirection || discreteMouseNotch || freshTrackpadFlick) {
+                        wheelLatch.latched = false;
+                        wheelLatch.accumPx = 0;
+                        wheelLatch.minAbsSinceTurn = Infinity;
+                    } else {
+                        wheelLatch.minAbsSinceTurn = Math.min(wheelLatch.minAbsSinceTurn, absDelta);
+                        wheelLatch.lastEventAt = now;
+                        return;
+                    }
+                }
+
+                wheelLatch.lastEventAt = now;
+                if (absDelta < 0.5) return;
+
+                if ((wheelLatch.accumPx > 0 && dir < 0) || (wheelLatch.accumPx < 0 && dir > 0)) {
+                    wheelLatch.accumPx = 0;
+                }
+                wheelLatch.accumPx += primary;
+
+                if (Math.abs(wheelLatch.accumPx) >= 36) {
+                    const turnDir = wheelLatch.accumPx > 0 ? 1 : -1;
+                    wheelLatch.accumPx = 0;
+                    wheelLatch.latched = true;
+                    wheelLatch.latchedDir = turnDir;
+                    wheelLatch.latchedAt = now;
+                    wheelLatch.minAbsSinceTurn = absDelta;
+                    window.rsStepBookPage(turnDir, { source: 'wheel' });
+                }
+            }, { passive: false, signal: audioSignal });
 
             // Keep keyboard `Tab` focus aligned with the active book spread without horizontal scroll drift
             pagedViewport.addEventListener('focusin', (e) => {

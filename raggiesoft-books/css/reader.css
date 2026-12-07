@@ -2235,6 +2235,10 @@ html[data-reading-flow="scroll"] .rs-page-turn-bar {
 
 html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) {
     overflow: hidden !important;
+    /* `overscroll-behavior: none` stops macOS Chrome, Safari, and installed Dock PWAs
+     * from triggering rubber-band bounce or accidental two-finger Browser Back/Forward
+     * history navigation when turning pages on an Apple Magic Trackpad or MacBook trackpad! */
+    overscroll-behavior: none !important;
     display: flex !important;
     flex-direction: column !important;
     align-items: center !important;
@@ -2274,6 +2278,9 @@ html:not([data-reading-flow="scroll"]) .rs-paged-viewport {
     min-height: 0;
     width: 100%;
     overflow: hidden;
+    /* Lock horizontal & vertical overscroll inside the two-page book spread so trackpad
+     * gestures stay strictly inside our inertia-latched page-turn controller in `reader.js`. */
+    overscroll-behavior: none;
     position: relative;
 }
 
