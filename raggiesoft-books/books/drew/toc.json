@@ -16,18 +16,18 @@
         "pdf": "201 KB",
         "text_epub": "72 KB",
         "text_pdf": "201 KB",
-        "package_7z": "56 KB",
-        "epub_bytes": 74018,
-        "pdf_bytes": 206039,
-        "text_epub_bytes": 74019,
-        "text_pdf_bytes": 206039,
-        "package_7z_bytes": 57840
+        "package_7z": "57 KB",
+        "epub_bytes": 74050,
+        "pdf_bytes": 206087,
+        "text_epub_bytes": 74044,
+        "text_pdf_bytes": 206087,
+        "package_7z_bytes": 57862
     },
     "illustration_count": 0,
     "word_stats": {
-        "story_word_count": 28751,
+        "story_word_count": 28762,
         "lore_word_count": 3348,
-        "combined_word_count": 32099,
+        "combined_word_count": 32110,
         "story_page_count": 105,
         "combined_page_count": 117,
         "reading_hours": 1.9,
@@ -469,21 +469,21 @@
             "era_title": "Book 3: The New Normal",
             "era_url": "/raggiesoft-books/books/drew/book-3-the-new-normal",
             "illustration_count": 0,
-            "word_count": 2189,
+            "word_count": 2200,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: The Emergency",
                     "chap_url": "/raggiesoft-books/books/drew/book-3-the-new-normal/chapter-1-the-emergency",
                     "illustration_count": 0,
-                    "word_count": 2189,
+                    "word_count": 2200,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Curtain Compromise & The Emergency",
                             "file_path": "e003/c001/p001.md",
                             "url": "/drew/book-3-the-new-normal/chapter-1-the-emergency/the-curtain-compromise-the-emergency",
-                            "word_count": 2189,
+                            "word_count": 2200,
                             "reading_minutes": 9,
                             "date": "2003-07-15",
                             "start_time": "23:00",
@@ -495,5 +495,5 @@
             ]
         }
     ],
-    "content_revision": "64ac18062bb1"
+    "content_revision": "1d3f5b27d066"
 }

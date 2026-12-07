@@ -17,17 +17,17 @@
         "text_epub": "732 KB",
         "text_pdf": "1.9 MB",
         "package_7z": "553 KB",
-        "epub_bytes": 65216684,
-        "pdf_bytes": 63772877,
-        "text_epub_bytes": 749514,
-        "text_pdf_bytes": 2037791,
-        "package_7z_bytes": 566042
+        "epub_bytes": 65216737,
+        "pdf_bytes": 63773151,
+        "text_epub_bytes": 749579,
+        "text_pdf_bytes": 2037660,
+        "package_7z_bytes": 566097
     },
     "illustration_count": 135,
     "word_stats": {
-        "story_word_count": 304165,
+        "story_word_count": 304194,
         "lore_word_count": 123390,
-        "combined_word_count": 427555,
+        "combined_word_count": 427584,
         "story_page_count": 1106,
         "combined_page_count": 1555,
         "reading_hours": 20.3,
@@ -57,7 +57,7 @@
             "part_count": 34,
             "backstage_count": 3,
             "stop_count": 37,
-            "word_count": 72106,
+            "word_count": 72134,
             "reading_minutes": 289,
             "reading_hours": 4.8,
             "stops": [
@@ -77,7 +77,7 @@
                     "image": "/raggiesoft-books/images/scenes/katie/b003/oct_2001_northwood_high_four_wheels_hallway_katie_nathaniel.jpg",
                     "url": "/katie/sixteen-summer-sanctuary/sixteen-on-four-wheels-finding-dates/part-1-navigating-northwood-high-on-four-wheels-two-first-dates-why-we-ride-on-saturday",
                     "arc_url": "/katie/sixteen-summer-sanctuary/sixteen-on-four-wheels-finding-dates/part-1-navigating-northwood-high-on-four-wheels-two-first-dates-why-we-ride-on-saturday?arc=heather-wesley-and-virginia",
-                    "word_count": 2019,
+                    "word_count": 2047,
                     "reading_minutes": 9
                 },
                 {
@@ -2726,7 +2726,7 @@
             "era_title": "Sixteen & Summer Sanctuary",
             "era_url": "/raggiesoft-books/books/katie/sixteen-summer-sanctuary",
             "illustration_count": 18,
-            "word_count": 31566,
+            "word_count": 31595,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -2904,7 +2904,7 @@
                     "chap_title": "Junior Year at Northwood High & The Prognosis",
                     "chap_url": "/raggiesoft-books/books/katie/sixteen-summer-sanctuary/junior-year-at-northwood-high-the-prognosis",
                     "illustration_count": 5,
-                    "word_count": 10790,
+                    "word_count": 10791,
                     "parts": [
                         {
                             "part_num": 1,
@@ -2935,7 +2935,7 @@
                             "part_title": "Part 2: When Borrowed Time Runs Out \u2014 The Collapse at School, The Emergency Room Escalation, & Time for Powerchairs",
                             "file_path": "e003/c003/p002.md",
                             "url": "/katie/sixteen-summer-sanctuary/junior-year-at-northwood-high-the-prognosis/part-2-when-borrowed-time-runs-out-the-collapse-at-school-the-emergency-room-escalation-time-for-powerchairs",
-                            "word_count": 3445,
+                            "word_count": 3446,
                             "reading_minutes": 14,
                             "date": "2001-09-14",
                             "start_time": "13:15",
@@ -3004,14 +3004,14 @@
                     "chap_title": "Sixteen on Four Wheels & Finding Dates",
                     "chap_url": "/raggiesoft-books/books/katie/sixteen-summer-sanctuary/sixteen-on-four-wheels-finding-dates",
                     "illustration_count": 3,
-                    "word_count": 4598,
+                    "word_count": 4626,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: Navigating Northwood High on Four Wheels, Two First Dates, & Why We Ride on Saturday",
                             "file_path": "e003/c004/p001.md",
                             "url": "/katie/sixteen-summer-sanctuary/sixteen-on-four-wheels-finding-dates/part-1-navigating-northwood-high-on-four-wheels-two-first-dates-why-we-ride-on-saturday",
-                            "word_count": 2019,
+                            "word_count": 2047,
                             "reading_minutes": 9,
                             "date": "2001-10-15",
                             "start_time": "07:10",
@@ -5690,5 +5690,5 @@
             ]
         }
     ],
-    "content_revision": "9e88d6c8e698"
+    "content_revision": "3468235cb34c"
 }

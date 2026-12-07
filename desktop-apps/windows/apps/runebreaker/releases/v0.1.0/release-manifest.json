@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "product": "Runebreaker: The Grand Decree",
+  "version": "0.1.0",
+  "build": "0.1.0.7",
+  "unifiedSetupExe": {
+    "file": "runebreaker-v0.1.0-setup.exe",
+    "sizeBytes": 655872,
+    "sha256": "f17fe317b8c17e9bef36f3f14cbe36f1904c5392b2cc7d959b482081f4e398c1"
+  },
+  "collectorExtras": {
+    "file": "runebreaker-collector-extras.zip",
+    "sizeBytes": 11961269,
+    "sha256": "27f0ea9e4ca57b43315a5bc014928a41eb6b31155c2ab7294c3e8f9b773c9381"
+  },
+  "gameMsiArm64": {
+    "file": "runebreaker-web-arm64.msi",
+    "sizeBytes": 208617845,
+    "sha256": "b8fe6ee0cff757d06738ecf59820d8142b02a7c774eec498881c3923456e68b1"
+  },
+  "gameMsiX64": {
+    "file": "runebreaker-web-x64.msi",
+    "sizeBytes": 208642415,
+    "sha256": "fc276ad02d3b3280634326177a375105c24f5d23724ad63a46555352d22e1010"
+  },
+  "wineBundleX64": {
+    "file": "runebreaker-wine-x64-bundle.zip",
+    "sizeBytes": 255505195,
+    "sha256": "a07b39550b65aaa66706945b48ae6349cdf82b08ce689436f902d15a39273d72"
+  },
+  "collectorsDvdIso": {
+    "file": "runebreaker-v0.1.0-collectors-dvd.iso",
+    "sizeBytes": 2186346496,
+    "sha256": "41044af8a073eab51a121912a8df7ab82f89e5175b05ba1ab4ec1eaf000420df"
+  },
+  "soundtrackAudioCdZip": {
+    "file": "runebreaker-v0.1.0-soundtrack-1992-audiocd-bincue.zip",
+    "sizeBytes": 714678202,
+    "sha256": "9820a07dcfc0fe48c50c1c61ddbd06e584757e4467139336c9a84f9b57a273a6"
+  },
+  "act2": {
+    "file": "runebreaker-realm-act2.zip",
+    "sizeBytes": 21181586,
+    "sha256": "5ccdc53d627828fdc3f43186b3536d82d571c38a449c3984232cbb088b1a4820"
+  },
+  "act3": {
+    "file": "runebreaker-realm-act3.zip",
+    "sizeBytes": 23633018,
+    "sha256": "0a0aa0cfbcfb222cceb4728d41b95f77c1362cefe3f34ec83cde0bd929dc158d"
+  },
+  "soundtrack1992": {
+    "file": "runebreaker-realm-soundtrack1992.zip",
+    "sizeBytes": 136690738,
+    "sha256": "19ce09e2d8c5e703a8e934c1d0f3477d465df2ab028d8f74aca41b6df343b85f"
+  },
+  "realmPacks": {
+    "act2": {
+      "file": "runebreaker-realm-act2.zip",
+      "sizeBytes": 21181586,
+      "sha256": "5ccdc53d627828fdc3f43186b3536d82d571c38a449c3984232cbb088b1a4820"
+    },
+    "act3": {
+      "file": "runebreaker-realm-act3.zip",
+      "sizeBytes": 23633018,
+      "sha256": "0a0aa0cfbcfb222cceb4728d41b95f77c1362cefe3f34ec83cde0bd929dc158d"
+    },
+    "soundtrack1992": {
+      "file": "runebreaker-realm-soundtrack1992.zip",
+      "sizeBytes": 136690738,
+      "sha256": "19ce09e2d8c5e703a8e934c1d0f3477d465df2ab028d8f74aca41b6df343b85f"
+    }
+  }
+}
