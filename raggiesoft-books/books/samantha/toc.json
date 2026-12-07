@@ -15,23 +15,23 @@
         "epub": "6.7 MB",
         "pdf": "3.3 MB",
         "text_epub": "120 KB",
-        "text_pdf": "336 KB",
+        "text_pdf": "338 KB",
         "package_7z": "99 KB",
-        "epub_bytes": 7045348,
-        "pdf_bytes": 3416593,
-        "text_epub_bytes": 122630,
-        "text_pdf_bytes": 344274,
-        "package_7z_bytes": 101302
+        "epub_bytes": 7046032,
+        "pdf_bytes": 3418653,
+        "text_epub_bytes": 123334,
+        "text_pdf_bytes": 345784,
+        "package_7z_bytes": 101828
     },
     "illustration_count": 27,
     "word_stats": {
-        "story_word_count": 46948,
-        "lore_word_count": 13001,
-        "combined_word_count": 59949,
-        "story_page_count": 171,
-        "combined_page_count": 218,
-        "reading_hours": 3.1,
-        "reading_minutes": 188,
+        "story_word_count": 47270,
+        "lore_word_count": 13137,
+        "combined_word_count": 60407,
+        "story_page_count": 172,
+        "combined_page_count": 220,
+        "reading_hours": 3.2,
+        "reading_minutes": 189,
         "novel_equivalent": 0.5,
         "scale_category": "Compact Novel",
         "scale_badge": "Compact Novel",
@@ -57,7 +57,7 @@
             "part_count": 19,
             "backstage_count": 5,
             "stop_count": 24,
-            "word_count": 49916,
+            "word_count": 49990,
             "reading_minutes": 200,
             "reading_hours": 3.3,
             "stops": [
@@ -324,8 +324,8 @@
                     "image": "/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg",
                     "url": "https://backstage.raggiesoft.com/books/samantha/number-one-in-the-city-why-heron-lakes-panicked/",
                     "arc_url": "/samantha/book-2-toby-s-8th-grade-year/chapter-4-the-morrison-stand-off-thursday-may-11-2000/the-morrison-stand-off?arc=rueger-street-fortress-and-northwood-pit",
-                    "word_count": 2217,
-                    "reading_minutes": 9
+                    "word_count": 2291,
+                    "reading_minutes": 10
                 },
                 {
                     "stop_num": 15,
@@ -862,7 +862,7 @@
             "era_title": "Book 3: The Environmental Doctrine",
             "era_url": "/raggiesoft-books/books/samantha/book-3-the-environmental-doctrine",
             "illustration_count": 8,
-            "word_count": 17096,
+            "word_count": 17418,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -1031,15 +1031,15 @@
                     "chap_title": "Chapter 5: Fifteen Feet Under the Blue Awning (August 10 \u2013 31, 2000)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000",
                     "illustration_count": 1,
-                    "word_count": 3678,
+                    "word_count": 3995,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Blue Awning & The Elevator Pass",
                             "file_path": "e003/c005/p001.md",
                             "url": "/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000/part-1-the-blue-awning-the-elevator-pass",
-                            "word_count": 1951,
-                            "reading_minutes": 8,
+                            "word_count": 2272,
+                            "reading_minutes": 10,
                             "date": "2000-08-10",
                             "start_time": "08:45",
                             "location": "Rueger Street & Northwood High School (Lions Way), Virginia Beach, VA",
@@ -1059,7 +1059,7 @@
                             "part_title": "Part 2: Twenty Feet in the Commons & The Brass Kickstop",
                             "file_path": "e003/c005/p002.md",
                             "url": "/samantha/book-3-the-environmental-doctrine/chapter-5-fifteen-feet-under-the-blue-awning-august-10-31-2000/part-2-twenty-feet-in-the-commons-the-brass-kickstop",
-                            "word_count": 1727,
+                            "word_count": 1723,
                             "reading_minutes": 7,
                             "date": "2000-08-24",
                             "start_time": "13:15",
@@ -1073,14 +1073,14 @@
                     "chap_title": "Chapter 6: Bernard\u2019s Building (Tuesday, September 19, 2000)",
                     "chap_url": "/raggiesoft-books/books/samantha/book-3-the-environmental-doctrine/chapter-6-bernard-s-building-tuesday-september-19-2000",
                     "illustration_count": 1,
-                    "word_count": 2779,
+                    "word_count": 2784,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Just Call Me Bernard",
                             "file_path": "e003/c006/p001.md",
                             "url": "/samantha/book-3-the-environmental-doctrine/chapter-6-bernard-s-building-tuesday-september-19-2000/just-call-me-bernard",
-                            "word_count": 2779,
+                            "word_count": 2784,
                             "reading_minutes": 12,
                             "date": "2000-09-19",
                             "start_time": "10:40",
@@ -1161,5 +1161,5 @@
             ]
         }
     ],
-    "content_revision": "de19ea1f56c9"
+    "content_revision": "46da68e8759a"
 }
