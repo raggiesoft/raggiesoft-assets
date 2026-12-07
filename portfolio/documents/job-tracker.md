@@ -141,4 +141,33 @@ A centralized reference guide for all job applications submitted, including full
 * **Pathway:** Commonwealth of Virginia **Alternative Hiring Process (AHP)**
 * **Status:** Interviewed (mandatory AHP interview granted) — No post-interview follow-up or decision notice received (as of November 18, 2026)
 
+---
+
+## 6. City of Virginia Beach — Administrative Assistant (`JR-01652`, Budget & Legislative Affairs)
+* **Organization:** City of Virginia Beach — Department of Budget and Management Services (Legislative Affairs & Budget Management)
+* **Requisition ID:** `JR-01652` (Internal Workday Jobs Hub)
+* **Applied Date:** December 7, 2026 (Submitted at 2:04 PM EST ahead of closing deadline)
+* **Location:** Municipal Center Building 1, Virginia Beach, VA
+* **Pay Grade:** `G17` ($38,792.00 – $60,465.60 annual range; non-exempt / overtime-eligible)
+* **Resume Used:** `~/Developer/_resume/resumes/mragsdale-resume-vb-budget-admin-jr01652-portal.pdf` (`2/2` pages verified)
+* **Cover Letter Used:** `~/Developer/_resume/cover-letters/vb-budget-admin-jr01652-cover-letter.pdf` (`1/1` page verified)
+* **Status:** Submitted via City of Virginia Beach Internal Workday (`Overall Status: Successfully Completed` — Dec 7, 2026)
+
+### Elevator Pitch & Interview Talking Points:
+* **Why Transition Internally to Municipal Center Building 1:** You have served the City dependably in Parks & Recreation since May 2023—handling municipal payments, daily reconciliations, and ActiveNet recordkeeping—and want to grow your career inside the City of Virginia Beach in a Monday–Friday administrative office environment where meticulous recordkeeping, Microsoft 365 fluency, and deadline tracking shine.
+* **Direct Proof for Legislative Affairs (Minutes, Agenda Packets & Action Items):** Point directly to your elected, paid role as **Director of Administration** for Old Dominion University's Residence Hall Association (`Sep 2015 – May 2017`), where you recorded formal meeting notes, drafted parliamentary minutes, compiled agenda packets and policy resolutions, built PowerPoint slide decks, and maintained shared electronic filing repositories—paired with nearly 3 years at **ODU Online** tracking deliverables across multiple staff and academic departments.
+* **Direct Proof for Budget Management (Financial Accuracy & Structured Word/Excel Packets):** Connect your current City of Virginia Beach daily financial reconciliations and ActiveNet-to-Microsoft-Word weekend schedule packets with your back-office experience at ODU Monarch Dining as a **Data Entry Clerk** (`Aug – Dec 2019`) entering daily post-cost expenditure figures with high numeric accuracy.
+
+### Key Job Description Excerpts (`JR-01652`):
+* **Reporting & Scope:** Reports directly to the Legislative Affairs Liaison administrator, providing administrative support to both Legislative Affairs and Budget Management staff under tight deadlines.
+* **Core Responsibilities:**
+  * Manage calendars, schedule meetings, and coordinate travel/conference logistics for multiple team members.
+  * Prepare correspondence, memoranda, reports, agenda packets, PowerPoint presentations, and official meeting summaries/minutes.
+  * Track legislative meetings, committee agendas, deadlines, and action items.
+  * Process and track expense reports, invoices, purchase requests, and financial documents; maintain electronic and paper filing systems.
+* **Qualifications:**
+  * Minimum: High school/GED + 3 years related office/clerical experience (you bring 7.5+ combined municipal and university office/clerical/administrative years); passing score on a typing test may be required.
+  * Preferred: Professional office administrative support; expense reports, invoices, or budget support; meeting minutes and action-item tracking; strong Microsoft Office (Outlook, Word, Excel, PowerPoint, Teams).
+
+
 

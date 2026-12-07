@@ -2541,6 +2541,12 @@ function initOceanViewReader() {
         let readingJournal = {};
         try { readingJournal = JSON.parse(localStorage.getItem('rs-reading-journal') || '{}') || {}; } catch (e) {}
 
+        let readingQueue = [];
+        try { readingQueue = JSON.parse(localStorage.getItem('rs-reading-queue') || '[]') || []; } catch (e) {}
+
+        let storyWalkthroughs = {};
+        try { storyWalkthroughs = JSON.parse(localStorage.getItem('rs-story-walkthroughs') || '{}') || {}; } catch (e) {}
+
         return {
             format: 'raggiesoft-reading-backup',
             version: 2,
@@ -2553,6 +2559,9 @@ function initOceanViewReader() {
                 pageWidth: String(rawSettings.width || 'default'),
                 readingFlow: (rawSettings.readingFlow === 'scroll') ? 'scroll' : 'paged',
                 pageSpread: (rawSettings.pageSpread === 'single') ? 'single' : 'auto',
+                lineFocusMode: (rawSettings.lineFocusMode === 'narrow' || rawSettings.lineFocusMode === 'wide') ? rawSettings.lineFocusMode : 'off',
+                footerStatusMode: (rawSettings.footerStatusMode === 'time' || rawSettings.footerStatusMode === 'minimal') ? rawSettings.footerStatusMode : 'pages',
+                sidebarCollapsed: localStorage.getItem('rs-sidebar-collapsed') === '1',
                 translationMode: String(rawSettings.translationMode || 'original'),
                 customThemeEnabled: rawSettings.customThemeEnabled !== false,
                 eveningWindDown: Boolean(rawSettings.eveningWindDown),
@@ -2563,6 +2572,8 @@ function initOceanViewReader() {
             readingProgress: (readingProgress && typeof readingProgress === 'object') ? readingProgress : {},
             readingJournal: (readingJournal && typeof readingJournal === 'object') ? readingJournal : {},
             crossroadsChoices: crossroadsChoices,
+            storyWalkthroughs: (storyWalkthroughs && typeof storyWalkthroughs === 'object') ? storyWalkthroughs : {},
+            readingQueue: Array.isArray(readingQueue) ? readingQueue : [],
             hiddenBooks: Array.isArray(hiddenBooks) ? hiddenBooks : []
         };
     }
@@ -2601,6 +2612,8 @@ function initOceanViewReader() {
                 width: String(p.pageWidth || existing.width || 'default'),
                 readingFlow: (p.readingFlow === 'scroll' || p.readingFlow === 'paged') ? p.readingFlow : ((existing.readingFlow === 'scroll') ? 'scroll' : 'paged'),
                 pageSpread: (p.pageSpread === 'single' || p.pageSpread === 'auto') ? p.pageSpread : ((existing.pageSpread === 'single') ? 'single' : 'auto'),
+                lineFocusMode: (p.lineFocusMode === 'narrow' || p.lineFocusMode === 'wide' || p.lineFocusMode === 'off') ? p.lineFocusMode : (existing.lineFocusMode || 'off'),
+                footerStatusMode: (p.footerStatusMode === 'time' || p.footerStatusMode === 'minimal' || p.footerStatusMode === 'pages') ? p.footerStatusMode : (existing.footerStatusMode || 'pages'),
                 translationMode: String(p.translationMode || existing.translationMode || 'original'),
                 customThemeEnabled: p.customThemeEnabled !== false,
                 eveningWindDown: p.eveningWindDown !== undefined ? Boolean(p.eveningWindDown) : Boolean(existing.eveningWindDown),
@@ -2617,6 +2630,14 @@ function initOceanViewReader() {
             applyWidth(merged.width, false);
             applyReadingFlow(merged.readingFlow, false);
             applyPageSpread(merged.pageSpread, false);
+            if (typeof p.sidebarCollapsed === 'boolean') {
+                localStorage.setItem('rs-sidebar-collapsed', p.sidebarCollapsed ? '1' : '0');
+                if (p.sidebarCollapsed) document.documentElement.setAttribute('data-sidebar-collapsed', 'true');
+                else document.documentElement.removeAttribute('data-sidebar-collapsed');
+            }
+            if (typeof window.rsApplyLineFocusMode === 'function') {
+                window.rsApplyLineFocusMode(merged.lineFocusMode);
+            }
         }
 
         if (Array.isArray(parsed.highlights)) {
@@ -2718,6 +2739,23 @@ function initOceanViewReader() {
                     document.cookie = 'rs_cx_' + safeSlug + '=' + encodeURIComponent(JSON.stringify(mapObj)) + '; path=/; max-age=31536000; SameSite=Lax';
                 }
             });
+        }
+
+        if (Array.isArray(parsed.readingQueue)) {
+            const cleanQ = Array.from(new Set(parsed.readingQueue.map((s) => String(s || '').trim()).filter(Boolean)));
+            localStorage.setItem('rs-reading-queue', JSON.stringify(cleanQ));
+        }
+
+        if (parsed.storyWalkthroughs && typeof parsed.storyWalkthroughs === 'object') {
+            let curWt = {};
+            try { curWt = JSON.parse(localStorage.getItem('rs-story-walkthroughs') || '{}') || {}; } catch (e) {}
+            Object.keys(parsed.storyWalkthroughs).forEach((slug) => {
+                const slots = Array.isArray(parsed.storyWalkthroughs[slug]) ? parsed.storyWalkthroughs[slug] : [];
+                if (slots.length > 0) {
+                    curWt[slug] = slots.slice(0, 3);
+                }
+            });
+            localStorage.setItem('rs-story-walkthroughs', JSON.stringify(curWt));
         }
 
         if (Array.isArray(parsed.hiddenBooks)) {
@@ -2828,9 +2866,37 @@ function initOceanViewReader() {
                 }
             }
 
+            // `?` (Shift + `/`) opens the Keyboard, Mouse & Trackpad Controls Card before the `shiftKey` guard!
+            if (e.key === '?' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+                const guideDlg = document.getElementById('rs-controls-guide-dialog');
+                if (guideDlg && typeof guideDlg.showModal === 'function') {
+                    e.preventDefault();
+                    guideDlg.showModal();
+                    return;
+                }
+            }
+
             // Ignore if modifier keys are pressed (let OS/browser handle text selection & shortcuts)
             if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) {
                 return;
+            }
+
+            // `[` : Hide or show the left desktop sidebar so 2-page spreads center symmetrically across the window
+            if (e.key === '[') {
+                if (typeof window.rsToggleDesktopSidebar === 'function') {
+                    e.preventDefault();
+                    window.rsToggleDesktopSidebar();
+                    return;
+                }
+            }
+
+            // `L` : Cycle Guided Line Focus Strip (`Off` -> `Focused Band` -> `Paragraph Band`)
+            if (e.key.toLowerCase() === 'l') {
+                if (typeof window.rsCycleLineFocusMode === 'function') {
+                    e.preventDefault();
+                    window.rsCycleLineFocusMode();
+                    return;
+                }
             }
 
             // T: Toggle Theme
@@ -2994,6 +3060,818 @@ function initOceanViewReader() {
     
     initTranslationSwaps();
 
+    // =========================================================================
+    // 11B. WAVE 3 LOCKSTEP COMFORT, DISCOVERY & WALKTHROUGH FEATURES
+    // =========================================================================
+    //   1. Collapsible Left Sidebar (`[` shortcut & `#rs-desktop-sidebar-toggle`)
+    //   2. `?` Controls & Gestures Card (`#rs-controls-guide-dialog`)
+    //   3. Tappable Page Counter (`Pages & %` <-> `Estimated Time Left` <-> `Minimal`)
+    //   4. Guided Line Focus Strip (`#rs-line-focus-overlay`, `L` shortcut)
+    //   5. Plain-Text Selection "Quick Look" (`Who / Where?` spoiler-safe refresher)
+    //   6. Unified Cozy Sleep Timer (10s smooth volume fade-out + auto-bookmark)
+    //   7. Saved Story Walkthrough Slots (up to 3 named playthroughs per Crossroads book)
+    //   8. "My Reading Queue" ("Up Next"), "Finished" ribbons & Shared-World Filters
+    (function initWave3ReaderEnhancements() {
+        const getStoredSettings = () => {
+            try { return JSON.parse(localStorage.getItem('reader-settings') || '{}') || {}; } catch (e) { return {}; }
+        };
+        const putStoredSettings = (next) => {
+            try { localStorage.setItem('reader-settings', JSON.stringify(next || {})); } catch (e) {}
+        };
+
+        // 1. Desktop Collapsible Left Sidebar (`[`)
+        const syncDesktopSidebarUi = () => {
+            const collapsed = localStorage.getItem('rs-sidebar-collapsed') === '1';
+            if (collapsed) document.documentElement.setAttribute('data-sidebar-collapsed', 'true');
+            else document.documentElement.removeAttribute('data-sidebar-collapsed');
+            document.querySelectorAll('[data-rs-toggle-desktop-sidebar]').forEach((btn) => {
+                btn.setAttribute('aria-pressed', collapsed ? 'true' : 'false');
+                btn.classList.toggle('rs-btn-primary', collapsed);
+            });
+        };
+        window.rsToggleDesktopSidebar = () => {
+            const nextCollapsed = localStorage.getItem('rs-sidebar-collapsed') !== '1';
+            try { localStorage.setItem('rs-sidebar-collapsed', nextCollapsed ? '1' : '0'); } catch (e) {}
+            syncDesktopSidebarUi();
+            if (typeof window.rsSchedulePaginationRecalc === 'function') {
+                window.rsSchedulePaginationRecalc(true);
+            }
+            showShortcutToast(nextCollapsed ? 'Sidebar hidden — press [ to show' : 'Sidebar shown');
+        };
+        syncDesktopSidebarUi();
+
+        // 2. Tappable Bottom Page Counter ("Pages & %" <-> "Time Left in Chapter & Book" <-> "Minimal")
+        const paneForWords = document.getElementById('stardust-reading-pane');
+        const bodyForWords = paneForWords ? paneForWords.querySelector('article.story-content') : null;
+        const chapterWordCount = bodyForWords
+            ? Math.max(40, (bodyForWords.textContent || '').trim().split(/\s+/).filter(Boolean).length)
+            : 0;
+        const bookWordCount = paneForWords ? (parseInt(paneForWords.getAttribute('data-book-words') || '0', 10) || 0) : 0;
+        const partIdxNum = paneForWords ? (parseInt(paneForWords.getAttribute('data-part-index') || '0', 10) || 0) : 0;
+        const partTotNum = paneForWords ? (parseInt(paneForWords.getAttribute('data-part-total') || '0', 10) || 0) : 0;
+
+        const formatMinutesFriendly = (mins) => {
+            if (mins <= 0) return '< 1 min';
+            if (mins < 60) return `~${mins} min`;
+            const h = Math.floor(mins / 60);
+            const m = mins % 60;
+            return m > 0 ? `~${h} hr ${m} min` : `~${h} hr`;
+        };
+
+        window.rsRenderFooterStatusReadout = ({ pageStatusEl, pagePctEl, pgState, curHuman, totHuman, onCrossroadsSpread }) => {
+            const st = getStoredSettings();
+            const mode = (st.footerStatusMode === 'time' || st.footerStatusMode === 'minimal') ? st.footerStatusMode : 'pages';
+            const pct = totHuman <= 1 ? 100 : Math.round((curHuman / totHuman) * 100);
+
+            if (mode === 'minimal') {
+                if (pageStatusEl) pageStatusEl.textContent = onCrossroadsSpread ? 'Story Crossroads' : `${pct}%`;
+                if (pagePctEl) pagePctEl.textContent = '';
+                return;
+            }
+
+            if (mode === 'time' && chapterWordCount > 0) {
+                const wpm = 225;
+                const fracDone = totHuman <= 1 ? 1 : (pgState.currentSpread / Math.max(1, totHuman - 1));
+                const chapWordsLeft = Math.max(0, Math.round(chapterWordCount * (1 - fracDone)));
+                const chapMinsLeft = chapWordsLeft <= 35 ? 0 : Math.max(1, Math.round(chapWordsLeft / wpm));
+                let bookSuffix = `• ${pct}%`;
+                if (bookWordCount > chapterWordCount && partTotNum > 1 && partIdxNum > 0) {
+                    const bookFrac = Math.min(1, ((partIdxNum - 1) + fracDone) / partTotNum);
+                    const bookWordsLeft = Math.max(chapWordsLeft, Math.round(bookWordCount * (1 - bookFrac)));
+                    const bookMinsLeft = Math.max(chapMinsLeft, Math.round(bookWordsLeft / wpm));
+                    bookSuffix = `• ${formatMinutesFriendly(bookMinsLeft)} left in book`;
+                }
+                if (pageStatusEl) {
+                    pageStatusEl.textContent = onCrossroadsSpread
+                        ? 'Story Crossroads'
+                        : `${formatMinutesFriendly(chapMinsLeft)} left in chapter`;
+                }
+                if (pagePctEl) pagePctEl.textContent = bookSuffix;
+                return;
+            }
+
+            if (pageStatusEl) {
+                if (onCrossroadsSpread) {
+                    pageStatusEl.textContent = 'Story Crossroads';
+                } else if (pgState.colsPerSpread === 2) {
+                    const leftPageNum = pgState.currentSpread * 2 + 1;
+                    const rightPageNum = Math.min(pgState.proseColumns || pgState.totalColumns, leftPageNum + 1);
+                    pageStatusEl.textContent = leftPageNum === rightPageNum
+                        ? `Page ${leftPageNum} of ${pgState.totalColumns}`
+                        : `Pages ${leftPageNum}\u2013${rightPageNum} of ${pgState.totalColumns}`;
+                } else {
+                    pageStatusEl.textContent = `Page ${curHuman} of ${totHuman}`;
+                }
+            }
+            if (pagePctEl) {
+                pagePctEl.textContent = `\u2022 ${pct}%`;
+            }
+        };
+
+        const readoutBtn = document.getElementById('rs-page-readout-btn');
+        if (readoutBtn && !readoutBtn.dataset.readoutBound) {
+            readoutBtn.dataset.readoutBound = 'true';
+            readoutBtn.addEventListener('click', () => {
+                const st = getStoredSettings();
+                const order = ['pages', 'time', 'minimal'];
+                const cur = order.includes(st.footerStatusMode) ? st.footerStatusMode : 'pages';
+                const next = order[(order.indexOf(cur) + 1) % order.length];
+                st.footerStatusMode = next;
+                putStoredSettings(st);
+                const selEl = document.getElementById('rs-settings-footer-status');
+                if (selEl) selEl.value = next;
+                if (typeof window.rsSchedulePaginationRecalc === 'function') {
+                    window.rsSchedulePaginationRecalc(true);
+                }
+                const labels = {
+                    pages: 'Showing page numbers & percent',
+                    time: 'Showing estimated reading time left',
+                    minimal: 'Showing minimal quiet percent'
+                };
+                showShortcutToast(labels[next]);
+            });
+        }
+
+        // 3. Guided Reading Strip ("Line Focus Ruler" — `L` Shortcut & Header Button)
+        const syncLineFocusOverlayVisibility = () => {
+            const overlay = document.getElementById('rs-line-focus-overlay');
+            if (!overlay) return;
+            const st = getStoredSettings();
+            const mode = (st.lineFocusMode === 'narrow' || st.lineFocusMode === 'wide') ? st.lineFocusMode : 'off';
+            const pane = document.getElementById('stardust-reading-pane');
+            const inChapter = Boolean(pane && pane.getAttribute('data-file-path'));
+            const modalOpen = Boolean(document.querySelector('dialog[open]'));
+            const active = (mode !== 'off') && inChapter && !modalOpen;
+            overlay.hidden = !active;
+            overlay.style.setProperty('--rs-focus-band', mode === 'wide' ? '132px' : '56px');
+            document.querySelectorAll('[data-rs-toggle-line-focus]').forEach((btn) => {
+                btn.setAttribute('aria-pressed', mode !== 'off' ? 'true' : 'false');
+                btn.classList.toggle('rs-btn-primary', mode !== 'off');
+                const lbl = btn.querySelector('#rs-nav-line-focus-label');
+                if (lbl) lbl.textContent = mode === 'narrow' ? 'Line Guide: 1–2' : (mode === 'wide' ? 'Line Guide: Wide' : 'Line Guide');
+            });
+        };
+
+        window.rsApplyLineFocusMode = (mode) => {
+            const clean = (mode === 'narrow' || mode === 'wide') ? mode : 'off';
+            const st = getStoredSettings();
+            st.lineFocusMode = clean;
+            putStoredSettings(st);
+            const selEl = document.getElementById('rs-settings-line-focus');
+            if (selEl) selEl.value = clean;
+            syncLineFocusOverlayVisibility();
+        };
+
+        window.rsCycleLineFocusMode = () => {
+            const st = getStoredSettings();
+            const order = ['off', 'narrow', 'wide'];
+            const cur = order.includes(st.lineFocusMode) ? st.lineFocusMode : 'off';
+            const next = order[(order.indexOf(cur) + 1) % order.length];
+            window.rsApplyLineFocusMode(next);
+            const msg = next === 'narrow'
+                ? 'Guided Line Focus: Focused Band (1–2 lines)'
+                : (next === 'wide' ? 'Guided Line Focus: Wide Paragraph Band' : 'Guided Line Focus: Off');
+            showShortcutToast(msg);
+        };
+
+        window.rsSyncLineFocusToElement = (el) => {
+            const overlay = document.getElementById('rs-line-focus-overlay');
+            if (!overlay || overlay.hidden || !el) return;
+            const r = el.getBoundingClientRect();
+            if (r.height > 0) {
+                const centerY = Math.max(64, Math.min(window.innerHeight - 64, r.top + Math.min(r.height / 2, 48)));
+                overlay.style.setProperty('--rs-focus-y', `${Math.round(centerY)}px`);
+            }
+        };
+        syncLineFocusOverlayVisibility();
+
+        // 4. Saved Story Walkthrough Slots (Up to 3 Named Playthroughs per Story Crossroads Novel)
+        const loadAllWalkthroughs = () => {
+            try { return JSON.parse(localStorage.getItem('rs-story-walkthroughs') || '{}') || {}; } catch (e) { return {}; }
+        };
+        const saveAllWalkthroughs = (obj) => {
+            try { localStorage.setItem('rs-story-walkthroughs', JSON.stringify(obj || {})); } catch (e) {}
+        };
+        const getActiveCrossroadsChoicesForBook = (bookSlug) => {
+            const safeSlug = String(bookSlug || '').replace(/[^a-z0-9_-]/gi, '_');
+            let choices = {};
+            try {
+                const rawLs = localStorage.getItem('rs-story-choices-' + safeSlug);
+                if (rawLs) choices = Object.assign(choices, JSON.parse(rawLs) || {});
+                const cookieRow = document.cookie.split('; ').find((r) => r.startsWith('rs_cx_' + safeSlug + '='));
+                if (cookieRow) {
+                    choices = Object.assign(choices, JSON.parse(decodeURIComponent(cookieRow.split('=').slice(1).join('='))) || {});
+                }
+            } catch (e) {}
+            return choices;
+        };
+
+        const hydrateCrossroadsWalkthroughBadges = () => {
+            const allWt = loadAllWalkthroughs();
+            let journal = {};
+            try { journal = JSON.parse(localStorage.getItem('rs-reading-journal') || '{}') || {}; } catch (e) {}
+            const exploredByBook = (journal && journal.exploredRoutes && typeof journal.exploredRoutes === 'object') ? journal.exploredRoutes : {};
+
+            document.querySelectorAll('[data-rs-walkthrough-count-pill]').forEach((pill) => {
+                const slug = pill.getAttribute('data-rs-walkthrough-count-pill') || '';
+                const count = Array.isArray(allWt[slug]) ? allWt[slug].length : 0;
+                pill.textContent = `${count}/3 Saved`;
+            });
+            document.querySelectorAll('[data-rs-cx-explored-badge]').forEach((el) => {
+                const slug = el.getAttribute('data-rs-cx-explored-badge') || '';
+                const slots = Array.isArray(allWt[slug]) ? allWt[slug] : [];
+                const activeCh = getActiveCrossroadsChoicesForBook(slug);
+                const discoveredSet = new Set(Array.isArray(exploredByBook[slug]) ? exploredByBook[slug] : []);
+                Object.keys(activeCh).forEach((k) => { if (activeCh[k]) discoveredSet.add(`${k}:${activeCh[k]}`); });
+                slots.forEach((sl) => {
+                    if (sl && sl.choices && typeof sl.choices === 'object') {
+                        Object.keys(sl.choices).forEach((k) => { if (sl.choices[k]) discoveredSet.add(`${k}:${sl.choices[k]}`); });
+                    }
+                });
+                if (discoveredSet.size > 0 || slots.length > 0) {
+                    const parts = [];
+                    if (discoveredSet.size > 0) parts.push(`${discoveredSet.size} Story ${discoveredSet.size === 1 ? 'Branch' : 'Branches'} Discovered`);
+                    if (slots.length > 0) parts.push(`${slots.length} Saved ${slots.length === 1 ? 'Walkthrough' : 'Walkthroughs'}`);
+                    el.textContent = parts.join(' • ');
+                }
+            });
+        };
+        hydrateCrossroadsWalkthroughBadges();
+
+        window.rsOpenWalkthroughsDialog = (bookSlug, bookTitle) => {
+            const dlg = document.getElementById('rs-walkthroughs-dialog');
+            const body = document.getElementById('rs-walkthroughs-body');
+            if (!dlg || !body || !bookSlug) return;
+
+            const renderSlots = () => {
+                const allWt = loadAllWalkthroughs();
+                const slots = Array.isArray(allWt[bookSlug]) ? allWt[bookSlug].slice(0, 3) : [];
+                const activeChoices = getActiveCrossroadsChoicesForBook(bookSlug);
+                const progEntry = loadReadingProgressMap()[bookSlug] || null;
+                const activeChoiceCount = Object.keys(activeChoices).length;
+                const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+                let html = `
+                    <div style="padding: 0.85rem 1rem; border-radius: 10px; background: var(--rs-surface); border: 1px solid var(--rs-border); margin-bottom: 1rem;">
+                        <div style="font-size: 0.76rem; font-weight: 800; color: var(--rs-primary); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.25rem;">Active Walkthrough — ${esc(bookTitle || bookSlug)}</div>
+                        <div style="font-size: 0.88rem; color: var(--rs-text); margin-bottom: 0.65rem;">
+                            <strong>${activeChoiceCount}</strong> Story Crossroads ${activeChoiceCount === 1 ? 'choice' : 'choices'} active${progEntry && progEntry.title ? ` &bull; At <strong>${esc(progEntry.title)}</strong> (${Math.round(progEntry.percentComplete || 1)}%)` : ''}.
+                        </div>
+                        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+                            <input type="text" id="rs-wt-new-name" class="rs-input" maxlength="48" placeholder="Walkthrough name (e.g., First Read, Alternate Path)" style="flex: 1 1 220px; padding: 0.48rem 0.7rem; font-size: 0.86rem;">
+                            <button type="button" id="rs-wt-save-new-btn" class="rs-btn rs-btn-primary" ${slots.length >= 3 ? 'disabled style="opacity:0.45;cursor:not-allowed;"' : ''} style="padding: 0.48rem 0.85rem; font-size: 0.84rem;">
+                                ${slots.length >= 3 ? '3 of 3 Slots Full' : 'Save Current Walkthrough'}
+                            </button>
+                        </div>
+                    </div>
+                `;
+
+                if (slots.length === 0) {
+                    html += `<div style="padding: 1.35rem 1rem; text-align: center; color: var(--rs-text-muted); font-size: 0.9rem;">Save up to <strong>3 named walkthroughs</strong> for this Story Crossroads novel so you can explore alternate branches from the beginning and switch back to your original storyline anytime in one click.</div>`;
+                } else {
+                    slots.forEach((slot, idx) => {
+                        const cCount = (slot && slot.choices) ? Object.keys(slot.choices).length : 0;
+                        const pTitle = (slot && slot.progress && slot.progress.title) ? slot.progress.title : 'Start of Book';
+                        const pPct = (slot && slot.progress && slot.progress.percentComplete) ? `${Math.round(slot.progress.percentComplete)}%` : '0%';
+                        html += `
+                            <div class="rs-inbook-hit" style="cursor: default; transform: none; margin-bottom: 0.65rem;">
+                                <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem;">
+                                    <strong style="font-size: 0.96rem; color: var(--rs-heading);">Slot ${idx + 1}: ${esc(slot.name || ('Walkthrough ' + (idx + 1)))}</strong>
+                                    <span style="font-size: 0.74rem; font-weight: 700; color: var(--rs-primary);">${cCount} ${cCount === 1 ? 'choice' : 'choices'} &bull; ${esc(pPct)}</span>
+                                </div>
+                                <div style="font-size: 0.83rem; color: var(--rs-text-muted); margin-bottom: 0.55rem;">Saved spot: <strong>${esc(pTitle)}</strong></div>
+                                <div style="display: flex; flex-wrap: wrap; gap: 0.45rem;">
+                                    <button type="button" class="rs-btn rs-btn-primary" data-rs-wt-load="${esc(slot.id)}" style="padding: 0.3rem 0.72rem; font-size: 0.78rem;">Switch to This Walkthrough</button>
+                                    <button type="button" class="rs-btn" data-rs-wt-overwrite="${esc(slot.id)}" style="padding: 0.3rem 0.68rem; font-size: 0.78rem;">Update with Current Spot</button>
+                                    <button type="button" class="rs-btn rs-btn-danger" data-rs-wt-delete="${esc(slot.id)}" style="padding: 0.3rem 0.68rem; font-size: 0.78rem;">Delete</button>
+                                </div>
+                            </div>
+                        `;
+                    });
+                }
+                body.innerHTML = html;
+
+                const saveNewBtn = document.getElementById('rs-wt-save-new-btn');
+                if (saveNewBtn && slots.length < 3) {
+                    saveNewBtn.addEventListener('click', () => {
+                        const nameInp = document.getElementById('rs-wt-new-name');
+                        const rawName = (nameInp ? nameInp.value.trim() : '') || `Walkthrough ${slots.length + 1}`;
+                        const all = loadAllWalkthroughs();
+                        const arr = Array.isArray(all[bookSlug]) ? all[bookSlug].slice(0, 3) : [];
+                        arr.push({
+                            id: 'wt-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+                            name: rawName,
+                            choices: getActiveCrossroadsChoicesForBook(bookSlug),
+                            progress: loadReadingProgressMap()[bookSlug] || null,
+                            updatedAt: new Date().toISOString()
+                        });
+                        all[bookSlug] = arr;
+                        saveAllWalkthroughs(all);
+                        hydrateCrossroadsWalkthroughBadges();
+                        renderSlots();
+                        showShortcutToast(`Saved "${rawName}"`);
+                    });
+                }
+
+                body.querySelectorAll('[data-rs-wt-load]').forEach((btn) => {
+                    btn.addEventListener('click', () => {
+                        const id = btn.getAttribute('data-rs-wt-load');
+                        const all = loadAllWalkthroughs();
+                        const target = (all[bookSlug] || []).find((s) => s && s.id === id);
+                        if (!target) return;
+                        const safeSlug = String(bookSlug).replace(/[^a-z0-9_-]/gi, '_');
+                        const ch = (target.choices && typeof target.choices === 'object') ? target.choices : {};
+                        if (Object.keys(ch).length === 0) {
+                            document.cookie = 'rs_cx_' + safeSlug + '=; path=/; max-age=0; SameSite=Lax';
+                            localStorage.removeItem('rs-story-choices-' + safeSlug);
+                        } else {
+                            document.cookie = 'rs_cx_' + safeSlug + '=' + encodeURIComponent(JSON.stringify(ch)) + '; path=/; max-age=31536000; SameSite=Lax';
+                            localStorage.setItem('rs-story-choices-' + safeSlug, JSON.stringify(ch));
+                        }
+                        let jumpUrl = '/' + bookSlug;
+                        if (target.progress && typeof target.progress === 'object') {
+                            const pm = loadReadingProgressMap();
+                            pm[bookSlug] = Object.assign({}, target.progress, { updatedAt: new Date().toISOString() });
+                            localStorage.setItem('rs-reading-progress', JSON.stringify(pm));
+                            if (target.progress.url) {
+                                jumpUrl = target.progress.url + '?p=' + (Number(target.progress.paragraphIndex) || 0);
+                            }
+                        }
+                        dlg.close();
+                        window.location.href = jumpUrl;
+                    });
+                });
+
+                body.querySelectorAll('[data-rs-wt-overwrite]').forEach((btn) => {
+                    btn.addEventListener('click', () => {
+                        const id = btn.getAttribute('data-rs-wt-overwrite');
+                        const all = loadAllWalkthroughs();
+                        const arr = Array.isArray(all[bookSlug]) ? all[bookSlug] : [];
+                        const target = arr.find((s) => s && s.id === id);
+                        if (!target) return;
+                        target.choices = getActiveCrossroadsChoicesForBook(bookSlug);
+                        target.progress = loadReadingProgressMap()[bookSlug] || null;
+                        target.updatedAt = new Date().toISOString();
+                        saveAllWalkthroughs(all);
+                        hydrateCrossroadsWalkthroughBadges();
+                        renderSlots();
+                        showShortcutToast(`Updated "${target.name}"`);
+                    });
+                });
+
+                body.querySelectorAll('[data-rs-wt-delete]').forEach((btn) => {
+                    btn.addEventListener('click', () => {
+                        const id = btn.getAttribute('data-rs-wt-delete');
+                        const all = loadAllWalkthroughs();
+                        all[bookSlug] = (all[bookSlug] || []).filter((s) => s && s.id !== id);
+                        saveAllWalkthroughs(all);
+                        hydrateCrossroadsWalkthroughBadges();
+                        renderSlots();
+                        showShortcutToast('Removed walkthrough slot');
+                    });
+                });
+            };
+
+            renderSlots();
+            if (!dlg.open) dlg.showModal();
+        };
+
+        // 5. "My Reading Queue" ("Up Next"), "Finished" Ribbons, & Shared-World Bookshelf Filters
+        const WORLD_GROUPS = {
+            northwood: new Set(['samantha', 'katie', 'nate', 'heather', 'paige', 'nichole', 'alex-chloe', 'luna-leo', 'crimson-node', 'rachel']),
+            blacksburg: new Set(['stardust-engine', 'ad-astra', 'aubrie', 'drew', 'cedar-run', 'erin', 'meredith', 'fractured-prisms']),
+            vaeloria: new Set(['waystation', 'aethel', 'runebreaker', 'pebble-borrow', 'ruby-mountain', 'ashley-tower'])
+        };
+        const loadReadingQueue = () => {
+            try {
+                const arr = JSON.parse(localStorage.getItem('rs-reading-queue') || '[]');
+                return Array.isArray(arr) ? arr : [];
+            } catch (e) { return []; }
+        };
+        const saveReadingQueue = (arr) => {
+            try { localStorage.setItem('rs-reading-queue', JSON.stringify(Array.from(new Set(arr)))); } catch (e) {}
+        };
+
+        const hydrateBookshelfQueueAndFilters = () => {
+            const queueList = loadReadingQueue();
+            const queueSet = new Set(queueList);
+            const progMap = loadReadingProgressMap();
+
+            document.querySelectorAll('[data-rs-queue-toggle]').forEach((btn) => {
+                const slug = btn.getAttribute('data-rs-queue-toggle') || '';
+                const pinned = queueSet.has(slug);
+                btn.classList.toggle('is-pinned', pinned);
+                btn.setAttribute('aria-pressed', pinned ? 'true' : 'false');
+                btn.title = pinned ? 'Pinned in Up Next queue (click to unpin)' : 'Pin to Up Next reading queue';
+            });
+
+            const stripEl = document.getElementById('rs-reading-queue-strip');
+            const cardsWrap = document.getElementById('rs-reading-queue-cards');
+            const metaEl = document.getElementById('rs-reading-queue-meta');
+            if (stripEl && cardsWrap) {
+                const allCards = Array.from(document.querySelectorAll('.rs-book-card[data-slug]'));
+                const cardBySlug = new Map(allCards.map((c) => [c.getAttribute('data-slug'), c]));
+                const activeSlugs = [];
+                queueList.forEach((s) => { if (cardBySlug.has(s) && !activeSlugs.includes(s)) activeSlugs.push(s); });
+                Object.keys(progMap).forEach((s) => {
+                    const p = progMap[s];
+                    if (p && p.percentComplete > 0 && p.percentComplete < 99 && cardBySlug.has(s) && !activeSlugs.includes(s)) {
+                        activeSlugs.push(s);
+                    }
+                });
+
+                if (activeSlugs.length === 0) {
+                    stripEl.hidden = true;
+                } else {
+                    stripEl.hidden = false;
+                    if (metaEl) metaEl.textContent = `${activeSlugs.length} ${activeSlugs.length === 1 ? 'book' : 'books'} ready to pick right up`;
+                    const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+                    cardsWrap.innerHTML = activeSlugs.slice(0, 6).map((slug) => {
+                        const card = cardBySlug.get(slug);
+                        const titleEl = card ? card.querySelector('h2') : null;
+                        const imgEl = card ? card.querySelector('img') : null;
+                        const title = titleEl ? titleEl.textContent.trim() : slug;
+                        const imgSrc = imgEl ? imgEl.getAttribute('src') : '';
+                        const prog = progMap[slug];
+                        const href = (prog && prog.url) ? prog.url : ('/' + slug);
+                        const pct = (prog && prog.percentComplete) ? Math.round(prog.percentComplete) : 0;
+                        const statusText = pct > 0 ? `Continue • ${pct}%` : 'Pinned Up Next';
+                        return `
+                            <a href="${esc(href)}" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 0.75rem; padding: 0.55rem 0.7rem; border-radius: 10px; background: var(--rs-bg); border: 1px solid var(--rs-border);">
+                                ${imgSrc ? `<img src="${esc(imgSrc)}" alt="" aria-hidden="true" style="width: 44px; height: 66px; object-fit: cover; border-radius: 6px; flex-shrink: 0;">` : ''}
+                                <div style="min-width: 0; flex: 1;">
+                                    <div style="font-size: 0.88rem; font-weight: 800; color: var(--rs-heading); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${esc(title)}</div>
+                                    <div style="font-size: 0.75rem; font-weight: 700; color: var(--rs-primary); margin-top: 0.18rem;">${esc(statusText)}</div>
+                                    ${prog && prog.title ? `<div style="font-size: 0.72rem; color: var(--rs-text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 0.08rem;">${esc(prog.title)}</div>` : ''}
+                                </div>
+                            </a>
+                        `;
+                    }).join('');
+                }
+            }
+        };
+        hydrateBookshelfQueueAndFilters();
+
+        const filterBar = document.getElementById('rs-world-filter-bar');
+        if (filterBar && !filterBar.dataset.worldFilterBound) {
+            filterBar.dataset.worldFilterBound = 'true';
+            filterBar.addEventListener('click', (ev) => {
+                const pill = ev.target.closest('[data-rs-world-filter]');
+                if (!pill) return;
+                const mode = pill.getAttribute('data-rs-world-filter') || 'all';
+                filterBar.querySelectorAll('[data-rs-world-filter]').forEach((b) => {
+                    const on = b === pill;
+                    b.classList.toggle('is-active', on);
+                    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+                });
+                const queueSet = new Set(loadReadingQueue());
+                const progMap = loadReadingProgressMap();
+                const hiddenSet = new Set((() => { try { return JSON.parse(localStorage.getItem('rs-hidden-books') || '[]') || []; } catch (e) { return []; } })());
+
+                document.querySelectorAll('.rs-book-card[data-slug]').forEach((card) => {
+                    const slug = card.getAttribute('data-slug') || '';
+                    if (hiddenSet.has(slug)) return;
+                    const words = parseInt(card.getAttribute('data-words') || '0', 10) || 0;
+                    const isCx = card.getAttribute('data-is-crossroads') === '1';
+                    const prog = progMap[slug];
+                    let match = true;
+                    if (mode === 'queue') {
+                        match = queueSet.has(slug) || Boolean(prog && prog.percentComplete > 0 && prog.percentComplete < 99);
+                    } else if (mode === 'crossroads') {
+                        match = isCx;
+                    } else if (mode === 'northwood') {
+                        match = WORLD_GROUPS.northwood.has(slug);
+                    } else if (mode === 'blacksburg') {
+                        match = WORLD_GROUPS.blacksburg.has(slug);
+                    } else if (mode === 'vaeloria') {
+                        match = WORLD_GROUPS.vaeloria.has(slug);
+                    } else if (mode === 'short') {
+                        match = words > 0 && words <= 20000;
+                    }
+                    card.style.display = match ? 'flex' : 'none';
+                });
+            });
+        }
+
+        // Bind global persistent Wave 3 listeners ONCE
+        if (!window.__rsWave3GlobalBound) {
+            window.__rsWave3GlobalBound = true;
+
+            // Pointer follower for Guided Line Focus Strip
+            document.addEventListener('mousemove', (ev) => {
+                const overlay = document.getElementById('rs-line-focus-overlay');
+                if (!overlay || overlay.hidden) return;
+                const y = Math.max(48, Math.min(window.innerHeight - 48, ev.clientY));
+                overlay.style.setProperty('--rs-focus-y', `${y}px`);
+            }, { passive: true });
+
+            document.addEventListener('touchmove', (ev) => {
+                const overlay = document.getElementById('rs-line-focus-overlay');
+                if (!overlay || overlay.hidden || !ev.touches || !ev.touches[0]) return;
+                const y = Math.max(48, Math.min(window.innerHeight - 48, ev.touches[0].clientY));
+                overlay.style.setProperty('--rs-focus-y', `${y}px`);
+            }, { passive: true });
+
+            // Unified Cozy Sleep Timer (Read-Aloud + Chapter Soundtracks + 10s Smooth Fade + Auto-Bookmark!)
+            const unifiedSleep = {
+                mode: 'off',
+                endAtMs: 0,
+                timerId: null,
+                initialBgmVol: null
+            };
+
+            const syncSleepLabels = (text, active) => {
+                const ttsBadge = document.getElementById('rs-tts-sleep-badge');
+                if (ttsBadge) {
+                    ttsBadge.hidden = !active;
+                    if (text) ttsBadge.textContent = text;
+                }
+                document.querySelectorAll('[data-rs-sidebar-sleep-label]').forEach((el) => {
+                    el.textContent = active && text ? text : 'Sleep Timer';
+                });
+                const ttsSel = document.getElementById('rs-tts-sleep');
+                if (ttsSel && ttsSel.value !== unifiedSleep.mode && Array.from(ttsSel.options).some((o) => o.value === unifiedSleep.mode)) {
+                    ttsSel.value = unifiedSleep.mode;
+                }
+            };
+
+            const saveSleepTimerBookmark = () => {
+                const pane = document.getElementById('stardust-reading-pane');
+                if (!pane) return;
+                const slug = pane.getAttribute('data-book-slug') || '';
+                const fPath = pane.getAttribute('data-file-path') || '';
+                const pTitle = pane.getAttribute('data-part-title') || document.title.split('|')[0].trim();
+                if (!slug || !fPath) return;
+                try {
+                    const bms = JSON.parse(localStorage.getItem('rs-bookmarks') || '[]') || [];
+                    const url = window.location.pathname;
+                    const noteTitle = `${pTitle} (Paused by Sleep Timer)`;
+                    const filtered = bms.filter((b) => !(b && b.url === url && String(b.title || '').includes('Sleep Timer')));
+                    filtered.unshift({
+                        series: slug,
+                        filePath: fPath,
+                        url: url,
+                        title: noteTitle,
+                        date: Date.now(),
+                        savedAt: new Date().toISOString()
+                    });
+                    localStorage.setItem('rs-bookmarks', JSON.stringify(filtered));
+                } catch (e) {}
+            };
+
+            const completeSleepTimerGracefully = () => {
+                if (unifiedSleep.timerId) {
+                    clearInterval(unifiedSleep.timerId);
+                    unifiedSleep.timerId = null;
+                }
+                const bgm = document.getElementById('stardust-bgm');
+                if (bgm) {
+                    if (!bgm.paused) bgm.pause();
+                    if (unifiedSleep.initialBgmVol !== null) {
+                        bgm.volume = unifiedSleep.initialBgmVol;
+                    }
+                }
+                unifiedSleep.initialBgmVol = null;
+                const ttsClose = document.getElementById('rs-tts-close');
+                if ('speechSynthesis' in window && window.speechSynthesis.speaking) {
+                    try { window.speechSynthesis.cancel(); } catch (e) {}
+                    if (ttsClose) ttsClose.click();
+                }
+                saveSleepTimerBookmark();
+                unifiedSleep.mode = 'off';
+                unifiedSleep.endAtMs = 0;
+                syncSleepLabels('Sleep complete', true);
+                showShortcutToast('Sleep Timer paused playback & bookmarked your spot');
+                setTimeout(() => syncSleepLabels('', false), 4000);
+            };
+
+            window.rsSetUnifiedSleepTimer = (modeVal, quietToast = false) => {
+                if (unifiedSleep.timerId) {
+                    clearInterval(unifiedSleep.timerId);
+                    unifiedSleep.timerId = null;
+                }
+                const bgm = document.getElementById('stardust-bgm');
+                if (bgm && unifiedSleep.initialBgmVol !== null) {
+                    bgm.volume = unifiedSleep.initialBgmVol;
+                    unifiedSleep.initialBgmVol = null;
+                }
+                unifiedSleep.mode = String(modeVal || 'off');
+                if (unifiedSleep.mode === 'off') {
+                    unifiedSleep.endAtMs = 0;
+                    syncSleepLabels('', false);
+                    if (!quietToast) showShortcutToast('Sleep Timer: Off');
+                    return;
+                }
+                if (unifiedSleep.mode === 'chapter') {
+                    unifiedSleep.endAtMs = 0;
+                    syncSleepLabels('End of Chapter', true);
+                    if (!quietToast) showShortcutToast('Sleep Timer: Stops at End of Chapter');
+                    return;
+                }
+                const mins = parseInt(unifiedSleep.mode, 10) || 15;
+                unifiedSleep.endAtMs = Date.now() + mins * 60000;
+                const tick = () => {
+                    const remMs = unifiedSleep.endAtMs - Date.now();
+                    const remSec = Math.max(0, Math.ceil(remMs / 1000));
+                    if (remSec <= 0) {
+                        completeSleepTimerGracefully();
+                        return;
+                    }
+                    // Smooth 10-second bedtime fade-out on active soundtrack music!
+                    const activeBgm = document.getElementById('stardust-bgm');
+                    if (activeBgm && !activeBgm.paused && remSec <= 10) {
+                        if (unifiedSleep.initialBgmVol === null) {
+                            unifiedSleep.initialBgmVol = activeBgm.volume || 1;
+                        }
+                        activeBgm.volume = Math.max(0.03, unifiedSleep.initialBgmVol * (remSec / 10));
+                    }
+                    const m = Math.floor(remSec / 60);
+                    const s = remSec % 60;
+                    syncSleepLabels(`Sleep ${m}:${s < 10 ? '0' : ''}${s}`, true);
+                };
+                tick();
+                unifiedSleep.timerId = setInterval(tick, 1000);
+                if (!quietToast) showShortcutToast(`Sleep Timer: ${mins} minutes (gentle 10s fade-out)`);
+            };
+
+            // Stop at chapter transition when `End of Chapter` Sleep Timer is armed
+            document.addEventListener('stardust:loaded', () => {
+                if (unifiedSleep.mode === 'chapter') {
+                    completeSleepTimerGracefully();
+                }
+            });
+
+            // Plain-Text Selection "Quick Look" (`Who / Where?` Spoiler-Safe Refresher)
+            window.rsOpenQuickLookForPhrase = async (rawSelection) => {
+                const dlg = document.getElementById('rs-quick-look-dialog');
+                const body = document.getElementById('rs-quick-look-body');
+                const titleEl = document.getElementById('rs-quick-look-title');
+                if (!dlg || !body) return;
+                const cleaned = String(rawSelection || '').replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9]+$/g, '').replace(/\s+/g, ' ').trim().slice(0, 64);
+                if (!cleaned) return;
+                if (titleEl) titleEl.textContent = `Quick Look: “${cleaned}”`;
+                body.innerHTML = '<div style="padding: 1.15rem; text-align: center; color: var(--rs-text-muted);">Checking spoiler-safe story notes up through this chapter…</div>';
+                if (!dlg.open) dlg.showModal();
+
+                const pane = document.getElementById('stardust-reading-pane');
+                const curPartTitle = pane ? (pane.getAttribute('data-part-title') || 'Current Chapter') : 'Current Chapter';
+                const pov = pane ? (pane.getAttribute('data-pov') || '').trim() : '';
+                const loc = pane ? (pane.getAttribute('data-location') || '').trim() : '';
+                const searchDlg = document.getElementById('rs-inbook-search-dialog');
+                let orderedUrls = [];
+                try { orderedUrls = searchDlg ? (JSON.parse(searchDlg.getAttribute('data-ordered-urls') || '[]') || []) : []; } catch (e) {}
+                const herePath = window.location.pathname.replace(/\/+$/, '');
+                const cutoffIdx = orderedUrls.indexOf(herePath);
+                const allowedUrls = (cutoffIdx >= 0) ? new Set(orderedUrls.slice(0, cutoffIdx + 1)) : new Set([herePath]);
+
+                const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+                const needle = cleaned.toLowerCase();
+                let roleBadge = 'Story Term';
+                if (pov && pov.toLowerCase().includes(needle)) roleBadge = 'Point-of-View Narrator';
+                else if (loc && loc.toLowerCase().includes(needle)) roleBadge = 'Scene Location';
+
+                let idxArr = [];
+                try {
+                    if (!window.__rsCachedGlobalSearchIdx) {
+                        const r = await fetch('https://assets.raggiesoft.com/raggiesoft-books/json/search-index.json');
+                        if (r.ok) window.__rsCachedGlobalSearchIdx = await r.json();
+                    }
+                    idxArr = Array.isArray(window.__rsCachedGlobalSearchIdx) ? window.__rsCachedGlobalSearchIdx : [];
+                } catch (e) {}
+
+                const hits = idxArr.filter((it) => {
+                    if (!it || !it.url) return false;
+                    const u = String(it.url).replace(/^https?:\/\/[^/]+/, '').replace('/raggiesoft-books/books', '').replace(/\/+$/, '');
+                    const stripped = u.replace(/\/part-1-([^/]+)$/, '/$1');
+                    if (!allowedUrls.has(u) && !allowedUrls.has(stripped)) return false;
+                    return (it.content && it.content.toLowerCase().includes(needle)) || (it.title && it.title.toLowerCase().includes(needle));
+                });
+
+                if (hits.length === 0) {
+                    body.innerHTML = `
+                        <div class="rs-inbook-hit" style="cursor: default; transform: none;">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+                                <strong style="font-size: 1rem; color: var(--rs-heading);">${esc(cleaned)}</strong>
+                                <span style="font-size: 0.72rem; font-weight: 700; color: var(--rs-primary);">${esc(roleBadge)}</span>
+                            </div>
+                            <div style="font-size: 0.88rem; color: var(--rs-text-muted); line-height: 1.55;">
+                                Appears right here in <strong>${esc(curPartTitle)}</strong>, with zero earlier mentions in prior chapters along your active storyline (future chapters are kept hidden to protect against spoilers).
+                            </div>
+                        </div>
+                    `;
+                    return;
+                }
+
+                const first = hits[0];
+                const recent = hits.length > 1 ? hits[hits.length - 1] : hits[0];
+                const normUrl = (raw) => String(raw || '').replace(/^https?:\/\/[^/]+/, '').replace('/raggiesoft-books/books', '').replace(/\/+$/, '');
+                const excerptOf = (text) => {
+                    const t = String(text || '');
+                    const pos = t.toLowerCase().indexOf(needle);
+                    if (pos === -1) return esc(t.slice(0, 180)) + '…';
+                    const s = Math.max(0, pos - 75);
+                    const e = Math.min(t.length, pos + cleaned.length + 95);
+                    return (s > 0 ? '…' : '') + esc(t.slice(s, e)) + (e < t.length ? '…' : '');
+                };
+
+                body.innerHTML = `
+                    <div class="rs-inbook-hit" style="cursor: default; transform: none;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.45rem;">
+                            <strong style="font-size: 1.04rem; color: var(--rs-heading);">${esc(cleaned)}</strong>
+                            <span style="font-size: 0.72rem; font-weight: 700; padding: 0.12rem 0.52rem; border-radius: 999px; background: var(--rs-bg); border: 1px solid var(--rs-border); color: var(--rs-primary);">${esc(roleBadge)} &bull; ${hits.length} ${hits.length === 1 ? 'chapter' : 'chapters'} so far</span>
+                        </div>
+                        <div style="font-size: 0.84rem; color: var(--rs-text-muted); margin-bottom: 0.65rem;">
+                            Spoiler Shield Active &bull; First introduced in <a href="${esc(normUrl(first.url) + '?highlight=' + encodeURIComponent(cleaned))}" data-rs-ql-jump="true" style="color: var(--rs-primary); font-weight: 700;">${esc(first.title || 'Earlier Chapter')}</a>
+                        </div>
+                        <div style="font-size: 0.85rem; line-height: 1.55; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--rs-bg); border: 1px solid var(--rs-border); margin-bottom: 0.55rem;">
+                            <div style="font-size: 0.74rem; font-weight: 800; color: var(--rs-primary); margin-bottom: 0.2rem;">Earliest Context — ${esc(first.title || 'First Appearance')}</div>
+                            <div>${excerptOf(first.content)}</div>
+                        </div>
+                        ${recent !== first ? `
+                        <div style="font-size: 0.85rem; line-height: 1.55; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--rs-bg); border: 1px solid var(--rs-border);">
+                            <div style="font-size: 0.74rem; font-weight: 800; color: var(--rs-primary); margin-bottom: 0.2rem;">Recent Context — <a href="${esc(normUrl(recent.url) + '?highlight=' + encodeURIComponent(cleaned))}" data-rs-ql-jump="true" style="color: inherit;">${esc(recent.title || 'Recent Chapter')}</a></div>
+                            <div>${excerptOf(recent.content)}</div>
+                        </div>` : ''}
+                    </div>
+                `;
+                body.querySelectorAll('[data-rs-ql-jump]').forEach((a) => {
+                    a.addEventListener('click', () => dlg.close());
+                });
+            };
+
+            // Delegated click handlers for Wave 3 buttons & dialogs
+            document.addEventListener('click', (ev) => {
+                const t = ev.target;
+                if (!t || typeof t.closest !== 'function') return;
+
+                if (t.closest('[data-rs-toggle-desktop-sidebar]')) {
+                    ev.preventDefault();
+                    window.rsToggleDesktopSidebar();
+                    return;
+                }
+                if (t.closest('[data-rs-toggle-line-focus]')) {
+                    ev.preventDefault();
+                    window.rsCycleLineFocusMode();
+                    return;
+                }
+                if (t.closest('[data-rs-open-controls-guide]')) {
+                    ev.preventDefault();
+                    const d = document.getElementById('rs-controls-guide-dialog');
+                    if (d) d.showModal();
+                    return;
+                }
+                if (t.closest('#rs-controls-guide-close')) {
+                    document.getElementById('rs-controls-guide-dialog')?.close();
+                    return;
+                }
+                if (t.closest('#rs-quick-look-close')) {
+                    document.getElementById('rs-quick-look-dialog')?.close();
+                    return;
+                }
+                if (t.closest('#rs-walkthroughs-close')) {
+                    document.getElementById('rs-walkthroughs-dialog')?.close();
+                    return;
+                }
+                const wtTrigger = t.closest('[data-rs-open-walkthroughs]');
+                if (wtTrigger) {
+                    ev.preventDefault();
+                    const slug = wtTrigger.getAttribute('data-rs-walkthrough-book') || '';
+                    const bTitle = wtTrigger.getAttribute('data-rs-walkthrough-title') || slug;
+                    window.rsOpenWalkthroughsDialog(slug, bTitle);
+                    return;
+                }
+                const sleepBtn = t.closest('[data-rs-cycle-sleep-timer]');
+                if (sleepBtn) {
+                    ev.preventDefault();
+                    const order = ['off', '15', '30', '45', 'chapter'];
+                    const idx = order.indexOf(unifiedSleep.mode);
+                    const next = order[(idx + 1) % order.length];
+                    window.rsSetUnifiedSleepTimer(next, false);
+                    return;
+                }
+                const qPin = t.closest('[data-rs-queue-toggle]');
+                if (qPin) {
+                    ev.preventDefault();
+                    ev.stopPropagation();
+                    const slug = qPin.getAttribute('data-rs-queue-toggle') || '';
+                    if (!slug) return;
+                    const q = loadReadingQueue();
+                    const pos = q.indexOf(slug);
+                    if (pos >= 0) {
+                        q.splice(pos, 1);
+                        showShortcutToast('Removed from Up Next queue');
+                    } else {
+                        q.unshift(slug);
+                        showShortcutToast('Pinned to Up Next reading queue');
+                    }
+                    saveReadingQueue(q);
+                    hydrateBookshelfQueueAndFilters();
+                    return;
+                }
+            });
+        }
+    })();
+
     // ==========================================
     // 12. STORY ARCS PLAYLIST DIALOG, FILTER BAR & SHARE COPY CONTROLLER
     // ==========================================
@@ -3152,9 +4030,12 @@ function initOceanViewReader() {
             const entry = progMap[slug];
             if (entry && typeof entry.percentComplete === 'number' && entry.percentComplete > 0) {
                 const pct = Math.max(1, Math.min(100, Math.round(entry.percentComplete)));
-                badge.textContent = pct >= 100 ? 'Completed' : (`Continue • ${pct}%`);
+                const isDone = pct >= 99;
+                badge.textContent = isDone ? 'Finished' : (`Continue • ${pct}%`);
+                badge.classList.toggle('rs-card-finished-ribbon', isDone);
                 badge.style.display = 'inline-block';
             } else {
+                badge.classList.remove('rs-card-finished-ribbon');
                 badge.style.display = 'none';
             }
         });
@@ -3231,6 +4112,9 @@ function initOceanViewReader() {
             currentSpread: 0,
             totalSpreads: 1,
             totalColumns: 1,
+            proseSpreads: 1,
+            proseColumns: 1,
+            hasDedicatedCrossroads: false,
             colsPerSpread: 1,
             colWidth: 0,
             colGap: 40,
@@ -3241,6 +4125,36 @@ function initOceanViewReader() {
             edgePauseAt: 0,
             recalcTimer: null
         };
+
+        // Dedicated Full-Page Story Crossroads Stage (`Book Pages` Mode):
+        // Keeps `#rs-story-crossroads` out of `.rs-paged-columns` when paginated so the
+        // Crossroads cards & 16:9 artwork get their own full-width final page instead of
+        // slicing across narrow prose columns, while restoring inline placement in Scroll mode!
+        const crossroadsOriginalEl = document.getElementById('rs-story-crossroads');
+        let crossroadsInlineAnchor = null;
+        let crossroadsStageEl = null;
+        if (pagedViewport && crossroadsOriginalEl && crossroadsOriginalEl.parentNode) {
+            crossroadsInlineAnchor = document.createComment('rs-story-crossroads-inline-anchor');
+            crossroadsOriginalEl.parentNode.insertBefore(crossroadsInlineAnchor, crossroadsOriginalEl);
+            crossroadsStageEl = document.createElement('div');
+            crossroadsStageEl.id = 'rs-crossroads-spread-stage';
+            crossroadsStageEl.className = 'rs-crossroads-spread-stage';
+            crossroadsStageEl.hidden = true;
+            pagedViewport.appendChild(crossroadsStageEl);
+        }
+
+        // In Book Pages mode, tapping the inline bottom "Choose Story Path" link jumps straight
+        // to the dedicated full-page Story Crossroads spread!
+        const inlineNextChooseLink = document.getElementById('reader-btn-next');
+        if (inlineNextChooseLink && inlineNextChooseLink.getAttribute('href') === '#rs-story-crossroads') {
+            inlineNextChooseLink.addEventListener('click', (ev) => {
+                if (isPagedModeActive() && pgState.hasDedicatedCrossroads) {
+                    ev.preventDefault();
+                    applySpreadTransform(pgState.totalSpreads - 1, true);
+                    saveChapterProgressSnapshot();
+                }
+            }, { signal: audioSignal });
+        }
 
         const isPagedModeActive = () => Boolean(
             pagedViewport &&
@@ -3259,6 +4173,9 @@ function initOceanViewReader() {
                     if (proseBlocks[i].getBoundingClientRect().bottom >= targetY) return i;
                 }
                 return 0;
+            }
+            if (pgState.hasDedicatedCrossroads && pgState.currentSpread >= pgState.proseSpreads) {
+                return Math.max(0, proseBlocks.length - 1);
             }
             const vpRect = pagedViewport.getBoundingClientRect();
             for (let i = 0; i < proseBlocks.length; i++) {
@@ -3321,26 +4238,40 @@ function initOceanViewReader() {
             pageTurnBar.hidden = false;
             const curHuman = pgState.currentSpread + 1;
             const totHuman = pgState.totalSpreads;
-            const hasCrossroadsEnd = Boolean(document.getElementById('rs-story-crossroads'));
+            const hasCrossroadsEnd = Boolean(crossroadsOriginalEl || document.getElementById('rs-story-crossroads'));
+            const onCrossroadsSpread = Boolean(pgState.hasDedicatedCrossroads && pgState.currentSpread >= pgState.proseSpreads);
             const nextChapterLink = document.getElementById('reader-btn-next');
             const prevChapterLink = document.getElementById('reader-btn-prev');
             const canNextChapter = Boolean(!hasCrossroadsEnd && nextChapterLink && nextChapterLink.tagName === 'A' && nextChapterLink.href);
             const canPrevChapter = Boolean(prevChapterLink && prevChapterLink.tagName === 'A' && prevChapterLink.href);
 
-            if (pageStatusEl) {
-                if (pgState.colsPerSpread === 2) {
-                    const leftPageNum = pgState.currentSpread * 2 + 1;
-                    const rightPageNum = Math.min(pgState.totalColumns, leftPageNum + 1);
-                    pageStatusEl.textContent = leftPageNum === rightPageNum
-                        ? `Page ${leftPageNum} of ${pgState.totalColumns}`
-                        : `Pages ${leftPageNum}\u2013${rightPageNum} of ${pgState.totalColumns}`;
-                } else {
-                    pageStatusEl.textContent = `Page ${curHuman} of ${totHuman}`;
+            if (typeof window.rsRenderFooterStatusReadout === 'function') {
+                window.rsRenderFooterStatusReadout({
+                    pageStatusEl,
+                    pagePctEl,
+                    pgState,
+                    curHuman,
+                    totHuman,
+                    onCrossroadsSpread
+                });
+            } else {
+                if (pageStatusEl) {
+                    if (onCrossroadsSpread) {
+                        pageStatusEl.textContent = `Story Crossroads (Page ${pgState.totalColumns} of ${pgState.totalColumns})`;
+                    } else if (pgState.colsPerSpread === 2) {
+                        const leftPageNum = pgState.currentSpread * 2 + 1;
+                        const rightPageNum = Math.min(pgState.proseColumns, leftPageNum + 1);
+                        pageStatusEl.textContent = leftPageNum === rightPageNum
+                            ? `Page ${leftPageNum} of ${pgState.totalColumns}`
+                            : `Pages ${leftPageNum}\u2013${rightPageNum} of ${pgState.totalColumns}`;
+                    } else {
+                        pageStatusEl.textContent = `Page ${curHuman} of ${totHuman}`;
+                    }
                 }
-            }
-            if (pagePctEl) {
-                const pct = totHuman <= 1 ? 100 : Math.round((curHuman / totHuman) * 100);
-                pagePctEl.textContent = `\u2022 ${pct}%`;
+                if (pagePctEl) {
+                    const pct = totHuman <= 1 ? 100 : Math.round((curHuman / totHuman) * 100);
+                    pagePctEl.textContent = `\u2022 ${pct}%`;
+                }
             }
             if (pageScrubber) {
                 pageScrubber.max = String(Math.max(1, totHuman));
@@ -3348,13 +4279,19 @@ function initOceanViewReader() {
                 pageScrubber.disabled = totHuman <= 1;
             }
             if (pagePrevBtn) {
-                pagePrevBtn.disabled = (pgState.currentSpread <= 0 && !canPrevChapter);
+                const prevDisabled = (pgState.currentSpread <= 0 && !canPrevChapter);
+                pagePrevBtn.disabled = prevDisabled;
+                pagePrevBtn.setAttribute('aria-disabled', prevDisabled ? 'true' : 'false');
             }
             if (pageNextBtn) {
                 const atEnd = pgState.currentSpread + 1 >= totHuman;
-                pageNextBtn.disabled = (atEnd && !canNextChapter);
+                const nextDisabled = (atEnd && !canNextChapter);
+                pageNextBtn.disabled = nextDisabled;
+                pageNextBtn.setAttribute('aria-disabled', nextDisabled ? 'true' : 'false');
                 if (pageNextLbl) {
-                    pageNextLbl.textContent = (atEnd && canNextChapter) ? 'Next Chapter' : 'Next';
+                    pageNextLbl.textContent = (atEnd && hasCrossroadsEnd)
+                        ? 'Choose Path'
+                        : ((atEnd && canNextChapter) ? 'Next Chapter' : 'Next');
                 }
             }
         };
@@ -3375,12 +4312,20 @@ function initOceanViewReader() {
                     pgState.boundaryArrivedAt = Date.now();
                 }
             }
+            const onCrossroadsSpread = Boolean(pgState.hasDedicatedCrossroads && clampedSpread >= pgState.proseSpreads);
+            pagedViewport.classList.toggle('is-crossroads-spread', onCrossroadsSpread);
+            pagedColumns.classList.toggle('is-hidden-for-crossroads', onCrossroadsSpread);
+            if (crossroadsStageEl) {
+                crossroadsStageEl.hidden = !onCrossroadsSpread;
+                if (onCrossroadsSpread) crossroadsStageEl.scrollTop = 0;
+            }
             if (!animate || reduceMotion) {
                 pagedColumns.classList.add('no-page-anim');
             } else {
                 pagedColumns.classList.remove('no-page-anim');
             }
-            const offsetPx = pgState.currentSpread * pgState.stridePx;
+            const proseSpreadIdx = Math.min(clampedSpread, Math.max(0, pgState.proseSpreads - 1));
+            const offsetPx = proseSpreadIdx * pgState.stridePx;
             pagedColumns.style.transform = `translate3d(-${offsetPx}px, 0, 0)`;
             if (!animate || reduceMotion) {
                 requestAnimationFrame(() => pagedColumns.classList.remove('no-page-anim'));
@@ -3390,20 +4335,29 @@ function initOceanViewReader() {
 
         const getSpreadForElement = (el) => {
             if (!el || !pagedColumns || pgState.colWidth <= 0) return 0;
+            if (pgState.hasDedicatedCrossroads && crossroadsOriginalEl && (el === crossroadsOriginalEl || crossroadsOriginalEl.contains(el))) {
+                return Math.max(0, pgState.totalSpreads - 1);
+            }
             const trackRect = pagedColumns.getBoundingClientRect();
             const rects = el.getClientRects ? el.getClientRects() : [];
             const firstRect = (rects && rects.length > 0) ? rects[0] : el.getBoundingClientRect();
             const relLeft = firstRect.left - trackRect.left;
             const colIdx = Math.max(0, Math.floor((relLeft + 4) / (pgState.colWidth + pgState.colGap)));
-            return Math.max(0, Math.min(pgState.totalSpreads - 1, Math.floor(colIdx / pgState.colsPerSpread)));
+            return Math.max(0, Math.min(pgState.proseSpreads - 1, Math.floor(colIdx / pgState.colsPerSpread)));
         };
 
         const recalculatePaginationGeometry = (preserveParagraphAnchor = true, openAtLastPage = false) => {
             if (!pagedViewport || !pagedColumns) return;
             const readerPageBox = readingPaneEl.querySelector('.reader-page');
             if (!isPagedModeActive()) {
+                // Restore `#rs-story-crossroads` back into its natural inline bottom-of-chapter position
+                if (crossroadsOriginalEl && crossroadsInlineAnchor && crossroadsInlineAnchor.parentNode && crossroadsOriginalEl.parentNode !== crossroadsInlineAnchor.parentNode) {
+                    crossroadsInlineAnchor.parentNode.insertBefore(crossroadsOriginalEl, crossroadsInlineAnchor.nextSibling);
+                }
+                if (crossroadsStageEl) crossroadsStageEl.hidden = true;
                 if (readerPageBox) readerPageBox.classList.remove('is-spread-two');
-                pagedViewport.classList.remove('is-two-page');
+                pagedViewport.classList.remove('is-two-page', 'is-crossroads-spread');
+                pagedColumns.classList.remove('is-hidden-for-crossroads');
                 pagedColumns.style.removeProperty('width');
                 pagedColumns.style.removeProperty('height');
                 pagedColumns.style.removeProperty('column-width');
@@ -3416,6 +4370,13 @@ function initOceanViewReader() {
                 }
                 return;
             }
+
+            // Lift `#rs-story-crossroads` out of `.rs-paged-columns` onto its dedicated final spread stage!
+            const hasDedicatedCx = Boolean(crossroadsOriginalEl && crossroadsStageEl);
+            if (hasDedicatedCx && crossroadsOriginalEl.parentNode !== crossroadsStageEl) {
+                crossroadsStageEl.appendChild(crossroadsOriginalEl);
+            }
+            pagedColumns.classList.remove('is-hidden-for-crossroads');
 
             // Decide 2-page side-by-side spread vs 1-page centered layout based on preference + viewport width
             const wantSpreadTwo = (document.documentElement.getAttribute('data-page-spread') !== 'single') && (readingPaneEl.clientWidth >= 960);
@@ -3442,11 +4403,17 @@ function initOceanViewReader() {
             pagedColumns.style.columnGap = `${gap}px`;
             pagedColumns.style.transform = 'translate3d(0, 0, 0)';
 
-            // Measure exact rendered column count from `scrollWidth`
+            // Measure exact rendered prose column count from `scrollWidth`, then append +1 dedicated
+            // full-width spread whenever this chapter ends at a Story Crossroads!
             const rawScrollW = Math.max(trackW, pagedColumns.scrollWidth);
-            const totalCols = Math.max(1, Math.round((rawScrollW + gap) / (colW + gap)));
-            const totalSpreads = Math.max(1, Math.ceil(totalCols / cols));
+            const proseCols = Math.max(1, Math.round((rawScrollW + gap) / (colW + gap)));
+            const proseSpreads = Math.max(1, Math.ceil(proseCols / cols));
+            const totalSpreads = hasDedicatedCx ? (proseSpreads + 1) : proseSpreads;
+            const totalCols = hasDedicatedCx ? (proseCols + 1) : proseCols;
 
+            pgState.hasDedicatedCrossroads = hasDedicatedCx;
+            pgState.proseColumns = proseCols;
+            pgState.proseSpreads = proseSpreads;
             pgState.colsPerSpread = cols;
             pgState.colWidth = colW;
             pgState.colGap = gap;
@@ -3454,8 +4421,9 @@ function initOceanViewReader() {
             pgState.totalColumns = totalCols;
             pgState.totalSpreads = totalSpreads;
 
+            const wasOnCrossroads = Boolean(hasDedicatedCx && pgState.currentSpread >= proseSpreads);
             let targetSpread = 0;
-            if (openAtLastPage) {
+            if (openAtLastPage || wasOnCrossroads) {
                 targetSpread = totalSpreads - 1;
             } else if (preserveParagraphAnchor && proseBlocks[pgState.anchorParagraphIdx]) {
                 targetSpread = getSpreadForElement(proseBlocks[pgState.anchorParagraphIdx]);
@@ -4616,7 +5584,11 @@ function initOceanViewReader() {
                 const snap = Object.assign({}, pendingSelection);
                 hideSelectionPopover();
                 if (window.getSelection) window.getSelection().removeAllRanges();
-                if (act === 'note') {
+                if (act === 'lookup') {
+                    if (typeof window.rsOpenQuickLookForPhrase === 'function') {
+                        window.rsOpenQuickLookForPhrase(snap.quoteText);
+                    }
+                } else if (act === 'note') {
                     openHighlightsModal(snap, null);
                 } else if (act === 'quote') {
                     openQuotePostcardStudio(snap.quoteText, snap.partTitle, snap.seriesTitle, snap.bookAuthor);
@@ -4949,6 +5921,9 @@ function initOceanViewReader() {
 
             clearTtsHighlights();
             block.classList.add('rs-read-aloud-active');
+            if (typeof window.rsSyncLineFocusToElement === 'function') {
+                window.rsSyncLineFocusToElement(block);
+            }
             const reduceM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             if (typeof window.rsJumpToElementPage === 'function' && window.rsJumpToElementPage(block, !reduceM)) {
                 // Automatically turned Book Pages spread to keep the spoken paragraph visible
@@ -5062,41 +6037,8 @@ function initOceanViewReader() {
         if (ttsSleepSel) {
             ttsSleepSel.addEventListener('change', () => {
                 const val = ttsSleepSel.value;
-                if (ttsState.sleepInterval) {
-                    clearInterval(ttsState.sleepInterval);
-                    ttsState.sleepInterval = null;
-                }
-                if (val === 'off') {
-                    ttsState.sleepEndAtMs = 0;
-                    ttsState.stopAtChapterEnd = false;
-                    if (ttsSleepBadge) ttsSleepBadge.hidden = true;
-                } else if (val === 'chapter') {
-                    ttsState.sleepEndAtMs = 0;
-                    ttsState.stopAtChapterEnd = true;
-                    if (ttsSleepBadge) {
-                        ttsSleepBadge.hidden = false;
-                        ttsSleepBadge.textContent = 'Stops at chapter end';
-                    }
-                } else {
-                    const mins = parseInt(val, 10) || 15;
-                    ttsState.sleepEndAtMs = Date.now() + mins * 60000;
-                    ttsState.stopAtChapterEnd = false;
-                    const updateBadge = () => {
-                        const remSec = Math.max(0, Math.round((ttsState.sleepEndAtMs - Date.now()) / 1000));
-                        if (remSec <= 0) {
-                            stopReadAloud(false);
-                            if (ttsSleepBadge) ttsSleepBadge.textContent = 'Sleep timer complete';
-                            return;
-                        }
-                        const m = Math.floor(remSec / 60);
-                        const s = remSec % 60;
-                        if (ttsSleepBadge) {
-                            ttsSleepBadge.hidden = false;
-                            ttsSleepBadge.textContent = `Sleep ${m}:${s < 10 ? '0' : ''}${s}`;
-                        }
-                    };
-                    updateBadge();
-                    ttsState.sleepInterval = setInterval(updateBadge, 1000);
+                if (typeof window.rsSetUnifiedSleepTimer === 'function') {
+                    window.rsSetUnifiedSleepTimer(val, true);
                 }
             });
         }
