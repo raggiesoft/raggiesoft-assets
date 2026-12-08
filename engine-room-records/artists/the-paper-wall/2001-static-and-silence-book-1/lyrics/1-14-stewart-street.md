@@ -3,7 +3,7 @@ A slow, heavy, and oppressive industrial track with a **Grunge** influence, capt
 
 For Leo, Seattle isn't just a destination; it is a graveyard. The last time he was in this city (at King Street Station), he suffered the most severe autistic meltdown of his life—a catastrophic system crash triggered by saying goodbye to Olivia. Being back in this zip code reactivates that trauma instantly.
 
-But the horror deepens. Standing in the cold rain with dead electronics, Leo overhears Delores on a payphone. He hears the "fake surprise" in her voice as she calls her aunt. He realizes the entire trip was a lie. He wasn't invited. He isn't an adventurer. He is a piece of luggage she dragged across the country to use as a prop. He is trapped, silenced, and thousands of miles from safety.
+But the horror deepens. Standing in the cold rain with dead electronics, Leo overhears Clarissa on a payphone. He hears the "fake surprise" in her voice as she calls her aunt. He realizes the entire trip was a lie. He wasn't invited. He isn't an adventurer. He is a piece of luggage she dragged across the country to use as a prop. He is trapped, silenced, and thousands of miles from safety.
 
 **LYRICS:**
 

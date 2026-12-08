@@ -1,7 +1,7 @@
 **LORE NOTE:**
 The album's finale. A powerful, reassuring vow sung by **Stella (Beatrice Croft)**.
 
-Throughout the album, Leo has been the one searching for safety. In this final track, Stella confirms that the search is over. She directly addresses the specific traumas Delores inflicted—the "shifting sands" of gaslighting, the "slamming doors" of isolation, and the "cage" of non-consensual touch.
+Throughout the album, Leo has been the one searching for safety. In this final track, Stella confirms that the search is over. She directly addresses the specific traumas Clarissa inflicted—the "shifting sands" of gaslighting, the "slamming doors" of isolation, and the "cage" of non-consensual touch.
 
 She counters each trauma with a permanent architectural promise: **"This House Stands."** It is a declaration that their family unit is a fortress that will never break. She swears that he will never face abuse again, not because the world is safe, but because *she* is standing between him and the world.
 

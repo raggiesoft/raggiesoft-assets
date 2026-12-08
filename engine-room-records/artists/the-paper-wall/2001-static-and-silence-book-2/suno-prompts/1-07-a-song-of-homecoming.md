@@ -44,7 +44,7 @@ The setting is the **Gate Area** at SEA-TAC. Leo and Olivia are waiting for **Ga
 Leo doesn't know that his disability gives him the right to pre-board. He expects a fight. Instead, Olivia calmly guides him past the line. The Gate Agent doesn't stop them; she smiles and waves them through before anyone else. The realization that he has rights—that he isn't just cargo—is the spark that finally ignites the "Homecoming" chorus.
 
 **The Internal Conflict:**
-Leo holds his boarding pass with a death grip. His "Painted Smile" mask is still partially engaged; his eyes dart around the terminal, half-expecting Delores (Vanessa) to burst through security and drag him back. He cannot fully believe he is leaving until the wheels actually leave the ground.
+Leo holds his boarding pass with a death grip. His "Painted Smile" mask is still partially engaged; his eyes dart around the terminal, half-expecting Clarissa to burst through security and drag him back. He cannot fully believe he is leaving until the wheels actually leave the ground.
 
 **The Sound:**
 The track features a nervous, staccato guitar riff (the anxiety of the crowd) that slowly opens up into a wide, majestic chorus (the quiet safety of the jetway). The "Industrial" noise of the city is still present in the verses—hissing steam, mechanical clatter—but the chorus is pure, sweeping 80s optimism, representing Olivia's steady presence guiding him home.

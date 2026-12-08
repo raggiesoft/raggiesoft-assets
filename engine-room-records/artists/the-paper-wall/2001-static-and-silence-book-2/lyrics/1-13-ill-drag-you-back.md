@@ -1,7 +1,7 @@
 **LORE NOTE:**
 A fierce, protective power ballad sung entirely by **Luna (Isabella Croft)**.
 
-This is the "Warrior Sister" anthem. Having nearly lost her twin brother to the silence of Delores, Luna makes a binding vow: she will never let him drift away again. The lyrics are not just a comfort; they are a declaration of intent. If the darkness comes back, she won't just call his name—she will physically **drag** him back to safety.
+This is the "Warrior Sister" anthem. Having nearly lost her twin brother to the silence of Clarissa, Luna makes a binding vow: she will never let him drift away again. The lyrics are not just a comfort; they are a declaration of intent. If the darkness comes back, she won't just call his name—she will physically **drag** him back to safety.
 
 **The Sonic Duel:**
 In a unique production choice, the track features a duel between a heavy, distorted electric guitar (representing the threat/trauma) and a piercing, aggressive **Flute** (representing Luna).

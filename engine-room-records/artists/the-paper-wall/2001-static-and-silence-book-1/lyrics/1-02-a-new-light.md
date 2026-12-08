@@ -1,5 +1,5 @@
 **LORE NOTE:**
-An upbeat 80s rock anthem capturing Leo's naive excitement at meeting Delores (Vanessa). He is still reeling from his best friend Olivia moving away, and Delores feels like a hopeful new beginning.
+An upbeat 80s rock anthem capturing Leo's naive excitement at meeting Clarissa. He is still reeling from his best friend Olivia moving away, and Clarissa feels like a hopeful new beginning.
 
 However, a **prominent, worried flute melody** plays throughout the entire track, a stark contrast to the song's otherwise optimistic tone. This is Luna's "Playing the Flute" signal—her desperate, unheard warning to her brother that this new light is casting a very dark shadow.
 

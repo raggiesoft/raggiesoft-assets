@@ -215,7 +215,7 @@ html[data-os="ios"].is-pwa-standalone .reader-page {
         padding-right: 1rem !important;
         padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px)) !important;
         padding-left: max(1rem, env(safe-area-inset-left, 0px)) !important;
-        z-index: 1000;
+        z-index: 1120;
         transform: translateX(-100%);
         box-shadow: 5px 0 15px rgba(0,0,0,0.1);
         -webkit-overflow-scrolling: touch;
@@ -1668,23 +1668,123 @@ em.pa-announcement, .pa-announcement {
  *   3. `.rs-inbook-search-dialog`: Accessible Spoiler-Safe In-Book Search modal (`<dialog>`).
  *   4. `.rs-search-highlight-flash`: Gentle focus ring when jumping straight to a matched paragraph.
  * ============================================================================ */
+/* 3-Line Sing-Along Lyric Teleprompter (steady fixed height prevents multi-column Book Pages reflow) */
 .rs-live-lyric-bar {
-    margin-top: 0.65rem;
+    margin: 0 1.25rem 1.1rem;
     padding: 0.45rem 0.75rem;
-    border-radius: 8px;
+    height: 4.85rem;
+    box-sizing: border-box;
+    border-radius: 10px;
     background: color-mix(in srgb, var(--rs-primary, #0F4C5C) 10%, var(--rs-bg, #ffffff));
     border: 1px solid color-mix(in srgb, var(--rs-primary, #0F4C5C) 28%, var(--rs-border, #cbd5e1));
     color: var(--rs-heading, var(--rs-text));
-    font-size: 0.88rem;
-    font-weight: 600;
-    line-height: 1.4;
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    justify-content: space-between;
+    gap: 0.65rem;
+    overflow: hidden;
 }
-.rs-live-lyric-bar i {
+.rs-live-lyric-bar.is-compact {
+    height: 2.35rem;
+}
+.rs-live-lyric-bar.is-compact .rs-lyric-row-prev,
+.rs-live-lyric-bar.is-compact .rs-lyric-row-next {
+    display: none;
+}
+.rs-live-lyric-lines {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.14rem;
+}
+.rs-lyric-line-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--rs-text);
+    font-family: inherit;
+    text-align: left;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.28;
+    transition: opacity 0.16s ease, color 0.16s ease;
+}
+.rs-lyric-line-btn:not(:disabled) {
+    cursor: pointer;
+}
+.rs-lyric-line-btn:not(:disabled):hover,
+.rs-lyric-line-btn:not(:disabled):focus-visible {
+    opacity: 0.95;
+    color: var(--rs-primary, #0F4C5C);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.rs-lyric-row-prev {
+    font-size: 0.78rem;
+    font-weight: 500;
+    opacity: 0.56;
+}
+.rs-lyric-row-curr {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-width: 0;
+    font-size: 0.93rem;
+    font-weight: 700;
+    line-height: 1.34;
+    color: var(--rs-heading, var(--rs-text));
+}
+.rs-lyric-row-curr.is-instrumental {
+    font-weight: 500;
+    font-style: italic;
+    opacity: 0.78;
+}
+.rs-lyric-row-curr i {
     color: var(--rs-primary, #0F4C5C);
     flex-shrink: 0;
+}
+#narrative-audio-live-lyric-text {
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.rs-lyric-row-next {
+    font-size: 0.81rem;
+    font-weight: 500;
+    font-style: italic;
+    opacity: 0.76;
+}
+.rs-lyric-row-placeholder {
+    opacity: 0.42;
+}
+.rs-lyric-mode-toggle {
+    appearance: none;
+    border: 1px solid color-mix(in srgb, var(--rs-primary, #0F4C5C) 34%, var(--rs-border, #cbd5e1));
+    background: color-mix(in srgb, var(--rs-surface, #ffffff) 82%, transparent);
+    color: var(--rs-text-muted, var(--rs-text));
+    font-family: inherit;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    padding: 0.2rem 0.5rem;
+    border-radius: 999px;
+    cursor: pointer;
+    flex-shrink: 0;
+    align-self: flex-start;
+    transition: border-color 0.15s ease, color 0.15s ease;
+}
+.rs-lyric-mode-toggle:hover,
+.rs-lyric-mode-toggle:focus-visible {
+    border-color: var(--rs-primary, #0F4C5C);
+    color: var(--rs-primary, #0F4C5C);
 }
 
 .rs-card-progress-badge {

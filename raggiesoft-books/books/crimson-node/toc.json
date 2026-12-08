@@ -5,41 +5,41 @@
     "library": "ocean-view-archives",
     "earthly_books": [],
     "great_beyond_books": [],
-    "series_short_description": "A gripping sci-fi thriller of corporate espionage, underground hacking, and the mysterious Crimson Node.",
-    "series_description": "Dive into the dark, pulsating heart of the digital underground with Crimson Node. This gripping narrative explores the dangerous world of corporate espionage, high-stakes hacking, and the terrifying implications of a mysterious project known only as the Crimson Node. It's a thrilling ride through a world where data is the ultimate weapon.",
-    "series_description_long": "---\ntitle: \"Crimson Node\"\n---\nDive into the dark, pulsating heart of the digital underground with *Crimson Node*. This gripping narrative explores the dangerous world of corporate espionage, high-stakes hacking, and the terrifying implications of a mysterious project known only as the Crimson Node. It's a thrilling ride through a world where data is the ultimate weapon.",
+    "series_short_description": "At Northwood High in spring 1999, Matt Miller and his protective sister Sarah stand together against bureaucracy.",
+    "series_description": "Named for the red pointing stick nestled at the center of eighteen-year-old Matt Miller's Vanguard LogicPad keyboard, Crimson Node follows a sharp, dryly funny, non-verbal senior navigating his final spring at Northwood High School in Virginia Beach alongside his fiercely protective older sister and nurse Sarah, his cousin Shiloh, and his daytime aide Arthur Vance. When a fragile romance with cheerleader Courtney Evans fractures over the realities of Matt's daily care and spirals into a rigid school district No Contact Order, two families must confront genuine remorse, forgiveness, and institutional red tape on the road to Senior Prom and a new life together in Charlottesville.",
+    "series_description_long": "---\ntitle: \"Crimson Node\"\n---\nNamed for the sensitive red pointing stick nestled at the center of eighteen-year-old Matt Miller's Vanguard LogicPad keyboard, *Crimson Node* follows a sharp, dryly funny, functionally non-verbal senior navigating his final weeks at Northwood High School in spring 1999 Virginia Beach. Anchored by his towering older sister and private-duty nurse Sarah, his maternal cousin Shiloh, his parents David and Linda, and his stoic daytime aide Arthur Vance, Matt lives inside a fiercely guarded family sanctuary built on trust, humor, and tactile grounding.\n\nWhen an unexpected high school romance with cheerleader Courtney Evans fractures against the clinical realities of Matt's daily care\u2014and an impulsive attempt to make amends triggers a sweeping, zero-tolerance school district No Contact Order\u2014both households are pulled into the fallout. Across triple birthdays, painful lessons in accountability, an unforgettable Senior Prom night at Crystal Affairs Banquet Hall, and a summer relocation to the communal Kids House in Northern Albemarle County where Matt, Courtney, and his cousins convert their attached two-car garage into a hundred-and-ten-decibel 1980s rock studio, *Crimson Node* traces what happens when genuine forgiveness, fearless music, and unbreakable sibling devotion collide head-on with the outside world.\n",
     "series_image": "/raggiesoft-books/images/covers/2x3/crimson-node.jpg",
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "20 MB",
-        "pdf": "20.2 MB",
-        "text_epub": "54 KB",
-        "text_pdf": "165 KB",
-        "package_7z": "44 KB",
-        "epub_bytes": 20981313,
-        "pdf_bytes": 21143823,
-        "text_epub_bytes": 55648,
-        "text_pdf_bytes": 168719,
-        "package_7z_bytes": 45248
+        "epub": "23.5 MB",
+        "pdf": "22.1 MB",
+        "text_epub": "99 KB",
+        "text_pdf": "284 KB",
+        "package_7z": "82 KB",
+        "epub_bytes": 24633023,
+        "pdf_bytes": 23199515,
+        "text_epub_bytes": 101559,
+        "text_pdf_bytes": 291059,
+        "package_7z_bytes": 83995
     },
-    "illustration_count": 9,
+    "illustration_count": 22,
     "word_stats": {
-        "story_word_count": 20971,
-        "lore_word_count": 27397,
-        "combined_word_count": 48368,
-        "story_page_count": 76,
-        "combined_page_count": 176,
-        "reading_hours": 1.4,
-        "reading_minutes": 84,
-        "novel_equivalent": 0.2,
+        "story_word_count": 39242,
+        "lore_word_count": 33475,
+        "combined_word_count": 72717,
+        "story_page_count": 143,
+        "combined_page_count": 264,
+        "reading_hours": 2.6,
+        "reading_minutes": 157,
+        "novel_equivalent": 0.4,
         "scale_category": "Novella",
         "scale_badge": "Novella",
         "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
-        "era_count": 1,
-        "chapter_count": 8,
-        "part_count": 11,
-        "illustration_count": 9,
+        "era_count": 2,
+        "chapter_count": 13,
+        "part_count": 16,
+        "illustration_count": 22,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -48,13 +48,13 @@
             "era_num": 1,
             "era_title": "Book 1: The Illusion",
             "era_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion",
-            "illustration_count": 9,
-            "word_count": 20971,
+            "illustration_count": 20,
+            "word_count": 34062,
             "chapters": [
                 {
                     "chap_num": 1,
-                    "chap_title": "Chapter 1: The Approach &ndash; Friday, April 23, 1999",
-                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-1-the-approach-ndash-friday-april-23-1999",
+                    "chap_title": "Chapter 1: The Approach \u2013 Friday, April 23, 1999",
+                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999",
                     "illustration_count": 1,
                     "word_count": 449,
                     "parts": [
@@ -62,11 +62,12 @@
                             "part_num": 1,
                             "part_title": "Anomalies",
                             "file_path": "e001/c001/p001.md",
-                            "url": "/crimson-node/book-1-the-illusion/chapter-1-the-approach-ndash-friday-april-23-1999/anomalies",
+                            "url": "/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-23-1999/anomalies",
                             "word_count": 449,
                             "reading_minutes": 2,
-                            "start_time": "10:15 AM",
-                            "location": "Unknown",
+                            "date": "1999-04-23",
+                            "start_time": "10:15",
+                            "location": "Northwood High School, Virginia Beach, Virginia",
                             "excerpt": "The social ecosystem of Northwood High School was brutal, rigidly structured, and entirely unforgiving of anomalies. So when Courtney Evans\u2014a girl who effortlessly belonged to the upper-middle tier of the high\u2026",
                             "image": "/raggiesoft-lore/shiloh/images/story/log-02.jpg",
                             "image_alt": "Courtney hugging Matt in the hallway",
@@ -82,8 +83,8 @@
                 },
                 {
                     "chap_num": 2,
-                    "chap_title": "Chapter 2: The Core Ecosystem &ndash; Friday, April 30, 1999",
-                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-ndash-friday-april-30-1999",
+                    "chap_title": "Chapter 2: The Core Ecosystem \u2013 Friday, April 30, 1999",
+                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999",
                     "illustration_count": 2,
                     "word_count": 1861,
                     "parts": [
@@ -91,11 +92,12 @@
                             "part_num": 1,
                             "part_title": "The Commons & The Fallout",
                             "file_path": "e001/c002/p001.md",
-                            "url": "/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-ndash-friday-april-30-1999/the-commons-the-fallout",
+                            "url": "/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999/the-commons-the-fallout",
                             "word_count": 1861,
                             "reading_minutes": 8,
+                            "date": "1999-04-30",
                             "start_time": "07:15",
-                            "location": "Unknown",
+                            "location": "Northwood High School & Miller Residence, Virginia Beach, Virginia",
                             "excerpt": "The wide, bumpy tiles of the Northwood High Commons created a continuous, bone-rattling vibration for anyone in a wheelchair, but in this exact moment, Matt didn't feel the drag. The heavy fire doors of the\u2026",
                             "image": "/raggiesoft-lore/shiloh/images/story/sarah-comfort-matt.jpg",
                             "image_alt": "Sarah comforting Matt in their bedroom",
@@ -115,8 +117,8 @@
                 },
                 {
                     "chap_num": 3,
-                    "chap_title": "Chapter 3: The Triple Birthday &ndash; Sunday, May 2, 1999",
-                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-ndash-sunday-may-2-1999",
+                    "chap_title": "Chapter 3: The Triple Birthday \u2013 Sunday, May 2, 1999",
+                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999",
                     "illustration_count": 1,
                     "word_count": 4156,
                     "parts": [
@@ -124,11 +126,12 @@
                             "part_num": 1,
                             "part_title": "Part 1: The Morning Routine & Player Two",
                             "file_path": "e001/c003/p001.md",
-                            "url": "/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-ndash-sunday-may-2-1999/part-1-the-morning-routine-player-two",
+                            "url": "/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-1-the-morning-routine-player-two",
                             "word_count": 3333,
                             "reading_minutes": 14,
+                            "date": "1999-05-02",
                             "start_time": "08:00",
-                            "location": "Unknown",
+                            "location": "Miller Residence & Majesty Cinemas, Virginia Beach, Virginia",
                             "excerpt": "The morning light filtered softly through the blinds of the shared bedroom, casting thin, dusty stripes across the mattress. It was Sunday, May 2nd. A massive milestone. It was Matt's eighteenth birthday, and\u2026",
                             "image": "/raggiesoft-lore/shiloh/images/story/matt-sarah-shiloh.jpg",
                             "image_alt": "Matt getting hugged by Sarah and Shiloh at breakfast",
@@ -144,19 +147,20 @@
                             "part_num": 2,
                             "part_title": "Part 2: The Legal Baseline & The Triad",
                             "file_path": "e001/c003/p002.md",
-                            "url": "/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-ndash-sunday-may-2-1999/part-2-the-legal-baseline-the-triad",
+                            "url": "/crimson-node/book-1-the-illusion/chapter-3-the-triple-birthday-sunday-may-2-1999/part-2-the-legal-baseline-the-triad",
                             "word_count": 823,
                             "reading_minutes": 4,
+                            "date": "1999-05-02",
                             "start_time": "19:00",
-                            "location": "Unknown",
+                            "location": "Miller Residence, Virginia Beach, Virginia",
                             "excerpt": "By the time they arrived back at the house, the adrenaline from the movie had completely evaporated. The massive intake of sugar and the sheer sensory load of the afternoon left Matt profoundly, deeply\u2026"
                         }
                     ]
                 },
                 {
                     "chap_num": 4,
-                    "chap_title": "Chapter 4: The Failed Apology &ndash; Monday, May 3, 1999",
-                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-ndash-monday-may-3-1999",
+                    "chap_title": "Chapter 4: The Failed Apology \u2013 Monday, May 3, 1999",
+                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999",
                     "illustration_count": 2,
                     "word_count": 4046,
                     "parts": [
@@ -164,11 +168,12 @@
                             "part_num": 1,
                             "part_title": "Part 1: The Band Room Hallway & The Charlottesville Plan",
                             "file_path": "e001/c004/p001.md",
-                            "url": "/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-ndash-monday-may-3-1999/part-1-the-band-room-hallway-the-charlottesville-plan",
+                            "url": "/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-1-the-band-room-hallway-the-charlottesville-plan",
                             "word_count": 3480,
                             "reading_minutes": 14,
-                            "start_time": "10:15 AM",
-                            "location": "Unknown",
+                            "date": "1999-05-03",
+                            "start_time": "10:15",
+                            "location": "Northwood High School & Miller Residence, Virginia Beach, Virginia",
                             "excerpt": "The loud, chaotic bell signaled the end of second period, flooding the massive Northwood High School commons with hundreds of teenagers. Matt sat quietly in his manual wheelchair near the entrance to the band\u2026",
                             "image": "/raggiesoft-lore/shiloh/images/story/courtney-principal-office.jpg",
                             "image_alt": "Courtney facing Principal Morgan in his office",
@@ -188,11 +193,12 @@
                             "part_num": 2,
                             "part_title": "Part 2: The Final Transfer",
                             "file_path": "e001/c004/p002.md",
-                            "url": "/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-ndash-monday-may-3-1999/part-2-the-final-transfer",
+                            "url": "/crimson-node/book-1-the-illusion/chapter-4-the-failed-apology-monday-may-3-1999/part-2-the-final-transfer",
                             "word_count": 566,
                             "reading_minutes": 3,
+                            "date": "1999-05-03",
                             "start_time": "21:00",
-                            "location": "Unknown",
+                            "location": "Miller Residence, Virginia Beach, Virginia",
                             "excerpt": "By the time nine o'clock rolled around, the adrenaline and sheer emotional exhaustion of the day had finally caught up with the Miller household. Rather than his usual quick evening shower, Matt had made it\u2026"
                         }
                     ]
@@ -211,8 +217,9 @@
                             "url": "/crimson-node/book-1-the-illusion/interlude-the-reckoning/the-new-hierarchy-the-thunderstorm",
                             "word_count": 3032,
                             "reading_minutes": 13,
+                            "date": "1999-05-04",
                             "start_time": "15:00",
-                            "location": "Unknown",
+                            "location": "Evans Residence, Virginia Beach, Virginia",
                             "excerpt": "Courtney serves her suspension, completely stripped of her social standing. The transition from the undisputed queen of the Northwood High social ecosystem to a disgraced, indentured servant within the walls of\u2026",
                             "image": "/raggiesoft-lore/shiloh/images/story/courtney-doorless-room.jpg",
                             "image_alt": "Courtney sitting alone in her doorless bedroom",
@@ -236,32 +243,68 @@
                 },
                 {
                     "chap_num": 6,
-                    "chap_title": "Chapter 6: The Senior Prom &ndash; May 1999",
-                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-ndash-may-1999",
-                    "illustration_count": 0,
-                    "word_count": 4292,
+                    "chap_title": "Chapter 6: The Senior Prom \u2013 May 1999",
+                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999",
+                    "illustration_count": 6,
+                    "word_count": 5648,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Request & The Assault",
                             "file_path": "e001/c006/p001.md",
-                            "url": "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-ndash-may-1999/part-1-the-request-the-assault",
-                            "word_count": 2862,
-                            "reading_minutes": 12,
+                            "url": "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-assault",
+                            "word_count": 3320,
+                            "reading_minutes": 14,
+                            "date": "1999-05-14",
                             "start_time": "15:30",
-                            "location": "Unknown",
-                            "excerpt": "The afternoon sun cast long, angular shadows across the linoleum floor of the main office. Inside Principal Bernard\u2019s office, the atmosphere was heavy with unspoken tension. The hum of the air conditioner\u2026"
+                            "location": "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
+                            "excerpt": "The afternoon sun cast long, angular shadows across the linoleum floor of the main office. Inside Principal Bernard\u2019s office, the atmosphere was heavy with unspoken tension. The hum of the air conditioner\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg",
+                            "image_alt": "Inside the sunlit Evans living room in Virginia Beach on May 15, 1999 before leaving for Senior Prom, eighteen-year-old Matt Miller in a black tuxedo and bow tie beams up from his manual wheelchair while holding hands with Courtney Evans in her modest slate-blue satin prom gown as six-foot-four sister Sarah Miller smiles behind his chair and Valerie Evans snaps a 35mm film photo from the archway.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg",
+                                    "alt": "Inside the sunlit Evans living room in Virginia Beach on May 15, 1999 before leaving for Senior Prom, eighteen-year-old Matt Miller in a black tuxedo and bow tie beams up from his manual wheelchair while holding hands with Courtney Evans in her modest slate-blue satin prom gown as six-foot-four sister Sarah Miller smiles behind his chair and Valerie Evans snaps a 35mm film photo from the archway."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-ballroom-spotlight-before-halt.jpg",
+                                    "alt": "Inside the chandelier-lit Crystal Affairs Banquet Hall ballroom at 10:30 PM on May 15, 1999\u2014seconds before the interruption and before any crown is reached\u2014smiling Matt Miller propels his manual wheelchair across the polished hardwood into a warm golden spotlight toward Courtney Evans standing frozen under a second spotlight while applauding Northwood High seniors and Sarah Miller watch from the perimeter."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-ballroom-wheelchair-halt-shock.jpg",
+                                    "alt": "Seconds later under the glaring Crystal Affairs spotlight, stern dark-suited District Risk Manager Richard Sterling steps behind Matt Miller's manual wheelchair and grips both rear push handles to haul the chair to a sudden stop while barking an order over his shoulder\u2014jolting Matt's radiant smile into wide-eyed, bewildered hurt and confusion as Courtney presses both hands over her mouth in horror across the hardwood and six-foot-four Sarah Miller strides sharply forward from the back edge."
+                                }
+                            ],
+                            "image_count": 3
                         },
                         {
                             "part_num": 2,
                             "part_title": "Part 2: The Aftermath",
                             "file_path": "e001/c006/p002.md",
-                            "url": "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-ndash-may-1999/part-2-the-aftermath",
-                            "word_count": 1430,
-                            "reading_minutes": 6,
-                            "start_time": "23:30",
-                            "location": "Crystal Affairs / Miller Household",
-                            "excerpt": "Matt\u2019s screams tore through the Crystal Affairs ballroom, raw and utterly heartbroken. He thrashed in his wheelchair, his hands hitting the sides of the armrests as the sensory nightmare swallowed him whole\u2026"
+                            "url": "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath",
+                            "word_count": 2328,
+                            "reading_minutes": 10,
+                            "date": "1999-05-15",
+                            "start_time": "22:35",
+                            "location": "Crystal Affairs Banquet Hall & Miller Residence, Virginia Beach, Virginia",
+                            "excerpt": "Matt\u2019s cries tore through the Crystal Affairs ballroom\u2014not angry, not defiant, just raw, ragged, utterly defenseless heartbreak echoing into every corner of the dead-silent room. Pinned under the glaring white\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-ballroom-sensory-meltdown-charge.jpg",
+                            "image_alt": "Under the harsh white spotlight cone on the Crystal Affairs Banquet Hall dance floor, eighteen-year-old Matt Miller sobs in heartbreaking sensory overwhelm while gripping the padded armrests of his manual wheelchair as a rattled Richard Sterling steps back behind him, towering six-foot-four sister Sarah Miller charges across the parquet from the left, tearful Courtney Evans hikes up her slate-blue prom gown to sprint toward him from the right, and stricken classmates watch in heartbreak from the tables.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-ballroom-sensory-meltdown-charge.jpg",
+                                    "alt": "Under the harsh white spotlight cone on the Crystal Affairs Banquet Hall dance floor, eighteen-year-old Matt Miller sobs in heartbreaking sensory overwhelm while gripping the padded armrests of his manual wheelchair as a rattled Richard Sterling steps back behind him, towering six-foot-four sister Sarah Miller charges across the parquet from the left, tearful Courtney Evans hikes up her slate-blue prom gown to sprint toward him from the right, and stricken classmates watch in heartbreak from the tables."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-ballroom-grounding-perimeter.jpg",
+                                    "alt": "On the polished hardwood dance floor of Crystal Affairs Banquet Hall with zero crowns anywhere in sight, Courtney Evans kneels at eye level in her slate-blue satin prom gown gently cradling tear-streaked, exhausted Matt Miller's hands to steady his breathing while six-foot-four older sister Sarah Miller stands tall directly behind his manual wheelchair as an unbreakable protective perimeter and Principal Bernard Morgan calmly gestures a dark-suited administrator out the distant rear exit doors."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-lobby-lifeline-sanctuary.jpg",
+                                    "alt": "Late at night in the quiet burgundy-draped lobby of Crystal Affairs Banquet Hall, a calm but exhausted Matt Miller sits in his manual wheelchair holding tightly onto kneeling Courtney Evans's hand like a lifeline while six-foot-four Sarah Miller rests grounding hands on his shoulders and exchanges a quiet, resolved look with Valerie Evans."
+                                }
+                            ],
+                            "image_count": 3
                         }
                     ]
                 },
@@ -269,19 +312,29 @@
                     "chap_num": 7,
                     "chap_title": "Chapter 7: The Blueprint",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-7-the-blueprint",
-                    "illustration_count": 0,
-                    "word_count": 1364,
+                    "illustration_count": 1,
+                    "word_count": 1540,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "A New Day & The Plan",
                             "file_path": "e001/c007/p001.md",
                             "url": "/crimson-node/book-1-the-illusion/chapter-7-the-blueprint/a-new-day-the-plan",
-                            "word_count": 1364,
-                            "reading_minutes": 6,
+                            "word_count": 1540,
+                            "reading_minutes": 7,
+                            "date": "1999-05-16",
                             "start_time": "08:00",
-                            "location": "Miller Household",
-                            "excerpt": "The morning sun streamed through the blinds, casting warm, golden slats of light across the living room. It was Sunday, the day after Prom, and the Miller household was quiet. David and Linda had already left\u2026"
+                            "location": "Miller Residence, Virginia Beach, Virginia",
+                            "excerpt": "The morning sun streamed through the blinds, casting warm, golden slats of light across the living room. It was Sunday, the day after Prom, and the Miller household was quiet. David and Linda had already left\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e001-c007-p001-sunday-popcorn-movie-sanctuary.jpg",
+                            "image_alt": "On a sunny Sunday afternoon on May 16, 1999 inside the warm wood-paneled Miller living room in Virginia Beach, eighteen-year-old Matt Miller\u2014out of formalwear in a soft heather-gray t-shirt, dark athletic pants, and sneakers\u2014and kneeling Courtney Evans in a sky-blue sweater and jeans share a joyful, beaming two-arm hug beside a heaped bowl of buttered popcorn on the coffee table, watched in full view with proud, affectionate smiles from the sunlit dining room behind them by six-foot-four sister Sarah Miller, six-foot-eleven father David Miller, Linda Miller, and Valerie Evans.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c007-p001-sunday-popcorn-movie-sanctuary.jpg",
+                                    "alt": "On a sunny Sunday afternoon on May 16, 1999 inside the warm wood-paneled Miller living room in Virginia Beach, eighteen-year-old Matt Miller\u2014out of formalwear in a soft heather-gray t-shirt, dark athletic pants, and sneakers\u2014and kneeling Courtney Evans in a sky-blue sweater and jeans share a joyful, beaming two-arm hug beside a heaped bowl of buttered popcorn on the coffee table, watched in full view with proud, affectionate smiles from the sunlit dining room behind them by six-foot-four sister Sarah Miller, six-foot-eleven father David Miller, Linda Miller, and Valerie Evans."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 },
@@ -290,23 +343,190 @@
                     "chap_title": "Chapter 8: The Administration",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-8-the-administration",
                     "illustration_count": 0,
-                    "word_count": 1771,
+                    "word_count": 2595,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Drop-Off & The Victory",
                             "file_path": "e001/c008/p001.md",
                             "url": "/crimson-node/book-1-the-illusion/chapter-8-the-administration/the-drop-off-the-victory",
-                            "word_count": 1771,
-                            "reading_minutes": 8,
+                            "word_count": 2595,
+                            "reading_minutes": 11,
+                            "date": "1999-05-17",
                             "start_time": "06:30",
-                            "location": "Unknown",
+                            "location": "Miller Residence, School Administration Building, Virginia Beach Magistrate's Office & Northwood High School, Virginia Beach, Virginia",
                             "excerpt": "The sharp, rhythmic beeping of the alarm clock pierced the quiet bedroom at exactly 5:30 AM, but Matt had been awake for hours. As Sarah reached over to slap the snooze button, she immediately noticed his rapid\u2026"
+                        }
+                    ]
+                },
+                {
+                    "chap_num": 9,
+                    "chap_title": "Chapter 9: Senior Honors Night \u2013 June 2\u20133, 1999",
+                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999",
+                    "illustration_count": 2,
+                    "word_count": 3053,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "The Fitting & Eighty-Two T-Shirts",
+                            "file_path": "e001/c009/p001.md",
+                            "url": "/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts",
+                            "word_count": 3053,
+                            "reading_minutes": 13,
+                            "date": "1999-06-02",
+                            "start_time": "16:30",
+                            "location": "Miller Residence & Northwood High School Auditorium, Virginia Beach, Virginia",
+                            "excerpt": "The metal teeth of the black hanging garment bag parted with a long, dry rasp as Sarah pulled the zipper down to the hem. Late Wednesday afternoon sunlight slanted warmly through the blinds of the shared\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-wednesday-tuxedo-fitting-grounding.jpg",
+                            "image_alt": "On a sunny late Wednesday afternoon on June 2, 1999 inside Matt Miller's sunlit white-walled bedroom in Virginia Beach\u2014with his abstract waxy crayon drawings taped above the wooden headboard, a white box fan in the window, The Paradigm posters above the dresser, his manual wheelchair and yellow ceremony notice beside the bed, and the zipped tuxedo garment bag hooked over the open closet door behind them\u2014eighteen-year-old Matt sits safely in a soft heather-gray cotton t-shirt and dark athletic pants on the edge of his mattress as six-foot-four sister Sarah wraps a protective arm around his shoulders and Courtney Evans kneels on the carpet in jeans and a cotton t-shirt holding both of his hands.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-wednesday-tuxedo-fitting-grounding.jpg",
+                                    "alt": "On a sunny late Wednesday afternoon on June 2, 1999 inside Matt Miller's sunlit white-walled bedroom in Virginia Beach\u2014with his abstract waxy crayon drawings taped above the wooden headboard, a white box fan in the window, The Paradigm posters above the dresser, his manual wheelchair and yellow ceremony notice beside the bed, and the zipped tuxedo garment bag hooked over the open closet door behind them\u2014eighteen-year-old Matt sits safely in a soft heather-gray cotton t-shirt and dark athletic pants on the edge of his mattress as six-foot-four sister Sarah wraps a protective arm around his shoulders and Courtney Evans kneels on the carpet in jeans and a cotton t-shirt holding both of his hands."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg",
+                                    "alt": "Inside the warmly lit Northwood High School auditorium on June 3, 1999 beside the low cedar wheelchair stage ramp, eighteen-year-old Matt Miller\u2014wearing a heather-gray cotton t-shirt, dark athletic pants, and sneakers\u2014pauses his manual wheelchair in wide-eyed astonishment with six-foot-four sister Sarah Miller beaming behind him as Courtney Evans and the entire senior honoree section greet him in everyday jeans, cotton t-shirts, and sneakers while Principal Bernard Morgan holds up a firm palm to shut down two fuming Central Office administrators in pinstripe suits."
+                                }
+                            ],
+                            "image_count": 2,
+                            "backstage": [
+                                "books/crimson-node/the-wire-eighty-two-t-shirts"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "chap_num": 10,
+                    "chap_title": "Chapter 10: Commencement \u2013 Saturday, June 12, 1999",
+                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-10-commencement-saturday-june-12-1999",
+                    "illustration_count": 1,
+                    "word_count": 4211,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Caps, Cotton & The Albemarle Blueprint",
+                            "file_path": "e001/c010/p001.md",
+                            "url": "/crimson-node/book-1-the-illusion/chapter-10-commencement-saturday-june-12-1999/caps-cotton-the-albemarle-blueprint",
+                            "word_count": 4211,
+                            "reading_minutes": 17,
+                            "date": "1999-06-12",
+                            "start_time": "09:45",
+                            "location": "Tidewater Convention Center & Miller Residence, Virginia Beach, Virginia",
+                            "excerpt": "Cool air-conditioned draft swept down the concrete marshaling tunnel beneath the Tidewater Convention Center, fluttering three hundred royal-blue polyester commencement hems as the Northwood High School Class of\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e001-c010-p001-northwood-graduation-charlottesville-reveal.jpg",
+                            "image_alt": "Outside the sunlit brick-and-glass plaza of the Tidewater Convention Center on Saturday morning, June 12, 1999, eighteen-year-old Matt Miller in his manual wheelchair and kneeling eighteen-year-old Courtney Evans beam cheek-to-cheek in a joyful graduation hug wearing loose royal-blue Northwood High School commencement caps and gowns unzipped comfortably over soft cotton crew-neck t-shirts and sneakers while holding their navy leather diploma folders, bronze History medallion, and gold Academic Excellence cord, cheered proudly behind them by brothers Jason and Ryan, six-foot-four Sarah Miller, six-foot-eleven David Miller, Valerie Evans, Linda Miller, and Senior Class President Marcus Reid.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c010-p001-northwood-graduation-charlottesville-reveal.jpg",
+                                    "alt": "Outside the sunlit brick-and-glass plaza of the Tidewater Convention Center on Saturday morning, June 12, 1999, eighteen-year-old Matt Miller in his manual wheelchair and kneeling eighteen-year-old Courtney Evans beam cheek-to-cheek in a joyful graduation hug wearing loose royal-blue Northwood High School commencement caps and gowns unzipped comfortably over soft cotton crew-neck t-shirts and sneakers while holding their navy leather diploma folders, bronze History medallion, and gold Academic Excellence cord, cheered proudly behind them by brothers Jason and Ryan, six-foot-four Sarah Miller, six-foot-eleven David Miller, Valerie Evans, Linda Miller, and Senior Class President Marcus Reid."
+                                }
+                            ],
+                            "image_count": 1
+                        }
+                    ]
+                },
+                {
+                    "chap_num": 11,
+                    "chap_title": "Chapter 11: The Virginia Beach Test Drive \u2013 June 13\u201314, 1999",
+                    "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-11-the-virginia-beach-test-drive-june-13-14-1999",
+                    "illustration_count": 1,
+                    "word_count": 3471,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Two Duffel Bags, Clinical Boot Camp & Two-Twenty-Five in the Dark",
+                            "file_path": "e001/c011/p001.md",
+                            "url": "/crimson-node/book-1-the-illusion/chapter-11-the-virginia-beach-test-drive-june-13-14-1999/two-duffel-bags-clinical-boot-camp-two-twenty-five-in-the-dark",
+                            "word_count": 3471,
+                            "reading_minutes": 14,
+                            "date": "1999-06-13",
+                            "start_time": "13:30",
+                            "location": "Miller Residence, Virginia Beach, Virginia",
+                            "excerpt": "The front screen door clicked against its brass pneumatic closer, and the heavy canvas bottom of an overstuffed navy duffel bag thumped gently onto the entryway parquet of the Miller house. \"One trunk load down\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e001-c011-p001-virginia-beach-test-drive-move-in.jpg",
+                            "image_alt": "On a sunny Sunday afternoon on June 13, 1999 inside the sunlit white-walled Miller bedroom in Virginia Beach\u2014with Matt's abstract waxy crayon drawings taped above the wooden headboard, a white box fan in the white-trimmed window, and The Paradigm movie posters above the dresser\u2014eighteen-year-old Courtney Evans smiles warmly beside her packed navy duffel bags as seated eighteen-year-old Matt Miller in his manual wheelchair taps his two-finger double-tap green light onto her outstretched forearm while newly arrived cousin Shiloh Brooks and six-foot-four Charge Nurse sister Sarah Miller coach beside them.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c011-p001-virginia-beach-test-drive-move-in.jpg",
+                                    "alt": "On a sunny Sunday afternoon on June 13, 1999 inside the sunlit white-walled Miller bedroom in Virginia Beach\u2014with Matt's abstract waxy crayon drawings taped above the wooden headboard, a white box fan in the white-trimmed window, and The Paradigm movie posters above the dresser\u2014eighteen-year-old Courtney Evans smiles warmly beside her packed navy duffel bags as seated eighteen-year-old Matt Miller in his manual wheelchair taps his two-finger double-tap green light onto her outstretched forearm while newly arrived cousin Shiloh Brooks and six-foot-four Charge Nurse sister Sarah Miller coach beside them."
+                                }
+                            ],
+                            "image_count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "era_num": 2,
+            "era_title": "Book 2: The Albemarle Sanctuary",
+            "era_url": "/raggiesoft-books/books/crimson-node/book-2-the-albemarle-sanctuary",
+            "illustration_count": 2,
+            "word_count": 5180,
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "Chapter 1: Two Houses Off Route 29 \u2013 Saturday, July 17, 1999",
+                    "chap_url": "/raggiesoft-books/books/crimson-node/book-2-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999",
+                    "illustration_count": 1,
+                    "word_count": 1700,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "The Wall-to-Wall Nest, Three Huskies & The Garage Ramp",
+                            "file_path": "e002/c001/p001.md",
+                            "url": "/crimson-node/book-2-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999/the-wall-to-wall-nest-three-huskies-the-garage-ramp",
+                            "word_count": 1700,
+                            "reading_minutes": 7,
+                            "date": "1999-07-17",
+                            "start_time": "14:15",
+                            "location": "The Kids House & The Adults House, Northern Albemarle County, Virginia",
+                            "excerpt": "Two hundred miles northwest of the salt-flat Tidewater heat, the air rolling down off the Blue Ridge foothills into northern Albemarle County smelled like cut clover, warm pine resin, and dry Piedmont clay. When\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e002-c001-p001-albemarle-kids-house-move-in-nest.jpg",
+                            "image_alt": "On a sunny Saturday afternoon on July 17, 1999 inside the sunlit living room of the Albemarle County Kids House\u2014covered wall-to-wall with thick dark-navy gymnastic mats instead of traditional couches\u2014eighteen-year-old Matt Miller beams from his manual wheelchair as Siberian Huskies Kodiak and Echo greet him while Courtney Evans kneels beside his left wheel with a box labeled COMMAND RIG CABLES, six-foot-four Sarah Miller carries a rolled foam bolster behind him, Shiloh Brooks smiles beside his right wheel, and Jessica Brooks strings blue network cable in the background hallway.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e002-c001-p001-albemarle-kids-house-move-in-nest.jpg",
+                                    "alt": "On a sunny Saturday afternoon on July 17, 1999 inside the sunlit living room of the Albemarle County Kids House\u2014covered wall-to-wall with thick dark-navy gymnastic mats instead of traditional couches\u2014eighteen-year-old Matt Miller beams from his manual wheelchair as Siberian Huskies Kodiak and Echo greet him while Courtney Evans kneels beside his left wheel with a box labeled COMMAND RIG CABLES, six-foot-four Sarah Miller carries a rolled foam bolster behind him, Shiloh Brooks smiles beside his right wheel, and Jessica Brooks strings blue network cable in the background hallway."
+                                }
+                            ],
+                            "image_count": 1
+                        }
+                    ]
+                },
+                {
+                    "chap_num": 2,
+                    "chap_title": "Chapter 2: The Red Pointing Stick \u2013 December 18\u201320, 1999",
+                    "chap_url": "/raggiesoft-books/books/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999",
+                    "illustration_count": 1,
+                    "word_count": 3480,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "What We Want to Do With Our Lives, The Flight Path & Syntax Error",
+                            "file_path": "e002/c002/p001.md",
+                            "url": "/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-the-flight-path-syntax-error",
+                            "word_count": 3480,
+                            "reading_minutes": 14,
+                            "date": "1999-12-18",
+                            "start_time": "16:15",
+                            "location": "The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia",
+                            "excerpt": "Cold Piedmont sleet ticked softly against the closed wooden blinds of the living room while eight steaming mugs of hot chocolate cooled on coasters around the perimeter of the navy gymnastic mat. For the first\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e002-c002-p001-courtney-pitches-syntax-error-garage.jpg",
+                            "image_alt": "Inside the newly moving-blanket-lined Kids House garage at the foot of the custom wooden kitchen-to-garage wheelchair ramp in December 1999, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her handwritten spiral lyric notebook as she pitches singing The Illusion: Syntax Error to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her rescued analog keyboards and dark bass, Rachel Miller in her green plaid flannel behind her unpacked dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e002-c002-p001-courtney-pitches-syntax-error-garage.jpg",
+                                    "alt": "Inside the newly moving-blanket-lined Kids House garage at the foot of the custom wooden kitchen-to-garage wheelchair ramp in December 1999, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her handwritten spiral lyric notebook as she pitches singing The Illusion: Syntax Error to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her rescued analog keyboards and dark bass, Rachel Miller in her green plaid flannel behind her unpacked dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 }
             ]
         }
     ],
-    "content_revision": "28a98e34e165"
+    "content_revision": "47684c408ca6"
 }

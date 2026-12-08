@@ -36,9 +36,9 @@ bubblegum pop, hip hop, rap, country, club edm, lo-fi
 
 ## IV. Narrative & Studio Lore
 
-Luna sees Delores for exactly who she is—a predator isolating her prey. This song represents Luna's last, desperate attempt to warn Leo before he gets on the bus.
+Luna sees Clarissa for exactly who she is—a predator isolating her prey. This song represents Luna's last, desperate attempt to warn Leo before he gets on the bus.
 
-Throughout the track, a **prominent, searching flute melody** weaves through the mix. This is Luna frantically "Playing the Flute"—broadcasting their shared "Safe Harbor" code in a plea for him to wake up. The tragedy of the song is that while the signal is clear to the listener, it goes unheeded by Leo, who is already too deep in Delores's web to hear it.
+Throughout the track, a **prominent, searching flute melody** weaves through the mix. This is Luna frantically "Playing the Flute"—broadcasting their shared "Safe Harbor" code in a plea for him to wake up. The tragedy of the song is that while the signal is clear to the listener, it goes unheeded by Leo, who is already too deep in Clarissa's web to hear it.
 
 ---
 

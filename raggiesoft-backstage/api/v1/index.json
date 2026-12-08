@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T02:23:55.644Z",
+  "generatedAt": "2026-12-08T17:19:14.763Z",
   "siteName": "RaggieSoft Backstage",
   "baseUrl": "https://backstage.raggiesoft.com",
-  "totalItems": 88,
+  "totalItems": 90,
   "counts": {
     "universal": 4,
     "universalDossiers": 3,
@@ -15,9 +15,9 @@
     "aubrie": 13,
     "aubrieDossiers": 12,
     "aubrieCorrespondence": 10,
-    "lore": 22,
+    "lore": 24,
     "hubs": 5,
-    "total": 88,
+    "total": 90,
     "storyArcs": 17
   },
   "items": {
@@ -306,6 +306,36 @@
       "canonicalUrl": "https://backstage.raggiesoft.com/books/rachel/the-wingman-briefing-ashley-and-bonnie",
       "apiUrl": "https://backstage.raggiesoft.com/api/v1/books/rachel/the-wingman-briefing-ashley-and-bonnie.json"
     },
+    "books/crimson-node": {
+      "slug": "books/crimson-node",
+      "title": "Crimson Node: Bonus Features & Behind-the-Scenes Archive",
+      "subtitle": "Behind-the-Scenes Perspectives & Companion Dossiers Revealing What Unfolded Outside Matt Miller's Immediate Field of View (1999–2002)",
+      "category": "Crimson Node — Behind the Scenes",
+      "date": "1999-06-02",
+      "time": "",
+      "sender": "",
+      "subject": "",
+      "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg",
+      "ogImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/crimson-node.jpg",
+      "summary": "Official RaggieSoft Backstage companion archive for Crimson Node—preserving behind-the-scenes classmate operations, off-screen phone trees, and supplementary dossiers so mainline chapters stay unspoiled inside Matt Miller's lived point of view.",
+      "canonicalUrl": "https://backstage.raggiesoft.com/books/crimson-node",
+      "apiUrl": "https://backstage.raggiesoft.com/api/v1/books/crimson-node.json"
+    },
+    "books/crimson-node/the-wire-eighty-two-t-shirts": {
+      "slug": "books/crimson-node/the-wire-eighty-two-t-shirts",
+      "title": "The Wire: How Eighty-Two T-Shirts Happened Overnight",
+      "subtitle": "Courtney Evans's 8:45 PM Omni-Q Confession, Marcus Reid's Kempsville-to-Princess-Anne Phone Tree, & Briefing the Twenty-Six Honorees Who Missed Senior Prom on Why the Class of 1999 Was Defying Central Office",
+      "category": "Crimson Node — Behind the Scenes",
+      "date": "1999-06-02",
+      "time": "20:45 EDT",
+      "sender": "RaggieSoft Backstage Companion Dossier",
+      "subject": "",
+      "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg",
+      "ogImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/crimson-node.jpg",
+      "summary": "How word spread silently across all eighty-two Senior Honors Night medalists between 8:45 PM on Wednesday, June 2 and 6:00 PM on Thursday, June 3, 1999—including the plain-English morning briefing that convinced the twenty-six quiet academic, band, and working-shift seniors who hadn't attended Senior Prom why ditching suits and evening dresses was the only way to shield Matt Miller from Central Office.",
+      "canonicalUrl": "https://backstage.raggiesoft.com/books/crimson-node/the-wire-eighty-two-t-shirts",
+      "apiUrl": "https://backstage.raggiesoft.com/api/v1/books/crimson-node/the-wire-eighty-two-t-shirts.json"
+    },
     "books/alex-chloe/origin-from-luna-and-leo-to-beyond-words": {
       "slug": "books/alex-chloe/origin-from-luna-and-leo-to-beyond-words",
       "title": "Behind the Archive: How a 'What If Olivia Returned?' Question in Luna & Leo Grew Into Beyond Words",
@@ -591,10 +621,10 @@
       "canonicalUrl": "https://backstage.raggiesoft.com/books/nichole/shenandoah-farmhouse-floorplan-west-pasture-wing",
       "apiUrl": "https://backstage.raggiesoft.com/api/v1/books/nichole/shenandoah-farmhouse-floorplan-west-pasture-wing.json"
     },
-    "books/luna-leo/what-if-luna-threw-delores-out-during-sibling-weekend": {
-      "slug": "books/luna-leo/what-if-luna-threw-delores-out-during-sibling-weekend",
-      "title": "Alternate 'What If' Dossier: What If Luna Screamed 'GET OUT!' and Threw Delores Out During the Sibling Weekend?",
-      "subtitle": "How Reclaiming the October 2003 Three-Sibling Weekend Spares Leo the Four-Day Pathfinder Bus Nightmare to Washington—and Changes Robyn & Delores's Motive in Jack & Sarah",
+    "books/luna-leo/what-if-luna-threw-clarissa-out-during-sibling-weekend": {
+      "slug": "books/luna-leo/what-if-luna-threw-clarissa-out-during-sibling-weekend",
+      "title": "Alternate 'What If' Dossier: What If Luna Screamed 'GET OUT!' and Threw Clarissa Out During the Sibling Weekend?",
+      "subtitle": "How Reclaiming the October 2003 Three-Sibling Weekend Spares Leo the Four-Day Pathfinder Bus Nightmare to Washington—and Changes Darlene & Clarissa's Motive in Jack & Sarah",
       "category": "Luna & Leo • Jack & Sarah — Cross-Book 'What If' Archive",
       "date": "2003-10-11",
       "time": "17:10 EDT",
@@ -602,9 +632,9 @@
       "subject": "",
       "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/luna-leo.jpg",
       "ogImage": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/luna-leo.jpg",
-      "summary": "What happens at 5:10 PM on Saturday, October 11, 2003 if Luna Porter loses every ounce of patience when Delores grabs Leo's forearms during their hijacked Columbus Day Sibling Weekend and screams 'GET OUT!'? Follow how Stella enforces her plenary guardianship on the spot, reclaims the weekend for a brother and his two sisters, prevents the four-day $99 Pathfinder bus ordeal to Kent, Washington, and sends a direct cross-book ripple three years forward into January 2007 of Jack & Sarah—where Delores is the exact same woman.",
-      "canonicalUrl": "https://backstage.raggiesoft.com/books/luna-leo/what-if-luna-threw-delores-out-during-sibling-weekend",
-      "apiUrl": "https://backstage.raggiesoft.com/api/v1/books/luna-leo/what-if-luna-threw-delores-out-during-sibling-weekend.json"
+      "summary": "What happens at 5:10 PM on Saturday, October 11, 2003 if Luna Porter loses every ounce of patience when Clarissa grabs Leo's forearms during their hijacked Columbus Day Sibling Weekend and screams 'GET OUT!'? Follow how Stella enforces her plenary guardianship on the spot, reclaims the weekend for a brother and his two sisters, prevents the four-day $99 Pathfinder bus ordeal to Kent, Washington, and sends a direct cross-book ripple three years forward into January 2007 of Jack & Sarah—where Clarissa is the exact same woman.",
+      "canonicalUrl": "https://backstage.raggiesoft.com/books/luna-leo/what-if-luna-threw-clarissa-out-during-sibling-weekend",
+      "apiUrl": "https://backstage.raggiesoft.com/api/v1/books/luna-leo/what-if-luna-threw-clarissa-out-during-sibling-weekend.json"
     },
     "books/katie/cbsa-windsor-tunnel-refusal-and-marshals-file": {
       "slug": "books/katie/cbsa-windsor-tunnel-refusal-and-marshals-file",

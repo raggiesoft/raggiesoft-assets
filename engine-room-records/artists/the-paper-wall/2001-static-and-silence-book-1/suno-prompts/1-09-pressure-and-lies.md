@@ -40,7 +40,7 @@ The physical and emotional horror deepens at the midnight bus change in **Salt L
 
 The bus took the northern route (I-25 to US-287 to I-80), dragging them through the endless, high-altitude wind tunnels of **Wyoming**. While less steep than the Rockies, the relentless vibration of the bus across the Red Desert has wreaked havoc on Leo’s body. The "secret fire" is now a confirmed reality: a **Stage I pressure sore** is burning on his hip.
 
-The tragedy of this moment is legal and personal. Under federal regulations, the bus operator **would have waited** for Leo to use the terminal restroom, as the onboard lavatory was inaccessible. But **Delores** convinces him there is "no time." She weaponizes his fear of being a burden, silencing him before he can advocate for himself, and rushes him onto the next coach like luggage.
+The tragedy of this moment is legal and personal. Under federal regulations, the bus operator **would have waited** for Leo to use the terminal restroom, as the onboard lavatory was inaccessible. But **Clarissa** convinces him there is "no time." She weaponizes his fear of being a burden, silencing him before he can advocate for himself, and rushes him onto the next coach like luggage.
 
 ---
 

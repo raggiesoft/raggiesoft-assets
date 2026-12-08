@@ -85,8 +85,16 @@ BASENAME="$(basename "$MD_FILE" .md)"
 
 # Resolve the private local-only `_resume/resumes` folder on NVMe (`5` parent folders up
 # from `raggiesoft-servers/raggiesoft-assets/portfolio/documents/resume`), creating it if needed.
-OUTPUT_DIR="$(cd ../../../../../_resume/resumes 2>/dev/null && pwd || echo "$(pwd)/../../../../../_resume/resumes")"
-PORTAL_PROFILE="$(cd ../../../../../_resume 2>/dev/null && pwd || echo "$(pwd)/../../../../../_resume")/portal-contact-profile.md"
+# If a custom `.md` file lives inside its own dedicated packet folder under `_resume/`
+# (such as `_resume/virginia-beach-jr01652/`), keep its compiled `.pdf`/`.docx` right in that folder!
+RESUME_HUB_DIR="$(cd ../../../../../_resume 2>/dev/null && pwd || echo "$(pwd)/../../../../../_resume")"
+MD_PARENT_DIR="$(cd "$(dirname "$MD_FILE")" && pwd)"
+if [ "$BASENAME" != "mragsdale-resume" ] && [[ "$MD_PARENT_DIR" == "$RESUME_HUB_DIR"/* ]]; then
+    OUTPUT_DIR="$MD_PARENT_DIR"
+else
+    OUTPUT_DIR="$RESUME_HUB_DIR/resumes"
+fi
+PORTAL_PROFILE="$RESUME_HUB_DIR/portal-contact-profile.md"
 mkdir -p "$OUTPUT_DIR"
 
 # Dynamically read Line 2's bold headline (`**Headline**`) so tailored desk/analyst/tech

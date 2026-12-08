@@ -3,7 +3,7 @@ As the bus crosses into **Idaho**, the landscape shifts again, and Leo crosses a
 
 The journey stops briefly in **Boise** for a restroom break, then continues to **Nampa** for a quick passenger exchange. But for Leo, the geography is irrelevant compared to the psychological cage he is in.
 
-The lyrics capture his deepening paranoia. As his pressure sore worsens and his isolation grows, he begins to see Delores not as his lover, but as his guard in a prison yard on wheels. He realizes she holds all the power—his wallet, his means of communication, his physical well-being.
+The lyrics capture his deepening paranoia. As his pressure sore worsens and his isolation grows, he begins to see Clarissa not as his lover, but as his guard in a prison yard on wheels. He realizes she holds all the power—his wallet, his means of communication, his physical well-being.
 
 **LYRICS:**
 

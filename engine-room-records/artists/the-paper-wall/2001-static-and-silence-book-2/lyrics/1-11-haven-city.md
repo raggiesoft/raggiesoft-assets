@@ -6,7 +6,7 @@ Leo is in the backseat of Stella's car, sandwiched between Olivia and Luna. They
 
 **The Sonic Shift:**
 To represent Leo's internal state, the album version of this track begins with a "Fake-Out."
-* **0:00 - 0:45:** It starts as a dark, heavy **Industrial** track—the lingering static of Delores's world.
+* **0:00 - 0:45:** It starts as a dark, heavy **Industrial** track—the lingering static of Clarissa's world.
 * **The Break:** Suddenly, a clean, arpeggiated electric guitar riff cuts through the noise like a knife.
 * **The Explosion:** The song erupts into a triumphant, unironic **Late-80s Hard Rock Anthem**. The industrial gloom vanishes, replaced by "Hair Metal" drums, soaring vocals, and the joy of a open highway.
 

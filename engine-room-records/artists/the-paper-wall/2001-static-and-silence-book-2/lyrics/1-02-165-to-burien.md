@@ -6,7 +6,7 @@ This track covers the logistical nightmare of Leo's escape: navigating the **TAP
 * **The Transfer:** The kindness of strangers: the Route 164 bus operator explained Leo's situation to their dispatcher over the radio, who then radioed ahead to the Route 161 bus to have them be prepared for Leo's arrival.
 * **Leg 2:** The **161** from the station to **SEA-TAC Airport**.
 
-The core emotional beat of this track is the **kindness of strangers**. Unlike Delores, the bus operators don't scream at him. They see a young man in a wheelchair, soaking wet, holding a broken screen, and terrified. They take the time to read his desperate, hand-signed gestures. They secure his chair. They get him to the right stop. It is the first humanity he has experienced in weeks.
+The core emotional beat of this track is the **kindness of strangers**. Unlike Clarissa, the bus operators don't scream at him. They see a young man in a wheelchair, soaking wet, holding a broken screen, and terrified. They take the time to read his desperate, hand-signed gestures. They secure his chair. They get him to the right stop. It is the first humanity he has experienced in weeks.
 
 **LYRICS:**
 

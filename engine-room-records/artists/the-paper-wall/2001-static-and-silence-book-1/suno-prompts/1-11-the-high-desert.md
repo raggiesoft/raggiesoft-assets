@@ -40,7 +40,7 @@ A bleak, oppressive industrial instrumental for the final leg of the bus journey
 
 The track is built on a slow, heavy, and relentless drum machine beat—like a funeral march—underscoring a dark, droning synthesizer. This sonic landscape represents the vast, empty desert outside the window and Leo's sense of impending doom.
 
-He now knows the trip is a complete disaster. He wants to go home, but he is trapped in the psychological prison Delores has built around him. Over the heavy industrial drone, a high, thin, mournful synth melody plays—the sound of his fragile, fading hope as he braces himself for the nightmare he knows is coming.
+He now knows the trip is a complete disaster. He wants to go home, but he is trapped in the psychological prison Clarissa has built around him. Over the heavy industrial drone, a high, thin, mournful synth melody plays—the sound of his fragile, fading hope as he braces himself for the nightmare he knows is coming.
 
 ---
 

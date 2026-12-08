@@ -78,7 +78,7 @@ This is the sound of being me!
 ***
 
 **LORE NOTE:**
-An upbeat 80s rock anthem capturing Leo's naive excitement at meeting Delores (Vanessa). He is still reeling from his best friend Olivia moving away, and Delores feels like a hopeful new beginning.
+An upbeat 80s rock anthem capturing Leo's naive excitement at meeting Clarissa. He is still reeling from his best friend Olivia moving away, and Clarissa feels like a hopeful new beginning.
 
 However, a **prominent, worried flute melody** plays throughout the entire track, a stark contrast to the song's otherwise optimistic tone. This is Luna's "Playing the Flute" signal—her desperate, unheard warning to her brother that this new light is casting a very dark shadow.
 
@@ -133,10 +133,10 @@ It's going to break your heart...
 A multi-part epic that musically depicts Leo's primary survival mechanism: the **"Painted Smile."**
 
 **1. The Mask:**
-The "Painted Smile" is defined as a "hollow mask of endurance." It is not a genuine expression of happiness; it is a rigid, forced facade of compliance that Leo locks into place to hide his fear from Delores. It serves as a survival shield, protecting his "broken parts" from a predator who feeds on his emotional reactions.
+The "Painted Smile" is defined as a "hollow mask of endurance." It is not a genuine expression of happiness; it is a rigid, forced facade of compliance that Leo locks into place to hide his fear from Clarissa. It serves as a survival shield, protecting his "broken parts" from a predator who feeds on his emotional reactions.
 
 **2. The Sonic Shift:**
-The song begins as a gentle 80s power ballad, representing his authentic, safe self when he is with his sisters. As Delores's presence looms over the "Sibling Weekend," the track transitions into a tense, driving rock bridge. Finally, in the closing moments, the music violently shatters into a **cold, heavy industrial sound**. This sonic shift mimics the dissociation Leo experiences—becoming mechanical and silent to endure the trauma.
+The song begins as a gentle 80s power ballad, representing his authentic, safe self when he is with his sisters. As Clarissa's presence looms over the "Sibling Weekend," the track transitions into a tense, driving rock bridge. Finally, in the closing moments, the music violently shatters into a **cold, heavy industrial sound**. This sonic shift mimics the dissociation Leo experiences—becoming mechanical and silent to endure the trauma.
 
 **3. The Narrative Arc:**
 This track marks the moment the trap snaps shut. It establishes the psychological barrier Leo will live behind for the entirety of Disc 1. The mask will not fall until the track "Sanctuary" on Disc 2, when he is finally safe on his native ground.
@@ -197,9 +197,9 @@ The silence starts...
 ***
 
 **LORE NOTE:**
-Luna sees Delores for exactly who she is—a predator isolating her prey. This song represents Luna's last, desperate attempt to warn Leo before he gets on the bus.
+Luna sees Clarissa for exactly who she is—a predator isolating her prey. This song represents Luna's last, desperate attempt to warn Leo before he gets on the bus.
 
-Throughout the track, a **prominent, searching flute melody** weaves through the mix. This is Luna frantically "Playing the Flute"—broadcasting their shared "Safe Harbor" code in a plea for him to wake up. The tragedy of the song is that while the signal is clear to the listener, it goes unheeded by Leo, who is already too deep in Delores's web to hear it.
+Throughout the track, a **prominent, searching flute melody** weaves through the mix. This is Luna frantically "Playing the Flute"—broadcasting their shared "Safe Harbor" code in a plea for him to wake up. The tragedy of the song is that while the signal is clear to the listener, it goes unheeded by Leo, who is already too deep in Clarissa's web to hear it.
 
 **LYRICS:**
 
@@ -282,7 +282,7 @@ The monotonous, driving beat and repetitive synth-bass mimic the endless highway
 **LORE NOTE:**
 The journey's ambient dread becomes a conscious, painful thought in the heart of Nashville. Surrounded by the sounds and dreams of Music City, Leo's internal monologue is one of pure regret and dawning horror. He realizes the trip is a terrible mistake and he is trapped.
 
-He desperately wishes he could turn the bus around, but he lacks the strength to confront Delores.
+He desperately wishes he could turn the bus around, but he lacks the strength to confront Clarissa.
 
 **Crucial Context:** At *any* point during this trip, if Leo had contacted Stella or Luna in Virginia, or Olivia in Washington, they would have immediately worked together to extract him and bring him home. His isolation is self-imposed by fear, not by a lack of support.
 
@@ -342,7 +342,7 @@ But I'm westward, broken, and silence is the only sound
 **LORE NOTE:**
 A bleak and atmospheric industrial instrumental. The music captures the vast, empty landscape of the Great Plains and the desolate feeling of a windswept truck stop in **Colby, Kansas**.
 
-This track represents a pivotal, silent moment during a daytime meal and restroom break. Leo watches Delores step away from the bus. She stands alone in the lot, facing **East**—back toward Virginia, back toward safety. For a fleeting second, her posture slumps, and her face shows a crack of genuine uncertainty. Is she having second thoughts? Is she realizing the magnitude of what she has done?
+This track represents a pivotal, silent moment during a daytime meal and restroom break. Leo watches Clarissa step away from the bus. She stands alone in the lot, facing **East**—back toward Virginia, back toward safety. For a fleeting second, her posture slumps, and her face shows a crack of genuine uncertainty. Is she having second thoughts? Is she realizing the magnitude of what she has done?
 
 But as the music shifts from a lonesome drone to a harder, more rigid beat, her expression hardens. She turns her back on the East. She decides **NO**. They must press on. The moment of mercy passes, and she drags him back onto the bus, heading West.
 
@@ -354,7 +354,7 @@ But as the music shifts from a lonesome drone to a harder, more rigid beat, her 
 
 (A distant, heavily reverbed, and lonesome synthesizer whistle drifts in and out, like the wind cutting across the flatland.)
 
-(A simple, high-register piano melody plays a few hesitant, uncertain notes—representing Delores's moment of doubt—before being swallowed by the returning, oppressive industrial drone as the bus engine roars back to life.)
+(A simple, high-register piano melody plays a few hesitant, uncertain notes—representing Clarissa's moment of doubt—before being swallowed by the returning, oppressive industrial drone as the bus engine roars back to life.)
 
 ***
 ### **1-08-mile-high.md**
@@ -366,7 +366,7 @@ The journey's physical toll begins in earnest in **Denver, Colorado**.
 The industrial sound is now blended with a sparse, lonely acoustic guitar, reflecting the vast, cold emptiness of the mountains. The lyrics capture Leo's multiple layers of physical distress:
 1.  **Altitude:** Already struggling with respiratory issues at sea level due to his disability, the thin air of the "Mile High City" leaves him gasping and dizzy.
 2.  **The Sore:** A "secret fire" begins to burn—the first whisper of the pressure sore developing on his hip.
-3.  **The Silence:** He is hungry, thirsty, and in pain, but he is too terrified to use his AAC device to tell Delores. He suffers in absolute silence, afraid that "making a fuss" will only make her angrier.
+3.  **The Silence:** He is hungry, thirsty, and in pain, but he is too terrified to use his AAC device to tell Clarissa. He suffers in absolute silence, afraid that "making a fuss" will only make her angrier.
 
 **LYRICS:**
 
@@ -432,7 +432,7 @@ The physical and emotional horror deepens at the midnight bus change in **Salt L
 
 The bus took the northern route (I-25 to US-287 to I-80), dragging them through the endless, high-altitude wind tunnels of **Wyoming**. While less steep than the Rockies, the relentless vibration of the bus across the Red Desert has wreaked havoc on Leo’s body. The "secret fire" is now a confirmed reality: a **Stage I pressure sore** is burning on his hip.
 
-The tragedy of this moment is legal and personal. Under federal regulations, the bus operator **would have waited** for Leo to use the terminal restroom, as the onboard lavatory was inaccessible. But **Delores** convinces him there is "no time." She weaponizes his fear of being a burden, silencing him before he can advocate for himself, and rushes him onto the next coach like luggage.
+The tragedy of this moment is legal and personal. Under federal regulations, the bus operator **would have waited** for Leo to use the terminal restroom, as the onboard lavatory was inaccessible. But **Clarissa** convinces him there is "no time." She weaponizes his fear of being a burden, silencing him before he can advocate for himself, and rushes him onto the next coach like luggage.
 
 **LYRICS:**
 
@@ -492,7 +492,7 @@ As the bus crosses into **Idaho**, the landscape shifts again, and Leo crosses a
 
 The journey stops briefly in **Boise** for a restroom break, then continues to **Nampa** for a quick passenger exchange. But for Leo, the geography is irrelevant compared to the psychological cage he is in.
 
-The lyrics capture his deepening paranoia. As his pressure sore worsens and his isolation grows, he begins to see Delores not as his lover, but as his guard in a prison yard on wheels. He realizes she holds all the power—his wallet, his means of communication, his physical well-being.
+The lyrics capture his deepening paranoia. As his pressure sore worsens and his isolation grows, he begins to see Clarissa not as his lover, but as his guard in a prison yard on wheels. He realizes she holds all the power—his wallet, his means of communication, his physical well-being.
 
 **LYRICS:**
 
@@ -557,7 +557,7 @@ A bleak, oppressive industrial instrumental for the final leg of the bus journey
 
 The track is built on a slow, heavy, and relentless drum machine beat—like a funeral march—underscoring a dark, droning synthesizer. This sonic landscape represents the vast, empty desert outside the window and Leo's sense of impending doom.
 
-He now knows the trip is a complete disaster. He wants to go home, but he is trapped in the psychological prison Delores has built around him. Over the heavy industrial drone, a high, thin, mournful synth melody plays—the sound of his fragile, fading hope as he braces himself for the nightmare he knows is coming.
+He now knows the trip is a complete disaster. He wants to go home, but he is trapped in the psychological prison Clarissa has built around him. Over the heavy industrial drone, a high, thin, mournful synth melody plays—the sound of his fragile, fading hope as he braces himself for the nightmare he knows is coming.
 
 **LYRICS:**
 
@@ -578,7 +578,7 @@ He now knows the trip is a complete disaster. He wants to go home, but he is tra
 **LORE NOTE:**
 A harsh and claustrophobic industrial rock track set in a locked family restroom in **Pasco, Washington**.
 
-Leo, weakened by days of travel and the lack of medication, is physically unable to manage his own toileting needs. He is forced to rely on Delores for help. Instead of care, she gives him rage. The lyrics document his internal monologue as he endures her furious, screaming tirade while trapped in the small, tiled room.
+Leo, weakened by days of travel and the lack of medication, is physically unable to manage his own toileting needs. He is forced to rely on Clarissa for help. Instead of care, she gives him rage. The lyrics document his internal monologue as he endures her furious, screaming tirade while trapped in the small, tiled room.
 
 The music is frantic and anxious, featuring a noisy, chaotic instrumental break that reflects his desperate desire to simply cease to exist—to be invisible, to crawl under a stone, to be anywhere but here. He is hungry, thirsty, humiliated, and utterly alone with her fury.
 
@@ -638,7 +638,7 @@ There's no escape, no way to flee
 **LORE NOTE:**
 A tense, simmering industrial instrumental set on the highway between **Pasco** and **Seattle**.
 
-Following the verbal assault in "The Pasco Lock," Leo's internal state shifts. He no longer just fears Delores; he **hates** her. The trip, which she sold as a romantic reset, is revealed as a psychological prison he cannot escape.
+Following the verbal assault in "The Pasco Lock," Leo's internal state shifts. He no longer just fears Clarissa; he **hates** her. The trip, which she sold as a romantic reset, is revealed as a psychological prison he cannot escape.
 
 The music is built on a tight, repetitive, militaristic drum loop representing Leo's forced, frantic attempt at self-regulation. A high-pitched, hissing synthesizer drone slowly builds in volume throughout the track—the sound of his anger burning like a fuse. With his trusted anchors (Stella and Luna) a continent away, his fear curdles into a cold, contained rage.
 
@@ -663,7 +663,7 @@ A slow, heavy, and oppressive industrial track with a **Grunge** influence, capt
 
 For Leo, Seattle isn't just a destination; it is a graveyard. The last time he was in this city (at King Street Station), he suffered the most severe autistic meltdown of his life—a catastrophic system crash triggered by saying goodbye to Olivia. Being back in this zip code reactivates that trauma instantly.
 
-But the horror deepens. Standing in the cold rain with dead electronics, Leo overhears Delores on a payphone. He hears the "fake surprise" in her voice as she calls her aunt. He realizes the entire trip was a lie. He wasn't invited. He isn't an adventurer. He is a piece of luggage she dragged across the country to use as a prop. He is trapped, silenced, and thousands of miles from safety.
+But the horror deepens. Standing in the cold rain with dead electronics, Leo overhears Clarissa on a payphone. He hears the "fake surprise" in her voice as she calls her aunt. He realizes the entire trip was a lie. He wasn't invited. He isn't an adventurer. He is a piece of luggage she dragged across the country to use as a prop. He is trapped, silenced, and thousands of miles from safety.
 
 **LYRICS:**
 
@@ -727,9 +727,9 @@ Lost on this rainy Stewart Street
 **LORE NOTE:**
 A dark, claustrophobic, and beatless industrial ambient track set in **Kent, Washington**.
 
-The title comes from Delores's aunt, Carol Mahone, who cheerfully welcomes them to her home, calling it "A Slice of Heaven." To Leo, trapped in the guest room with no way to communicate his location to the outside world, it is "A Slice of Hell."
+The title comes from Clarissa's aunt, Maureen Pritchard, who cheerfully welcomes them to her home, calling it "A Slice of Heaven." To Leo, trapped in the guest room with no way to communicate his location to the outside world, it is "A Slice of Hell."
 
-The music represents the oppressive, suffocating silence of the house. However, buried deep in the mix is a subtle, warmer texture—a shift in the drone. This represents **Carol's quiet observation**. Unlike Delores, she notices Leo's physical pain (the pressure sores) and his fear. She silently sides with him, sensing that her niece's story doesn't add up, though she does not yet speak out.
+The music represents the oppressive, suffocating silence of the house. However, buried deep in the mix is a subtle, warmer texture—a shift in the drone. This represents **Maureen's quiet observation**. Unlike Clarissa, she notices Leo's physical pain (the pressure sores) and his fear. She silently sides with him, sensing that her niece's story doesn't add up, though she does not yet speak out.
 
 **LYRICS:**
 
@@ -748,7 +748,7 @@ The music represents the oppressive, suffocating silence of the house. However, 
 **LORE NOTE:**
 A short, violent, and jarring industrial instrumental that serves as the album's harrowing climax and the end of Disc 1.
 
-It depicts the final confrontation in the guest room in **Kent, Washington**. Delores, enraged by Leo's silent request to go home (typed on his device), screams at him and physically rips the AAC machine from his hands. The track builds to a single, massive, distorted metallic **CRASH**—the sound of the device hitting the linoleum floor and shattering.
+It depicts the final confrontation in the guest room in **Kent, Washington**. Clarissa, enraged by Leo's silent request to go home (typed on his device), screams at him and physically rips the AAC machine from his hands. The track builds to a single, massive, distorted metallic **CRASH**—the sound of the device hitting the linoleum floor and shattering.
 
 This is the "Death of the Voice." The crash is followed by a long, dead silence, the sound of freezing rain, and finally, the cold, mechanical click of the front door locking him out.
 

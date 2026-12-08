@@ -38,9 +38,9 @@ bubblegum pop, hip hop, rap, country, club edm, lo-fi
 
 A dark, claustrophobic, and beatless industrial ambient track set in **Kent, Washington**.
 
-The title comes from Delores's aunt, Carol Mahone, who cheerfully welcomes them to her home, calling it "A Slice of Heaven." To Leo, trapped in the guest room with no way to communicate his location to the outside world, it is "A Slice of Hell."
+The title comes from Clarissa's aunt, Maureen Pritchard, who cheerfully welcomes them to her home, calling it "A Slice of Heaven." To Leo, trapped in the guest room with no way to communicate his location to the outside world, it is "A Slice of Hell."
 
-The music represents the oppressive, suffocating silence of the house. However, buried deep in the mix is a subtle, warmer texture—a shift in the drone. This represents **Carol's quiet observation**. Unlike Delores, she notices Leo's physical pain (the pressure sores) and his fear. She silently sides with him, sensing that her niece's story doesn't add up, though she does not yet speak out.
+The music represents the oppressive, suffocating silence of the house. However, buried deep in the mix is a subtle, warmer texture—a shift in the drone. This represents **Maureen's quiet observation**. Unlike Clarissa, she notices Leo's physical pain (the pressure sores) and his fear. She silently sides with him, sensing that her niece's story doesn't add up, though she does not yet speak out.
 
 ---
 

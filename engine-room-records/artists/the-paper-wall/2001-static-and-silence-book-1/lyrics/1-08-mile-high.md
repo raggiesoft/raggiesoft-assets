@@ -4,7 +4,7 @@ The journey's physical toll begins in earnest in **Denver, Colorado**.
 The industrial sound is now blended with a sparse, lonely acoustic guitar, reflecting the vast, cold emptiness of the mountains. The lyrics capture Leo's multiple layers of physical distress:
 1.  **Altitude:** Already struggling with respiratory issues at sea level due to his disability, the thin air of the "Mile High City" leaves him gasping and dizzy.
 2.  **The Sore:** A "secret fire" begins to burn—the first whisper of the pressure sore developing on his hip.
-3.  **The Silence:** He is hungry, thirsty, and in pain, but he is too terrified to use his AAC device to tell Delores. He suffers in absolute silence, afraid that "making a fuss" will only make her angrier.
+3.  **The Silence:** He is hungry, thirsty, and in pain, but he is too terrified to use his AAC device to tell Clarissa. He suffers in absolute silence, afraid that "making a fuss" will only make her angrier.
 
 **LYRICS:**
 

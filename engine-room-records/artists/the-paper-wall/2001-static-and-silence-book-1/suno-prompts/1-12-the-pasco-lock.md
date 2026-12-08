@@ -38,7 +38,7 @@ bubblegum pop, hip hop, rap, country, club edm, lo-fi
 
 A harsh and claustrophobic industrial rock track set in a locked family restroom in **Pasco, Washington**.
 
-Leo, weakened by days of travel and the lack of medication, is physically unable to manage his own toileting needs. He is forced to rely on Delores for help. Instead of care, she gives him rage. The lyrics document his internal monologue as he endures her furious, screaming tirade while trapped in the small, tiled room.
+Leo, weakened by days of travel and the lack of medication, is physically unable to manage his own toileting needs. He is forced to rely on Clarissa for help. Instead of care, she gives him rage. The lyrics document his internal monologue as he endures her furious, screaming tirade while trapped in the small, tiled room.
 
 The music is frantic and anxious, featuring a noisy, chaotic instrumental break that reflects his desperate desire to simply cease to exist—to be invisible, to crawl under a stone, to be anywhere but here. He is hungry, thirsty, humiliated, and utterly alone with her fury.
 

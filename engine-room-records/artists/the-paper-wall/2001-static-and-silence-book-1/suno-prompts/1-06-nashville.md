@@ -38,7 +38,7 @@ bubblegum pop, hip hop, rap, country, club edm, lo-fi
 
 The journey's ambient dread becomes a conscious, painful thought in the heart of Nashville. Surrounded by the sounds and dreams of Music City, Leo's internal monologue is one of pure regret and dawning horror. He realizes the trip is a terrible mistake and he is trapped.
 
-He desperately wishes he could turn the bus around, but he lacks the strength to confront Delores.
+He desperately wishes he could turn the bus around, but he lacks the strength to confront Clarissa.
 
 **Crucial Context:** At *any* point during this trip, if Leo had contacted Stella or Luna in Virginia, or Olivia in Washington, they would have immediately worked together to extract him and bring him home. His isolation is self-imposed by fear, not by a lack of support.
 

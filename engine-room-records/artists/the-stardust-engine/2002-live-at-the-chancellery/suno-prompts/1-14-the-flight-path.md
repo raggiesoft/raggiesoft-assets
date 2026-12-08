@@ -2,7 +2,7 @@
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Chancellery (2002)* (`2002-live-at-the-chancellery`)
-* **Venue:** The Chancellery Amphitheater (July 20, 2002)
+* **Venue:** The Chancellery (May 2002 — Flagship 15,000-Seat Indoor Arena of *The* University of the Piedmont, Charlottesville, VA)
 * **Source Studio Master WAV for 75% Cover Mode:**
   `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/the-flight-path.wav`
 * **Suno Cover Settings:** `Audio Influence: 75%` • `Style Influence: 90%` • `Weirdness: 0%`

@@ -535,8 +535,26 @@ function initOceanViewReader() {
         metaEl.setAttribute('data-vtt-url', track.vttUrl || '');
         const liveLyricBarReset = document.getElementById('narrative-audio-live-lyric');
         const liveLyricTextReset = document.getElementById('narrative-audio-live-lyric-text');
-        if (liveLyricTextReset) liveLyricTextReset.textContent = '';
-        if (liveLyricBarReset) liveLyricBarReset.style.display = 'none';
+        const liveLyricCurrWrapReset = document.getElementById('narrative-audio-lyric-curr-wrap');
+        const liveLyricPrevReset = document.getElementById('narrative-audio-lyric-prev');
+        const liveLyricNextReset = document.getElementById('narrative-audio-lyric-next');
+        if (liveLyricPrevReset) {
+            liveLyricPrevReset.textContent = '—';
+            liveLyricPrevReset.disabled = true;
+            liveLyricPrevReset.removeAttribute('data-seek-sec');
+        }
+        if (liveLyricNextReset) {
+            liveLyricNextReset.textContent = '—';
+            liveLyricNextReset.disabled = true;
+            liveLyricNextReset.removeAttribute('data-seek-sec');
+        }
+        if (liveLyricCurrWrapReset) liveLyricCurrWrapReset.classList.add('is-instrumental');
+        if (liveLyricTextReset) {
+            liveLyricTextReset.textContent = track.vttUrl ? 'Sing-along lyrics ready — press Play to follow along' : '';
+        }
+        if (liveLyricBarReset) {
+            liveLyricBarReset.style.display = track.vttUrl ? 'flex' : 'none';
+        }
         const lyricsFooterMeta = document.getElementById('narrative-lyrics-footer-meta');
         if (lyricsFooterMeta) {
             lyricsFooterMeta.innerHTML = '';
@@ -742,16 +760,75 @@ function initOceanViewReader() {
         }
         
         // ====================================================================
-        // LIVE SYNCHRONIZED LYRICS (`vttUrl`) & OS MEDIASESSION POSITION SYNC
+        // 3-LINE SING-ALONG SYNCHRONIZED LYRICS (`vttUrl`) & MEDIASESSION SYNC
         // ====================================================================
         // Parses standard timestamped lyric cue files (`MM:SS.mmm --> MM:SS.mmm`)
-        // on demand when the reader presses Play, displaying the active sung line
-        // right inside `#narrative-audio-live-lyric` without any technical jargon!
+        // and updates a fixed-height 3-row Sing-Along Teleprompter:
+        //   Row 1 (`#narrative-audio-lyric-prev`): Previous line (tap to replay line)
+        //   Row 2 (`#narrative-audio-live-lyric-text`): Current line being sung
+        //   Row 3 (`#narrative-audio-lyric-next`): Upcoming line preview (tap to jump ahead)
         const liveLyricBar = document.getElementById('narrative-audio-live-lyric');
+        const liveLyricPrevBtn = document.getElementById('narrative-audio-lyric-prev');
+        const liveLyricCurrWrap = document.getElementById('narrative-audio-lyric-curr-wrap');
         const liveLyricText = document.getElementById('narrative-audio-live-lyric-text');
+        const liveLyricNextBtn = document.getElementById('narrative-audio-lyric-next');
+        const liveLyricModeBtn = document.getElementById('narrative-audio-lyric-mode-btn');
         window.__rsVttCache = window.__rsVttCache || new Map();
         let activeVttUrlLoaded = '';
         let activeVttCues = [];
+
+        // Restore saved `3-Line` vs `1-Line` Sing-Along preference (defaults to 3-line sing-along)
+        let singAlongCompact = false;
+        try {
+            singAlongCompact = localStorage.getItem('rs-lyric-display-mode') === '1';
+        } catch (e) {}
+        function applySingAlongModeUi() {
+            if (liveLyricBar) {
+                liveLyricBar.classList.toggle('is-compact', singAlongCompact);
+            }
+            if (liveLyricModeBtn) {
+                liveLyricModeBtn.textContent = singAlongCompact ? '1-Line' : '3-Line';
+                liveLyricModeBtn.setAttribute(
+                    'title',
+                    singAlongCompact
+                        ? 'Showing compact 1-line lyrics — click for 3-line sing-along view'
+                        : 'Showing 3-line sing-along view — click for compact 1-line lyrics'
+                );
+            }
+        }
+        applySingAlongModeUi();
+        if (liveLyricModeBtn) {
+            liveLyricModeBtn.addEventListener('click', () => {
+                singAlongCompact = !singAlongCompact;
+                try {
+                    localStorage.setItem('rs-lyric-display-mode', singAlongCompact ? '1' : '3');
+                } catch (e) {}
+                applySingAlongModeUi();
+            });
+        }
+
+        function bindSingAlongCueJump(btn) {
+            if (!btn) return;
+            btn.addEventListener('click', () => {
+                const rawSec = btn.getAttribute('data-seek-sec');
+                if (rawSec === null || rawSec === '') return;
+                const targetSec = parseFloat(rawSec);
+                if (!isFinite(targetSec) || targetSec < 0) return;
+                const targetUrl = getActiveTrackAudioUrl();
+                if (!targetUrl) return;
+                if ((liveAudio.currentSrc || liveAudio.getAttribute('src') || '') !== targetUrl) {
+                    pendingSeekTime = targetSec;
+                    playLiveTrackUrl(targetUrl);
+                } else {
+                    try { liveAudio.currentTime = targetSec; } catch (e) {}
+                    if (liveAudio.paused) {
+                        playLiveTrackUrl(targetUrl);
+                    }
+                }
+            });
+        }
+        bindSingAlongCueJump(liveLyricPrevBtn);
+        bindSingAlongCueJump(liveLyricNextBtn);
 
         function parseTimedLyricSeconds(rawTs) {
             const parts = String(rawTs || '').trim().split(':');
@@ -800,17 +877,143 @@ function initOceanViewReader() {
             return (metaEl && metaEl.getAttribute('data-vtt-url')) || '';
         }
 
+        /**
+         * Resolves the 3-line Sing-Along window (`prev`, `currentText`, `isInstrumental`, `next`)
+         * for timestamp `nowSec`:
+         *   - Holds the just-sung line steady across brief `< 2.25s` vocal breaths so Row 2 never flickers.
+         *   - During intros & instrumental breaks (`>= 2.25s`), shows a gentle count-in when the next
+         *     vocal line is within 4 seconds while Row 3 previews the upcoming lyric ahead of the beat!
+         */
+        function computeSingAlongWindow(cues, nowSec) {
+            if (!Array.isArray(cues) || cues.length === 0) {
+                return { prev: null, currentText: '', isInstrumental: true, next: null };
+            }
+            let activeIdx = -1;
+            for (let idx = 0; idx < cues.length; idx++) {
+                if (nowSec >= cues[idx].start && nowSec <= cues[idx].end) {
+                    activeIdx = idx;
+                }
+            }
+            if (activeIdx !== -1) {
+                return {
+                    prev: activeIdx > 0 ? cues[activeIdx - 1] : null,
+                    currentText: cues[activeIdx].text,
+                    isInstrumental: false,
+                    next: activeIdx + 1 < cues.length ? cues[activeIdx + 1] : null
+                };
+            }
+            const upcomingIdx = cues.findIndex((c) => c.start > nowSec);
+            if (upcomingIdx === 0) {
+                const waitSec = cues[0].start - nowSec;
+                const countIn = (waitSec > 0 && waitSec <= 4) ? ' (in ' + Math.ceil(waitSec) + 's)' : '';
+                return {
+                    prev: null,
+                    currentText: 'Instrumental intro' + countIn + '…',
+                    isInstrumental: true,
+                    next: cues[0]
+                };
+            }
+            if (upcomingIdx > 0) {
+                const justFinished = cues[upcomingIdx - 1];
+                const gapElapsed = nowSec - justFinished.end;
+                if (gapElapsed < 2.25) {
+                    return {
+                        prev: upcomingIdx - 2 >= 0 ? cues[upcomingIdx - 2] : null,
+                        currentText: justFinished.text,
+                        isInstrumental: false,
+                        next: cues[upcomingIdx]
+                    };
+                }
+                const waitSec = cues[upcomingIdx].start - nowSec;
+                const countIn = (waitSec > 0 && waitSec <= 4) ? ' (in ' + Math.ceil(waitSec) + 's)' : '';
+                return {
+                    prev: justFinished,
+                    currentText: 'Instrumental break' + countIn + '…',
+                    isInstrumental: true,
+                    next: cues[upcomingIdx]
+                };
+            }
+            const finalCue = cues[cues.length - 1];
+            if (nowSec - finalCue.end < 2.25) {
+                return {
+                    prev: cues.length >= 2 ? cues[cues.length - 2] : null,
+                    currentText: finalCue.text,
+                    isInstrumental: false,
+                    next: null
+                };
+            }
+            return {
+                prev: finalCue,
+                currentText: 'Instrumental outro…',
+                isInstrumental: true,
+                next: null
+            };
+        }
+
+        function setCueButtonState(btn, cue, prefixTitle) {
+            if (!btn) return;
+            if (cue && cue.text) {
+                if (btn.textContent !== cue.text) btn.textContent = cue.text;
+                btn.disabled = false;
+                btn.setAttribute('data-seek-sec', String(cue.start));
+                btn.setAttribute('title', prefixTitle + ' (' + formatTime(cue.start) + '): ' + cue.text);
+            } else {
+                if (btn.textContent !== '—') btn.textContent = '—';
+                btn.disabled = true;
+                btn.removeAttribute('data-seek-sec');
+                btn.removeAttribute('title');
+            }
+        }
+
+        function renderSingAlongTeleprompter(nowSec) {
+            if (!liveLyricBar || !liveLyricText) return;
+            const hasVttUrl = !!resolveCurrentTrackVttUrl();
+            if (!hasVttUrl && activeVttCues.length === 0) {
+                liveLyricBar.style.display = 'none';
+                return;
+            }
+            liveLyricBar.style.display = 'flex';
+            if (activeVttCues.length === 0) {
+                setCueButtonState(liveLyricPrevBtn, null, '');
+                if (liveLyricCurrWrap) liveLyricCurrWrap.classList.add('is-instrumental');
+                const idleLabel = 'Sing-along lyrics ready — press Play to follow along';
+                if (liveLyricText.textContent !== idleLabel) liveLyricText.textContent = idleLabel;
+                setCueButtonState(liveLyricNextBtn, null, '');
+                return;
+            }
+            // Before playback begins (`paused` at `0:00`), preview the opening line in Row 3!
+            if (liveAudio.paused && nowSec <= 0.05) {
+                setCueButtonState(liveLyricPrevBtn, null, '');
+                if (liveLyricCurrWrap) liveLyricCurrWrap.classList.add('is-instrumental');
+                const readyLabel = 'Sing-along lyrics ready — press Play to follow along';
+                if (liveLyricText.textContent !== readyLabel) liveLyricText.textContent = readyLabel;
+                setCueButtonState(liveLyricNextBtn, activeVttCues[0] || null, 'Jump to opening line');
+                return;
+            }
+            const win = computeSingAlongWindow(activeVttCues, nowSec);
+            setCueButtonState(liveLyricPrevBtn, win.prev, 'Replay previous line');
+            if (liveLyricCurrWrap) {
+                liveLyricCurrWrap.classList.toggle('is-instrumental', !!win.isInstrumental);
+            }
+            if (liveLyricText.textContent !== win.currentText) {
+                liveLyricText.textContent = win.currentText;
+            }
+            setCueButtonState(liveLyricNextBtn, win.next, 'Jump to upcoming line');
+        }
+
         function ensureTimedLyricsLoaded() {
             const vttUrl = resolveCurrentTrackVttUrl();
             if (!vttUrl) {
                 activeVttUrlLoaded = '';
                 activeVttCues = [];
+                renderSingAlongTeleprompter(liveAudio.currentTime || 0);
                 return;
             }
             if (activeVttUrlLoaded === vttUrl) return;
             activeVttUrlLoaded = vttUrl;
             if (window.__rsVttCache.has(vttUrl)) {
                 activeVttCues = window.__rsVttCache.get(vttUrl) || [];
+                renderSingAlongTeleprompter(liveAudio.currentTime || 0);
                 return;
             }
             fetch(vttUrl, { mode: 'cors' })
@@ -820,6 +1023,7 @@ function initOceanViewReader() {
                     window.__rsVttCache.set(vttUrl, parsed);
                     if (resolveCurrentTrackVttUrl() === vttUrl) {
                         activeVttCues = parsed;
+                        renderSingAlongTeleprompter(liveAudio.currentTime || 0);
                     }
                 })
                 .catch(() => {
@@ -828,11 +1032,10 @@ function initOceanViewReader() {
         }
 
         liveAudio.addEventListener('play', ensureTimedLyricsLoaded, { signal: audioSignal });
-        if (!liveAudio.paused) {
-            ensureTimedLyricsLoaded();
-        }
+        liveAudio.addEventListener('seeked', () => renderSingAlongTeleprompter(liveAudio.currentTime || 0), { signal: audioSignal });
+        ensureTimedLyricsLoaded();
 
-        // Sync scrubber UI, live synchronized lyric line, & OS MediaSession scrubber position
+        // Sync scrubber UI, 3-line Sing-Along Teleprompter, & OS MediaSession scrubber position
         liveAudio.addEventListener('timeupdate', () => {
             const nowSec = liveAudio.currentTime || 0;
             if (scrubber && !scrubber.matches(':active')) {
@@ -840,21 +1043,7 @@ function initOceanViewReader() {
                 if (currentTimeDisplay) currentTimeDisplay.textContent = formatTime(nowSec);
             }
             ensureTimedLyricsLoaded();
-            if (liveLyricBar && liveLyricText) {
-                if (activeVttCues.length > 0 && !liveAudio.paused) {
-                    const matchedCue = activeVttCues.find((c) => nowSec >= c.start && nowSec <= c.end);
-                    if (matchedCue && matchedCue.text) {
-                        if (liveLyricText.textContent !== matchedCue.text) {
-                            liveLyricText.textContent = matchedCue.text;
-                        }
-                        liveLyricBar.style.display = 'flex';
-                    } else if (nowSec === 0) {
-                        liveLyricBar.style.display = 'none';
-                    }
-                } else if (liveAudio.paused && !liveLyricText.textContent) {
-                    liveLyricBar.style.display = 'none';
-                }
-            }
+            renderSingAlongTeleprompter(nowSec);
             if ('mediaSession' in navigator && typeof navigator.mediaSession.setPositionState === 'function' && isFinite(liveAudio.duration) && liveAudio.duration > 0) {
                 try {
                     navigator.mediaSession.setPositionState({

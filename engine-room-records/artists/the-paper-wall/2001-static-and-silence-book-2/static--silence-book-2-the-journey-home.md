@@ -7,7 +7,7 @@
 **LORE NOTE:**
 The centerpiece of the album and the start of **Disc 2: The Journey Home**.
 
-This is Leo's raw, unfiltered internal monologue immediately after Delores locks him out of the house in **Kent, Washington**. He is sitting in his wheelchair on a wet concrete curb at 4:00 AM. The rain is driving, soaking through his favorite navy blue sweatshirt, his jeans, his shoes, and his socks.
+This is Leo's raw, unfiltered internal monologue immediately after Clarissa locks him out of the house in **Kent, Washington**. He is sitting in his wheelchair on a wet concrete curb at 4:00 AM. The rain is driving, soaking through his favorite navy blue sweatshirt, his jeans, his shoes, and his socks.
 
 He is physically shattered—shivering violently, suffering from medication withdrawal cramps, and **starving**. His backpack is strapped to the back of his chair, containing the shards of his destroyed AAC device. He has no voice and no plan, except for a couple of crumpled dollar bills in his wallet—money meant for vending machines that is now his only hope for fare on the **TAPS** (Transit Authority of the Puget Sound) bus to the airport.
 
@@ -87,7 +87,7 @@ This track covers the logistical nightmare of Leo's escape: navigating the **TAP
 * **The Transfer:** The kindness of strangers: the Route 164 bus operator explained Leo's situation to their dispatcher over the radio, who then radioed ahead to the Route 161 bus to have them be prepared for Leo's arrival.
 * **Leg 2:** The **161** from the station to **SEA-TAC Airport**.
 
-The core emotional beat of this track is the **kindness of strangers**. Unlike Delores, the bus operators don't scream at him. They see a young man in a wheelchair, soaking wet, holding a broken screen, and terrified. They take the time to read his desperate, hand-signed gestures. They secure his chair. They get him to the right stop. It is the first humanity he has experienced in weeks.
+The core emotional beat of this track is the **kindness of strangers**. Unlike Clarissa, the bus operators don't scream at him. They see a young man in a wheelchair, soaking wet, holding a broken screen, and terrified. They take the time to read his desperate, hand-signed gestures. They secure his chair. They get him to the right stop. It is the first humanity he has experienced in weeks.
 
 **LYRICS:**
 
@@ -149,14 +149,14 @@ The track captures the agonizing wait as the Relay Operator connects the line. T
 The emotional climax of the saga, but not the instant relief one might expect.
 
 **Part 1: The Longest Hour (Instrumental)**
-Leo has made the TTY call. He knows Olivia is coming. But she is in Lynnwood, a 45-minute taxi ride away. This instrumental captures the agonizing wait. Built on a nervous, pulsing synth-bass, it is layered with the distant sounds of a busy terminal. Leo is terrified that Delores might find him before Olivia does.
+Leo has made the TTY call. He knows Olivia is coming. But she is in Lynnwood, a 45-minute taxi ride away. This instrumental captures the agonizing wait. Built on a nervous, pulsing synth-bass, it is layered with the distant sounds of a busy terminal. Leo is terrified that Clarissa might find him before Olivia does.
 
 **Part 2: My Anchor (Reunion)**
 The perspective shifts to **Olivia** (Maya). She tears through the terminal and spots him—shivering in his soaked sweatshirt, alone in the crowd.
 
 **The Sonic Conflict:**
-Crucially, the "Industrial" static of Disc 1 **does not** instantly vanish. The "Painted Smile" mask is still locked tight on Leo's face; his defenses are on red alert, fearing this is another one of Delores's tricks.
-* **The Sound:** You hear the warm, soaring **80s Power Ballad** melody (Olivia/Safety) desperately trying to break through the mix, but it is constantly battered and suppressed by the grinding **Industrial** beat (Trauma/Delores).
+Crucially, the "Industrial" static of Disc 1 **does not** instantly vanish. The "Painted Smile" mask is still locked tight on Leo's face; his defenses are on red alert, fearing this is another one of Clarissa's tricks.
+* **The Sound:** You hear the warm, soaring **80s Power Ballad** melody (Olivia/Safety) desperately trying to break through the mix, but it is constantly battered and suppressed by the grinding **Industrial** beat (Trauma/Clarissa).
 * **The Experience:** It sounds like a radio signal fighting through jamming frequency. Leo *sees* her, but he can't let the wall down yet. The "80s" sound only fully conquers the "Industrial" noise in the final, soaring guitar solo—the moment he finally allows himself to be held.
 
 **LYRICS:**
@@ -231,11 +231,11 @@ For all the world to finally see
 **LORE NOTE:**
 A gentle, shimmering synth-pop ballad set in the secure zone of **SEA-TAC Airport**.
 
-The "Airside" represents the first true safe soil. Leo has made it through TSA. The threat of Delores is physically behind the security checkpoint. Now, the healing begins.
+The "Airside" represents the first true safe soil. Leo has made it through TSA. The threat of Clarissa is physically behind the security checkpoint. Now, the healing begins.
 
 **1. The Restoration:** Olivia takes Leo to a family restroom—not to scream at him, but to restore his dignity. She helps him change out of his soaked, filthy clothes into a brand new, dry sweatshirt and sweatpants she bought at a terminal shop. The sensory relief of dry cotton on his skin is treated as a religious experience in the lyrics.
 
-**2. The "Anti-Pasco" Moment:** The pivotal scene occurs when Olivia needs to use the restroom herself. Knowing Leo is too terrified to be left alone, she asks him a question Delores never did: **"Is this okay?"** She asks for his permission. It is a small act that returns a massive amount of agency to him.
+**2. The "Anti-Pasco" Moment:** The pivotal scene occurs when Olivia needs to use the restroom herself. Knowing Leo is too terrified to be left alone, she asks him a question Clarissa never did: **"Is this okay?"** She asks for his permission. It is a small act that returns a massive amount of agency to him.
 
 **3. The View:** The track ends with them sitting by the window, Leo’s wheelchair positioned so he can watch the planes take off. He is clean, he is fed, he is held, and for the first time in weeks, he is watching the world move without fear.
 
@@ -387,7 +387,7 @@ The setting is the **Gate Area** at SEA-TAC. Leo and Olivia are waiting for **Ga
 Leo doesn't know that his disability gives him the right to pre-board. He expects a fight. Instead, Olivia calmly guides him past the line. The Gate Agent doesn't stop them; she smiles and waves them through before anyone else. The realization that he has rights—that he isn't just cargo—is the spark that finally ignites the "Homecoming" chorus.
 
 **The Internal Conflict:**
-Leo holds his boarding pass with a death grip. His "Painted Smile" mask is still partially engaged; his eyes dart around the terminal, half-expecting Delores (Vanessa) to burst through security and drag him back. He cannot fully believe he is leaving until the wheels actually leave the ground.
+Leo holds his boarding pass with a death grip. His "Painted Smile" mask is still partially engaged; his eyes dart around the terminal, half-expecting Clarissa to burst through security and drag him back. He cannot fully believe he is leaving until the wheels actually leave the ground.
 
 **The Sound:**
 The track features a nervous, staccato guitar riff (the anxiety of the crowd) that slowly opens up into a wide, majestic chorus (the quiet safety of the jetway). The "Industrial" noise of the city is still present in the verses—hissing steam, mechanical clatter—but the chorus is pure, sweeping 80s optimism, representing Olivia's steady presence guiding him home.
@@ -456,7 +456,7 @@ We're going home!
 **LORE NOTE:**
 The "exhale" after four days of holding his breath. A soaring, weightless synth-pop anthem that captures the pure euphoria of escape.
 
-The setting is **Gateway Airlines Flight 1138**, climbing out of Seattle en route to Chicago (MDW). Leo and Olivia are in **Row 2**. Leo watched the boarding door like a hawk until it thudded shut, confirming **Delores was not on board.**
+The setting is **Gateway Airlines Flight 1138**, climbing out of Seattle en route to Chicago (MDW). Leo and Olivia are in **Row 2**. Leo watched the boarding door like a hawk until it thudded shut, confirming **Clarissa was not on board.**
 
 **The "Safety" Beat:**
 For the takeoff, Leo is rigid, following every FAA rule out of fear. It isn't until the plane breaks through the cloud layer and the **10,000-foot chime** rings that he finally breaks. The "ding" is his permission to let go. He reclines his seat, lowers the tray table, and curls into Olivia's shoulder. Today is the first time he has been touched with genuine, non-transactional love since the nightmare began.
@@ -551,7 +551,7 @@ When Leo rolls off the jetway and sees Stella and Luna waiting for him, the over
 **The Promise:**
 The most critical moment of the entire rock opera occurs in the second verse. **Luna (Isabella Croft)** delivers the line that finally breaks the trauma loop: **"Your broken heart will mend with time."**
 
-This isn't a platitude. It is a binding vow from sister to brother. It is Luna using her voice to overwrite the damage Delores did, promising him that his current pain is temporary, but his family is permanent. When she sings this line, the "Painted Smile" mask doesn't just fall; it shatters, and Leo finally allows himself to be held.
+This isn't a platitude. It is a binding vow from sister to brother. It is Luna using her voice to overwrite the damage Clarissa did, promising him that his current pain is temporary, but his family is permanent. When she sings this line, the "Painted Smile" mask doesn't just fall; it shatters, and Leo finally allows himself to be held.
 
 **LYRICS:**
 
@@ -619,7 +619,7 @@ Leo is in the backseat of Stella's car, sandwiched between Olivia and Luna. They
 
 **The Sonic Shift:**
 To represent Leo's internal state, the album version of this track begins with a "Fake-Out."
-* **0:00 - 0:45:** It starts as a dark, heavy **Industrial** track—the lingering static of Delores's world.
+* **0:00 - 0:45:** It starts as a dark, heavy **Industrial** track—the lingering static of Clarissa's world.
 * **The Break:** Suddenly, a clean, arpeggiated electric guitar riff cuts through the noise like a knife.
 * **The Explosion:** The song erupts into a triumphant, unironic **Late-80s Hard Rock Anthem**. The industrial gloom vanishes, replaced by "Hair Metal" drums, soaring vocals, and the joy of a open highway.
 
@@ -753,7 +753,7 @@ And brought me back to life again
 **LORE NOTE:**
 A fierce, protective power ballad sung entirely by **Luna (Isabella Croft)**.
 
-This is the "Warrior Sister" anthem. Having nearly lost her twin brother to the silence of Delores, Luna makes a binding vow: she will never let him drift away again. The lyrics are not just a comfort; they are a declaration of intent. If the darkness comes back, she won't just call his name—she will physically **drag** him back to safety.
+This is the "Warrior Sister" anthem. Having nearly lost her twin brother to the silence of Clarissa, Luna makes a binding vow: she will never let him drift away again. The lyrics are not just a comfort; they are a declaration of intent. If the darkness comes back, she won't just call his name—she will physically **drag** him back to safety.
 
 **The Sonic Duel:**
 In a unique production choice, the track features a duel between a heavy, distorted electric guitar (representing the threat/trauma) and a piercing, aggressive **Flute** (representing Luna).
@@ -875,7 +875,7 @@ A synthesizer's loving root
 **LORE NOTE:**
 The album's finale. A powerful, reassuring vow sung by **Stella (Beatrice Croft)**.
 
-Throughout the album, Leo has been the one searching for safety. In this final track, Stella confirms that the search is over. She directly addresses the specific traumas Delores inflicted—the "shifting sands" of gaslighting, the "slamming doors" of isolation, and the "cage" of non-consensual touch.
+Throughout the album, Leo has been the one searching for safety. In this final track, Stella confirms that the search is over. She directly addresses the specific traumas Clarissa inflicted—the "shifting sands" of gaslighting, the "slamming doors" of isolation, and the "cage" of non-consensual touch.
 
 She counters each trauma with a permanent architectural promise: **"This House Stands."** It is a declaration that their family unit is a fortress that will never break. She swears that he will never face abuse again, not because the world is safe, but because *she* is standing between him and the world.
 

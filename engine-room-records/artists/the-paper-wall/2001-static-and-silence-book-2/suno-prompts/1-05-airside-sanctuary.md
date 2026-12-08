@@ -38,11 +38,11 @@ bubblegum pop, hip hop, rap, country, club edm, lo-fi
 
 A gentle, shimmering synth-pop ballad set in the secure zone of **SEA-TAC Airport**.
 
-The "Airside" represents the first true safe soil. Leo has made it through TSA. The threat of Delores is physically behind the security checkpoint. Now, the healing begins.
+The "Airside" represents the first true safe soil. Leo has made it through TSA. The threat of Clarissa is physically behind the security checkpoint. Now, the healing begins.
 
 **1. The Restoration:** Olivia takes Leo to a family restroom—not to scream at him, but to restore his dignity. She helps him change out of his soaked, filthy clothes into a brand new, dry sweatshirt and sweatpants she bought at a terminal shop. The sensory relief of dry cotton on his skin is treated as a religious experience in the lyrics.
 
-**2. The "Anti-Pasco" Moment:** The pivotal scene occurs when Olivia needs to use the restroom herself. Knowing Leo is too terrified to be left alone, she asks him a question Delores never did: **"Is this okay?"** She asks for his permission. It is a small act that returns a massive amount of agency to him.
+**2. The "Anti-Pasco" Moment:** The pivotal scene occurs when Olivia needs to use the restroom herself. Knowing Leo is too terrified to be left alone, she asks him a question Clarissa never did: **"Is this okay?"** She asks for his permission. It is a small act that returns a massive amount of agency to him.
 
 **3. The View:** The track ends with them sitting by the window, Leo’s wheelchair positioned so he can watch the planes take off. He is clean, he is fed, he is held, and for the first time in weeks, he is watching the world move without fear.
 

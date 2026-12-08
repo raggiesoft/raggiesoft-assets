@@ -1,7 +1,7 @@
 **LORE NOTE:**
 A short, violent, and jarring industrial instrumental that serves as the album's harrowing climax and the end of Disc 1.
 
-It depicts the final confrontation in the guest room in **Kent, Washington**. Delores, enraged by Leo's silent request to go home (typed on his device), screams at him and physically rips the AAC machine from his hands. The track builds to a single, massive, distorted metallic **CRASH**—the sound of the device hitting the linoleum floor and shattering.
+It depicts the final confrontation in the guest room in **Kent, Washington**. Clarissa, enraged by Leo's silent request to go home (typed on his device), screams at him and physically rips the AAC machine from his hands. The track builds to a single, massive, distorted metallic **CRASH**—the sound of the device hitting the linoleum floor and shattering.
 
 This is the "Death of the Voice." The crash is followed by a long, dead silence, the sound of freezing rain, and finally, the cold, mechanical click of the front door locking him out.
 

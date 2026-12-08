@@ -38,7 +38,7 @@ bubblegum pop, hip hop, rap, country, club edm, lo-fi
 
 The centerpiece of the album and the start of **Disc 2: The Journey Home**.
 
-This is Leo's raw, unfiltered internal monologue immediately after Delores locks him out of the house in **Kent, Washington**. He is sitting in his wheelchair on a wet concrete curb at 4:00 AM. The rain is driving, soaking through his favorite navy blue sweatshirt, his jeans, his shoes, and his socks.
+This is Leo's raw, unfiltered internal monologue immediately after Clarissa locks him out of the house in **Kent, Washington**. He is sitting in his wheelchair on a wet concrete curb at 4:00 AM. The rain is driving, soaking through his favorite navy blue sweatshirt, his jeans, his shoes, and his socks.
 
 He is physically shattered—shivering violently, suffering from medication withdrawal cramps, and **starving**. His backpack is strapped to the back of his chair, containing the shards of his destroyed AAC device. He has no voice and no plan, except for a couple of crumpled dollar bills in his wallet—money meant for vending machines that is now his only hope for fare on the **TAPS** (Transit Authority of the Puget Sound) bus to the airport.
 

@@ -39,14 +39,14 @@ bubblegum pop, hip hop, rap, country, club edm, lo-fi
 The emotional climax of the saga, but not the instant relief one might expect.
 
 **Part 1: The Longest Hour (Instrumental)**
-Leo has made the TTY call. He knows Olivia is coming. But she is in Lynnwood, a 45-minute taxi ride away. This instrumental captures the agonizing wait. Built on a nervous, pulsing synth-bass, it is layered with the distant sounds of a busy terminal. Leo is terrified that Delores might find him before Olivia does.
+Leo has made the TTY call. He knows Olivia is coming. But she is in Lynnwood, a 45-minute taxi ride away. This instrumental captures the agonizing wait. Built on a nervous, pulsing synth-bass, it is layered with the distant sounds of a busy terminal. Leo is terrified that Clarissa might find him before Olivia does.
 
 **Part 2: My Anchor (Reunion)**
 The perspective shifts to **Olivia** (Maya). She tears through the terminal and spots him—shivering in his soaked sweatshirt, alone in the crowd.
 
 **The Sonic Conflict:**
-Crucially, the "Industrial" static of Disc 1 **does not** instantly vanish. The "Painted Smile" mask is still locked tight on Leo's face; his defenses are on red alert, fearing this is another one of Delores's tricks.
-* **The Sound:** You hear the warm, soaring **80s Power Ballad** melody (Olivia/Safety) desperately trying to break through the mix, but it is constantly battered and suppressed by the grinding **Industrial** beat (Trauma/Delores).
+Crucially, the "Industrial" static of Disc 1 **does not** instantly vanish. The "Painted Smile" mask is still locked tight on Leo's face; his defenses are on red alert, fearing this is another one of Clarissa's tricks.
+* **The Sound:** You hear the warm, soaring **80s Power Ballad** melody (Olivia/Safety) desperately trying to break through the mix, but it is constantly battered and suppressed by the grinding **Industrial** beat (Trauma/Clarissa).
 * **The Experience:** It sounds like a radio signal fighting through jamming frequency. Leo *sees* her, but he can't let the wall down yet. The "80s" sound only fully conquers the "Industrial" noise in the final, soaring guitar solo—the moment he finally allows himself to be held.
 
 ---

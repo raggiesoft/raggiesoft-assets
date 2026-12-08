@@ -149,9 +149,10 @@ A centralized reference guide for all job applications submitted, including full
 * **Applied Date:** December 7, 2026 (Submitted at 2:04 PM EST ahead of closing deadline)
 * **Location:** Municipal Center Building 1, Virginia Beach, VA
 * **Pay Grade:** `G17` ($38,792.00 – $60,465.60 annual range; non-exempt / overtime-eligible)
-* **Resume Used:** `~/Developer/_resume/resumes/mragsdale-resume-vb-budget-admin-jr01652-portal.pdf` (`2/2` pages verified)
-* **Cover Letter Used:** `~/Developer/_resume/cover-letters/vb-budget-admin-jr01652-cover-letter.pdf` (`1/1` page verified)
-* **Status:** Submitted via City of Virginia Beach Internal Workday (`Overall Status: Successfully Completed` — Dec 7, 2026)
+* **Dedicated Packet Folder:** `~/Developer/_resume/virginia-beach-jr01652/` (`job-description.md` + `interview-prep.md`)
+* **Resume Used:** `~/Developer/_resume/virginia-beach-jr01652/mragsdale-resume-vb-budget-admin-jr01652-portal.pdf` (`2/2` pages verified)
+* **Cover Letter Used:** `~/Developer/_resume/virginia-beach-jr01652/vb-budget-admin-jr01652-cover-letter.pdf` (`1/1` page verified)
+* **Status:** Submitted via City of Virginia Beach Internal Workday (`Overall Status: Successfully Completed` — Dec 7, 2026; mandatory internal candidate interview guaranteed per City HR policy)
 
 ### Elevator Pitch & Interview Talking Points:
 * **Why Transition Internally to Municipal Center Building 1:** You have served the City dependably in Parks & Recreation since May 2023—handling municipal payments, daily reconciliations, and ActiveNet recordkeeping—and want to grow your career inside the City of Virginia Beach in a Monday–Friday administrative office environment where meticulous recordkeeping, Microsoft 365 fluency, and deadline tracking shine.

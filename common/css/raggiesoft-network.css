@@ -59,9 +59,10 @@
      below `.rs-network-bar` at `1055` so open dropdown menus layer ABOVE the ribbon!).
    ========================================================================== */
 /* Defense-in-depth for Web Component `<wa-page slot="banner">` wrappers:
- * Forces vertical column stacking (`flex-direction: column`) and elevated stacking
- * context (`z-index: 1060`) so `.rs-network-bar` and `.rs-memoriam-bar` never split
- * 50/50 side-by-side or trap dropdown menus behind sticky headers. */
+ * Forces vertical column stacking (`flex-direction: column`) with a low resting
+ * stacking context (`z-index: 10`) that elevates (`z-index: 1038`) ONLY while a
+ * dropdown is hovered/focused/open—so `.rs-network-bar` never overlaps full-screen
+ * Stage Views, modals (`z-50`+), `<wa-dialog>`/`<wa-drawer>`, or slide-out sidebars! */
 [slot="banner"],
 .bs-banner-slot {
   display: flex !important;
@@ -70,7 +71,7 @@
   width: 100% !important;
   max-width: 100% !important;
   position: relative !important;
-  z-index: 1060 !important;
+  z-index: 10 !important;
   overflow: visible !important;
 }
 
@@ -86,7 +87,7 @@
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.78rem;
   line-height: 1.45;
-  z-index: 1054;
+  z-index: 9;
   position: relative;
 }
 
@@ -386,9 +387,10 @@ html.rs-tab-hidden .rs-snowflake {
 /* ==========================================================================
    1. Omnidirectional RaggieSoft Network Bar (`.rs-network-bar`)
    ==========================================================================
-   Top-of-viewport desktop bar (`z-index: 1055`) linking all 10 RaggieSoft
-   properties. Uses `!important` on core typography and colors so host-site
-   global `ul`/`li`/`a` resets (Tailwind, Bootstrap, Nuxt, DaisyUI) never alter it.
+   Top-of-viewport desktop bar (`z-index: 10` at rest; `z-index: 1038` while
+   hovered/focused/open so dropdowns clear sticky headers up to `1030`, while
+   never covering full-screen Stage Views, Tailwind `z-50` modals, `<wa-dialog>`,
+   Book Reader sidebars, or Bootstrap `.offcanvas`/`.modal` overlays!).
    ========================================================================== */
 .rs-network-bar {
   display: block !important;
@@ -402,8 +404,48 @@ html.rs-tab-hidden .rs-snowflake {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.72rem;
   line-height: 1.2;
-  z-index: 1055;
+  z-index: 10 !important;
   position: relative;
+}
+
+/* Elevate `.rs-network-bar` above sticky site headers (`z-index <= 1030`) ONLY while
+ * the user is hovering, focusing, or opening a network dropdown menu. */
+.rs-network-bar:hover,
+.rs-network-bar:focus-within,
+.rs-network-bar.is-open,
+.rs-network-bar:has(.rs-network-dropdown.is-open),
+[slot="banner"]:hover,
+[slot="banner"]:focus-within,
+[slot="banner"]:has(.rs-network-dropdown.is-open),
+.bs-banner-slot:hover,
+.bs-banner-slot:focus-within,
+.bs-banner-slot:has(.rs-network-dropdown.is-open) {
+  z-index: 1038 !important;
+}
+
+/* Modal & Full-Screen Overlay Lock:
+ * Whenever ANY accessible modal dialog (`aria-modal="true"`), native `<dialog open>`,
+ * Web Awesome `<wa-dialog>` / `<wa-drawer>`, Bootstrap `.modal.show` / `.offcanvas.show`,
+ * or slide-out reader sidebar is open, drop `.rs-network-bar` to `z-index: 0` and
+ * disable pointer events so it never slices across the top of a full-screen view! */
+html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-network-bar,
+html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) [slot="banner"],
+html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .bs-banner-slot,
+html:has(dialog[open]) .rs-network-bar,
+html:has(dialog[open]) [slot="banner"],
+html:has(dialog[open]) .bs-banner-slot,
+html:has(wa-dialog[open]) .rs-network-bar,
+html:has(wa-dialog[open]) [slot="banner"],
+html:has(wa-dialog[open]) .bs-banner-slot,
+html:has(wa-drawer[open]) .rs-network-bar,
+html:has(wa-drawer[open]) [slot="banner"],
+html:has(wa-drawer[open]) .bs-banner-slot,
+html:has(.modal.show) .rs-network-bar,
+html:has(.offcanvas.show) .rs-network-bar,
+html:has(.reader-sidebar.open) .rs-network-bar,
+html:has(.rs-sidebar.open) .rs-network-bar {
+  z-index: 0 !important;
+  pointer-events: none !important;
 }
 
 html[data-bs-theme="light"] .rs-network-bar,
@@ -1219,7 +1261,7 @@ body.theme-sepia .rs-mobile-submenu-summary {
   .rs-standalone-network-bar {
     position: sticky !important;
     top: 0 !important;
-    z-index: 1055 !important;
+    z-index: 1035 !important;
   }
   .rs-standalone-network-bar .rs-network-mobile-toggle {
     display: inline-flex !important;

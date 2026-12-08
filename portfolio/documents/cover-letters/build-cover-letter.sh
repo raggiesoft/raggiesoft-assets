@@ -72,10 +72,17 @@ else
     exit 1
 fi
 
-# Extract filename stem without `.md` and ensure local `_resume/cover-letters/` exists.
+# Extract filename stem without `.md` and resolve local output folder (`_resume/cover-letters/`
+# by default, or the dedicated packet subfolder under `_resume/` if `$MD_FILE` lives there!).
 BASENAME="$(basename "$MD_FILE" .md)"
-OUTPUT_DIR="$(cd ../../../../../_resume/cover-letters 2>/dev/null && pwd || echo "$(pwd)/../../../../../_resume/cover-letters")"
-PORTAL_PROFILE="$(cd ../../../../../_resume 2>/dev/null && pwd || echo "$(pwd)/../../../../../_resume")/portal-contact-profile.md"
+RESUME_HUB_DIR="$(cd ../../../../../_resume 2>/dev/null && pwd || echo "$(pwd)/../../../../../_resume")"
+MD_PARENT_DIR="$(cd "$(dirname "$MD_FILE")" && pwd)"
+if [[ "$MD_PARENT_DIR" == "$RESUME_HUB_DIR"/* ]]; then
+    OUTPUT_DIR="$MD_PARENT_DIR"
+else
+    OUTPUT_DIR="$RESUME_HUB_DIR/cover-letters"
+fi
+PORTAL_PROFILE="$RESUME_HUB_DIR/portal-contact-profile.md"
 mkdir -p "$OUTPUT_DIR"
 
 PDF_FILE="$OUTPUT_DIR/${BASENAME}.pdf"

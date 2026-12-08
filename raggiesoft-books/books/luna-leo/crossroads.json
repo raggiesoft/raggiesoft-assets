@@ -1,0 +1,456 @@
+{
+    "crossroads": [
+        {
+            "id": "graduation-npu-decision-2003",
+            "trigger_part": "e007/c008/p001.md",
+            "kicker": "Story Crossroads • Saturday, June 14, 2003 — Graduation Evening, Stella's House, Virginia Beach",
+            "title": "The Unsealed NPU Envelope & The Four-Ticket Rail Map: Tear Up Seattle or Make the Trip a Farewell?",
+            "prompt": "Hours after crossing the Northwood High commencement stage beneath Principal Bernard's applauding hands, Stella spreads out Grandpa Arthur and Grandma Eleanor's four-person Great North American Rail Excursion map while the unsealed Northwest Pacific University enrollment packet sits beside Olivia's elbow. Seeing how peacefully Leo breathes with all four of them around one table, does Olivia refuse NPU right now and turn the two-month rail excursion into an unclouded four-person round trip home to CCHR, or mail the Seattle housing confirmation?",
+            "options": [
+                {
+                    "id": "olivia-refuses-npu-round-trip-2003",
+                    "label": "Refuse NPU & Ride the Great Rail Excursion as a Four-Person Round Trip",
+                    "subtitle": "Olivia tears up the NPU housing contract on graduation night, enrolls at CCHR beside Luna and Leo, rides every mile from Pittsburgh, Montréal, and Toronto through Chicago, San Francisco, Los Angeles, and Seattle as a joyful round trip back home to Virginia Beach, and sits beside Leo on Day One at CCHR.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/olivia-refuses-npu-round-trip-2003",
+                    "entry_part": "paths/olivia-refuses-npu-round-trip-2003/e007/c008/p002.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "olivia-enrolls-npu-farewell-trip-2003",
+                    "label": "Mail the NPU Confirmation & Ride West Toward August's Seattle Drop-Off",
+                    "subtitle": "Olivia honors her Seattle scholarship plan while pouring two unforgettable summer months into the transcontinental train journey with Stella, Luna, and Leo across the United States and Canada.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e008/c001/p001.md"
+                }
+            ]
+        },
+        {
+            "id": "king-street-track-4-2003",
+            "trigger_part": "e011/c098/p001.md",
+            "kicker": "Story Crossroads • Thursday, August 21, 2003 — Track 4, King Street Station, Seattle, WA",
+            "title": "All Aboard on Track 4: Step Onto the Eastbound Empire Builder or Walk Out to the TAPS Bus?",
+            "prompt": "Inside the tiled concourse of Seattle's King Street Station, the conductor calls 'All aboard' for the eastbound Empire Builder while Leo's face crumples behind the double-decker coach glass. Standing beside the Track 4 vestibule with her duffel over her shoulder and a local TAPS bus waiting outside for Lynnwood, does Olivia pivot onto the eastbound steps and ride home with her family, or step back onto the platform?",
+            "options": [
+                {
+                    "id": "olivia-boards-empire-builder-east-2003",
+                    "label": "Pivot Onto Track 4 & Ride the Empire Builder Home to Virginia Beach",
+                    "subtitle": "Choosing her people over a campus three thousand miles away, Olivia swings her duffel aboard Car 2830 before the doors lock, withdraws from NPU from Chicago Union Station, and claims the desk beside Leo on Day One at CCHR.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/olivia-boards-empire-builder-east-2003",
+                    "entry_part": "paths/olivia-boards-empire-builder-east-2003/e011/c098/p002.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "olivia-rides-taps-to-lynnwood-2003",
+                    "label": "Wave Through the Coach Glass & Catch the TAPS Bus North to Lynnwood",
+                    "subtitle": "Holding back tears until the silver cars vanish into the downtown Seattle tunnel, Olivia rides north to Lynnwood while Stella, Luna, and heartbroken Leo return east to begin freshman classes at CCHR.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e011/c098/p002.md"
+                }
+            ]
+        },
+        {
+            "id": "cchr-clarissa-tutoring-2003",
+            "trigger_part": "e012/c001/p002.md",
+            "kicker": "Story Crossroads • Mid-September 2003 — Andrews Building & Stella's House, Norfolk & Virginia Beach",
+            "title": "Clarissa's Cold Flash Over Olivia: Trust Luna's Gut Check or Accept Private Portsmouth Tutoring?",
+            "prompt": "The moment Leo innocently mentions his best friend Olivia in Washington State, Clarissa's warm smile vanishes into a cold, territorial glare—and back home at the MagnaByte desk, Luna urges her twin to look at how quickly Clarissa tried to steer him away from his own people. When Clarissa invites Leo across the river to Portsmouth for private evening study sessions, does Leo trust Luna's warning and sign up for the CCHR Academic Support Lab instead, or cross the river?",
+            "options": [
+                {
+                    "id": "trust-luna-gut-cchr-lab-2003",
+                    "label": "Trust Luna's Gut Check & Use the CCHR Academic Support Lab",
+                    "subtitle": "Recognizing that genuine friends never bristle at the people who keep him steady, Leo declines private Portsmouth visits, studies alongside Luna in the campus lab, exposes Clarissa's control play cleanly, and welcomes Olivia home for Thanksgiving.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/trust-luna-gut-cchr-lab-2003",
+                    "entry_part": "paths/trust-luna-gut-cchr-lab-2003/e012/c002/p001.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "accept-clarissa-portsmouth-tutoring-2003",
+                    "label": "Brush Off the Awkwardness & Accept Clarissa's Portsmouth Study Invite",
+                    "subtitle": "Hoping someone outside his family finally wants to spend time with him, Leo accepts evening study trips across the river into Darlene and Clarissa Pritchard's Portsmouth apartment.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e012/c002/p001.md"
+                }
+            ]
+        },
+        {
+            "id": "sibling-weekend-wednesday-call-2003",
+            "trigger_part": "e012/c003/p001.md",
+            "kicker": "Story Crossroads • Wednesday, October 8, 2003, 7:45 PM — Stella's House, Virginia Beach",
+            "title": "Luna's Guardianship Rage After the Hijacked Phone Call: Pull Plenary Rank at Friday's Curb or Appease Clarissa?",
+            "prompt": "Seconds after Stella reluctantly tells Leo that Clarissa can tag along on their three-sibling Columbus Day weekend, eighteen-year-old Luna erupts across the dining table in pure, white-hot hatred for Clarissa—reminding Stella that Stella, Grandpa Arthur, and Grandma Eleanor hold plenary court-appointed Guardianship and Conservatorship jointly and severally over both Luna and Leo, and demanding she use that legal authority right now to free Leo. Does Stella agree with Luna and drop the guardianship hammer at Friday's CCHR pickup, or disagree out of fear of blowing things up while Leo is still across the river?",
+            "options": [
+                {
+                    "id": "stella-invokes-guardianship-friday-pickup-2003",
+                    "label": "Stella Agrees With Luna's Fury & Invokes Plenary Guardianship at Friday's Pickup",
+                    "subtitle": "Snapped awake by Luna's blazing reminder of their shared court order, Stella arrives at CCHR Friday afternoon backed jointly and severally by Grandpa Arthur and Grandma Eleanor, bars Clarissa from the Holt Sentinel, clears out Portsmouth Saturday morning with a civil standby, and reclaims an unspoiled three-sibling weekend.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/stella-invokes-guardianship-friday-pickup-2003",
+                    "entry_part": "paths/stella-invokes-guardianship-friday-pickup-2003/e012/c003/p002.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "stella-appeases-clarissa-for-friday-2003",
+                    "label": "Stella Disagrees & Sticks With the Compromise Until Leo Is Under Her Roof",
+                    "subtitle": "Afraid that pulling the court order over the phone Wednesday night will put Leo through forty-eight hours of closed-door retaliation in Portsmouth, Stella overrules Luna's rage—leading into Friday's stolen front passenger seat and tense arrival.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e012/c003/p002.md"
+                }
+            ]
+        },
+        {
+            "id": "friday-night-sofa-rule-2003",
+            "trigger_part": "e012/c003/p002.md",
+            "kicker": "Story Crossroads • Friday, October 10, 2003, 9:45 PM — The Hallway Arch, Daniel Maloney Drive",
+            "title": "Four Pillows & One Pull-Out Sofa: Enforce the Living-Room Sofa Rule or Fold to Avoid a Scene?",
+            "prompt": "At quarter to ten Friday night, Clarissa hoists her canvas overnight bag and starts wheeling Leo straight down the hallway toward his bedroom—where Luna's two pillows and patchwork quilt still sit folded beside Leo's from every night Luna moved in to cuddle her heartbroken twin to sleep after Seattle. Standing by the linen closet holding fresh sheets, does Stella block the hallway and insist Clarissa sleep on the living-room pull-out sofa, or fold and ask Luna to vacate Leo's room?",
+            "options": [
+                {
+                    "id": "stella-enforces-sofa-rule-2003",
+                    "label": "Stella Blocks the Hallway — Clarissa Sleeps Alone on the Living-Room Pull-Out Sofa",
+                    "subtitle": "Stella hands Clarissa the folded sheets and refuses to let an uninvited guest take over Leo's bedroom under her roof—prompting Clarissa's nasty sneer when she spots Luna's pillows on Leo's bed.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/stella-enforces-sofa-rule-2003",
+                    "entry_part": "paths/stella-enforces-sofa-rule-2003/e012/c003/p001.md"
+                },
+                {
+                    "id": "clarissa-claims-leos-bedroom-2003",
+                    "label": "Ask Luna to Take Her Own Room & Fold as Clarissa Locks Leo's Bedroom Door",
+                    "subtitle": "Reluctant to trigger a ten-o'clock bedroom tug-of-war, Stella quietly asks furious Luna to take her pillows across the hall for appearances' sake while Clarissa shuts and locks Leo's bedroom door behind them.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e012/c003/p003.md"
+                }
+            ]
+        },
+        {
+            "id": "luna-appearances-request-2003",
+            "trigger_part": "paths/stella-enforces-sofa-rule-2003/e012/c003/p001.md",
+            "kicker": "Story Crossroads • Friday, October 10, 2003, 9:50 PM — Outside Leo's Open Bedroom Door",
+            "title": "'Strictly for Appearances' Sake': Does Luna Outright Refuse to Leave Leo's Room, or Stand Sentry Across the Hall?",
+            "prompt": "With Clarissa firmly ordered onto the living-room pull-out sofa yet eyeing Luna's pillows on Leo's bed with a poisonous sneer, cautious Stella quietly asks Luna to sleep three feet across the hall in her own room tonight 'strictly for appearances' sake.' Does Luna outright refuse to be chased out of her twin brother's room in her own house, or stand guard across the hall for one night?",
+            "options": [
+                {
+                    "id": "luna-refuses-own-room-sleeps-with-leo-2003",
+                    "label": "Luna Outright Refuses — Sleep Cuddled Up With Leo While Clarissa Fumes on the Couch!",
+                    "subtitle": "Refusing to act ashamed of comforting her twin brother inside their own home, Luna sleeps in Leo's room while Clarissa stews on the pull-out sofa—until Clarissa's ugly Saturday-morning APS threat triggers Stella's immediate eviction drop-off at Kemps River Drive.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/luna-refuses-own-room-sleeps-with-leo-2003",
+                    "entry_part": "paths/luna-refuses-own-room-sleeps-with-leo-2003/e012/c003/p001.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "luna-sleeps-across-hall-clarissa-on-sofa-2003",
+                    "label": "Keep Clarissa Exiled on the Sofa & Stand Sentry Across the Hall Until Morning",
+                    "subtitle": "Trading one pillow across three feet of hallway strictly to keep Clarissa locked out on the living-room couch away from Leo, Luna watches the open hallway stripe all night until Saturday's 8:15 AM kitchen confrontation.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/luna-sleeps-across-hall-clarissa-on-sofa-2003",
+                    "entry_part": "paths/luna-sleeps-across-hall-clarissa-on-sofa-2003/e012/c003/p001.md",
+                    "rejoin_part": "e012/c003/p003.md"
+                }
+            ]
+        },
+        {
+            "id": "sibling-weekend-saturday-kitchen-2003",
+            "trigger_part": "e012/c003/p003.md",
+            "kicker": "Story Crossroads • Saturday, October 11, 2003, 8:15 AM — The Grey Kitchen, Stella's House, Virginia Beach",
+            "title": "Round Two in the Saturday Kitchen: Summon Grandpa Arthur & Evict Clarissa Before 9:00 AM, or Hold Back Again?",
+            "prompt": "After watching Clarissa steal Leo's accessible front car seat, insult their home, block Leo from his MagnaByte Opus, and displace their sibling sanctuary under their own roof, Luna confronts Stella in the eight-fifteen grey kitchen trembling with incandescent hatred—reminding Stella that Leo is inside their house right now and their joint-and-several plenary Guardianship and Conservatorship gives her every right to kick Clarissa out before nine o'clock. Does Stella listen to Luna and call Grandpa Arthur over right now, or disagree a second time?",
+            "options": [
+                {
+                    "id": "stella-kicks-clarissa-out-saturday-morning-2003",
+                    "label": "Stella Agrees, Calls Co-Guardian Grandpa Arthur, & Evicts Clarissa at 9:00 AM",
+                    "subtitle": "Realizing Wednesday's excuse is gone now that Leo is under her roof, Stella summons Grandpa Arthur before nine o'clock; together they revoke Portsmouth residency, drop Clarissa at Indian River Road and Kemps River Drive, clear Portsmouth with police standby, and walk the sunlit waterfront trail.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/stella-kicks-clarissa-out-saturday-morning-2003",
+                    "entry_part": "paths/stella-kicks-clarissa-out-saturday-morning-2003/e012/c003/p003.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "stella-holds-back-saturday-morning-2003",
+                    "label": "Stella Disagrees Again & Asks Luna to Hold Her Temper Through the Weekend",
+                    "subtitle": "Worried about Leo's clothes and textbooks still sitting in Portsmouth and reluctant to trigger a living-room scene before breakfast, Stella hushes Luna a second time—leaving Luna's twice-bottled fury coiled to burst as Saturday wears on.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e012/c003/p004.md"
+                }
+            ]
+        },
+        {
+            "id": "sibling-weekend-2003",
+            "trigger_part": "e012/c003/p005.md",
+            "kicker": "Story Crossroads • Saturday, October 11, 2003, 5:10 PM — Charlestowne Lakes South, Virginia Beach",
+            "title": "Clarissa Grabs Leo's Forearms: Let Luna's Twice-Bottled Rage Explode ('GET OUT!'), or Freeze Until Tuesday?",
+            "prompt": "After twice having her warnings overruled while Clarissa vetoed their waterfront walk, stalked Leo's call with Olivia, mocked their MagnaBytes, shrieked at their dot-matrix printer, demanded Stella's legal guardianship, and insulted Luna's Kaleidoscope Sun flute melody, Clarissa clamps both hands around Leo's forearms to yank him onto her lap. Does Luna's twice-bottled hatred detonate across the living room right now, or do both sisters freeze in dread of closed-door retaliation?",
+            "options": [
+                {
+                    "id": "luna-erupts-get-out-2003",
+                    "label": "Luna's Twice-Bottled Rage Explodes: Scream 'GET OUT!' & Block Clarissa",
+                    "subtitle": "Crashing her desk chair onto the carpet, Luna charges between Clarissa and Leo's footrests and unleashes forty-eight hours of white-hot hatred straight into Clarissa's face—forcing Clarissa to whirl furiously toward Stella in the kitchen doorway.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/luna-erupts-get-out-2003",
+                    "entry_part": "paths/luna-erupts-get-out-2003/e012/c003/p001.md"
+                },
+                {
+                    "id": "endure-sibling-weekend-2003",
+                    "label": "Freeze in Dread of Retaliation & Whisper the Emergency TTY Lifeline Before Tuesday",
+                    "subtitle": "Terrified of what Clarissa might do behind a locked apartment door if challenged unprepared, Stella and Luna hold their tongue through Columbus Day and secretly teach Leo how to dial an operator-assisted TTY collect call.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e012/c003/p006.md"
+                }
+            ]
+        },
+        {
+            "id": "stella-reaction-to-get-out-2003",
+            "trigger_part": "paths/luna-erupts-get-out-2003/e012/c003/p001.md",
+            "kicker": "Story Crossroads • Saturday, October 11, 2003, 5:12 PM — The Kitchen Doorway, Daniel Maloney Drive",
+            "title": "Clarissa Demands Stella Rein Luna In: Back Luna 100% With Plenary Guardianship, or Scold Luna to Keep the Peace?",
+            "prompt": "With Clarissa's hands jerked off Leo's sleeves in shock and Luna standing like a blazing shield in front of her twin brother's wheelchair, Clarissa points a trembling finger and demands to know whether Stella is going to let her 'little sister scream in my face like a lunatic.' Standing in the kitchen doorway, does Stella step shoulder-to-shoulder beside Luna and invoke plenary guardianship right now, or panic at the explosion and send Luna to her room?",
+            "options": [
+                {
+                    "id": "luna-screams-get-out-2003",
+                    "label": "Stella Agrees With Luna 100% & Drops Clarissa at Kemps River Drive (5:25 PM)",
+                    "subtitle": "Stella backs every word Luna shouted, revokes Portsmouth residency under plenary Circuit Court authority, and drops Clarissa at Indian River Road and Kemps River Drive at 5:25 PM—leaving her to catch the final 6:15 PM Route 12 and get stranded in Downtown Portsmouth at 7:30 PM after the last 7:00 PM Route 47 has already departed.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/luna-screams-get-out-2003",
+                    "entry_part": "paths/luna-screams-get-out-2003/e012/c003/p003.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "stella-scolds-luna-get-out-2003",
+                    "label": "Stella Panics & Disagrees — Ordering Betrayed Luna to Her Bedroom",
+                    "subtitle": "Afraid a sudden screaming match will shut Leo down while his textbooks and clothes remain in Portsmouth, Stella scolds Luna for screaming at a guest and orders her to her room while Clarissa smirks in gloating triumph.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/stella-scolds-luna-get-out-2003",
+                    "entry_part": "paths/stella-scolds-luna-get-out-2003/e012/c003/p001.md"
+                }
+            ]
+        },
+        {
+            "id": "after-stella-disagrees-2003",
+            "trigger_part": "paths/stella-scolds-luna-get-out-2003/e012/c003/p001.md",
+            "kicker": "Story Crossroads • Saturday, October 11, 2003, 5:18 PM — Behind Luna's Locked Bedroom Door",
+            "title": "Three Ways Forward After Stella Scolds Luna: Call Grandpa Arthur, Let Clarissa Overplay Her Hand, or Lock Out Everyone?",
+            "prompt": "Standing furiously inside her locked bedroom while Clarissa gloats in the living room, Luna stares at her nightstand extension phone beside a framed photo of Grandpa Arthur and Grandma Eleanor—who hold plenary Guardianship and Conservatorship over both twins jointly and severally with Stella. Does Luna dial her grandparents directly, lock her door until emboldened Clarissa pushes too far tonight, or freeze Stella out in bitter silence through Tuesday?",
+            "options": [
+                {
+                    "id": "luna-calls-arthur-and-eleanor-2003",
+                    "label": "Call Joint-and-Several Co-Guardians Grandpa Arthur & Grandma Eleanor (6:25 PM Drop-Off)",
+                    "subtitle": "Arthur and Eleanor arrive on Daniel Maloney Drive at 5:55 PM, gently overrule Stella under their joint-and-several plenary authority, and drop Clarissa at Indian River Road and Kemps River Drive at 6:25 PM—ten minutes after the final 6:15 PM Route 12, stranding her in Virginia Beach after dark while humbled Stella apologizes to Luna.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/luna-calls-arthur-and-eleanor-2003",
+                    "entry_part": "paths/luna-calls-arthur-and-eleanor-2003/e012/c003/p001.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "clarissa-overplays-sunday-kemps-river-2003",
+                    "label": "Clarissa Overplays Her Hand Behind the Latch — Sunday No-Bus Kemps River Drop-Off",
+                    "subtitle": "Convinced Stella is weak, Clarissa crosses the line behind Leo's locked door at 10:15 PM until Leo blasts his nightstand communicator alarm—snapping Stella awake to apologize to Luna and dump Clarissa at Kemps River Drive at 10:30 AM Sunday without knowing Route 12 never runs on Sundays.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/clarissa-overplays-sunday-kemps-river-2003",
+                    "entry_part": "paths/clarissa-overplays-sunday-kemps-river-2003/e012/c003/p001.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder Bus",
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "bitter-rift-into-tuesday-2003",
+                    "label": "Lock the Door in Cold Heartbreak Through Tuesday's Departure Back to Portsmouth",
+                    "subtitle": "Betrayed after three ignored warnings, Luna refuses to sit at Stella's table while Clarissa gloats all weekend—memorizing the emergency TTY protocol solely for Leo's sake before Tuesday's silent Kemps River drop-off leads into November's cross-country crisis.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/bitter-rift-into-tuesday-2003",
+                    "entry_part": "paths/bitter-rift-into-tuesday-2003/e012/c003/p001.md",
+                    "rejoin_part": "e012/c004/p001.md"
+                }
+            ]
+        },
+        {
+            "id": "nashville-terminal-tty-2003",
+            "trigger_part": "e012/c004/p003.md",
+            "kicker": "Story Crossroads • Friday, November 21, 2003, 4:30 PM — Downtown Pathfinder Terminal, Nashville, TN",
+            "title": "Ten Unguarded Minutes Beside the ADA TTY Payphone: Dial Zero for Stella or Stay Put by the Gate?",
+            "prompt": "Thirty-two aching hours out of Norfolk, watching local Nashville commuters head home to lives that make sense crystallizes the truth in Leo's chest: this cross-country bus ride is completely wrong. When Clarissa disappears around the brick pillar toward the concourse food counter and leaves Leo twelve feet from a wheelchair-height public TTY keyboard payphone beside the glass dispatcher booth, does Leo use Stella's zero-collect drill right now, or stay frozen in his chair?",
+            "options": [
+                {
+                    "id": "nashville-tty-extraction-2003",
+                    "label": "Roll to the Chrome TTY Drawer & Dial Zero Collect to Virginia Beach",
+                    "subtitle": "Leo connects through Tennessee Relay to Luna and Stella on three-way, faxes Stella's Virginia Circuit Court plenary guardianship order straight into the Nashville station supervisor's booth with Metro Transit Police standing guard, and flies safely home Saturday morning.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/nashville-tty-extraction-2003",
+                    "entry_part": "paths/nashville-tty-extraction-2003/e012/c004/p004.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Colby, KS",
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "stay-on-coach-past-nashville-2003",
+                    "label": "Stay Frozen Beside the Lift Bay as the Westbound Coach Boards for St. Louis",
+                    "subtitle": "Afraid Clarissa will step back around the brick column before an operator connects, Leo keeps his hands in his lap as the coach doors hiss shut and carry them across the Mississippi toward the High Plains.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e012/c004/p004.md"
+                }
+            ]
+        },
+        {
+            "id": "colby-travel-plaza-2003",
+            "trigger_part": "e012/c004/p004.md",
+            "kicker": "Story Crossroads • Saturday, November 22, 2003, 1:45 PM — Interstate 70 Travel Plaza, Colby, KS",
+            "title": "The Relief Driver's Quiet Question: Hand Over Stella's Guardianship Card or Stay Silent Into the Rockies?",
+            "prompt": "While Clarissa stands thirty feet out in the dusty Kansas wind glaring back east in bitter resentment, the veteran westbound relief driver pauses beside Leo's wheelchair bay, sees his pale exhaustion, and offers twelve quiet minutes to step into the plaza office and place a phone call before closing the door for Denver. With Stella's laminated guardianship card in his jacket pocket, does Leo tap out a plea to go home right now, or stay silent?",
+            "options": [
+                {
+                    "id": "colby-plaza-rescue-2003",
+                    "label": "Show Stella's Laminated Guardianship Card & Ask the Driver to Call Virginia Beach",
+                    "subtitle": "Veteran driver Harlan Vance latches the pneumatic coach door shut in front of Clarissa, summons Kansas Highway Patrol Troop D two exits down Interstate 70, and keeps Leo safe until Stella and Luna fly out to bring him home whole for Thanksgiving.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/colby-plaza-rescue-2003",
+                    "entry_part": "paths/colby-plaza-rescue-2003/e012/c004/p005.md",
+                    "rejoin_part": "e013/c005/p001.md",
+                    "forbidden_terms": [
+                        "Kent, WA",
+                        "Kent, Washington",
+                        "Maureen Pritchard",
+                        "Aunt Maureen",
+                        "Pasco",
+                        "Flight 1138",
+                        "pressure sores",
+                        "8,745",
+                        "seven-thousand-dollar medical device"
+                    ]
+                },
+                {
+                    "id": "endure-pathfinder-to-kent-2003",
+                    "label": "Freeze as Clarissa Marches Back Up the Steps Toward Denver and Washington",
+                    "subtitle": "Clarissa yanks open the plaza vestibule door before Leo's stiff fingers touch the keys, carrying the westbound coach onward across the Rockies, Salt Lake City, and Pasco toward Kent, Washington.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e012/c004/p005.md"
+                }
+            ]
+        }
+    ]
+}
