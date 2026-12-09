@@ -19,6 +19,8 @@
  *        - Styles `<aac>` (`.aac-device`), `<asl>` (`.asl-sign`), `<sgn>` (`.generic-sign`),
  *          `<sms>` (`.sms-message` monospace pill), and `<pa>` (`.pa-announcement`)
  *          using theme-aware `--rs-*` tokens that stay readable in Light & Dark modes.
+ *        - Styles `<shout>` (`.text-shout`) and `<caps>` (`.text-caps`) as CSS-only
+ *          capitals so screen readers still read normal sentence-case words.
  *     3. **Transit Amber LED Destination Signs (`.led-sign`)**:
  *        - Renders `<led>913 | VA BEACH | SHORE & PLEAS HSE</led>` as an authentic
  *          `#FFB300`-on-`#0A0C10` (`11.38:1` WCAG AAA) split transit bus sign!
@@ -169,6 +171,25 @@ em.pa-announcement, .pa-announcement {
     font-style: normal;
     font-weight: 600;
     text-indent: 0 !important;
+}
+
+/* `<shout>` & `<caps>`: Screen-Reader-Friendly Capitals
+ * The book text is written in normal sentence case ("No! Stop!"), and `text-transform:
+ * uppercase` only changes how the letters LOOK ("NO! STOP!"), exactly like Bootstrap's
+ * `.text-uppercase` utility. Screen readers read the real sentence-case words, so they
+ * never spell a shouted word out letter by letter or mistake it for an acronym.
+ * - `.text-shout` = a character yelling: capitals plus extra weight.
+ * - `.text-caps`  = signs, screens, and system alerts: capitals only.
+ * `letter-spacing` adds a hair of air between capitals so they stay easy to read. */
+.text-shout {
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.text-caps {
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
 }
 
 /* ==========================================================================

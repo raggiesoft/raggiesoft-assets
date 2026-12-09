@@ -2845,3 +2845,25 @@ html:not([data-reading-flow="scroll"]) .rs-paged-columns .bottom-nav-container {
 
 
 
+
+/* ==========================================================================
+ * Screen-Reader-Friendly Capitals (`<shout>` -> `.text-shout`, `<caps>` -> `.text-caps`)
+ * ==========================================================================
+ * Book text is written in normal sentence case ("No! Stop!"); `text-transform:
+ * uppercase` only changes how the letters LOOK ("NO! STOP!"), like Bootstrap's
+ * `.text-uppercase`. Screen readers read the real words, so they never spell a
+ * shouted word out letter by letter. Mirrors the same rules in `03-typography.css`
+ * (web) so the desktop Book Reader, which loads THIS file from its offline cache,
+ * draws them identically.
+ *   - `.text-shout` = a character yelling: capitals plus extra weight.
+ *   - `.text-caps`  = signs, screens, and system alerts: capitals only. */
+.text-shout {
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.text-caps {
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
