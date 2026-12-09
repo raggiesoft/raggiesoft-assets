@@ -15,23 +15,23 @@
         "epub": "24.7 MB",
         "pdf": "23.1 MB",
         "text_epub": "119 KB",
-        "text_pdf": "338 KB",
+        "text_pdf": "339 KB",
         "package_7z": "99 KB",
-        "epub_bytes": 25849126,
-        "pdf_bytes": 24198923,
-        "text_epub_bytes": 121750,
-        "text_pdf_bytes": 346231,
-        "package_7z_bytes": 100865
+        "epub_bytes": 25849545,
+        "pdf_bytes": 24199983,
+        "text_epub_bytes": 122184,
+        "text_pdf_bytes": 347284,
+        "package_7z_bytes": 101250
     },
     "illustration_count": 28,
     "word_stats": {
-        "story_word_count": 47616,
-        "lore_word_count": 33475,
-        "combined_word_count": 81091,
-        "story_page_count": 173,
+        "story_word_count": 47794,
+        "lore_word_count": 33468,
+        "combined_word_count": 81262,
+        "story_page_count": 174,
         "combined_page_count": 295,
         "reading_hours": 3.2,
-        "reading_minutes": 190,
+        "reading_minutes": 191,
         "novel_equivalent": 0.5,
         "scale_category": "Compact Novel",
         "scale_badge": "Compact Novel",
@@ -463,7 +463,7 @@
             "era_title": "Book 2: The Albemarle Sanctuary",
             "era_url": "/raggiesoft-books/books/crimson-node/book-2-the-albemarle-sanctuary",
             "illustration_count": 8,
-            "word_count": 9387,
+            "word_count": 9565,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -500,14 +500,14 @@
                     "chap_title": "Chapter 2: The Red Pointing Stick \u2013 December 18\u201320, 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999",
                     "illustration_count": 2,
-                    "word_count": 3772,
+                    "word_count": 3921,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "What We Want to Do With Our Lives & Fifty-Four Seconds of Scratch Tape",
                             "file_path": "e002/c002/p001.md",
                             "url": "/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape",
-                            "word_count": 3772,
+                            "word_count": 3921,
                             "reading_minutes": 16,
                             "date": "1999-12-18",
                             "start_time": "16:15",
@@ -534,14 +534,14 @@
                     "chap_title": "Chapter 3: Scratch Pads & Candidate Takes \u2013 Winter Break 1999\u20132000",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-2-the-albemarle-sanctuary/chapter-3-scratch-pads-candidate-takes-winter-break-1999-2000",
                     "illustration_count": 5,
-                    "word_count": 3915,
+                    "word_count": 3944,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Crossed-Out Bridges, Metronomes & Candidate Take Four",
                             "file_path": "e002/c003/p001.md",
                             "url": "/crimson-node/book-2-the-albemarle-sanctuary/chapter-3-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four",
-                            "word_count": 3915,
+                            "word_count": 3944,
                             "reading_minutes": 16,
                             "date": "1999-12-28",
                             "start_time": "19:45",
@@ -578,5 +578,5 @@
             ]
         }
     ],
-    "content_revision": "038fb466fa1e"
+    "content_revision": "72b43c27800d"
 }
