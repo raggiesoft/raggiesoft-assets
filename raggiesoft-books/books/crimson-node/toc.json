@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "23.5 MB",
-        "pdf": "22.1 MB",
-        "text_epub": "109 KB",
-        "text_pdf": "309 KB",
-        "package_7z": "90 KB",
-        "epub_bytes": 24643062,
-        "pdf_bytes": 23224971,
-        "text_epub_bytes": 111568,
-        "text_pdf_bytes": 316822,
-        "package_7z_bytes": 91833
+        "epub": "24.7 MB",
+        "pdf": "23.1 MB",
+        "text_epub": "119 KB",
+        "text_pdf": "338 KB",
+        "package_7z": "99 KB",
+        "epub_bytes": 25849126,
+        "pdf_bytes": 24198923,
+        "text_epub_bytes": 121750,
+        "text_pdf_bytes": 346231,
+        "package_7z_bytes": 100865
     },
-    "illustration_count": 22,
+    "illustration_count": 28,
     "word_stats": {
-        "story_word_count": 43409,
+        "story_word_count": 47616,
         "lore_word_count": 33475,
-        "combined_word_count": 76884,
-        "story_page_count": 158,
-        "combined_page_count": 280,
-        "reading_hours": 2.9,
-        "reading_minutes": 174,
+        "combined_word_count": 81091,
+        "story_page_count": 173,
+        "combined_page_count": 295,
+        "reading_hours": 3.2,
+        "reading_minutes": 190,
         "novel_equivalent": 0.5,
         "scale_category": "Compact Novel",
         "scale_badge": "Compact Novel",
         "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
         "era_count": 2,
-        "chapter_count": 13,
-        "part_count": 16,
-        "illustration_count": 22,
+        "chapter_count": 14,
+        "part_count": 17,
+        "illustration_count": 28,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -462,8 +462,8 @@
             "era_num": 2,
             "era_title": "Book 2: The Albemarle Sanctuary",
             "era_url": "/raggiesoft-books/books/crimson-node/book-2-the-albemarle-sanctuary",
-            "illustration_count": 2,
-            "word_count": 5180,
+            "illustration_count": 8,
+            "word_count": 9387,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -499,34 +499,84 @@
                     "chap_num": 2,
                     "chap_title": "Chapter 2: The Red Pointing Stick \u2013 December 18\u201320, 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999",
-                    "illustration_count": 1,
-                    "word_count": 3480,
+                    "illustration_count": 2,
+                    "word_count": 3772,
                     "parts": [
                         {
                             "part_num": 1,
-                            "part_title": "What We Want to Do With Our Lives, The Flight Path & Syntax Error",
+                            "part_title": "What We Want to Do With Our Lives & Fifty-Four Seconds of Scratch Tape",
                             "file_path": "e002/c002/p001.md",
-                            "url": "/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-the-flight-path-syntax-error",
-                            "word_count": 3480,
-                            "reading_minutes": 14,
+                            "url": "/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape",
+                            "word_count": 3772,
+                            "reading_minutes": 16,
                             "date": "1999-12-18",
                             "start_time": "16:15",
                             "location": "The Kids House Living Room & Attached Garage, Northern Albemarle County, Virginia",
                             "excerpt": "Cold Piedmont sleet ticked softly against the closed wooden blinds of the living room while eight steaming mugs of hot chocolate cooled on coasters around the perimeter of the navy gymnastic mat. For the first\u2026",
                             "image": "/raggiesoft-books/images/scenes/crimson-node/e002-c002-p001-courtney-pitches-syntax-error-garage.jpg",
-                            "image_alt": "Inside the newly moving-blanket-lined Kids House garage at the foot of the custom wooden kitchen-to-garage wheelchair ramp in December 1999, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her handwritten spiral lyric notebook as she pitches singing The Illusion: Syntax Error to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her rescued analog keyboards and dark bass, Rachel Miller in her green plaid flannel behind her unpacked dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly.",
+                            "image_alt": "Inside the newly moving-blanket-lined Kids House garage at the foot of the custom wooden kitchen-to-garage wheelchair ramp in December 1999, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her college-ruled spiral notebook of rough crossed-out notes as she pitches writing and singing a song about their April\u2013May high school crash to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her rescued analog keyboards and dark bass, Rachel Miller in her green plaid flannel behind her unpacked dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly.",
                             "images": [
                                 {
                                     "src": "/raggiesoft-books/images/scenes/crimson-node/e002-c002-p001-courtney-pitches-syntax-error-garage.jpg",
-                                    "alt": "Inside the newly moving-blanket-lined Kids House garage at the foot of the custom wooden kitchen-to-garage wheelchair ramp in December 1999, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her handwritten spiral lyric notebook as she pitches singing The Illusion: Syntax Error to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her rescued analog keyboards and dark bass, Rachel Miller in her green plaid flannel behind her unpacked dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly."
+                                    "alt": "Inside the newly moving-blanket-lined Kids House garage at the foot of the custom wooden kitchen-to-garage wheelchair ramp in December 1999, eighteen-year-old Courtney Evans stands beside the center condenser microphone holding open her college-ruled spiral notebook of rough crossed-out notes as she pitches writing and singing a song about their April\u2013May high school crash to grinning eighteen-year-old Matt Miller at his Vanguard LogicPad mixing desk, while Shiloh Brooks on her wooden stool with her crimson electric guitar, Jessica Brooks beside her rescued analog keyboards and dark bass, Rachel Miller in her green plaid flannel behind her unpacked dark-red drum kit, and six-foot-four Sarah Miller at the top of the ramp listen warmly."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/syntax-error-00-crimson-node-intro.jpg",
+                                    "alt": "Parked at the oak garage worktable beside his eight-channel analog mixer, eighteen-year-old Matt Miller in a dark heather crew-neck cotton t-shirt focuses intently on his angled black Vanguard LogicPad screen while resting his right index finger squarely on the glowing red pointing stick at the center of his keyboard."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 2
+                        }
+                    ]
+                },
+                {
+                    "chap_num": 3,
+                    "chap_title": "Chapter 3: Scratch Pads & Candidate Takes \u2013 Winter Break 1999\u20132000",
+                    "chap_url": "/raggiesoft-books/books/crimson-node/book-2-the-albemarle-sanctuary/chapter-3-scratch-pads-candidate-takes-winter-break-1999-2000",
+                    "illustration_count": 5,
+                    "word_count": 3915,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Crossed-Out Bridges, Metronomes & Candidate Take Four",
+                            "file_path": "e002/c003/p001.md",
+                            "url": "/crimson-node/book-2-the-albemarle-sanctuary/chapter-3-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four",
+                            "word_count": 3915,
+                            "reading_minutes": 16,
+                            "date": "1999-12-28",
+                            "start_time": "19:45",
+                            "location": "The Kids House Attached Garage & Living Room, Northern Albemarle County, Virginia",
+                            "excerpt": "A steady electronic woodblock pulse\u2014tick, tock, tick, tock at sixty-four beats per minute, exactly half of real song tempo\u2014clicked softly out of Matt's desktop speakers while eraser shavings curled across three\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/syntax-error-02a-courtney-vocal-booth-chorus.jpg",
+                            "image_alt": "Inside the moving-blanket-lined Kids House garage at the base of the wooden wheelchair ramp, Courtney Evans grips the condenser microphone stand with both hands while practicing her diaphragm-backed chorus across Matt Miller's Vanguard LogicPad mixing desk as six-foot-four Sarah Miller watches warmly from the top of the ramp.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/syntax-error-02a-courtney-vocal-booth-chorus.jpg",
+                                    "alt": "Inside the moving-blanket-lined Kids House garage at the base of the wooden wheelchair ramp, Courtney Evans grips the condenser microphone stand with both hands while practicing her diaphragm-backed chorus across Matt Miller's Vanguard LogicPad mixing desk as six-foot-four Sarah Miller watches warmly from the top of the ramp."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/syntax-error-05c-courtney-firewall-bridge-scream.jpg",
+                                    "alt": "Under cool ice-blue and crimson garage clamp lights, Courtney Evans leans into the nylon pop filter tearing out of the half-time firewall whisper into a full-throated rock cry while Rachel Miller crashes the drum cymbals behind her and Matt Miller and Shiloh Brooks lock in beside the mixing desk."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/syntax-error-06a-shiloh-guitar-solo.jpg",
+                                    "alt": "Seated on her armless wooden studio stool three feet from a grinning Matt Miller in his manual wheelchair, Shiloh Brooks closes her eyes and plays her practiced twenty-eight-second guitar solo on her unbranded crimson electric guitar."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
+                                    "alt": "Locked into Candidate Take Four inside the Kids House garage studio, Matt Miller drives the session from his red pointing stick surrounded by Courtney Evans belting into the studio microphone, Shiloh Brooks on her wooden stool playing crimson electric guitar, Jessica Brooks on four-string electric bass beside her two-tier analog keyboards, and Rachel Miller behind her dark-red drum kit."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/syntax-error-07-kodiak-living-room-sanctuary.jpg",
+                                    "alt": "Late on Saturday evening, January 8, 2000 upstairs in the warm lamp-lit Kids House living room, Matt Miller relaxes out of his parked manual wheelchair on the dark-navy gymnastic mat and patchwork quilt with Siberian Husky Kodiak resting across his lap while Courtney Evans in plaid sleep pants, Shiloh Brooks, and Sarah Miller holding a warm mug listen back to their Candidate A reference CD-R."
+                                }
+                            ],
+                            "image_count": 5
                         }
                     ]
                 }
             ]
         }
     ],
-    "content_revision": "1ff69260ac3a"
+    "content_revision": "038fb466fa1e"
 }
