@@ -1,18 +1,18 @@
-# `1-04-the-illusion-safe-mode` — *The Illusion: Syntax Error*
+# `1-04-the-illusion-syntax-error` — *The Illusion: Syntax Error*
 
 * **Artist:** Crimson Node
 * **Album:** *Crimson Node* (`2002-crimson-node`)
 * **Disc / Track:** Disc 1, Track 04
 * **Genre:** 1980s Pop & Rock / Synth-Prog
 * **ISRC:** `QT6J52643489` • **Duration:** `4:42`
-* **Master WAV Vault Path:** `studio/the-illusion-safe-mode.wav`
+* **Master WAV Vault Path:** `studio/the-illusion-syntax-error.wav`
 * **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**)
 
 ---
 
 ## I. Suno Generation Settings
 
-* **Generation Mode:** **Standard Suno Generation** *(or **Cover Mode at `75%` Audio Influence** when creating a remix, live arrangement, or alternate take from `studio/the-illusion-safe-mode.wav`)*
+* **Generation Mode:** **Standard Suno Generation** *(or **Cover Mode at `75%` Audio Influence** when creating a remix, live arrangement, or alternate take from `studio/the-illusion-syntax-error.wav`)*
 * **Style Influence:** **`90%`**
 * **Weirdness:** **`0%`**
 

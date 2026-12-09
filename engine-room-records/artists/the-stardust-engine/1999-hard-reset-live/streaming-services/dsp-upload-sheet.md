@@ -12,7 +12,7 @@
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Arena Rock / Progressive Synth-Rock`
 * **In-Universe Release Date:** `1999-11-20`
-* **Real-World DSP Release Date:** `TBD`
+* **Real-World DSP Release Date:** `2026-11-01`
 * **Album UPC / GTIN-12:** `None (Use Distributor-Assigned UPC)`
 * **3000×3000 Cover Art File:** `streaming-services/album-art/album-art.jpg`
 * **Songwriter / Lyricist (Real Human Name):** `Michael P. Ragsdale`

@@ -6,7 +6,7 @@
 * **ID3 / Vorbis Tagged Title:** One of the Girls
 * **Primary Artist:** Crimson Node
 * **Genre:** 1980s Pop & Rock / Synth-Prog
-* **Real-World DSP Release Date:** 2026-10-26
+* **Real-World DSP Release Date:** 2026-12-08
 * **Already got an ISRC code? (US ISRC Prefix QTAHP):** QT6J52643495
 
 **DistroKid Store Selection Policy (EXCLUDE ANTI-AI STORES):**

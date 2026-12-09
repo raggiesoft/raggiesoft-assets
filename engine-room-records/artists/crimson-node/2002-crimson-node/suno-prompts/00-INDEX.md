@@ -7,7 +7,7 @@
 - **Track 01:** [`1-01-the-flight-path.md`](./1-01-the-flight-path.md) — *The Flight Path*
 - **Track 02:** [`1-02-crimson-node.md`](./1-02-crimson-node.md) — *Crimson Node*
 - **Track 03:** [`1-03-player-two.md`](./1-03-player-two.md) — *Player Two*
-- **Track 04:** [`1-04-the-illusion-safe-mode.md`](./1-04-the-illusion-safe-mode.md) — *The Illusion: Syntax Error*
+- **Track 04:** [`1-04-the-illusion-syntax-error.md`](./1-04-the-illusion-syntax-error.md) — *The Illusion: Syntax Error*
 - **Track 05:** [`1-05-the-weighted-blankets.md`](./1-05-the-weighted-blankets.md) — *The Weighted Blankets*
 - **Track 06:** [`1-06-quality-of-service.md`](./1-06-quality-of-service.md) — *Quality of Service*
 - **Track 07:** [`1-07-terminal-state.md`](./1-07-terminal-state.md) — *Terminal State*
@@ -18,4 +18,4 @@
 - **Track 12:** [`1-12-the-ejection-honey-chicken.md`](./1-12-the-ejection-honey-chicken.md) — *The Ejection: Honey Chicken*
 - **Track 13:** [`1-13-the-vivarium.md`](./1-13-the-vivarium.md) — *The Vivarium*
 - **Track 14:** [`1-14-the-clearance-protocol.md`](./1-14-the-clearance-protocol.md) — *The Clearance Protocol*
-- **Track 15:** [`1-15-the-gymnastics-mat.md`](./1-15-the-gymnastics-mat.md) — *Safe Mode: The Gymnastic Mat*
+- **Track 15:** [`1-15-safe-mode-the-gymnastic-mat.md`](./1-15-safe-mode-the-gymnastic-mat.md) — *Safe Mode: The Gymnastic Mat*

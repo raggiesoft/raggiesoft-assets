@@ -61,8 +61,8 @@
 * **ISRC:** QT6J52643489
 * **Duration:** 4:42 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/crimson-node/2002-crimson-node/vault/wav/1-04-the-illusion-safe-mode.wav` (✅ Ready)
-* **Clean DSP Lyrics:** `streaming-services/lyrics/1-04-the-illusion-safe-mode.txt`
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/crimson-node/2002-crimson-node/vault/wav/1-04-the-illusion-syntax-error.wav` (✅ Ready)
+* **Clean DSP Lyrics:** `streaming-services/lyrics/1-04-the-illusion-syntax-error.txt`
 
 5. The Weighted Blankets
 * **Name:** The Weighted Blankets
@@ -171,5 +171,5 @@
 * **ISRC:** QT6J52643500
 * **Duration:** 4:59 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/crimson-node/2002-crimson-node/vault/wav/1-15-the-gymnastics-mat.wav` (✅ Ready)
-* **Clean DSP Lyrics:** `streaming-services/lyrics/1-15-the-gymnastics-mat.txt`
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/crimson-node/2002-crimson-node/vault/wav/1-15-safe-mode-the-gymnastic-mat.wav` (✅ Ready)
+* **Clean DSP Lyrics:** `streaming-services/lyrics/1-15-safe-mode-the-gymnastic-mat.txt`

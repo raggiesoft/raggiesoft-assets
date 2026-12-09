@@ -12,7 +12,7 @@
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Symphonic Rock / Rock Opera / Holiday`
 * **In-Universe Release Date:** `2007-11-13`
-* **Real-World DSP Release Date:** `TBD`
+* **Real-World DSP Release Date:** `2026-10-16`
 * **Album UPC / GTIN-12:** `None (Use Distributor-Assigned UPC)`
 * **3000×3000 Cover Art File:** `streaming-services/album-art/album-art.jpg`
 * **Songwriter / Lyricist (Real Human Name):** `Michael P. Ragsdale`

@@ -1,10 +1,10 @@
 
 # The Paper Wall - Master Discography & Lore
-Compiled on: 11-10-2026 09:46:04 AM
+Compiled on: 12-08-2026 10:33:17 PM
 
 # Guiding Stars (2000)
 * **Narrative Era:** 2000
-* **Real-World DSP Release:** 2026-11-10
+* **Real-World DSP Release:** 2026-12-08
 
 ## Chasing the Sun
 # Chasing the Sun
@@ -116,25 +116,11 @@ And I will never let you go
 **STYLE:**
 A sincere and heartfelt 80s power ballad with a mid-tempo 80 BPM, The music should have warm synthesizer pads, a clean and melodic electric guitar, and a powerful but heartfelt drum performance with gated reverb, The mood is one of profound, platonic love and absolute trust, capturing Leo's feelings for his best friend, Olivia, during their senior year of high school (Exclude: ‑Pop, ‑Funk, ‑Acoustic, ‑Folk, ‑Orchestral)
 ## The Boy Inside
-### Lore
-
-A fierce, protective power ballad from Olivia's perspective, seeing Leo's true brilliance beyond his disability.
+### Lore This track acts as Olivia's direct response to Leo, taking the form of a deeply emotional, piano-driven 80s power ballad. Sung from her perspective, the song is a fierce declaration of unconditional platonic love. It highlights her role as his protector and her ability to see his true, brilliant self, completely bypassing the physical limitations that the rest of the world fixates on.
 
 ### Lyrics
 
-\# The Boy Inside
-
-
-
-\*\*LORE NOTE:\*\* This track acts as Olivia's direct response to Leo, taking the form of a deeply emotional, piano-driven 80s power ballad. Sung from her perspective, the song is a fierce declaration of unconditional platonic love. It highlights her role as his protector and her ability to see his true, brilliant self, completely bypassing the physical limitations that the rest of the world fixates on.
-
-
-
-\*\*LYRICS:\*\*
-
-
-
-\[Verse 1]
+[Verse 1]
 
 They saw a chair, they saw a screen
 
@@ -152,9 +138,7 @@ They saw the shell, I saw the pearl
 
 Alone against a noisy world
 
-
-
-\[Chorus]
+[Chorus]
 
 'Cause I don't see the boy they see
 
@@ -172,9 +156,7 @@ They'll never know, they'll never find
 
 The brilliant, beautiful boy inside
 
-
-
-\[Verse 2]
+[Verse 2]
 
 And when I'm with you in the night
 
@@ -192,9 +174,7 @@ Is built on trust, so pure and deep
 
 A solemn, silent vow to keep
 
-
-
-\[Chorus]
+[Chorus]
 
 'Cause I don't see the boy they see
 
@@ -211,7 +191,6 @@ A fortress that will never yield
 They'll never know, they'll never find
 
 The brilliant, beautiful boy inside
-
 
 ## The DeMarco Decree
 ### Lore
@@ -599,7 +578,7 @@ With your loving, steady hand!
 A mid-tempo, heartfelt 80s rock anthem with a strong New Wave influence, around 120 BPM, The music should be melodic and driving, featuring a prominent, catchy synthesizer riff, a clean chorus-effect electric guitar, and a steady, powerful drum machine beat, The mood is one of profound gratitude and a sense of quiet strength, a tribute to an older sister who built a safe home, (Exclude: ‑Pop, ‑Funk, ‑Acoustic, ‑Folk, ‑Orchestral)
 # Static & Silence, Book 1: The Long Road West (2001)
 * **Narrative Era:** 2001
-* **Real-World DSP Release:** 2026-11-10
+* **Real-World DSP Release:** 2026-12-08
 
 ## Nineteen and Invincible
 ### Lore
@@ -1311,7 +1290,7 @@ This is the "Death of the Voice." The crash is followed by a long, dead silence,
 (The track ends with the heavy, final sound of a door slamming and the *click* of a deadbolt sliding home.)
 # Static & Silence, Book 2: The Journey Home (2001)
 * **Narrative Era:** 2001
-* **Real-World DSP Release:** 2026-11-10
+* **Real-World DSP Release:** 2026-12-08
 
 ## Curbstone, 4 AM
 ### Lore
@@ -2184,7 +2163,7 @@ For you...
 (Final sustained chord, resolving perfectly into silence)
 # The Eleventh Child, Book 1: System.Crash (2003)
 * **Narrative Era:** 2003
-* **Real-World DSP Release:** 2026-11-10
+* **Real-World DSP Release:** 2026-12-08
 
 ## 1996 (An Extension of Me)
 # 1996 (An Extension of Me)
@@ -3479,7 +3458,7 @@ Dismissed!
 With prejudice!
 # The Eleventh Child, Book 2: System.Restore (2003)
 * **Narrative Era:** 2003
-* **Real-World DSP Release:** 2026-11-10
+* **Real-World DSP Release:** 2026-12-08
 
 ## The New Normal (6:00 AM)
 # The New Normal (6:00 AM)

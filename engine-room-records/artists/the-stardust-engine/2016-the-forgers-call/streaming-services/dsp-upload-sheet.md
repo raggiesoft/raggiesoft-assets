@@ -12,7 +12,7 @@
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `1980s Stadium Hard Rock / Melodic AOR / 1986–2016 CPI & Blacksburg Archival Anthology`
 * **In-Universe Release Date:** `2016-10-15`
-* **Real-World DSP Release Date:** `TBD`
+* **Real-World DSP Release Date:** `2026-10-27`
 * **Album UPC / GTIN-12:** `None (Use Distributor-Assigned UPC)`
 * **3000×3000 Cover Art File:** `streaming-services/album-art/album-art.jpg`
 * **Songwriter / Lyricist (Real Human Name):** `Michael P. Ragsdale`

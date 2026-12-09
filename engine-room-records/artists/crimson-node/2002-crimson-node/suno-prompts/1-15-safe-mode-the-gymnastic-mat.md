@@ -1,18 +1,18 @@
-# `1-15-the-gymnastics-mat` — *Safe Mode: The Gymnastic Mat*
+# `1-15-safe-mode-the-gymnastic-mat` — *Safe Mode: The Gymnastic Mat*
 
 * **Artist:** Crimson Node
 * **Album:** *Crimson Node* (`2002-crimson-node`)
 * **Disc / Track:** Disc 1, Track 15
 * **Genre:** 1980s Pop & Rock / Synth-Prog
 * **ISRC:** `QT6J52643500` • **Duration:** `4:59`
-* **Master WAV Vault Path:** `studio/the-gymnastics-mat.wav`
+* **Master WAV Vault Path:** `studio/safe-mode-the-gymnastic-mat.wav`
 * **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**)
 
 ---
 
 ## I. Suno Generation Settings
 
-* **Generation Mode:** **Standard Suno Generation** *(or **Cover Mode at `75%` Audio Influence** when creating a remix, live arrangement, or alternate take from `studio/the-gymnastics-mat.wav`)*
+* **Generation Mode:** **Standard Suno Generation** *(or **Cover Mode at `75%` Audio Influence** when creating a remix, live arrangement, or alternate take from `studio/safe-mode-the-gymnastic-mat.wav`)*
 * **Style Influence:** **`90%`**
 * **Weirdness:** **`0%`**
 

@@ -1,13 +1,13 @@
-# Safe Mode: The Gymnastic Mat - DistroKid Quick-Copy Sheet
+# The Illusion: Syntax Error - DistroKid Quick-Copy Sheet
 
 ## 1. Distributor Upload Form Data
-* **Track Title (Name):** Safe Mode: The Gymnastic Mat
+* **Track Title (Name):** The Illusion: Syntax Error
 * **Version:** None (Leave Blank on DSP)
-* **ID3 / Vorbis Tagged Title:** Safe Mode: The Gymnastic Mat
+* **ID3 / Vorbis Tagged Title:** The Illusion: Syntax Error
 * **Primary Artist:** Crimson Node
 * **Genre:** 1980s Pop & Rock / Synth-Prog
-* **Real-World DSP Release Date:** 2026-10-26
-* **Already got an ISRC code? (US ISRC Prefix QTAHP):** QT6J52643500
+* **Real-World DSP Release Date:** 2026-12-08
+* **Already got an ISRC code? (US ISRC Prefix QTAHP):** QT6J52643489
 
 **DistroKid Store Selection Policy (EXCLUDE ANTI-AI STORES):**
 * [ ] **Tidal:** **UNCHECK / DO NOT DELIVER** *(Catalog pulled Nov 25, 2026 ahead of Dec 9, 2026 AI ban)*
@@ -33,13 +33,13 @@
 * **Musician / Producer:** AI-Generated (Vocals & Instrumentation)
 
 ## 3. Internal Catalog Information
-* **Engine Room ID:** ERR-006-2002-115
-* **ISRC:** QT6J52643500
+* **Engine Room ID:** ERR-006-2002-104
+* **ISRC:** QT6J52643489
 * **US ISRC Agency Registrant:** Michael Ragsdale (Registrant ID: 185611 • Prefix: QTAHP • dsp.operations@engineroom-records.com)
 * **Album UPC / GTIN-12:** 700978540606
-* **Track Length:** 4:59
+* **Track Length:** 4:42
 * **Fictional Narrative Release Date:** 2002-09-18
-* **Master File Located At:** ../../vault/wav/1-15-the-gymnastics-mat.wav
+* **Master File Located At:** ../../vault/wav/1-04-the-illusion-syntax-error.wav
 
 ## 4. Rights, Tri-License Architecture & Clearances
 * **Commercial Rights:** 100% cleared via commercial-tier Suno Premium.

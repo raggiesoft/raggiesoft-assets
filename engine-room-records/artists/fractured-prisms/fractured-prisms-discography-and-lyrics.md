@@ -1,6 +1,6 @@
 
 # Fractured Prisms - Master Discography & Lore
-Compiled on: 11-10-2026 09:45:26 AM
+Compiled on: 12-08-2026 10:32:59 PM
 
 # Carnaby Street (1983)
 * **Narrative Era:** 1983
@@ -903,7 +903,7 @@ Hold the line.
 
 # Live at Independence Stadium (1985) [LiveAlbum]
 * **Narrative Era:** 1985
-* **Real-World DSP Release:** 2026-11-10
+* **Real-World DSP Release:** 2026-10-16
 
 ## The Hollow Square (Live at Independence Stadium)
 ### Lore
