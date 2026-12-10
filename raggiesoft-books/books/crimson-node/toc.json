@@ -17,21 +17,21 @@
         "text_epub": "129 KB",
         "text_pdf": "365 KB",
         "package_7z": "106 KB",
-        "epub_bytes": 25859344,
-        "pdf_bytes": 24226794,
-        "text_epub_bytes": 131979,
-        "text_pdf_bytes": 374041,
-        "package_7z_bytes": 108887
+        "epub_bytes": 25859094,
+        "pdf_bytes": 24226145,
+        "text_epub_bytes": 131743,
+        "text_pdf_bytes": 373370,
+        "package_7z_bytes": 108590
     },
     "illustration_count": 28,
     "word_stats": {
-        "story_word_count": 52388,
+        "story_word_count": 52252,
         "lore_word_count": 37381,
-        "combined_word_count": 89769,
-        "story_page_count": 191,
+        "combined_word_count": 89633,
+        "story_page_count": 190,
         "combined_page_count": 326,
         "reading_hours": 3.5,
-        "reading_minutes": 210,
+        "reading_minutes": 209,
         "novel_equivalent": 0.6,
         "scale_category": "Compact Novel",
         "scale_badge": "Compact Novel",
@@ -49,7 +49,7 @@
             "era_title": "Book 1: The Illusion",
             "era_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion",
             "illustration_count": 20,
-            "word_count": 42823,
+            "word_count": 42687,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -86,14 +86,14 @@
                     "chap_title": "Chapter 2: The Core Ecosystem \u2013 Friday, April 30, 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999",
                     "illustration_count": 2,
-                    "word_count": 2743,
+                    "word_count": 2728,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Commons & The Fallout",
                             "file_path": "e001/c002/p001.md",
                             "url": "/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999/the-commons-the-fallout",
-                            "word_count": 2743,
+                            "word_count": 2728,
                             "reading_minutes": 11,
                             "date": "1999-04-30",
                             "start_time": "07:15",
@@ -246,14 +246,14 @@
                     "chap_title": "Chapter 6: The Senior Prom \u2013 May 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999",
                     "illustration_count": 6,
-                    "word_count": 13442,
+                    "word_count": 13321,
                     "parts": [
                         {
                             "part_num": 1,
-                            "part_title": "Part 1: The Request & The Assault",
+                            "part_title": "Part 1: The Request & The Sealed Envelope",
                             "file_path": "e001/c006/p001.md",
-                            "url": "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-assault",
-                            "word_count": 9471,
+                            "url": "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope",
+                            "word_count": 9350,
                             "reading_minutes": 38,
                             "date": "1999-05-14",
                             "start_time": "15:30",
@@ -268,7 +268,7 @@
                                 },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-ballroom-spotlight-before-halt.jpg",
-                                    "alt": "Inside the chandelier-lit Crystal Affairs Banquet Hall ballroom at 10:30 PM on May 15, 1999\u2014seconds before the interruption and before any crown is reached\u2014smiling Matt Miller propels his manual wheelchair across the polished hardwood into a warm golden spotlight toward Courtney Evans standing frozen under a second spotlight while applauding Northwood High seniors and Sarah Miller watch from the perimeter."
+                                    "alt": "Inside the chandelier-lit Crystal Affairs Banquet Hall ballroom at 10:30 PM on May 15, 1999, smiling Matt Miller propels his manual wheelchair across the polished hardwood into a warm golden spotlight toward Courtney Evans standing under a second spotlight while applauding Northwood High seniors and Sarah Miller watch from the perimeter."
                                 },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-ballroom-wheelchair-halt-shock.jpg",
@@ -578,5 +578,5 @@
             ]
         }
     ],
-    "content_revision": "907f9baa5486"
+    "content_revision": "80cd0fc9ce96"
 }
