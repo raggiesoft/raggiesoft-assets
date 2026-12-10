@@ -14,24 +14,24 @@
     "ebook_sizes": {
         "epub": "24.7 MB",
         "pdf": "23.1 MB",
-        "text_epub": "127 KB",
-        "text_pdf": "361 KB",
-        "package_7z": "105 KB",
-        "epub_bytes": 25857897,
-        "pdf_bytes": 24223005,
-        "text_epub_bytes": 130499,
-        "text_pdf_bytes": 370013,
-        "package_7z_bytes": 107730
+        "text_epub": "129 KB",
+        "text_pdf": "365 KB",
+        "package_7z": "106 KB",
+        "epub_bytes": 25859344,
+        "pdf_bytes": 24226794,
+        "text_epub_bytes": 131979,
+        "text_pdf_bytes": 374041,
+        "package_7z_bytes": 108887
     },
     "illustration_count": 28,
     "word_stats": {
-        "story_word_count": 51672,
-        "lore_word_count": 37120,
-        "combined_word_count": 88792,
-        "story_page_count": 188,
-        "combined_page_count": 323,
-        "reading_hours": 3.4,
-        "reading_minutes": 207,
+        "story_word_count": 52388,
+        "lore_word_count": 37381,
+        "combined_word_count": 89769,
+        "story_page_count": 191,
+        "combined_page_count": 326,
+        "reading_hours": 3.5,
+        "reading_minutes": 210,
         "novel_equivalent": 0.6,
         "scale_category": "Compact Novel",
         "scale_badge": "Compact Novel",
@@ -49,7 +49,7 @@
             "era_title": "Book 1: The Illusion",
             "era_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion",
             "illustration_count": 20,
-            "word_count": 42107,
+            "word_count": 42823,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -246,15 +246,15 @@
                     "chap_title": "Chapter 6: The Senior Prom \u2013 May 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999",
                     "illustration_count": 6,
-                    "word_count": 12795,
+                    "word_count": 13442,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Request & The Assault",
                             "file_path": "e001/c006/p001.md",
                             "url": "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-assault",
-                            "word_count": 8924,
-                            "reading_minutes": 36,
+                            "word_count": 9471,
+                            "reading_minutes": 38,
                             "date": "1999-05-14",
                             "start_time": "15:30",
                             "location": "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
@@ -282,7 +282,7 @@
                             "part_title": "Part 2: The Aftermath",
                             "file_path": "e001/c006/p002.md",
                             "url": "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath",
-                            "word_count": 3871,
+                            "word_count": 3971,
                             "reading_minutes": 16,
                             "date": "1999-05-15",
                             "start_time": "22:35",
@@ -364,14 +364,14 @@
                     "chap_title": "Chapter 9: Senior Honors Night \u2013 June 2\u20133, 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999",
                     "illustration_count": 2,
-                    "word_count": 3053,
+                    "word_count": 3122,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Fitting & Eighty-Two T-Shirts",
                             "file_path": "e001/c009/p001.md",
                             "url": "/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts",
-                            "word_count": 3053,
+                            "word_count": 3122,
                             "reading_minutes": 13,
                             "date": "1999-06-02",
                             "start_time": "16:30",
@@ -578,5 +578,5 @@
             ]
         }
     ],
-    "content_revision": "834741c8bce1"
+    "content_revision": "907f9baa5486"
 }
