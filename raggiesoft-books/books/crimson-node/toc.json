@@ -14,24 +14,24 @@
     "ebook_sizes": {
         "epub": "24.7 MB",
         "pdf": "23.1 MB",
-        "text_epub": "124 KB",
-        "text_pdf": "353 KB",
-        "package_7z": "103 KB",
-        "epub_bytes": 25854908,
-        "pdf_bytes": 24213951,
-        "text_epub_bytes": 127487,
-        "text_pdf_bytes": 361796,
-        "package_7z_bytes": 105404
+        "text_epub": "127 KB",
+        "text_pdf": "361 KB",
+        "package_7z": "105 KB",
+        "epub_bytes": 25857897,
+        "pdf_bytes": 24223005,
+        "text_epub_bytes": 130499,
+        "text_pdf_bytes": 370013,
+        "package_7z_bytes": 107730
     },
     "illustration_count": 28,
     "word_stats": {
-        "story_word_count": 50193,
-        "lore_word_count": 33468,
-        "combined_word_count": 83661,
-        "story_page_count": 183,
-        "combined_page_count": 304,
-        "reading_hours": 3.3,
-        "reading_minutes": 201,
+        "story_word_count": 51672,
+        "lore_word_count": 37120,
+        "combined_word_count": 88792,
+        "story_page_count": 188,
+        "combined_page_count": 323,
+        "reading_hours": 3.4,
+        "reading_minutes": 207,
         "novel_equivalent": 0.6,
         "scale_category": "Compact Novel",
         "scale_badge": "Compact Novel",
@@ -49,7 +49,7 @@
             "era_title": "Book 1: The Illusion",
             "era_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion",
             "illustration_count": 20,
-            "word_count": 40628,
+            "word_count": 42107,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -86,14 +86,14 @@
                     "chap_title": "Chapter 2: The Core Ecosystem \u2013 Friday, April 30, 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999",
                     "illustration_count": 2,
-                    "word_count": 2679,
+                    "word_count": 2743,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Commons & The Fallout",
                             "file_path": "e001/c002/p001.md",
                             "url": "/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999/the-commons-the-fallout",
-                            "word_count": 2679,
+                            "word_count": 2743,
                             "reading_minutes": 11,
                             "date": "1999-04-30",
                             "start_time": "07:15",
@@ -246,15 +246,15 @@
                     "chap_title": "Chapter 6: The Senior Prom \u2013 May 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999",
                     "illustration_count": 6,
-                    "word_count": 11380,
+                    "word_count": 12795,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Request & The Assault",
                             "file_path": "e001/c006/p001.md",
                             "url": "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-assault",
-                            "word_count": 7893,
-                            "reading_minutes": 32,
+                            "word_count": 8924,
+                            "reading_minutes": 36,
                             "date": "1999-05-14",
                             "start_time": "15:30",
                             "location": "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
@@ -282,8 +282,8 @@
                             "part_title": "Part 2: The Aftermath",
                             "file_path": "e001/c006/p002.md",
                             "url": "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath",
-                            "word_count": 3487,
-                            "reading_minutes": 14,
+                            "word_count": 3871,
+                            "reading_minutes": 16,
                             "date": "1999-05-15",
                             "start_time": "22:35",
                             "location": "Crystal Affairs Banquet Hall & Miller Residence, Virginia Beach, Virginia",
@@ -578,5 +578,5 @@
             ]
         }
     ],
-    "content_revision": "ecb029733f9e"
+    "content_revision": "834741c8bce1"
 }
