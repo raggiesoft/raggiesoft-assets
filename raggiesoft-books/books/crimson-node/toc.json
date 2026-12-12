@@ -12,22 +12,22 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "24.7 MB",
-        "pdf": "23.1 MB",
+        "epub": "24.9 MB",
+        "pdf": "23.2 MB",
         "text_epub": "129 KB",
         "text_pdf": "365 KB",
         "package_7z": "106 KB",
-        "epub_bytes": 25859094,
-        "pdf_bytes": 24226145,
+        "epub_bytes": 26144855,
+        "pdf_bytes": 24350188,
         "text_epub_bytes": 131743,
-        "text_pdf_bytes": 373370,
-        "package_7z_bytes": 108590
+        "text_pdf_bytes": 373419,
+        "package_7z_bytes": 108812
     },
-    "illustration_count": 28,
+    "illustration_count": 29,
     "word_stats": {
-        "story_word_count": 52252,
+        "story_word_count": 52251,
         "lore_word_count": 37381,
-        "combined_word_count": 89633,
+        "combined_word_count": 89632,
         "story_page_count": 190,
         "combined_page_count": 326,
         "reading_hours": 3.5,
@@ -39,7 +39,7 @@
         "era_count": 2,
         "chapter_count": 14,
         "part_count": 17,
-        "illustration_count": 28,
+        "illustration_count": 29,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -48,8 +48,8 @@
             "era_num": 1,
             "era_title": "Book 1: The Illusion",
             "era_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion",
-            "illustration_count": 20,
-            "word_count": 42687,
+            "illustration_count": 21,
+            "word_count": 42686,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -245,23 +245,27 @@
                     "chap_num": 6,
                     "chap_title": "Chapter 6: The Senior Prom \u2013 May 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999",
-                    "illustration_count": 6,
-                    "word_count": 13321,
+                    "illustration_count": 7,
+                    "word_count": 13320,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Request & The Sealed Envelope",
                             "file_path": "e001/c006/p001.md",
                             "url": "/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope",
-                            "word_count": 9350,
+                            "word_count": 9349,
                             "reading_minutes": 38,
                             "date": "1999-05-14",
                             "start_time": "15:30",
                             "location": "Northwood High School, Chesapeake Bay Mall, Evans Residence & Crystal Affairs Banquet Hall, Virginia Beach, Virginia",
                             "excerpt": "The afternoon sun cast long, angular shadows across the linoleum floor of the main office. Inside Principal Bernard\u2019s office, the atmosphere was heavy with unspoken tension. The hum of the air conditioner\u2026",
-                            "image": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg",
-                            "image_alt": "Inside the sunlit Evans living room in Virginia Beach on May 15, 1999 before leaving for Senior Prom, eighteen-year-old Matt Miller in a black tuxedo and bow tie beams up from his manual wheelchair while holding hands with Courtney Evans in her modest slate-blue satin prom gown as six-foot-four sister Sarah Miller smiles behind his chair and Valerie Evans snaps a 35mm film photo from the archway.",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-bernard-office-second-chance.jpg",
+                            "image_alt": "Inside Principal Bernard Morgan's wood-paneled Northwood High School office at 3:30 PM on Friday, May 14, 1999, eighteen-year-old Matt Miller in a heather-gray cotton t-shirt and jeans sits upright in his manual wheelchair behind his unbranded matte-black laptop looking earnestly across the walnut desk at sympathetic Principal Bernard Morgan while paraprofessional Arthur Vance stands quietly in the background.",
                             "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-bernard-office-second-chance.jpg",
+                                    "alt": "Inside Principal Bernard Morgan's wood-paneled Northwood High School office at 3:30 PM on Friday, May 14, 1999, eighteen-year-old Matt Miller in a heather-gray cotton t-shirt and jeans sits upright in his manual wheelchair behind his unbranded matte-black laptop looking earnestly across the walnut desk at sympathetic Principal Bernard Morgan while paraprofessional Arthur Vance stands quietly in the background."
+                                },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg",
                                     "alt": "Inside the sunlit Evans living room in Virginia Beach on May 15, 1999 before leaving for Senior Prom, eighteen-year-old Matt Miller in a black tuxedo and bow tie beams up from his manual wheelchair while holding hands with Courtney Evans in her modest slate-blue satin prom gown as six-foot-four sister Sarah Miller smiles behind his chair and Valerie Evans snaps a 35mm film photo from the archway."
@@ -275,7 +279,7 @@
                                     "alt": "Seconds later under the glaring Crystal Affairs spotlight, stern dark-suited District Risk Manager Richard Sterling steps behind Matt Miller's manual wheelchair and grips both rear push handles to haul the chair to a sudden stop while barking an order over his shoulder\u2014jolting Matt's radiant smile into wide-eyed, bewildered hurt and confusion as Courtney presses both hands over her mouth in horror across the hardwood and six-foot-four Sarah Miller strides sharply forward from the back edge."
                                 }
                             ],
-                            "image_count": 3
+                            "image_count": 4
                         },
                         {
                             "part_num": 2,
@@ -578,5 +582,5 @@
             ]
         }
     ],
-    "content_revision": "80cd0fc9ce96"
+    "content_revision": "cef25541d7bc"
 }
