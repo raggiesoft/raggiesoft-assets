@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "5.3 KB",
-        "pdf": "3.7 KB",
-        "text_epub": "5.3 KB",
-        "text_pdf": "3.7 KB",
-        "package_7z": "3.3 KB",
-        "epub_bytes": 5454,
-        "pdf_bytes": 3838,
-        "text_epub_bytes": 5457,
-        "text_pdf_bytes": 3838,
-        "package_7z_bytes": 3358
+        "epub": "611 KB",
+        "pdf": "378 KB",
+        "text_epub": "47 KB",
+        "text_pdf": "139 KB",
+        "package_7z": "38 KB",
+        "epub_bytes": 625978,
+        "pdf_bytes": 386717,
+        "text_epub_bytes": 47629,
+        "text_pdf_bytes": 142003,
+        "package_7z_bytes": 39124
     },
-    "illustration_count": 0,
+    "illustration_count": 2,
     "word_stats": {
-        "story_word_count": 0,
+        "story_word_count": 13637,
         "lore_word_count": 287,
-        "combined_word_count": 287,
-        "story_page_count": 0,
-        "combined_page_count": 1,
-        "reading_hours": 0,
-        "reading_minutes": 0,
-        "novel_equivalent": 0,
-        "scale_category": "Lore & Outline Archive",
-        "scale_badge": "Lore & Outline",
-        "benchmark_note": "In-development series outline & canonical lore treatment",
+        "combined_word_count": 13924,
+        "story_page_count": 50,
+        "combined_page_count": 51,
+        "reading_hours": 0.9,
+        "reading_minutes": 55,
+        "novel_equivalent": 0.15,
+        "scale_category": "Short Fiction & Novelette",
+        "scale_badge": "Short Fiction",
+        "benchmark_note": "Short story / novelette companion (< 17,500 words)",
         "era_count": 5,
         "chapter_count": 20,
-        "part_count": 0,
-        "illustration_count": 0,
+        "part_count": 6,
+        "illustration_count": 2,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -48,24 +48,74 @@
             "era_num": 1,
             "era_title": "Episode 1: Two Houses in Kempsville",
             "era_url": "/raggiesoft-books/books/pieralta/episode-1-two-houses-in-kempsville",
-            "illustration_count": 0,
-            "word_count": 0,
+            "illustration_count": 1,
+            "word_count": 6874,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Clip Four and Clip Seven",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-1-two-houses-in-kempsville/clip-four-and-clip-seven",
-                    "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "illustration_count": 1,
+                    "word_count": 2806,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Sixty Feet of Daylight",
+                            "file_path": "e001/c001/p001.md",
+                            "url": "/pieralta/episode-1-two-houses-in-kempsville/clip-four-and-clip-seven/sixty-feet-of-daylight",
+                            "word_count": 2806,
+                            "reading_minutes": 12,
+                            "date": "1994-11-12",
+                            "start_time": "14:15",
+                            "location": "Kempsville, Virginia Beach, Virginia",
+                            "excerpt": "The quadruple-speed CD-ROM drive inside Uncle Paul's beige desktop tower spun up with a hollow turbine whirr, and grainy stone battlements unfolded across the fifteen-inch glass monitor. \"Hold on, don't click\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e001-c001-p001-siegecraft-ii-rainy-saturday.jpg",
+                            "image_alt": "On a rainy November 1994 Saturday afternoon in a wood-paneled Virginia Beach den, Ben Brown in his matte-charcoal manual wheelchair and birthday-twin cousin Lucy Lawson in her burgundy rigid manual wheelchair sit wheel-to-wheel before a beige desktop CRT monitor angled away from the camera, while cousins Maggie and Grace lean in pointing excitedly at the screen.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e001-c001-p001-siegecraft-ii-rainy-saturday.jpg",
+                                    "alt": "On a rainy November 1994 Saturday afternoon in a wood-paneled Virginia Beach den, Ben Brown in his matte-charcoal manual wheelchair and birthday-twin cousin Lucy Lawson in her burgundy rigid manual wheelchair sit wheel-to-wheel before a beige desktop CRT monitor angled away from the camera, while cousins Maggie and Grace lean in pointing excitedly at the screen."
+                                }
+                            ],
+                            "image_count": 1
+                        }
+                    ]
                 },
                 {
                     "chap_num": 2,
                     "chap_title": "The Easy A",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-1-two-houses-in-kempsville/the-easy-a",
                     "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "word_count": 4068,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Part 1: Fourth-Period French",
+                            "file_path": "e001/c002/p001.md",
+                            "url": "/pieralta/episode-1-two-houses-in-kempsville/the-easy-a/part-1-fourth-period-french",
+                            "word_count": 1907,
+                            "reading_minutes": 8,
+                            "date": "1997-09-04",
+                            "start_time": "11:10",
+                            "location": "Room 204, Morrison Middle School, Virginia Beach, Virginia",
+                            "excerpt": "Room 204 at Morrison Middle School smelled of chalk dust, fresh floor wax, and humid September heat slipping past the courtyard aluminum blinds. Because Morrison offered only a single section of introductory\u2026"
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: Educator to Educator",
+                            "file_path": "e001/c002/p002.md",
+                            "url": "/pieralta/episode-1-two-houses-in-kempsville/the-easy-a/part-2-educator-to-educator",
+                            "word_count": 2161,
+                            "reading_minutes": 9,
+                            "date": "1997-10-16",
+                            "start_time": "18:45",
+                            "location": "Morrison Middle School & The Thibault Kitchen, Virginia Beach, Virginia",
+                            "excerpt": "The hallway outside Room 204 hummed softly under fluorescent evening tubes as parents in windbreakers and office suits traded fifteen-minute conference slots along the painted cinderblock corridor. Inside the\u2026",
+                            "backstage": [
+                                "books/pieralta/sherbrooke-to-paris-the-thibault-bilingual-lexicon"
+                            ]
+                        }
+                    ]
                 }
             ]
         },
@@ -73,32 +123,80 @@
             "era_num": 2,
             "era_title": "Episode 2: The Ninety-Six-Euro Scam",
             "era_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam",
-            "illustration_count": 0,
-            "word_count": 0,
+            "illustration_count": 1,
+            "word_count": 6763,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "The Shred Sunday Stack",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack",
                     "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "word_count": 2025,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Ninety-Six Euros and Forty Cents",
+                            "file_path": "e002/c001/p001.md",
+                            "url": "/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack/ninety-six-euros-and-forty-cents",
+                            "word_count": 2025,
+                            "reading_minutes": 9,
+                            "date": "2003-03-16",
+                            "start_time": "18:50",
+                            "location": "Kempsville, Virginia Beach, Virginia",
+                            "excerpt": "The wire mesh basket beside Uncle Paul's hallway telephone stand only ever held three things: credit-card balance transfers, expired ValueMart vendor circulars, and whatever junk mail Uncle Marty had tossed\u2026"
+                        }
+                    ]
                 },
                 {
                     "chap_num": 2,
                     "chap_title": "Two Columns on WritePad",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/two-columns-on-writepad",
                     "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "word_count": 2410,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "The 1912 Pocket Compass",
+                            "file_path": "e002/c002/p001.md",
+                            "url": "/pieralta/episode-2-the-ninety-six-euro-scam/two-columns-on-writepad/the-1912-pocket-compass",
+                            "word_count": 2410,
+                            "reading_minutes": 10,
+                            "date": "2003-03-16",
+                            "start_time": "20:10",
+                            "location": "The Lawson Den & The Thibault Kitchen, Kempsville, Virginia Beach, Virginia",
+                            "excerpt": "By eight-ten, Ben's evening nutrition line was flushed, capped, and tucked cleanly away beneath his hoodie, and the oak coffee table looked like an archival crime lab. Grace had pulled the telephone cord across\u2026"
+                        }
+                    ]
                 },
                 {
                     "chap_num": 3,
                     "chap_title": "Clip Seven",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/clip-seven",
-                    "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "illustration_count": 1,
+                    "word_count": 2328,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "What Belongs to You",
+                            "file_path": "e002/c003/p001.md",
+                            "url": "/pieralta/episode-2-the-ninety-six-euro-scam/clip-seven/what-belongs-to-you",
+                            "word_count": 2328,
+                            "reading_minutes": 10,
+                            "date": "2003-03-17",
+                            "start_time": "21:45",
+                            "location": "Kempsville, Virginia Beach, Virginia",
+                            "excerpt": "Uncle Vic never raised his voice when somebody tried to pull a dirty trick in probate court; he just took off his wristwatch, set it square beside his legal pad, and got very, very quiet. By nine forty-five on\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e002-c003-p001-maggie-bedside-clip-seven.jpg",
+                            "image_alt": "Inside Ben's warm lamp-lit Virginia Beach bedroom in March 2003, Ben sits in his matte-charcoal manual wheelchair with his blank-backed matte-black laptop and open game booklet angled toward him on his lap tray while birthday-twin Lucy sits wheel-to-wheel beside him resting a steady hand on his forearm and older cousin Maggie sits on the plaid bedspread leaning in at his eye level.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e002-c003-p001-maggie-bedside-clip-seven.jpg",
+                                    "alt": "Inside Ben's warm lamp-lit Virginia Beach bedroom in March 2003, Ben sits in his matte-charcoal manual wheelchair with his blank-backed matte-black laptop and open game booklet angled toward him on his lap tray while birthday-twin Lucy sits wheel-to-wheel beside him resting a steady hand on his forearm and older cousin Maggie sits on the plaid bedspread leaning in at his eye level."
+                                }
+                            ],
+                            "image_count": 1
+                        }
+                    ]
                 },
                 {
                     "chap_num": 4,
@@ -250,5 +348,5 @@
             ]
         }
     ],
-    "content_revision": "abc5f794184e"
+    "content_revision": "ab1b41c989f6"
 }

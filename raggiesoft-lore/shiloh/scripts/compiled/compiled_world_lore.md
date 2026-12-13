@@ -2373,7 +2373,7 @@ status: active
 ---
 
 *   **Identities:** Elise Pelletier (Right Side) & Elodie Pelletier (Left Side)
-*   **Physiology:** Dicephalic parapagus twins (Two distinct minds sharing a single physical chassis)
+*   **Physiology:** French-Canadian identical twins (Two distinct minds sharing a single physical chassis)
 *   **Gender:** Female 
 *   **Heritage:** French-Canadian
 *   **Affiliation:** Charlottesville Community College (CCC) & *The* University of the Piedmont (UP)
@@ -36334,7 +36334,7 @@ status: canonical
 
 Recorded entirely in the heavily modified, sound-dampened Garage Studio of the Kids House, *Crimson Node* is the self-titled debut album of the family's collaborative 1980s pop/rock project. 
 *   **The Two-Year Polish:** Following their signing with Engine Room Records in Fall 2000, the band did not rush the release. Matt and Shiloh formally transferred their credits to *The* University of the Piedmont (UP) that same semester. The album was meticulously finished over the next two years as they navigated their new collegiate environment.
-*   **The Pelletier Additions (`Clearances #2 & #3`):** During a UP Astronomy lab, Matt and Shiloh were paired with dicephalic twins Elise and Elodie Pelletier. Slowly earning Sarah and Shiloh's grueling vetting to become **only the second and third non-family members after Courtney Evans** granted full solo clearance with Matt, the twins were invited into the garage studio alongside Courtney and the cousins. The safety and joy of this expanded inner circle directly inspired the back half of the album, resulting in tracks like *The Clearance Protocol* and *The Vivarium*.
+*   **The Pelletier Additions (`Clearances #2 & #3`):** During a UP Astronomy lab, Matt and Shiloh were paired with French-Canadian identical twins Elise and Elodie Pelletier. Slowly earning Sarah and Shiloh's grueling vetting to become **only the second and third non-family members after Courtney Evans** granted full solo clearance with Matt, the twins were invited into the garage studio alongside Courtney and the cousins. The safety and joy of this expanded inner circle directly inspired the back half of the album, resulting in tracks like *The Clearance Protocol* and *The Vivarium*.
 
 *   **The Rivalry Factor:** The O'Connells and Wrights (founders of Engine Room Records and CPI alumni) despised the arrogant "Rahoo" culture of UP. When they realized Matt and the cousins were producing massive, heavy rock music right in UP's backyard—and actively attending classes there—they were thrilled to fund a rogue acoustic insurgency in the middle of enemy territory.
 

@@ -12,24 +12,24 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "30.4 MB",
-        "pdf": "25.8 MB",
+        "epub": "30.1 MB",
+        "pdf": "25.6 MB",
         "text_epub": "211 KB",
         "text_pdf": "579 KB",
         "package_7z": "168 KB",
-        "epub_bytes": 31870487,
-        "pdf_bytes": 27033408,
-        "text_epub_bytes": 215993,
-        "text_pdf_bytes": 592919,
-        "package_7z_bytes": 172425
+        "epub_bytes": 31529096,
+        "pdf_bytes": 26883821,
+        "text_epub_bytes": 215868,
+        "text_pdf_bytes": 592566,
+        "package_7z_bytes": 172152
     },
-    "illustration_count": 46,
+    "illustration_count": 45,
     "word_stats": {
-        "story_word_count": 82811,
-        "lore_word_count": 37672,
-        "combined_word_count": 120483,
+        "story_word_count": 82808,
+        "lore_word_count": 37380,
+        "combined_word_count": 120188,
         "story_page_count": 301,
-        "combined_page_count": 438,
+        "combined_page_count": 437,
         "reading_hours": 5.5,
         "reading_minutes": 331,
         "novel_equivalent": 0.9,
@@ -39,7 +39,7 @@
         "era_count": 4,
         "chapter_count": 28,
         "part_count": 31,
-        "illustration_count": 46,
+        "illustration_count": 45,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -876,8 +876,8 @@
             "era_num": 4,
             "era_title": "Book 4: Safe Mode & Forever",
             "era_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever",
-            "illustration_count": 5,
-            "word_count": 8524,
+            "illustration_count": 4,
+            "word_count": 8521,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -913,29 +913,20 @@
                     "chap_num": 2,
                     "chap_title": "Chapter 2: Clearances Two and Three \u2013 2001 to Spring 2002",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever/chapter-2-clearances-two-and-three-2001-to-spring-2002",
-                    "illustration_count": 1,
-                    "word_count": 1370,
+                    "illustration_count": 0,
+                    "word_count": 1363,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Astronomy Lab, Dual Profiles & The Clearance Protocol",
                             "file_path": "e004/c002/p001.md",
                             "url": "/crimson-node/book-4-safe-mode-forever/chapter-2-clearances-two-and-three-2001-to-spring-2002/astronomy-lab-dual-profiles-the-clearance-protocol",
-                            "word_count": 1370,
+                            "word_count": 1363,
                             "reading_minutes": 6,
                             "date": "2002-03-23",
                             "start_time": "15:10",
                             "location": "The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia",
-                            "excerpt": "Inside Room 204 of the Gilmer Observational Astronomy wing at The University of the Piedmont, twenty-year-old Matt Miller immediately noticed two things about his and Shiloh's newly assigned lab partners at the\u2026",
-                            "image": "/raggiesoft-books/images/scenes/crimson-node/e004-c002-p001-pelletier-twins-clearance-protocol-garage.jpg",
-                            "image_alt": "On Saturday afternoon, March 23, 2002 inside the moving-blanket-lined Albemarle County Kids House garage studio, French-Canadian dicephalic parapagus twins Elise and Elodie Pelletier\u2014two distinct heads sharing one female torso in a custom wide-scooped earth-tone knit cardigan and tailored denim, Elodie on the left at her natural outward tilt and Elise on the right smiling warmly\u2014sing a joyful duet into a studio condenser microphone beside Courtney and Emily while grinning twenty-year-old producer Matt Miller conducts from his wheelchair laptop desk alongside Shiloh on crimson guitar, Jessica on synths, and Rachel on drums.",
-                            "images": [
-                                {
-                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e004-c002-p001-pelletier-twins-clearance-protocol-garage.jpg",
-                                    "alt": "On Saturday afternoon, March 23, 2002 inside the moving-blanket-lined Albemarle County Kids House garage studio, French-Canadian dicephalic parapagus twins Elise and Elodie Pelletier\u2014two distinct heads sharing one female torso in a custom wide-scooped earth-tone knit cardigan and tailored denim, Elodie on the left at her natural outward tilt and Elise on the right smiling warmly\u2014sing a joyful duet into a studio condenser microphone beside Courtney and Emily while grinning twenty-year-old producer Matt Miller conducts from his wheelchair laptop desk alongside Shiloh on crimson guitar, Jessica on synths, and Rachel on drums."
-                                }
-                            ],
-                            "image_count": 1
+                            "excerpt": "Inside Room 204 of the Gilmer Observational Astronomy wing at The University of the Piedmont, twenty-year-old Matt Miller immediately noticed two things about his and Shiloh's newly assigned lab partners at the\u2026"
                         }
                     ]
                 },
@@ -1004,14 +995,14 @@
                     "chap_title": "Chapter 5: Cotton, Clover & Forever \u2013 Saturday, September 25, 2004",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever/chapter-5-cotton-clover-forever-saturday-september-25-2004",
                     "illustration_count": 1,
-                    "word_count": 2169,
+                    "word_count": 2173,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Zero Collars, Two Rings & The Commitment Ceremony",
                             "file_path": "e004/c005/p001.md",
                             "url": "/crimson-node/book-4-safe-mode-forever/chapter-5-cotton-clover-forever-saturday-september-25-2004/zero-collars-two-rings-the-commitment-ceremony",
-                            "word_count": 2169,
+                            "word_count": 2173,
                             "reading_minutes": 9,
                             "date": "2004-09-25",
                             "start_time": "15:30",
@@ -1032,5 +1023,5 @@
             ]
         }
     ],
-    "content_revision": "ba733a633983"
+    "content_revision": "fdedff852f74"
 }

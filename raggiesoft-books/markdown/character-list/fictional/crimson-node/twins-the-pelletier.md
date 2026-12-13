@@ -6,9 +6,9 @@ name: The Pelletier Twins
     <div class="row mb-5">
         <div class="col-12">
             <h1 class="display-4 fw-bold text-uppercase brand-font" style="letter-spacing: 2px;">
-                ELISE & ELODIE <span class="opacity-75">PELLETIER</span>
+                ELISE &amp; ELODIE <span class="opacity-75">PELLETIER</span>
             </h1>
-            <h4 class="text-muted text-uppercase" style="letter-spacing: 1px;">Guest Vocals / Honorary Flock / Life Partners</h4>
+            <h4 class="text-muted text-uppercase" style="letter-spacing: 1px;">Guest Vocal Duet / Honorary Flock / Clearances #2 &amp; #3</h4>
             <hr class="mt-4 mb-0 border-secondary">
         </div>
     </div>
@@ -16,44 +16,39 @@ name: The Pelletier Twins
     <div class="row">
         <!-- Quick Stats Sidebar Area -->
         <div class="col-lg-4 mb-4 mb-lg-0">
-            <!-- Portrait Image -->
-        <a href="https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/characters/ccc/pelletier/elise-elodie-pelletier.jpg" target="_blank" class="d-block mb-4">
-            <img src="https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/thumbnails/ccc/pelletier/elise-elodie-pelletier-thumb.jpg" alt="Portrait of Elise and Elodie Pelletier" class="img-fluid rounded shadow-sm  w-100">
-        </a>
-
-            <!-- Elodie's Card (Left Side) -->
-            <div class="card border-0 shadow-sm mb-4" style="border-top: 5px solid var(--bs-primary);">
-                <div class="card-body bg-body-tertiary">
-                    <h5 class="fw-bold mb-3 text-uppercase border-bottom pb-2">Elodie Pelletier (Left Side)</h5>
-                    <ul class="list-unstyled mb-0 small" style="line-height: 1.8;">
-                        <li><strong>Compound Role:</strong> The Husky Diplomat</li>
-                        <li><strong>Physical Baseline:</strong> Primary spinal curvature (Outward tilt)</li>
-                        <li><strong>Tactical Specialty:</strong> Cross-species debates</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Elise's Card (Right Side) -->
+            <!-- Elise's Card -->
             <div class="card border-0 shadow-sm mb-4" style="border-top: 5px solid var(--bs-info);">
                 <div class="card-body bg-body-tertiary">
-                    <h5 class="fw-bold mb-3 text-uppercase border-bottom pb-2">Elise Pelletier (Right Side)</h5>
+                    <h5 class="fw-bold mb-3 text-uppercase border-bottom pb-2">Elise Pelletier (Clearance #2)</h5>
                     <ul class="list-unstyled mb-0 small" style="line-height: 1.8;">
                         <li><strong>Compound Role:</strong> The Safe Variable</li>
-                        <li><strong>Milestone:</strong> First physical contact post-DTS</li>
+                        <li><strong>Twin Dynamic:</strong> Older identical twin (right-handed, hair half-back)</li>
                         <li><strong>Tactical Specialty:</strong> Holding space without pity</li>
                     </ul>
                 </div>
             </div>
 
-            <!-- Anatomical Reality Card -->
+            <!-- Elodie's Card -->
+            <div class="card border-0 shadow-sm mb-4" style="border-top: 5px solid var(--bs-primary);">
+                <div class="card-body bg-body-tertiary">
+                    <h5 class="fw-bold mb-3 text-uppercase border-bottom pb-2">Elodie Pelletier (Clearance #3)</h5>
+                    <ul class="list-unstyled mb-0 small" style="line-height: 1.8;">
+                        <li><strong>Compound Role:</strong> The Husky Diplomat</li>
+                        <li><strong>Twin Dynamic:</strong> Younger mirror-image twin (left-handed, hair worn loose)</li>
+                        <li><strong>Tactical Specialty:</strong> Cross-species debates with Echo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Heritage & Sanctuary Card -->
             <div class="card border-0 shadow-sm" style="border-top: 5px solid var(--bs-secondary);">
                 <div class="card-body bg-body-tertiary">
-                    <h5 class="fw-bold mb-3 text-uppercase border-bottom pb-2">Anatomical Reality</h5>
+                    <h5 class="fw-bold mb-3 text-uppercase border-bottom pb-2">Twin &amp; Sanctuary Profile</h5>
                     <ul class="list-unstyled mb-0 small" style="line-height: 1.8;">
-                        <li><strong>Classification:</strong> Parapagus Tetrapus</li>
-                        <li><strong>The Inner Pair:</strong> Two vestigial inner legs (tripodes) terminating below the knee</li>
-                        <li><strong>Dietary Law:</strong> Synchronized meals to manage merged intestinal checkpoint</li>
-                        <li><strong>The Denim Dilemma:</strong> Requires custom tailoring to reconstruct for four legs</li>
+                        <li><strong>Heritage:</strong> French-Canadian (Montreal roots)</li>
+                        <li><strong>Physiology:</strong> Standard identical twins (mirror-image handedness)</li>
+                        <li><strong>Campus Home:</strong> <em>The</em> University of the Piedmont (Astronomy Lab)</li>
+                        <li><strong>Communication Habit:</strong> Out-loud Verbal Consensus around Matt's chair</li>
                     </ul>
                 </div>
             </div>
@@ -62,33 +57,30 @@ name: The Pelletier Twins
         <!-- Main Biography Content -->
         <div class="col-lg-8">
             <div class="mb-5">
-                <h3 class="h4 fw-bold border-bottom pb-2 mb-3 text-body-emphasis">The System Patch & Biological Reality</h3>
+                <h3 class="h4 fw-bold border-bottom pb-2 mb-3 text-body-emphasis">French-Canadian Roots &amp; The Verbal Consensus</h3>
                 <p class="text-body-secondary">
-                    Elise and Elodie are dicephalic parapagus twins, operating as two completely independent legal and psychological entities sharing a single physical chassis. To accommodate Matt's deeply logical, systems-oriented brain and his need for predictable inputs, the twins navigate their environment using a strict "Verbal Consensus Protocol." Before taking any physical action regarding Matt, they explicitly voice their agreement to one another, providing a flawless auditory cue that a transition is happening. To Matt, the twins serve as a perfectly executed "system patch," successfully overwriting the corrupted memory sectors left behind by past sudden departures in his life.
+                    French-Canadian identical twin sisters from a close-knit Montreal family, Elise and Elodie Pelletier entered Matt Miller and Shiloh Brooks's orbit as lab partners in Observational Astronomy at <em>The</em> University of the Piedmont. Having grown up coordinating chores and lab equipment aloud, both sisters naturally practice an explicit "Verbal Consensus Protocol" around Matt's manual wheelchair—voicing every physical transition aloud to each other before moving equipment or stepping back in unison during clinical adjustments. To Matt's logical processor, those predictable auditory cues served as a clean system patch overwriting the sting of past silent departures.
                 </p>
             </div>
 
             <div class="mb-5">
-                <h3 class="h4 fw-bold border-bottom pb-2 mb-3 text-body-emphasis">The Husky Diplomat & The Safe Variable</h3>
+                <h3 class="h4 fw-bold border-bottom pb-2 mb-3 text-body-emphasis">The Safe Variable &amp; The Husky Diplomat</h3>
                 <p class="text-body-secondary">
-                    The twins earned their unprecedented clearance through a grueling, silent vetting process overseen by the matriarchs of the compound. Elise proved her resilience at the Charlottesville Community College cafeteria, providing a safe, grounding energy completely devoid of performative pity. Following the catastrophic "Unhandled Exception" at the Downtown Transit Station, Elise became the very first non-family member granted clearance to break Matt's physical perimeter, providing the steady anchor that proved the outside world could still be safe.
-                </p>
-                <p class="text-body-secondary">
-                    Meanwhile, Elodie injected a joyful, unbothered lightness into the ecosystem. She effortlessly bypassed traditional living room furniture to jointly claim a spot on the heavy-duty foam gymnastic mat alongside the Husky pack. Embracing Elodie's natural outward head tilt, Echo the Husky fully accepted her into the ranks, allowing Elodie to frequently engage in mock-serious, cross-species debates with the vocal dog.
+                    Across months of patient vetting overseen by Sarah and Shiloh, Elise radiated calm, ego-free grounding energy at campus lunch tables, while Elodie kicked off her canvas sneakers inside the Kids House to claim a spot on the wall-to-wall living-room gymnastic mat—where seventy-five-pound Kodiak draped himself across both sisters' legs and Elodie held mock-serious Montreal logic debates with Echo the Husky.
                 </p>
             </div>
 
             <div class="mb-5">
-                <h3 class="h4 fw-bold border-bottom pb-2 mb-3 text-body-emphasis">The Three-Ring Consensus</h3>
+                <h3 class="h4 fw-bold border-bottom pb-2 mb-3 text-body-emphasis">Clearances #2 &amp; #3: Honorary Sisters</h3>
                 <p class="text-body-secondary">
-                    As the only non-family females to completely bypass Sarah's zero-tolerance firewall, Elise and Elodie were granted unrestricted inner-circle status. Because Matt is legally incapacitated and unable to sign a marriage license, they bypassed bureaucratic paperwork to become his permanent, chosen life partners. During their formal commitment ceremony, they executed the "Three-Ring Consensus": Matt placed a ring on Elise's right hand and Elodie's left hand, while the twins coordinated to place a ring on his finger. Their first dance bypassed traditional footwork entirely, operating instead as a sustained, rhythmic deep-pressure hug at eye level with his manual wheelchair.
+                    After Courtney Evans earned Clearance #1 as Matt's lifelong partner and Kids House resident, Elise and Elodie became only the second and third non-family members in history to pass Sarah's zero-tolerance firewall for unrestricted solo inner-circle trust—mastering Matt's two-finger wrist double-tap rule and standing beside the family through every milestone from their 2002 album release to Matt and Courtney's autumn 2004 Commitment Ceremony.
                 </p>
             </div>
 
             <div class="mb-4">
                 <h3 class="h4 fw-bold border-bottom pb-2 mb-3 text-body-emphasis">16-Bit Stadium Rock</h3>
                 <p class="text-body-secondary mb-0">
-                    To officially immortalize their hard-earned status in the flock, Matt and the family invited Elise and Elodie into the garage studio. Providing soaring, powerhouse guest vocals on the triumphant 1980s arena rock track <em>The Clearance Protocol</em>, the twins helped bridge the gap between an exclusive family support network and a successfully integrated external partnership. Blending perfectly with the track's driving 16-bit retro synthesizers, their duet stands as a permanent celebration of passing the final test and being written into the sanctuary's code.
+                    Invited down into the Kids House Garage Studio in March 2002, Elise and Elodie stood shoulder-to-shoulder at twin studio microphones to record soaring guest duet vocals over 1980s stadium guitars and retro 16-bit console synthesizers on Track 14, <em>The Clearance Protocol</em>.
                 </p>
             </div>
         </div>
