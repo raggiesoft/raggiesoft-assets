@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "30.1 MB",
-        "pdf": "25.7 MB",
-        "text_epub": "244 KB",
-        "text_pdf": "670 KB",
+        "epub": "32.5 MB",
+        "pdf": "28.1 MB",
+        "text_epub": "241 KB",
+        "text_pdf": "658 KB",
         "package_7z": "192 KB",
-        "epub_bytes": 31563119,
-        "pdf_bytes": 26977520,
-        "text_epub_bytes": 249810,
-        "text_pdf_bytes": 686233,
-        "package_7z_bytes": 196998
+        "epub_bytes": 34039852,
+        "pdf_bytes": 29454188,
+        "text_epub_bytes": 246337,
+        "text_pdf_bytes": 674178,
+        "package_7z_bytes": 196596
     },
-    "illustration_count": 45,
+    "illustration_count": 56,
     "word_stats": {
-        "story_word_count": 95113,
+        "story_word_count": 93647,
         "lore_word_count": 37434,
-        "combined_word_count": 132547,
-        "story_page_count": 346,
-        "combined_page_count": 482,
-        "reading_hours": 6.3,
-        "reading_minutes": 380,
-        "novel_equivalent": 1.1,
+        "combined_word_count": 131081,
+        "story_page_count": 341,
+        "combined_page_count": 477,
+        "reading_hours": 6.2,
+        "reading_minutes": 375,
+        "novel_equivalent": 1,
         "scale_category": "Full-Length Contemporary Novel",
         "scale_badge": "Full-Length Novel",
-        "benchmark_note": "1.1\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
+        "benchmark_note": "1.0\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
         "era_count": 4,
         "chapter_count": 33,
         "part_count": 36,
-        "illustration_count": 45,
+        "illustration_count": 56,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -48,8 +48,8 @@
             "era_num": 1,
             "era_title": "Book 1: One of the Girls",
             "era_url": "/raggiesoft-books/books/crimson-node/book-1-one-of-the-girls",
-            "illustration_count": 3,
-            "word_count": 10089,
+            "illustration_count": 7,
+            "word_count": 9649,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -85,20 +85,33 @@
                     "chap_num": 2,
                     "chap_title": "Chapter 2: Super Nova Sixteen & The Matt Test \u2013 November 1994",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-one-of-the-girls/chapter-2-super-nova-sixteen-the-matt-test-november-1994",
-                    "illustration_count": 0,
-                    "word_count": 1965,
+                    "illustration_count": 2,
+                    "word_count": 1746,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Mode-Seven Vectors, Two-Player Co-Op & The Living-Room Firewall",
                             "file_path": "e001/c002/p001.md",
                             "url": "/crimson-node/book-1-one-of-the-girls/chapter-2-super-nova-sixteen-the-matt-test-november-1994/mode-seven-vectors-two-player-co-op-the-living-room-firewall",
-                            "word_count": 1965,
-                            "reading_minutes": 8,
+                            "word_count": 1746,
+                            "reading_minutes": 7,
                             "date": "1994-11-26",
                             "start_time": "15:15",
                             "location": "Brooks Family Residence, Albemarle County, Virginia",
-                            "excerpt": "The heavy gray plastic game cartridge seated itself inside the top slot of the Super Nova 16 with a deep, authoritative mechanical thunk, and thirteen-year-old Matt Miller pushed the rigid purple power switch\u2026"
+                            "excerpt": "The heavy gray plastic game cartridge seated itself inside the top slot of the Super Nova 16 with a deep, authoritative mechanical thunk, and thirteen-year-old Matt Miller pushed the rigid purple power switch\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e001-c002-p001-super-nova-16-crt-coop-1994.jpg",
+                            "image_alt": "On a rainy Saturday afternoon in November 1994 inside the warm Brooks family living room in Albemarle County, thirteen-year-old Matt Miller smiles intently from his manual wheelchair beside thirteen-year-old birthday-twin cousin Shiloh Brooks sitting cross-legged in ankle-foot orthotics on a braided rug as both hold wired gray sixteen-bit gamepads plugged into a gray-and-purple Super Nova 16 console hooked to a heavy wood-grain twenty-seven-inch scanline CRT television showing a vibrant two-player jungle platformer level, while fourteen-year-old Jessica Brooks annotates an electronics manual in the background armchair.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c002-p001-super-nova-16-crt-coop-1994.jpg",
+                                    "alt": "On a rainy Saturday afternoon in November 1994 inside the warm Brooks family living room in Albemarle County, thirteen-year-old Matt Miller smiles intently from his manual wheelchair beside thirteen-year-old birthday-twin cousin Shiloh Brooks sitting cross-legged in ankle-foot orthotics on a braided rug as both hold wired gray sixteen-bit gamepads plugged into a gray-and-purple Super Nova 16 console hooked to a heavy wood-grain twenty-seven-inch scanline CRT television showing a vibrant two-player jungle platformer level, while fourteen-year-old Jessica Brooks annotates an electronics manual in the background armchair."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c002-p001-charlottesville-cousin-slumber-firewall-1994.jpg",
+                                    "alt": "Inside the warm lamp-lit November 1994 Brooks living room in Albemarle County, thirteen-year-old Matt Miller rests peacefully in flannel pajama pants at the center of a patchwork-quilt cousin pile flanked by fifteen-year-old Sarah Miller, thirteen-year-old Shiloh Brooks, eighteen-year-old Emily Miller holding a wooden hairbrush, and sixteen-year-old Chloe Brooks while nineteen-year-old Rachel Miller stands calmly at the foyer slate handing an awkward letterman-jacketed teenage boy his plastic soda bag back out the open rainy front door"
+                                }
+                            ],
+                            "image_count": 2
                         }
                     ]
                 },
@@ -136,20 +149,33 @@
                     "chap_num": 4,
                     "chap_title": "Chapter 4: Voltage City & The Cow-Spotted Box \u2013 August 1998",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-one-of-the-girls/chapter-4-voltage-city-the-cow-spotted-box-august-1998",
-                    "illustration_count": 0,
-                    "word_count": 2178,
+                    "illustration_count": 2,
+                    "word_count": 1957,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Corporate Surplus, The Virginia Store Anthem & Deleting the Paperclip",
                             "file_path": "e001/c004/p001.md",
                             "url": "/crimson-node/book-1-one-of-the-girls/chapter-4-voltage-city-the-cow-spotted-box-august-1998/corporate-surplus-the-virginia-store-anthem-deleting-the-paperclip",
-                            "word_count": 2178,
-                            "reading_minutes": 9,
+                            "word_count": 1957,
+                            "reading_minutes": 8,
                             "date": "1998-08-08",
                             "start_time": "10:20",
                             "location": "Miller Residence, Voltage City & Archway Country, Virginia Beach, Virginia",
-                            "excerpt": "Three turns of David Miller's socket wrench locked the quarter-inch steel clamping collar Uncle Casper had precision-milled up in Albemarle County flush onto the right tubular upright of Matt's manual\u2026"
+                            "excerpt": "Three turns of David Miller's socket wrench locked the quarter-inch steel clamping collar Uncle Casper had precision-milled up in Albemarle County flush onto the right tubular upright of Matt's manual\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e001-c004-p001-voltage-city-quantum-os98-box-1998.jpg",
+                            "image_alt": "On Saturday morning, August 8, 1998 down the alphabetical PC Software aisle of Voltage City in Virginia Beach with crimson store signage, a distant staggered wall of heavy CRT televisions, and an associate in a crimson blazer in the background, seventeen-year-old Matt Miller beams with pure wonder from his manual wheelchair cradling a thick shrink-wrapped teal-and-sky-blue cardboard retail box labeled QUANTUM OS 98 UPGRADE across his lap while his towering six-foot-eleven father David Miller smiles warmly beside him.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c004-p001-voltage-city-quantum-os98-box-1998.jpg",
+                                    "alt": "On Saturday morning, August 8, 1998 down the alphabetical PC Software aisle of Voltage City in Virginia Beach with crimson store signage, a distant staggered wall of heavy CRT televisions, and an associate in a crimson blazer in the background, seventeen-year-old Matt Miller beams with pure wonder from his manual wheelchair cradling a thick shrink-wrapped teal-and-sky-blue cardboard retail box labeled QUANTUM OS 98 UPGRADE across his lap while his towering six-foot-eleven father David Miller smiles warmly beside him."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c004-p001-cow-spotted-archway-box-and-os98-upgrade-1998.jpg",
+                                    "alt": "Inside the sunlit August 1998 Miller dining room in Virginia Beach, seventeen-year-old Matt Miller watches the blue-gradient Quantum OS 98 installation progress bar across the angled flat LCD screen of his matte-black Vanguard LogicPad mounted on its newly fabricated steel wheelchair swing-arm beside his father David Miller and the open retail software box, while nineteen-year-old Sarah Miller stands proudly beside a massive black-and-white cow-spotted Archway 2000 carton and whisper-quiet cream desktop tower"
+                                }
+                            ],
+                            "image_count": 2
                         }
                     ]
                 },
@@ -671,8 +697,8 @@
             "era_num": 3,
             "era_title": "Book 3: The Albemarle Sanctuary",
             "era_url": "/raggiesoft-books/books/crimson-node/book-3-the-albemarle-sanctuary",
-            "illustration_count": 14,
-            "word_count": 21670,
+            "illustration_count": 16,
+            "word_count": 21441,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -746,20 +772,33 @@
                     "chap_num": 3,
                     "chap_title": "Chapter 3: Two Directories on Drive A \u2013 November 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-two-directories-on-drive-a-november-1999",
-                    "illustration_count": 0,
-                    "word_count": 2763,
+                    "illustration_count": 2,
+                    "word_count": 2534,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Shared Floppies, Eleven-by-Seventeen Ledgers & Defeating the Three-File Wizard",
                             "file_path": "e003/c003/p001.md",
                             "url": "/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-two-directories-on-drive-a-november-1999/shared-floppies-eleven-by-seventeen-ledgers-defeating-the-three-file-wizard",
-                            "word_count": 2763,
-                            "reading_minutes": 12,
+                            "word_count": 2534,
+                            "reading_minutes": 11,
                             "date": "1999-11-10",
                             "start_time": "10:15",
                             "location": "Charlottesville Community College & The Kids House, Charlottesville / Albemarle County, Virginia",
-                            "excerpt": "The mechanical read head inside the beige podium tower gave two crisp, rhythmic chatters\u2014clunk-whir, clunk-whir\u2014as Professor Arthur Callahan double-clicked the three-and-a-half-inch floppy drive icon on his\u2026"
+                            "excerpt": "The mechanical read head inside the beige podium tower gave two crisp, rhythmic chatters\u2014clunk-whir, clunk-whir\u2014as Professor Arthur Callahan double-clicked the three-and-a-half-inch floppy drive icon on his\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e003-c003-p001-ccc-floppy-drive-a-epiphany-1999.jpg",
+                            "image_alt": "On Wednesday morning, November 10, 1999 inside a fluorescent-lit computer lab at Charlottesville Community College lined with beige CRT desktop workstations, older IT instructor Professor Arthur Callahan looks up with quiet realization over his bifocals from a single cobalt-blue 3.5-inch floppy disk opened on his angled podium CRT monitor\u2014displaying two separate root folders MATT and SHILOH\u2014toward eighteen-year-old Shiloh Brooks steadying her balance naturally on the push-handles of eighteen-year-old Matt Miller's manual wheelchair while oversized eleven-by-seventeen math ledger sheets rest cleanly across Matt's lap.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e003-c003-p001-ccc-floppy-drive-a-epiphany-1999.jpg",
+                                    "alt": "On Wednesday morning, November 10, 1999 inside a fluorescent-lit computer lab at Charlottesville Community College lined with beige CRT desktop workstations, older IT instructor Professor Arthur Callahan looks up with quiet realization over his bifocals from a single cobalt-blue 3.5-inch floppy disk opened on his angled podium CRT monitor\u2014displaying two separate root folders MATT and SHILOH\u2014toward eighteen-year-old Shiloh Brooks steadying her balance naturally on the push-handles of eighteen-year-old Matt Miller's manual wheelchair while oversized eleven-by-seventeen math ledger sheets rest cleanly across Matt's lap."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e003-c003-p001-novazip-single-exe-victory-1999.jpg",
+                                    "alt": "On a warm November 1999 Friday evening inside the lamp-lit Kids House living room, twenty-year-old Sarah Miller in casual gray sweatpants hands a printed NovaZip registration sheet and cobalt-blue floppy disk to a beaming eighteen-year-old Matt Miller behind his angled wheelchair-mounted Vanguard LogicPad while eighteen-year-old Courtney Evans smiles up from her University of the Piedmont history flashcards on the dark-navy gymnastic mat beside sleeping Siberian Husky Kodiak"
+                                }
+                            ],
+                            "image_count": 2
                         }
                     ]
                 },
@@ -939,8 +978,8 @@
             "era_num": 4,
             "era_title": "Book 4: Safe Mode & Forever",
             "era_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever",
-            "illustration_count": 4,
-            "word_count": 13915,
+            "illustration_count": 9,
+            "word_count": 13118,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -976,20 +1015,29 @@
                     "chap_num": 2,
                     "chap_title": "Chapter 2: Clearances Two and Three \u2013 2001 to Spring 2002",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever/chapter-2-clearances-two-and-three-2001-to-spring-2002",
-                    "illustration_count": 0,
-                    "word_count": 1626,
+                    "illustration_count": 1,
+                    "word_count": 1363,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Astronomy Lab, Dual Profiles & The Clearance Protocol",
                             "file_path": "e004/c002/p001.md",
                             "url": "/crimson-node/book-4-safe-mode-forever/chapter-2-clearances-two-and-three-2001-to-spring-2002/astronomy-lab-dual-profiles-the-clearance-protocol",
-                            "word_count": 1626,
-                            "reading_minutes": 7,
+                            "word_count": 1363,
+                            "reading_minutes": 6,
                             "date": "2002-03-23",
                             "start_time": "15:10",
                             "location": "The University of the Piedmont & The Kids House, Charlottesville / Albemarle County, Virginia",
-                            "excerpt": "Inside Room 204 of the Gilmer Observational Astronomy wing at The University of the Piedmont, twenty-year-old Matt Miller immediately noticed two things about his and Shiloh's newly assigned lab partners at the\u2026"
+                            "excerpt": "Inside Room 204 of the Gilmer Observational Astronomy wing at The University of the Piedmont, twenty-year-old Matt Miller immediately noticed two things about his and Shiloh's newly assigned lab partners at the\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e004-c002-p001-pelletier-twins-clearance-protocol-garage.jpg",
+                            "image_alt": "On Saturday afternoon, March 23, 2002 inside the moving-blanket-lined Kids House garage studio, twenty-one-year-old French-Canadian identical twin sisters Elise Pelletier in a terracotta cardigan and Elodie Pelletier in a forest-green sweater stand shoulder to shoulder as two separate identical twin women on the Oriental rug singing an exuberant two-part stadium-rock harmony into twin studio condenser microphones while twenty-year-old Matt Miller conducts joyfully from his wheelchair-mounted Vanguard LogicPad mixing desk beside Shiloh Brooks on crimson electric guitar, Jessica Brooks at her 1984 analog synth stack, Rachel Miller on dark-red drums, and Courtney Evans on backing vocals.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e004-c002-p001-pelletier-twins-clearance-protocol-garage.jpg",
+                                    "alt": "On Saturday afternoon, March 23, 2002 inside the moving-blanket-lined Kids House garage studio, twenty-one-year-old French-Canadian identical twin sisters Elise Pelletier in a terracotta cardigan and Elodie Pelletier in a forest-green sweater stand shoulder to shoulder as two separate identical twin women on the Oriental rug singing an exuberant two-part stadium-rock harmony into twin studio condenser microphones while twenty-year-old Matt Miller conducts joyfully from his wheelchair-mounted Vanguard LogicPad mixing desk beside Shiloh Brooks on crimson electric guitar, Jessica Brooks at her 1984 analog synth stack, Rachel Miller on dark-red drums, and Courtney Evans on backing vocals."
+                                }
+                            ],
+                            "image_count": 1
                         }
                     ]
                 },
@@ -1087,20 +1135,33 @@
                     "chap_num": 6,
                     "chap_title": "Chapter 6: The Ghost Hugs \u2013 October 2009 to April 2010",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever/chapter-6-the-ghost-hugs-october-2009-to-april-2010",
-                    "illustration_count": 0,
-                    "word_count": 2950,
+                    "illustration_count": 2,
+                    "word_count": 2691,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Lead Doors, Four Hours of Stillness & Richmond Honey Chicken",
                             "file_path": "e004/c006/p001.md",
                             "url": "/crimson-node/book-4-safe-mode-forever/chapter-6-the-ghost-hugs-october-2009-to-april-2010/lead-doors-four-hours-of-stillness-richmond-honey-chicken",
-                            "word_count": 2950,
-                            "reading_minutes": 12,
+                            "word_count": 2691,
+                            "reading_minutes": 11,
                             "date": "2009-10-14",
                             "start_time": "08:05",
                             "location": "UP Medical Center, The Kids House & Central Virginia University Medical Center (MCV), Charlottesville & Richmond, Virginia",
-                            "excerpt": "The heavy steel-core door of Outpatient Nuclear Medicine Suite B swung shut with a muted pneumatic seal, shutting out the distant elevator chimes of The University of the Piedmont Medical Center and leaving\u2026"
+                            "excerpt": "The heavy steel-core door of Outpatient Nuclear Medicine Suite B swung shut with a muted pneumatic seal, shutting out the distant elevator chimes of The University of the Piedmont Medical Center and leaving\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e004-c006-p001-autumn-2009-mat-full-flock-recovery.jpg",
+                            "image_alt": "On Wednesday afternoon, October 14, 2009 inside the quiet amber-lamp-lit Kids House living room in Northern Albemarle County, twenty-eight-year-old Matt Miller rests safely out of his wheelchair on the wall-to-wall dark-navy gymnastic mat surrounded by true, unhurried full-flock warmth: Courtney Evans Miller holds his hand beside his right shoulder, Dr. Sarah Miller and RN Shiloh Brooks anchor his left side, identical twin best friends Elise and Elodie Pelletier sit side by side on the quilt beside Chloe and Jessica, seventy-five-pound silver-and-white Siberian Husky Kodiak drapes across Matt's legs, Maverick rests behind Courtney, and vocal Husky Echo curls completely silent against Matt's side.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e004-c006-p001-autumn-2009-mat-full-flock-recovery.jpg",
+                                    "alt": "On Wednesday afternoon, October 14, 2009 inside the quiet amber-lamp-lit Kids House living room in Northern Albemarle County, twenty-eight-year-old Matt Miller rests safely out of his wheelchair on the wall-to-wall dark-navy gymnastic mat surrounded by true, unhurried full-flock warmth: Courtney Evans Miller holds his hand beside his right shoulder, Dr. Sarah Miller and RN Shiloh Brooks anchor his left side, identical twin best friends Elise and Elodie Pelletier sit side by side on the quilt beside Chloe and Jessica, seventy-five-pound silver-and-white Siberian Husky Kodiak drapes across Matt's legs, Maverick rests behind Courtney, and vocal Husky Echo curls completely silent against Matt's side."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e004-c006-p001-richmond-2010-honey-chicken-victory.jpg",
+                                    "alt": "On a sunny April 2010 early evening around the warm oak dining table of the Albemarle County Kids House, twenty-eight-year-old Matt Miller beams with radiant relief from his manual wheelchair behind his plated portion of golden-glazed Honey Chicken and white rice, double-tapping Courtney Evans Miller's wrist while Dr. Sarah Miller smiles proudly behind him and Shiloh, Chloe, Emily, Rachel, and Jessica celebrate around the table"
+                                }
+                            ],
+                            "image_count": 2
                         }
                     ]
                 },
@@ -1108,25 +1169,38 @@
                     "chap_num": 7,
                     "chap_title": "Chapter 7: Man of Honor & The Crimson Node Profile \u2013 2011",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever/chapter-7-man-of-honor-the-crimson-node-profile-2011",
-                    "illustration_count": 0,
-                    "word_count": 2181,
+                    "illustration_count": 2,
+                    "word_count": 1906,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Bridal Suite Anchor, The Swivel mPad & The One-Minute Synth Loop",
                             "file_path": "e004/c007/p001.md",
                             "url": "/crimson-node/book-4-safe-mode-forever/chapter-7-man-of-honor-the-crimson-node-profile-2011/the-bridal-suite-anchor-the-swivel-mpad-the-one-minute-synth-loop",
-                            "word_count": 2181,
-                            "reading_minutes": 9,
+                            "word_count": 1906,
+                            "reading_minutes": 8,
                             "date": "2011-06-18",
                             "start_time": "13:20",
                             "location": "The Adults House Garden Terrace & The Kids House, Northern Albemarle County, Virginia",
-                            "excerpt": "Hairpins clicked like tiny structural rivets inside a porcelain saucer on Aunt Katrina's upstairs dressing table while warm June sunlight spilled through the lace curtains of the Adults House master suite onto\u2026"
+                            "excerpt": "Hairpins clicked like tiny structural rivets inside a porcelain saucer on Aunt Katrina's upstairs dressing table while warm June sunlight spilled through the lace curtains of the Adults House master suite onto\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e004-c007-p001-man-of-honor-bridal-side-2011.jpg",
+                            "image_alt": "On a golden June afternoon on Saturday, June 18, 2011 beneath a flower-draped cedar garden arbor behind the Adults House in Northern Albemarle County, thirty-year-old Matt Miller serves proudly as seated Man of Honor on the bridal side of the altar\u2014dressed in handsome, completely collarless charcoal-navy Peruvian cotton bridal-party separates with zero tuxedo and zero tie\u2014holding thirty-three-year-old bride Dr. Chloe Brooks's white-rose-and-hydrangea bouquet flat and safe across his lap while RN Shiloh Brooks leans steadily on his wheelchair push-handles adjusting Chloe's veil, bridesmaids Courtney Evans Miller, Dr. Sarah Miller, Rachel, Emily, Jessica, and Elise and Elodie Pelletier beam in sage linen beside them, and groom Dr. Daniel Mercer smiles warmly across the arbor.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e004-c007-p001-man-of-honor-bridal-side-2011.jpg",
+                                    "alt": "On a golden June afternoon on Saturday, June 18, 2011 beneath a flower-draped cedar garden arbor behind the Adults House in Northern Albemarle County, thirty-year-old Matt Miller serves proudly as seated Man of Honor on the bridal side of the altar\u2014dressed in handsome, completely collarless charcoal-navy Peruvian cotton bridal-party separates with zero tuxedo and zero tie\u2014holding thirty-three-year-old bride Dr. Chloe Brooks's white-rose-and-hydrangea bouquet flat and safe across his lap while RN Shiloh Brooks leans steadily on his wheelchair push-handles adjusting Chloe's veil, bridesmaids Courtney Evans Miller, Dr. Sarah Miller, Rachel, Emily, Jessica, and Elise and Elodie Pelletier beam in sage linen beside them, and groom Dr. Daniel Mercer smiles warmly across the arbor."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e004-c007-p001-magnabyte-mpad-crimson-node-profile-2011.jpg",
+                                    "alt": "On a warm October afternoon in 2011 inside the moving-blanket-lined Kids House garage studio\u2014with the retired matte-black 1998 Vanguard LogicPad resting in honor on a walnut wall shelf beside a framed Crimson Node record plaque\u2014thirty-year-old Matt Miller smiles from his manual wheelchair as he saves CRIMSON NODE as his permanent voice-profile ID on an inward-facing aluminum MagnaByte mPad mounted on a featherlight black-anodized swivel wheelchair arm, surrounded warmly by Courtney Evans Miller wearing her titanium commitment ring, Dr. Sarah Miller, Shiloh Brooks, and Jessica Brooks"
+                                }
+                            ],
+                            "image_count": 2
                         }
                     ]
                 }
             ]
         }
     ],
-    "content_revision": "d8caaeaf3181"
+    "content_revision": "45288a4d8dfa"
 }
