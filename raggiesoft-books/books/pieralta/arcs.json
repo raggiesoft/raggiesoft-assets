@@ -1,0 +1,63 @@
+{
+    "arcs": [
+        {
+            "slug": "pieralta-directors-cut-complete",
+            "title": "The Keys to Pieralta: Complete Sanctuary Director's Cut",
+            "subtitle": "1994–2004 • Kempsville, Northwood High Class of '03, Sherbrooke fr-CA Ambush & Republica de Valdaura",
+            "description": "Experience Benedict 'Ben' Brown and birthday-twin cousin Lucy Lawson's complete ten-year journey seamlessly interwoven with all four RaggieSoft Backstage linguistic, transit, Cold War, and constitutional dossiers—from rainy 1994 Siegecraft II Saturdays and Grand-maman Colette's 1997 French I chalkboard through the sixty-day transatlantic inheritance sprint, the Sherbrooke fr-CA courtyard ambush, Bernard Morgan's final Northwood commencement stage, Major Luc's OUTCAN posting, and the Sanctuary Bell overlooking a borderless Europe.",
+            "image": "/raggiesoft-books/images/covers/og/pieralta.jpg",
+            "stops": [
+                { "part": "e001/c001/p001.md" },
+                { "part": "e001/c002/p001.md" },
+                { "part": "e001/c002/p002.md" },
+                { "backstage": "books/pieralta/sherbrooke-to-paris-the-thibault-bilingual-lexicon" },
+                { "part": "e002/c001/p001.md" },
+                { "part": "e002/c002/p001.md" },
+                { "part": "e002/c003/p001.md" },
+                { "part": "e002/c004/p001.md" },
+                { "part": "e002/c005/p001.md" },
+                { "part": "e002/c005/p002.md" },
+                { "part": "e003/c001/p001.md" },
+                { "backstage": "books/pieralta/valdaura-tpv-rail-and-language-compiler-guide" },
+                { "part": "e003/c002/p001.md" },
+                { "part": "e003/c003/p001.md" },
+                { "part": "e003/c003/p002.md" },
+                { "part": "e003/c004/p001.md" },
+                { "part": "e003/c005/p001.md" },
+                { "part": "e004/c001/p001.md" },
+                { "part": "e004/c002/p001.md" },
+                { "part": "e004/c003/p001.md" },
+                { "backstage": "books/pieralta/major-luc-thibault-cold-war-corridors-and-checkpoint-delta" },
+                { "part": "e004/c004/p001.md" },
+                { "part": "e004/c004/p002.md" },
+                { "part": "e005/c001/p001.md" },
+                { "part": "e005/c002/p001.md" },
+                { "part": "e005/c003/p001.md" },
+                { "part": "e005/c004/p001.md" },
+                { "part": "e005/c004/p002.md" },
+                { "backstage": "books/pieralta/anatomia-de-la-tirania-and-three-stars-of-valbrun" }
+            ]
+        },
+        {
+            "slug": "major-luc-checkpoint-delta-and-three-stars",
+            "title": "The Stone Lion Over Checkpoint Delta: Major Luc's Cold War & Sanctuary Chronicle",
+            "subtitle": "1987–2004 • Cold War Corridors, Page 614, Platform 1 Preclearance Into Bohemia & L'Anatomia de la Tirania",
+            "description": "Follow Major Luc Thibault's Cold War and NATO liaison arc alongside Ben and Lucy—from recognizing Castèld de Pieralta in a 1994 CD-ROM manual and spotting the cropped 1968 tank-standoff cliff on page 614 of Northwood's history atlas to healing a bilateral Note Verbale at Stop One, conquering the Eastern Watchtower above Checkpoint Delta, gliding 120 km/h through Svatý Brod's open wire into free Plzeň, and completing Valdaura's Three-Stage Historical Memory Practicum.",
+            "image": "/raggiesoft-books/images/scenes/pieralta/e005-c004-p001-checkpoint-delta-2003-museum.jpg",
+            "stops": [
+                { "part": "e001/c001/p001.md" },
+                { "part": "e002/c002/p001.md" },
+                { "part": "e002/c005/p001.md" },
+                { "part": "e003/c003/p001.md" },
+                { "part": "e003/c003/p002.md" },
+                { "part": "e003/c005/p001.md" },
+                { "part": "e004/c003/p001.md" },
+                { "backstage": "books/pieralta/major-luc-thibault-cold-war-corridors-and-checkpoint-delta" },
+                { "part": "e005/c002/p001.md" },
+                { "part": "e005/c004/p001.md" },
+                { "part": "e005/c004/p002.md" },
+                { "backstage": "books/pieralta/anatomia-de-la-tirania-and-three-stars-of-valbrun" }
+            ]
+        }
+    ]
+}

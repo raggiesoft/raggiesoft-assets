@@ -3627,7 +3627,7 @@ function initOceanViewReader() {
 
         // 5. "My Reading Queue" ("Up Next"), "Finished" Ribbons, & Shared-World Bookshelf Filters
         const WORLD_GROUPS = {
-            northwood: new Set(['samantha', 'katie', 'nate', 'heather', 'paige', 'nichole', 'alex-chloe', 'luna-leo', 'crimson-node', 'rachel']),
+            northwood: new Set(['samantha', 'katie', 'nate', 'heather', 'paige', 'nichole', 'alex-chloe', 'luna-leo', 'crimson-node', 'rachel', 'pieralta']),
             blacksburg: new Set(['stardust-engine', 'ad-astra', 'aubrie', 'drew', 'cedar-run', 'erin', 'meredith', 'fractured-prisms']),
             vaeloria: new Set(['waystation', 'aethel', 'runebreaker', 'pebble-borrow', 'ruby-mountain', 'ashley-tower'])
         };
