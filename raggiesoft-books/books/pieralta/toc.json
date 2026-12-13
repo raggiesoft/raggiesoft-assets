@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "611 KB",
-        "pdf": "378 KB",
-        "text_epub": "47 KB",
-        "text_pdf": "139 KB",
-        "package_7z": "38 KB",
-        "epub_bytes": 625978,
-        "pdf_bytes": 386717,
-        "text_epub_bytes": 47629,
-        "text_pdf_bytes": 142003,
-        "package_7z_bytes": 39124
+        "epub": "5.7 MB",
+        "pdf": "2.8 MB",
+        "text_epub": "153 KB",
+        "text_pdf": "429 KB",
+        "package_7z": "118 KB",
+        "epub_bytes": 6019104,
+        "pdf_bytes": 2944551,
+        "text_epub_bytes": 156635,
+        "text_pdf_bytes": 439391,
+        "package_7z_bytes": 120382
     },
-    "illustration_count": 2,
+    "illustration_count": 17,
     "word_stats": {
-        "story_word_count": 13637,
+        "story_word_count": 50134,
         "lore_word_count": 287,
-        "combined_word_count": 13924,
-        "story_page_count": 50,
-        "combined_page_count": 51,
-        "reading_hours": 0.9,
-        "reading_minutes": 55,
-        "novel_equivalent": 0.15,
-        "scale_category": "Short Fiction & Novelette",
-        "scale_badge": "Short Fiction",
-        "benchmark_note": "Short story / novelette companion (< 17,500 words)",
+        "combined_word_count": 50421,
+        "story_page_count": 182,
+        "combined_page_count": 183,
+        "reading_hours": 3.3,
+        "reading_minutes": 201,
+        "novel_equivalent": 0.6,
+        "scale_category": "Compact Novel",
+        "scale_badge": "Compact Novel",
+        "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
         "era_count": 5,
         "chapter_count": 20,
-        "part_count": 6,
-        "illustration_count": 2,
+        "part_count": 25,
+        "illustration_count": 17,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -49,7 +49,7 @@
             "era_title": "Episode 1: Two Houses in Kempsville",
             "era_url": "/raggiesoft-books/books/pieralta/episode-1-two-houses-in-kempsville",
             "illustration_count": 1,
-            "word_count": 6874,
+            "word_count": 7020,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -86,14 +86,14 @@
                     "chap_title": "The Easy A",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-1-two-houses-in-kempsville/the-easy-a",
                     "illustration_count": 0,
-                    "word_count": 4068,
+                    "word_count": 4214,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: Fourth-Period French",
                             "file_path": "e001/c002/p001.md",
                             "url": "/pieralta/episode-1-two-houses-in-kempsville/the-easy-a/part-1-fourth-period-french",
-                            "word_count": 1907,
+                            "word_count": 1991,
                             "reading_minutes": 8,
                             "date": "1997-09-04",
                             "start_time": "11:10",
@@ -105,7 +105,7 @@
                             "part_title": "Part 2: Educator to Educator",
                             "file_path": "e001/c002/p002.md",
                             "url": "/pieralta/episode-1-two-houses-in-kempsville/the-easy-a/part-2-educator-to-educator",
-                            "word_count": 2161,
+                            "word_count": 2223,
                             "reading_minutes": 9,
                             "date": "1997-10-16",
                             "start_time": "18:45",
@@ -124,21 +124,21 @@
             "era_title": "Episode 2: The Ninety-Six-Euro Scam",
             "era_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam",
             "illustration_count": 1,
-            "word_count": 6763,
+            "word_count": 12377,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "The Shred Sunday Stack",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack",
                     "illustration_count": 0,
-                    "word_count": 2025,
+                    "word_count": 2102,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Ninety-Six Euros and Forty Cents",
                             "file_path": "e002/c001/p001.md",
                             "url": "/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack/ninety-six-euros-and-forty-cents",
-                            "word_count": 2025,
+                            "word_count": 2102,
                             "reading_minutes": 9,
                             "date": "2003-03-16",
                             "start_time": "18:50",
@@ -152,14 +152,14 @@
                     "chap_title": "Two Columns on WritePad",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/two-columns-on-writepad",
                     "illustration_count": 0,
-                    "word_count": 2410,
+                    "word_count": 2493,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The 1912 Pocket Compass",
                             "file_path": "e002/c002/p001.md",
                             "url": "/pieralta/episode-2-the-ninety-six-euro-scam/two-columns-on-writepad/the-1912-pocket-compass",
-                            "word_count": 2410,
+                            "word_count": 2493,
                             "reading_minutes": 10,
                             "date": "2003-03-16",
                             "start_time": "20:10",
@@ -203,16 +203,54 @@
                     "chap_title": "Jointly and Severally",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/jointly-and-severally",
                     "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "word_count": 2050,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "One Unaccompanied Economy Ticket",
+                            "file_path": "e002/c004/p001.md",
+                            "url": "/pieralta/episode-2-the-ninety-six-euro-scam/jointly-and-severally/one-unaccompanied-economy-ticket",
+                            "word_count": 2050,
+                            "reading_minutes": 9,
+                            "date": "2003-04-03",
+                            "start_time": "16:30",
+                            "location": "Kempsville, Virginia Beach, Virginia",
+                            "excerpt": "\"Four hours and twelve minutes, baby cousin,\" Lucy announced from behind her party hat as Uncle Paul wheeled two separate sheet cakes\u2014one rich chocolate fudge for the table, one small decorative candle stand\u2026"
+                        }
+                    ]
                 },
                 {
                     "chap_num": 5,
                     "chap_title": "The Two Queens of Last-Chance Mercy",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/the-two-queens-of-last-chance-mercy",
                     "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "word_count": 3404,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Part 1: The Commons and the Silent Stacks",
+                            "file_path": "e002/c005/p001.md",
+                            "url": "/pieralta/episode-2-the-ninety-six-euro-scam/the-two-queens-of-last-chance-mercy/part-1-the-commons-and-the-silent-stacks",
+                            "word_count": 1787,
+                            "reading_minutes": 8,
+                            "date": "2003-04-15",
+                            "start_time": "11:35",
+                            "location": "Northwood High School Commons & Library, Virginia Beach, Virginia",
+                            "excerpt": "Rolling thirty yards across the Northwood High School Commons during B-Lunch felt like piloting two manual wheelchairs over a brick washboard inside a jet hangar. High overhead, exposed royal-blue steel roof\u2026"
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: Bernard's Walnut Blotter",
+                            "file_path": "e002/c005/p002.md",
+                            "url": "/pieralta/episode-2-the-ninety-six-euro-scam/the-two-queens-of-last-chance-mercy/part-2-bernard-s-walnut-blotter",
+                            "word_count": 1617,
+                            "reading_minutes": 7,
+                            "date": "2003-04-16",
+                            "start_time": "14:30",
+                            "location": "Principal Bernard Morgan's Office, Northwood High School, Virginia Beach, Virginia",
+                            "excerpt": "Victor Lawson had argued fiduciary petitions in front of stone-faced circuit court judges from Norfolk to Richmond for eighteen years, yet walking past the counter of the Northwood High School Main Office\u2026"
+                        }
+                    ]
                 }
             ]
         },
@@ -220,48 +258,185 @@
             "era_num": 3,
             "era_title": "Episode 3: Sixty Days to Pieralta",
             "era_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta",
-            "illustration_count": 0,
-            "word_count": 0,
+            "illustration_count": 8,
+            "word_count": 13526,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Zero Turnstiles",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta/zero-turnstiles",
-                    "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "illustration_count": 1,
+                    "word_count": 1797,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Zero Turnstiles",
+                            "file_path": "e003/c001/p001.md",
+                            "url": "/pieralta/episode-3-sixty-days-to-pieralta/zero-turnstiles/zero-turnstiles",
+                            "word_count": 1797,
+                            "reading_minutes": 8,
+                            "date": "2003-05-03",
+                            "start_time": "08:15",
+                            "location": "Frankfurt Flughafen Fernbahnhof to Cast\u00e8ld de Pieralta, Republica de Valdaura",
+                            "excerpt": "The wide glass Vanguard Elevator cab descended straight out of Frankfurt Airport's arrivals concourse into a soaring cathedral of curved steel ribs and morning daylight, and the smell of jet fuel vanished behind\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e003-c001-p001-puont-aurel-central.jpg",
+                            "image_alt": "Inside the sunlit glass-and-iron train hall of Puont-Aurel Central station in May 2003, sleek modern European electric passenger trains sit level with wide granite platforms free of fare turnstiles beneath quadrilingual station signage and Valdaura's blue-gold-crimson republican flags.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e003-c001-p001-puont-aurel-central.jpg",
+                                    "alt": "Inside the sunlit glass-and-iron train hall of Puont-Aurel Central station in May 2003, sleek modern European electric passenger trains sit level with wide granite platforms free of fare turnstiles beneath quadrilingual station signage and Valdaura's blue-gold-crimson republican flags."
+                                }
+                            ],
+                            "image_count": 1,
+                            "backstage": [
+                                "books/pieralta/valdaura-tpv-rail-and-language-compiler-guide"
+                            ]
+                        }
+                    ]
                 },
                 {
                     "chap_num": 2,
                     "chap_title": "The Shaft Behind the Buttery",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta/the-shaft-behind-the-buttery",
-                    "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "illustration_count": 3,
+                    "word_count": 2201,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "The Shaft Behind the Buttery",
+                            "file_path": "e003/c002/p001.md",
+                            "url": "/pieralta/episode-3-sixty-days-to-pieralta/the-shaft-behind-the-buttery/the-shaft-behind-the-buttery",
+                            "word_count": 2201,
+                            "reading_minutes": 9,
+                            "date": "2003-05-03",
+                            "start_time": "13:10",
+                            "location": "Cast\u00e8ld de Pieralta, Pieralta-Vald, Republica de Valdaura",
+                            "excerpt": "Waiting ten paces inside the arched L-bend of Puorta Princip\u00e0ld\u2014right beneath the square ceiling murder-holes Ben had paused Siegecraft II to count when he was nine years old\u2014stood three people who looked\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e003-c002-p001a-castle-stepped-baileys.jpg",
+                            "image_alt": "Inside the stepped medieval courtyards of Cast\u00e8ld de Pieralta in May 2003, intact thirteenth-century limestone curtain towers crowned with slated timber hoardings rise toward the square Romanesque keep of Tor Granda under clear Alpine skies.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e003-c002-p001a-castle-stepped-baileys.jpg",
+                                    "alt": "Inside the stepped medieval courtyards of Cast\u00e8ld de Pieralta in May 2003, intact thirteenth-century limestone curtain towers crowned with slated timber hoardings rise toward the square Romanesque keep of Tor Granda under clear Alpine skies."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e003-c002-p001b-1954-cinderblock-residence.jpg",
+                                    "alt": "Tucked on an orchard terrace outside the fourteenth-century rear postern stone wall sits a dilapidated unpainted 1954 gray cinderblock one-bedroom caretaker shed with a rusted tar-patched roof, mildewed weeping walls, and a steep concrete front step."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e003-c002-p001c-old-aldric-inaccessible-wing.jpg",
+                                    "alt": "Inside the late Count Aldric's nineteenth-century residential wing, narrow wooden doorways with raised eight-centimeter oak thresholds, antique porcelain Kachel\u00f6fen tile stoves, and steep stairs prevent wheelchair passage above the ground floor."
+                                }
+                            ],
+                            "image_count": 3
+                        }
+                    ]
                 },
                 {
                     "chap_num": 3,
                     "chap_title": "Hail Off a Tin Porch Roof in Sherbrooke",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta/hail-off-a-tin-porch-roof-in-sherbrooke",
-                    "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "illustration_count": 3,
+                    "word_count": 5789,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Part 1: Hail Off a Tin Porch Roof in Sherbrooke",
+                            "file_path": "e003/c003/p001.md",
+                            "url": "/pieralta/episode-3-sixty-days-to-pieralta/hail-off-a-tin-porch-roof-in-sherbrooke/part-1-hail-off-a-tin-porch-roof-in-sherbrooke",
+                            "word_count": 4277,
+                            "reading_minutes": 18,
+                            "date": "2003-05-05",
+                            "start_time": "09:15",
+                            "location": "La Cort Mezana & El Memori\u00e0ld de las Lanternas Scuras, Cast\u00e8ld de Pieralta, Republica de Valdaura",
+                            "excerpt": "The eastern side of La Cort Mezana smelled of damp Jurassic limestone and fresh lime mortar, the May morning chill held crisp at eleven degrees Celsius beneath the shadow of the thirteenth-century inner curtain\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e003-c003-p001a-inspectors-belanger-and-lavoie.jpg",
+                            "image_alt": "In the thirteenth-century stone courtyard of Cast\u00e8ld de Pieralta on a crisp May 2003 morning, impeccably tailored heritage inspectors Marc-Antoine B\u00e9langer and Genevi\u00e8ve Lavoie hold clipboards and wear practiced bureaucratic smiles before the arched oak door of the medieval wine-hoist tower.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e003-c003-p001a-inspectors-belanger-and-lavoie.jpg",
+                                    "alt": "In the thirteenth-century stone courtyard of Cast\u00e8ld de Pieralta on a crisp May 2003 morning, impeccably tailored heritage inspectors Marc-Antoine B\u00e9langer and Genevi\u00e8ve Lavoie hold clipboards and wear practiced bureaucratic smiles before the arched oak door of the medieval wine-hoist tower."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e003-c003-p001b-stop-one-memoriald-reverence.jpg",
+                                    "alt": "Inside the quiet vaulted stone cloister of El Memori\u00e0ld de las Lanternas Scuras, forty-six darkened unlit nineteenth-century bronze relief lanterns hang at seventy-five-centimeter seated wheelchair eye level beside a single low golden eternal flame as Ben and Lucy sit wheel-to-wheel in silent reverence with their family, Castellan Laurenz S\u00e8ra, and M\u00e0ster Caspar R\u00f2ca."
+                                }
+                            ],
+                            "image_count": 2
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: The Crimson Note Verbale and the Rifle-Green Wreath",
+                            "file_path": "e003/c003/p002.md",
+                            "url": "/pieralta/episode-3-sixty-days-to-pieralta/hail-off-a-tin-porch-roof-in-sherbrooke/part-2-the-crimson-note-verbale-and-the-rifle-green-wreath",
+                            "word_count": 1512,
+                            "reading_minutes": 7,
+                            "date": "2003-05-06",
+                            "start_time": "14:00",
+                            "location": "El Memori\u00e0ld de las Lanternas Scuras & Valdaura Joint NATO Air Base, Republica de Valdaura",
+                            "excerpt": "Elena Vilar had not exaggerated by five minutes about the six o'clock evening news. By eighteen hundred hours Monday evening, the Prime Minister of Republica de Valdaura had addressed the entire nation live from\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e003-c003-p002-memoriald-lanternas-scuras.jpg",
+                            "image_alt": "Inside the hushed thirteenth-century vaulted stone cloister of El Memori\u00e0ld de las Lanternas Scuras at Cast\u00e8ld de Pieralta, forty-six shuttered darkened-bronze relief lanterns sit set into polished Alpine slate at seventy-five-centimeter seated wheelchair eye level beside a single low golden eternal flame.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e003-c003-p002-memoriald-lanternas-scuras.jpg",
+                                    "alt": "Inside the hushed thirteenth-century vaulted stone cloister of El Memori\u00e0ld de las Lanternas Scuras at Cast\u00e8ld de Pieralta, forty-six shuttered darkened-bronze relief lanterns sit set into polished Alpine slate at seventy-five-centimeter seated wheelchair eye level beside a single low golden eternal flame."
+                                }
+                            ],
+                            "image_count": 1
+                        }
+                    ]
                 },
                 {
                     "chap_num": 4,
                     "chap_title": "The Roll of Succession and the Forty-Two Chests",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta/the-roll-of-succession-and-the-forty-two-chests",
-                    "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "illustration_count": 1,
+                    "word_count": 2149,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "The Roll of Succession and the Forty-Two Chests",
+                            "file_path": "e003/c004/p001.md",
+                            "url": "/pieralta/episode-3-sixty-days-to-pieralta/the-roll-of-succession-and-the-forty-two-chests/the-roll-of-succession-and-the-forty-two-chests",
+                            "word_count": 2149,
+                            "reading_minutes": 9,
+                            "date": "2003-05-09",
+                            "start_time": "10:30",
+                            "location": "Tor Granda Charter Hall & Era 1 Roman Cellar Vault, Cast\u00e8ld de Pieralta, Republica de Valdaura",
+                            "excerpt": "Sunlight slanted down through deep, splayed eleventh-century Romanesque lancet windows into the Ground-Floor Feudal Charter Hall of Tor Granda, catching motes of limestone dust above an oak trestle table older\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e003-c004-p001-renaissance-archive-library.jpg",
+                            "image_alt": "Inside the soaring two-story oak-paneled Renaissance Archive Library and Charter wing of Cast\u00e8ld de Pieralta, warm mountain daylight illuminates floor-to-ceiling vellum manuscript shelves, heraldic vault ribs, and flat stone and parquet floors.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e003-c004-p001-renaissance-archive-library.jpg",
+                                    "alt": "Inside the soaring two-story oak-paneled Renaissance Archive Library and Charter wing of Cast\u00e8ld de Pieralta, warm mountain daylight illuminates floor-to-ceiling vellum manuscript shelves, heraldic vault ribs, and flat stone and parquet floors."
+                                }
+                            ],
+                            "image_count": 1
+                        }
+                    ]
                 },
                 {
                     "chap_num": 5,
                     "chap_title": "Bernard's Final Stage",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta/bernard-s-final-stage",
                     "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "word_count": 1590,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Bernard's Final Stage",
+                            "file_path": "e003/c005/p001.md",
+                            "url": "/pieralta/episode-3-sixty-days-to-pieralta/bernard-s-final-stage/bernard-s-final-stage",
+                            "word_count": 1590,
+                            "reading_minutes": 7,
+                            "date": "2003-06-14",
+                            "start_time": "10:00",
+                            "location": "Virginia Beach Pavilion & Kempsville, Virginia Beach, Virginia",
+                            "excerpt": "The brass section of Mr. Steven Panoff's Northwood High Symphonic Band sent Pomp and Circumstance rolling high into the white steel trusses of the Virginia Beach Pavilion hall, vibrating cleanly up through the\u2026"
+                        }
+                    ]
                 }
             ]
         },
@@ -269,40 +444,142 @@
             "era_num": 4,
             "era_title": "Episode 4: The Living Fortress",
             "era_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress",
-            "illustration_count": 0,
-            "word_count": 0,
+            "illustration_count": 5,
+            "word_count": 8855,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Limestone, Slate, and Two Queen Beds",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress/limestone-slate-and-two-queen-beds",
-                    "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "illustration_count": 3,
+                    "word_count": 2034,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Limestone, Slate, and Two Queen Beds",
+                            "file_path": "e004/c001/p001.md",
+                            "url": "/pieralta/episode-4-the-living-fortress/limestone-slate-and-two-queen-beds/limestone-slate-and-two-queen-beds",
+                            "word_count": 2034,
+                            "reading_minutes": 9,
+                            "date": "2003-09-06",
+                            "start_time": "15:00",
+                            "location": "The Postern Residence & Wine-Hoist Lift, Cast\u00e8ld de Pieralta, Republica de Valdaura",
+                            "excerpt": "Not one chipped gray cinderblock of the nineteen fifty-four caretaker shed remained on the orchard terrace. Standing twenty meters behind the fourteenth-century rear postern curtain wall, where rusty buckets had\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e004-c001-p001a-rebuilt-limestone-residence.jpg",
+                            "image_alt": "Tucked behind the fourteenth-century rear orchard wall of Cast\u00e8ld de Pieralta in September 2003, the newly built two-story family residence clad in matching local Alpine limestone and hand-split dark slate blends seamlessly into the historic fortress masonry with a zero-threshold postern entrance.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e004-c001-p001a-rebuilt-limestone-residence.jpg",
+                                    "alt": "Tucked behind the fourteenth-century rear orchard wall of Cast\u00e8ld de Pieralta in September 2003, the newly built two-story family residence clad in matching local Alpine limestone and hand-split dark slate blends seamlessly into the historic fortress masonry with a zero-threshold postern entrance."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e004-c001-p001b-b1-two-queen-cousin-suite.jpg",
+                                    "alt": "Inside the warm, dimmable Basement Level B1 four-cousin master suite, two queen beds sit side by side with smooth wooden headboards, bedside reading lamps, wide two-meter wheelchair clearances, and an open zero-threshold doorway into a spacious dual-accessibility bathroom."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e004-c001-p001c-tunnel-and-wine-hoist-lift.jpg",
+                                    "alt": "Leading directly from Basement B1 through the illuminated underground limestone tunnel into Era 1's dead-flat Roman cellar floor stands the freestanding modular aerospace-aluminum dual-wheelchair lift rising eighteen plumb meters up the thirteenth-century stone wine-hoist shaft without a single bolt drilled into medieval masonry."
+                                }
+                            ],
+                            "image_count": 3
+                        }
+                    ]
                 },
                 {
                     "chap_num": 2,
                     "chap_title": "Thirty-Nine Minutes Door to Door",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress/thirty-nine-minutes-door-to-door",
                     "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "word_count": 1805,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Thirty-Nine Minutes Door to Door",
+                            "file_path": "e004/c002/p001.md",
+                            "url": "/pieralta/episode-4-the-living-fortress/thirty-nine-minutes-door-to-door/thirty-nine-minutes-door-to-door",
+                            "word_count": 1805,
+                            "reading_minutes": 8,
+                            "date": "2003-10-07",
+                            "start_time": "07:20",
+                            "location": "Cast\u00e8ld Post\u00e8rna to Universit\u00e0ld Nacion\u00e0ld de Valdaura, Puont-Aurel, Republica de Valdaura",
+                            "excerpt": "Crisp seven-degree October mist clung to the apple boughs behind the rear postern courtyard at seven-twenty on Tuesday morning as an azure low-floor TPV coach hissed around the mossy service bend, displaying its\u2026"
+                        }
+                    ]
                 },
                 {
                     "chap_num": 3,
                     "chap_title": "Maintenance Monday Above Checkpoint Delta",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress/maintenance-monday-above-checkpoint-delta",
-                    "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "illustration_count": 1,
+                    "word_count": 2113,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Maintenance Monday Above Checkpoint Delta",
+                            "file_path": "e004/c003/p001.md",
+                            "url": "/pieralta/episode-4-the-living-fortress/maintenance-monday-above-checkpoint-delta/maintenance-monday-above-checkpoint-delta",
+                            "word_count": 2113,
+                            "reading_minutes": 9,
+                            "date": "2003-10-27",
+                            "start_time": "09:30",
+                            "location": "Eastern Watchtower Parapet, Valdaura Joint NATO Air Base & Basement B2, Republica de Valdaura",
+                            "excerpt": "Fourth Monday of October meant the massive oak leaves of Puorta Princip\u00e0ld stayed bolted shut from dawn to midnight, every salaried Valdauran tour guide, ticket clerk, and pastry baker enjoyed their guaranteed\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e004-c003-p001-pieralta-ridge-aerial.jpg",
+                            "image_alt": "High atop a sheer seventy-meter pine-forested limestone spur in Republica de Valdaura, the intact concentric medieval baileys, slated curtain towers, and square Romanesque keep of Cast\u00e8ld de Pieralta overlook untouched evergreen slopes with the preserved canopies of Checkpoint Delta visible one point five kilometers east down the distant valley.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e004-c003-p001-pieralta-ridge-aerial.jpg",
+                                    "alt": "High atop a sheer seventy-meter pine-forested limestone spur in Republica de Valdaura, the intact concentric medieval baileys, slated curtain towers, and square Romanesque keep of Cast\u00e8ld de Pieralta overlook untouched evergreen slopes with the preserved canopies of Checkpoint Delta visible one point five kilometers east down the distant valley."
+                                }
+                            ],
+                            "image_count": 1,
+                            "backstage": [
+                                "books/pieralta/major-luc-thibault-cold-war-corridors-and-checkpoint-delta"
+                            ]
+                        }
+                    ]
                 },
                 {
                     "chap_num": 4,
                     "chap_title": "La Galaria del Tes\u00f2r and Torchlight in the Bailey",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey",
-                    "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "illustration_count": 1,
+                    "word_count": 2903,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Part 1: Seventy-Five Centimeters",
+                            "file_path": "e004/c004/p001.md",
+                            "url": "/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey/part-1-seventy-five-centimeters",
+                            "word_count": 1393,
+                            "reading_minutes": 6,
+                            "date": "2003-11-29",
+                            "start_time": "10:00",
+                            "location": "La Galaria del Tes\u00f2r, Era 1 Roman Cellars, Cast\u00e8ld de Pieralta, Republica de Valdaura",
+                            "excerpt": "When three Munich art-history professors and a curator from Vienna first telephoned Laurenz S\u00e8ra in October asking whether VIP museum press could purchase \"express treasury-only tickets\" to view the newly\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg",
+                            "image_alt": "On the sunlit stone ramparts of Cast\u00e8ld de Pieralta overlooking the Alpine gorge and a distant banking NATO cargo aircraft, Ben and Lucy sit wheel-to-wheel in their manual wheelchairs flanked by cousins Maggie and Grace beneath soaring concentric thirteenth-century towers.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg",
+                                    "alt": "On the sunlit stone ramparts of Cast\u00e8ld de Pieralta overlooking the Alpine gorge and a distant banking NATO cargo aircraft, Ben and Lucy sit wheel-to-wheel in their manual wheelchairs flanked by cousins Maggie and Grace beneath soaring concentric thirteenth-century towers."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: El Diluns Sensa Barreras",
+                            "file_path": "e004/c004/p002.md",
+                            "url": "/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey/part-2-el-diluns-sensa-barreras",
+                            "word_count": 1510,
+                            "reading_minutes": 7,
+                            "date": "2003-12-08",
+                            "start_time": "16:15",
+                            "location": "La Cort Bassa & La Cort Mezana, Cast\u00e8ld de Pieralta, Republica de Valdaura",
+                            "excerpt": "On Friday, Saturday, and Sunday evenings in December\u2014while Tor Granda and the unheated Renaissance State Rooms stayed sealed behind wool conservation curtains\u2014La Cort Bassa and La Cort Mezana roaringly welcomed\u2026"
+                        }
+                    ]
                 }
             ]
         },
@@ -310,43 +587,128 @@
             "era_num": 5,
             "era_title": "Episode 5: The Sanctuary Count",
             "era_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count",
-            "illustration_count": 0,
-            "word_count": 0,
+            "illustration_count": 2,
+            "word_count": 8356,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "The Golden Star Protocol",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count/the-golden-star-protocol",
                     "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "word_count": 1654,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "The Golden Star Protocol",
+                            "file_path": "e005/c001/p001.md",
+                            "url": "/pieralta/episode-5-the-sanctuary-count/the-golden-star-protocol/the-golden-star-protocol",
+                            "word_count": 1654,
+                            "reading_minutes": 7,
+                            "date": "2004-01-22",
+                            "start_time": "10:45",
+                            "location": "Cast\u00e8ld de Pieralta, Pieralta-Vald, Republica de Valdaura",
+                            "excerpt": "From December twenty-fourth through March thirty-first, Cast\u00e8ld de Pieralta stayed locked tight to the public behind two-meter snowbanks and heavy winter conservation shutters. Only one telephone number in\u2026"
+                        }
+                    ]
                 },
                 {
                     "chap_num": 2,
                     "chap_title": "Platform One Preclearance Into Bohemia",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count/platform-one-preclearance-into-bohemia",
-                    "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "illustration_count": 1,
+                    "word_count": 1901,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "One Hundred and Twenty Through the Wire",
+                            "file_path": "e005/c002/p001.md",
+                            "url": "/pieralta/episode-5-the-sanctuary-count/platform-one-preclearance-into-bohemia/one-hundred-and-twenty-through-the-wire",
+                            "word_count": 1901,
+                            "reading_minutes": 8,
+                            "date": "2004-04-03",
+                            "start_time": "09:10",
+                            "location": "Platform 1 Preclearance, Puont-Aurel Central to Plze\u0148, Czech Republic",
+                            "excerpt": "\"Nineteen years and three hours old, baby cousin,\" Lucy announced brightly on Saturday morning, April third, tapping her burgundy push-rim against Ben's footplate inside the glass modular pavilion enclosing\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e005-c002-p001-checkpoint-delta-1988-cold-war.jpg",
+                            "image_alt": "Historical late-1980s Cold War view of Checkpoint Delta (Puorta d'Orient facing Brod nad Lesy) in the Alpine river pass one point five kilometers east of Cast\u00e8ld de Pieralta's distant cliff silhouette, showing long queues of TIR freight trucks, watchtowers, and the fenced razor-wire rail-inspection cage that once locked international trains for ninety minutes.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e005-c002-p001-checkpoint-delta-1988-cold-war.jpg",
+                                    "alt": "Historical late-1980s Cold War view of Checkpoint Delta (Puorta d'Orient facing Brod nad Lesy) in the Alpine river pass one point five kilometers east of Cast\u00e8ld de Pieralta's distant cliff silhouette, showing long queues of TIR freight trucks, watchtowers, and the fenced razor-wire rail-inspection cage that once locked international trains for ninety minutes."
+                                }
+                            ],
+                            "image_count": 1
+                        }
+                    ]
                 },
                 {
                     "chap_num": 3,
                     "chap_title": "The Bug List for Pendragon Interactive",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count/the-bug-list-for-pendragon-interactive",
                     "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "word_count": 1407,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Fourteen Historical Bugs in Q-Core",
+                            "file_path": "e005/c003/p001.md",
+                            "url": "/pieralta/episode-5-the-sanctuary-count/the-bug-list-for-pendragon-interactive/fourteen-historical-bugs-in-q-core",
+                            "word_count": 1407,
+                            "reading_minutes": 6,
+                            "date": "2004-04-19",
+                            "start_time": "13:30",
+                            "location": "Cast\u00e8ld de Pieralta, Pieralta-Vald, Republica de Valdaura",
+                            "excerpt": "When three jet-lagged forty-something Californians in faded denim jackets and lanyard passes stepped off the 13:20 fare-free Route C1 shuttle outside Puorta Princip\u00e0ld on a closed third Monday in April, M\u00e0ster\u2026"
+                        }
+                    ]
                 },
                 {
                     "chap_num": 4,
                     "chap_title": "L'Anatomia de la Tirania",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count/l-anatomia-de-la-tirania",
-                    "illustration_count": 0,
-                    "word_count": 0,
-                    "parts": []
+                    "illustration_count": 1,
+                    "word_count": 3394,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Part 1: The Two-Page Rule and the False Border",
+                            "file_path": "e005/c004/p001.md",
+                            "url": "/pieralta/episode-5-the-sanctuary-count/l-anatomia-de-la-tirania/part-1-the-two-page-rule-and-the-false-border",
+                            "word_count": 1961,
+                            "reading_minutes": 8,
+                            "date": "2004-05-07",
+                            "start_time": "13:15",
+                            "location": "Universit\u00e0ld Nacion\u00e0ld de Valdaura & Preserved Checkpoint Delta Museum, Republica de Valdaura",
+                            "excerpt": "Inside Seminar Hall Four at Universit\u00e0ld Nacion\u00e0ld de Valdaura, nobody ever studied a dictatorship from a sanitized summary paragraph. Because Ben, Lucy, Maggie, Grace, Jos\u00e9e, Karine, Val\u00e9rie, and Uncle Marty\u2026",
+                            "image": "/raggiesoft-books/images/scenes/pieralta/e005-c004-p001-checkpoint-delta-2003-museum.jpg",
+                            "image_alt": "At the authentically preserved Checkpoint Delta (Puorta d'Orient) Cold War Border Memorial Museum one point five kilometers east of Cast\u00e8ld de Pieralta in May 2004, preserved 1980s inspection canopies, the white 1968 boundary stripe, NATO liaison booth, and radiation portals stand beside a step-free glass archival pavilion beneath reforested European Green Belt hills.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/pieralta/e005-c004-p001-checkpoint-delta-2003-museum.jpg",
+                                    "alt": "At the authentically preserved Checkpoint Delta (Puorta d'Orient) Cold War Border Memorial Museum one point five kilometers east of Cast\u00e8ld de Pieralta in May 2004, preserved 1980s inspection canopies, the white 1968 boundary stripe, NATO liaison booth, and radiation portals stand beside a step-free glass archival pavilion beneath reforested European Green Belt hills."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: Three Stars Above the Gate",
+                            "file_path": "e005/c004/p002.md",
+                            "url": "/pieralta/episode-5-the-sanctuary-count/l-anatomia-de-la-tirania/part-2-three-stars-above-the-gate",
+                            "word_count": 1433,
+                            "reading_minutes": 6,
+                            "date": "2004-05-15",
+                            "start_time": "08:30",
+                            "location": "Auschwitz-Birkenau Memorial, O\u015bwi\u0119cim, Poland to Cast\u00e8ld de Pieralta, Republica de Valdaura",
+                            "excerpt": "Pale May mist hung low over flat green Polish birch meadows five hundred and twenty kilometers east of Valdaura as the overnight UNV academic charter sleeper train braked silently at O\u015bwi\u0119cim, and the\u2026",
+                            "backstage": [
+                                "books/pieralta/anatomia-de-la-tirania-and-three-stars-of-valbrun"
+                            ]
+                        }
+                    ]
                 }
             ]
         }
     ],
-    "content_revision": "ab1b41c989f6"
+    "content_revision": "2cec6bddecaa"
 }
