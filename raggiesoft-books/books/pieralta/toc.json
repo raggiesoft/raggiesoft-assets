@@ -16,12 +16,12 @@
         "pdf": "3.7 KB",
         "text_epub": "5.3 KB",
         "text_pdf": "3.7 KB",
-        "package_7z": "2.1 KB",
+        "package_7z": "3.3 KB",
         "epub_bytes": 5454,
         "pdf_bytes": 3838,
         "text_epub_bytes": 5457,
         "text_pdf_bytes": 3838,
-        "package_7z_bytes": 2188
+        "package_7z_bytes": 3358
     },
     "illustration_count": 0,
     "word_stats": {
@@ -37,7 +37,7 @@
         "scale_badge": "Lore & Outline",
         "benchmark_note": "In-development series outline & canonical lore treatment",
         "era_count": 5,
-        "chapter_count": 0,
+        "chapter_count": 20,
         "part_count": 0,
         "illustration_count": 0,
         "story_arc_count": 0
@@ -50,7 +50,24 @@
             "era_url": "/raggiesoft-books/books/pieralta/episode-1-two-houses-in-kempsville",
             "illustration_count": 0,
             "word_count": 0,
-            "chapters": []
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "Clip Four and Clip Seven",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-1-two-houses-in-kempsville/clip-four-and-clip-seven",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 2,
+                    "chap_title": "The Easy A",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-1-two-houses-in-kempsville/the-easy-a",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                }
+            ]
         },
         {
             "era_num": 2,
@@ -58,7 +75,48 @@
             "era_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam",
             "illustration_count": 0,
             "word_count": 0,
-            "chapters": []
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "The Shred Sunday Stack",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 2,
+                    "chap_title": "Two Columns on WritePad",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/two-columns-on-writepad",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 3,
+                    "chap_title": "Clip Seven",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/clip-seven",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 4,
+                    "chap_title": "Jointly and Severally",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/jointly-and-severally",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 5,
+                    "chap_title": "The Two Queens of Last-Chance Mercy",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/the-two-queens-of-last-chance-mercy",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                }
+            ]
         },
         {
             "era_num": 3,
@@ -66,7 +124,48 @@
             "era_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta",
             "illustration_count": 0,
             "word_count": 0,
-            "chapters": []
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "Zero Turnstiles",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta/zero-turnstiles",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 2,
+                    "chap_title": "The Shaft Behind the Buttery",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta/the-shaft-behind-the-buttery",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 3,
+                    "chap_title": "Hail Off a Tin Porch Roof in Sherbrooke",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta/hail-off-a-tin-porch-roof-in-sherbrooke",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 4,
+                    "chap_title": "The Roll of Succession and the Forty-Two Chests",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta/the-roll-of-succession-and-the-forty-two-chests",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 5,
+                    "chap_title": "Bernard's Final Stage",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-3-sixty-days-to-pieralta/bernard-s-final-stage",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                }
+            ]
         },
         {
             "era_num": 4,
@@ -74,7 +173,40 @@
             "era_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress",
             "illustration_count": 0,
             "word_count": 0,
-            "chapters": []
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "Limestone, Slate, and Two Queen Beds",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress/limestone-slate-and-two-queen-beds",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 2,
+                    "chap_title": "Thirty-Nine Minutes Door to Door",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress/thirty-nine-minutes-door-to-door",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 3,
+                    "chap_title": "Maintenance Monday Above Checkpoint Delta",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress/maintenance-monday-above-checkpoint-delta",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 4,
+                    "chap_title": "La Galaria del Tes\u00f2r and Torchlight in the Bailey",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                }
+            ]
         },
         {
             "era_num": 5,
@@ -82,8 +214,41 @@
             "era_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count",
             "illustration_count": 0,
             "word_count": 0,
-            "chapters": []
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "The Golden Star Protocol",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count/the-golden-star-protocol",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 2,
+                    "chap_title": "Platform One Preclearance Into Bohemia",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count/platform-one-preclearance-into-bohemia",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 3,
+                    "chap_title": "The Bug List for Pendragon Interactive",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count/the-bug-list-for-pendragon-interactive",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                },
+                {
+                    "chap_num": 4,
+                    "chap_title": "L'Anatomia de la Tirania",
+                    "chap_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count/l-anatomia-de-la-tirania",
+                    "illustration_count": 0,
+                    "word_count": 0,
+                    "parts": []
+                }
+            ]
         }
     ],
-    "content_revision": "2fd04217650c"
+    "content_revision": "abc5f794184e"
 }
