@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Escùd de Castèld de Pieralta — Puorta Sempre Avièrta">
+  <!-- Civic Mural Crown (Fortified Sanctuary — Zero Royal Crown) -->
+  <path d="M72,38 V18 H88 V28 H100 V18 H116 V28 H124 V18 H140 V28 H152 V18 H168 V38 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2.5"/>
+  <!-- Azure Sanctuary Shield -->
+  <path d="M44,44 H196 V154 C196,210 120,254 120,254 C120,254 44,210 44,154 Z" fill="#163c70" stroke="#e3b23c" stroke-width="5"/>
+  <!-- Three Golden Stars (Defying 1874 Dictatorship, 1933 Nazi Tyranny, & 1948 Stalinist Tyranny) -->
+  <circle cx="84" cy="68" r="6" fill="#fbbf24"/>
+  <circle cx="120" cy="62" r="7" fill="#fbbf24"/>
+  <circle cx="156" cy="68" r="6" fill="#fbbf24"/>
+  <!-- 70-Meter Limestone Crag -->
+  <polygon points="50,188 82,162 120,156 158,162 190,188 172,222 120,248 68,222" fill="#94a3b8"/>
+  <!-- Split-Tower Twin-Drum Barbican (Puorta Principàld) -->
+  <rect x="68" y="96" width="32" height="72" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <polygon points="64,96 84,76 104,96" fill="#334155"/>
+  <rect x="140" y="96" width="32" height="72" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <polygon points="136,96 156,76 176,96" fill="#334155"/>
+  <rect x="100" y="110" width="40" height="58" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <!-- Open Archway With Iron Portcullis Raised Halfway Open ("Puorta Sempre Avièrta") -->
+  <path d="M107,168 V136 A13,13 0 0,1 133,136 V168 Z" fill="#0f172a"/>
+  <g stroke="#fbbf24" stroke-width="2">
+    <line x1="112" y1="125" x2="112" y2="146"/>
+    <line x1="120" y1="123" x2="120" y2="146"/>
+    <line x1="128" y1="125" x2="128" y2="146"/>
+    <line x1="108" y1="134" x2="132" y2="134"/>
+    <line x1="108" y1="142" x2="132" y2="142"/>
+  </g>
+</svg>

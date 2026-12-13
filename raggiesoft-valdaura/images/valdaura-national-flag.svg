@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-label="Bandiera Nacionàlda — Republica de Valdaura">
+  <!-- Bandiera Nacionàlda de la Republica de Valdaura (2:3): Blau-Azur / Aur / Carmesì + Alpine Peaks, Crossed Keys, Civic Wreath & Estèla de la Libertàld (Zero Royal Crown) -->
+  <rect width="360" height="80" y="0" fill="#1d4f91"/>
+  <rect width="360" height="80" y="80" fill="#f0b429"/>
+  <rect width="360" height="80" y="160" fill="#b81d2a"/>
+  <!-- Oak-and-Laurel Civic Wreath -->
+  <circle cx="180" cy="126" r="46" fill="none" stroke="#2c5e2e" stroke-width="5" stroke-dasharray="10 4"/>
+  <!-- 8-Pointed Estèla de la Libertàld (Star of Liberty — No Crown!) -->
+  <polygon points="180,62 184,72 194,68 188,77 198,81 188,85 194,94 184,90 180,100 176,90 166,94 172,85 162,81 172,77 166,68 176,72" fill="#f8fafc" stroke="#102029" stroke-width="1.2"/>
+  <!-- Central Republican Azure Shield -->
+  <path d="M150,94 H210 V128 C210,148 180,162 180,162 C180,162 150,148 150,128 Z" fill="#163c70" stroke="#f0b429" stroke-width="3"/>
+  <!-- Twin Snow-Capped Alpine Peaks Guarding the Pass -->
+  <polygon points="154,132 169,104 180,124 191,102 206,132" fill="#e2e8f0"/>
+  <polygon points="164,113 169,104 174,113 180,117 186,111 191,102 196,112 191,116 180,119 169,115" fill="#ffffff"/>
+  <!-- Two Crossed Golden Keys ("The Keys to Pieralta") -->
+  <g stroke="#fbbf24" stroke-width="3" stroke-linecap="round" fill="none">
+    <line x1="162" y1="146" x2="198" y2="122"/>
+    <circle cx="160" cy="147" r="4"/>
+    <line x1="195" y1="124" x2="199" y2="129"/>
+    <line x1="198" y1="146" x2="162" y2="122"/>
+    <circle cx="200" cy="147" r="4"/>
+    <line x1="165" y1="124" x2="161" y2="129"/>
+  </g>
+</svg>

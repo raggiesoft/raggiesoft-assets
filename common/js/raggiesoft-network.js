@@ -361,6 +361,8 @@
     { id: 'greatbeyond', href: 'https://greatbeyond.raggiesoft.com', host: 'greatbeyond.raggiesoft.com', icon: '🚂', label: 'The Great Beyond' },
     { id: 'crossroads', href: 'https://crossroads.raggiesoft.com', host: 'crossroads.raggiesoft.com', icon: '🧭', label: 'Story Crossroads' },
     { id: 'cedarrun', href: 'https://cedarrun.raggiesoft.com', host: 'cedarrun.raggiesoft.com', icon: '🌲', label: 'Cedar Run' },
+    { id: 'valdaura', href: 'https://valdaura.raggiesoft.com', host: 'valdaura.raggiesoft.com', icon: '🏔️', label: 'Republica de Valdaura' },
+    { id: 'pieralta', href: 'https://pieralta.raggiesoft.com', host: 'pieralta.raggiesoft.com', icon: '🏰', label: 'Castèld de Pieralta' },
     { id: 'backstage', href: 'https://backstage.raggiesoft.com', host: 'backstage.raggiesoft.com', icon: '🎬', label: 'RaggieSoft Backstage' },
     { id: 'music', href: 'https://music.raggiesoft.com', host: 'music.raggiesoft.com', icon: '🎧', label: 'The Listening Room' },
     { id: 'engineroom', href: 'https://engineroom.raggiesoft.com', host: 'engineroom.raggiesoft.com', icon: '⚙️', label: 'Engine Room' },
@@ -389,6 +391,20 @@
       href: 'https://cedarrun.raggiesoft.com',
       pathPrefix: '/cedar-run',
       icon: '🌲'
+    },
+    {
+      id: 'valdaura',
+      name: 'Republica de Valdaura (Civic & Language Portal)',
+      href: 'https://valdaura.raggiesoft.com',
+      pathPrefix: '/pieralta',
+      icon: '🏔️'
+    },
+    {
+      id: 'pieralta',
+      name: 'Castèld de Pieralta & Checkpoint Delta Museum',
+      href: 'https://pieralta.raggiesoft.com',
+      pathPrefix: '/pieralta',
+      icon: '🏰'
     },
     {
       id: 'ad-astra',
@@ -790,6 +806,15 @@
     }
     if (item.id === 'lore-archive') {
       return currentHost === 'lore.raggiesoft.com';
+    }
+    if (item.id === 'valdaura') {
+      return currentHost === 'valdaura.raggiesoft.com';
+    }
+    if (item.id === 'pieralta') {
+      return currentHost === 'pieralta.raggiesoft.com';
+    }
+    if (item.id === 'great-beyond') {
+      return currentHost === 'greatbeyond.raggiesoft.com';
     }
     if (item.id === 'cedar-run') {
       return (
@@ -2539,6 +2564,8 @@
               'https://greatbeyond.raggiesoft.com',
               'https://crossroads.raggiesoft.com',
               'https://cedarrun.raggiesoft.com',
+              'https://valdaura.raggiesoft.com',
+              'https://pieralta.raggiesoft.com',
               'https://waystation.raggiesoft.com',
               'https://jessica.raggiesoft.com',
               'https://updates.raggiesoft.com',
@@ -2586,6 +2613,8 @@
               { '@type': 'WebPage', name: 'The Great Beyond — Grand Concourse Zero (The Timekeeper)', url: 'https://greatbeyond.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Story Crossroads Imprint', url: 'https://crossroads.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'Cedar Run (Story Crossroads Wilderness Launchpad)', url: 'https://cedarrun.raggiesoft.com/' },
+              { '@type': 'WebPage', name: 'Republica de Valdaura — Civic & Language Portal', url: 'https://valdaura.raggiesoft.com/' },
+              { '@type': 'WebPage', name: 'Castèld de Pieralta & Checkpoint Delta Cold War Museum', url: 'https://pieralta.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'The Uncharted Waystation (Global RaggieSoft Directory)', url: 'https://waystation.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'Jessica — Stories Behind Every RaggieSoft Project', url: 'https://jessica.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Studio Updates — Cloudbrook Hollow Dispatch Desk', url: 'https://updates.raggiesoft.com/' },
