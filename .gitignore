@@ -51,7 +51,10 @@
 # --- Compiled Windows Desktop & Content Pack Installers (Synced via rclone to Spaces CDN; NEVER pushed to GitHub) ---
 desktop-apps/windows/**/*.exe
 desktop-apps/windows/**/*.msi
+desktop-apps/windows/**/*.msm
+desktop-apps/windows/**/*.msp
 desktop-apps/windows/**/*.cab
+desktop-apps/windows/**/*.rswpak
 
 # --- Strictly Local AI Handoff Staging & Quarantined Legacy Packaging (NEVER on GitHub or CDN) ---
 /ai-staging/
