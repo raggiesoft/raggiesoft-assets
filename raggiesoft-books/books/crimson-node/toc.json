@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "32.5 MB",
-        "pdf": "28.1 MB",
-        "text_epub": "241 KB",
-        "text_pdf": "658 KB",
-        "package_7z": "192 KB",
-        "epub_bytes": 34039852,
-        "pdf_bytes": 29454188,
-        "text_epub_bytes": 246337,
-        "text_pdf_bytes": 674178,
-        "package_7z_bytes": 196596
+        "epub": "32.8 MB",
+        "pdf": "28.5 MB",
+        "text_epub": "250 KB",
+        "text_pdf": "683 KB",
+        "package_7z": "199 KB",
+        "epub_bytes": 34419166,
+        "pdf_bytes": 29850735,
+        "text_epub_bytes": 255601,
+        "text_pdf_bytes": 699308,
+        "package_7z_bytes": 203638
     },
-    "illustration_count": 56,
+    "illustration_count": 58,
     "word_stats": {
-        "story_word_count": 93647,
+        "story_word_count": 97309,
         "lore_word_count": 37434,
-        "combined_word_count": 131081,
-        "story_page_count": 341,
-        "combined_page_count": 477,
-        "reading_hours": 6.2,
-        "reading_minutes": 375,
-        "novel_equivalent": 1,
+        "combined_word_count": 134743,
+        "story_page_count": 354,
+        "combined_page_count": 490,
+        "reading_hours": 6.5,
+        "reading_minutes": 389,
+        "novel_equivalent": 1.1,
         "scale_category": "Full-Length Contemporary Novel",
         "scale_badge": "Full-Length Novel",
-        "benchmark_note": "1.0\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
+        "benchmark_note": "1.1\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
         "era_count": 4,
         "chapter_count": 33,
-        "part_count": 36,
-        "illustration_count": 56,
+        "part_count": 37,
+        "illustration_count": 58,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -697,8 +697,8 @@
             "era_num": 3,
             "era_title": "Book 3: The Albemarle Sanctuary",
             "era_url": "/raggiesoft-books/books/crimson-node/book-3-the-albemarle-sanctuary",
-            "illustration_count": 16,
-            "word_count": 21441,
+            "illustration_count": 17,
+            "word_count": 23550,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -886,15 +886,36 @@
                     "chap_num": 6,
                     "chap_title": "Chapter 6: The Synchronized Transfer \u2013 Spring 2000",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-the-synchronized-transfer-spring-2000",
-                    "illustration_count": 1,
-                    "word_count": 1687,
+                    "illustration_count": 2,
+                    "word_count": 3796,
                     "parts": [
                         {
                             "part_num": 1,
-                            "part_title": "The CCC Quad, Five Garage Candidates & Terminal State",
+                            "part_title": "Part 1: The Printer Jam, Concrete Parameters & Best-Friend Hugs",
                             "file_path": "e003/c006/p001.md",
-                            "url": "/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-the-synchronized-transfer-spring-2000/the-ccc-quad-five-garage-candidates-terminal-state",
-                            "word_count": 1687,
+                            "url": "/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-the-synchronized-transfer-spring-2000/part-1-the-printer-jam-concrete-parameters-best-friend-hugs",
+                            "word_count": 2229,
+                            "reading_minutes": 9,
+                            "date": "2000-02-09",
+                            "start_time": "11:42",
+                            "location": "Charlottesville Community College & Downtown Transit Station, Charlottesville, Virginia",
+                            "excerpt": "Red fault LEDs blinked steadily across the control bezel of the heavy beige network laser printer at the back of Charlottesville Community College's Open Computer Lab while hot ozone and scorched toner drifted\u2026",
+                            "image": "/raggiesoft-books/images/scenes/crimson-node/e003-c006-p001-ccc-breezeway-heather-best-friend-hug-2000.jpg",
+                            "image_alt": "On a bright March afternoon in 2000 beneath the red-brick-and-concrete covered breezeway of Charlottesville Community College with the Blue Ridge foothills behind them, nineteen-year-old Heather Bouchard in wire-rimmed glasses, straight reddish-auburn hair, and a faded denim jacket over a pastel-yellow shirt leans down warmly wrapping eighteen-year-old Matt Miller in a grounded, unhurried best-friend hug around his shoulders while Matt beams from his manual wheelchair and twin sister Hailey Bouchard and cousin Shiloh Brooks smile beside the bench.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e003-c006-p001-ccc-breezeway-heather-best-friend-hug-2000.jpg",
+                                    "alt": "On a bright March afternoon in 2000 beneath the red-brick-and-concrete covered breezeway of Charlottesville Community College with the Blue Ridge foothills behind them, nineteen-year-old Heather Bouchard in wire-rimmed glasses, straight reddish-auburn hair, and a faded denim jacket over a pastel-yellow shirt leans down warmly wrapping eighteen-year-old Matt Miller in a grounded, unhurried best-friend hug around his shoulders while Matt beams from his manual wheelchair and twin sister Hailey Bouchard and cousin Shiloh Brooks smile beside the bench."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: The CCC Quad, Five Garage Candidates & Terminal State",
+                            "file_path": "e003/c006/p002.md",
+                            "url": "/crimson-node/book-3-the-albemarle-sanctuary/chapter-6-the-synchronized-transfer-spring-2000/part-2-the-ccc-quad-five-garage-candidates-terminal-state",
+                            "word_count": 1567,
                             "reading_minutes": 7,
                             "date": "2000-04-22",
                             "start_time": "08:52",
@@ -978,8 +999,8 @@
             "era_num": 4,
             "era_title": "Book 4: Safe Mode & Forever",
             "era_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever",
-            "illustration_count": 9,
-            "word_count": 13118,
+            "illustration_count": 10,
+            "word_count": 14671,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -1135,16 +1156,16 @@
                     "chap_num": 6,
                     "chap_title": "Chapter 6: The Ghost Hugs \u2013 October 2009 to April 2010",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever/chapter-6-the-ghost-hugs-october-2009-to-april-2010",
-                    "illustration_count": 2,
-                    "word_count": 2691,
+                    "illustration_count": 3,
+                    "word_count": 4244,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Lead Doors, Four Hours of Stillness & Richmond Honey Chicken",
                             "file_path": "e004/c006/p001.md",
                             "url": "/crimson-node/book-4-safe-mode-forever/chapter-6-the-ghost-hugs-october-2009-to-april-2010/lead-doors-four-hours-of-stillness-richmond-honey-chicken",
-                            "word_count": 2691,
-                            "reading_minutes": 11,
+                            "word_count": 4244,
+                            "reading_minutes": 17,
                             "date": "2009-10-14",
                             "start_time": "08:05",
                             "location": "UP Medical Center, The Kids House & Central Virginia University Medical Center (MCV), Charlottesville & Richmond, Virginia",
@@ -1157,11 +1178,15 @@
                                     "alt": "On Wednesday afternoon, October 14, 2009 inside the quiet amber-lamp-lit Kids House living room in Northern Albemarle County, twenty-eight-year-old Matt Miller rests safely out of his wheelchair on the wall-to-wall dark-navy gymnastic mat surrounded by true, unhurried full-flock warmth: Courtney Evans Miller holds his hand beside his right shoulder, Dr. Sarah Miller and RN Shiloh Brooks anchor his left side, identical twin best friends Elise and Elodie Pelletier sit side by side on the quilt beside Chloe and Jessica, seventy-five-pound silver-and-white Siberian Husky Kodiak drapes across Matt's legs, Maverick rests behind Courtney, and vocal Husky Echo curls completely silent against Matt's side."
                                 },
                                 {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e004-c006-p001-up-medical-gamma-camera-ghost-hug-2009.jpg",
+                                    "alt": "Inside the sterile UP Medical Nuclear Medicine suite in October 2009, twenty-eight-year-old Matt Miller sits granite-still in his manual wheelchair between the twin gray rectangular detector plates of a dual-head gamma camera, clamping both hands tightly onto his aluminum wheel rims to fight his muscle memory as Nuclear Medicine Technologist Heather Bouchard in wire-rimmed glasses and ceil-blue scrubs places both hands gently onto his shoulders to square his posture to the red alignment laser while RN Shiloh Brooks watches protectively nearby"
+                                },
+                                {
                                     "src": "/raggiesoft-books/images/scenes/crimson-node/e004-c006-p001-richmond-2010-honey-chicken-victory.jpg",
                                     "alt": "On a sunny April 2010 early evening around the warm oak dining table of the Albemarle County Kids House, twenty-eight-year-old Matt Miller beams with radiant relief from his manual wheelchair behind his plated portion of golden-glazed Honey Chicken and white rice, double-tapping Courtney Evans Miller's wrist while Dr. Sarah Miller smiles proudly behind him and Shiloh, Chloe, Emily, Rachel, and Jessica celebrate around the table"
                                 }
                             ],
-                            "image_count": 2
+                            "image_count": 3
                         }
                     ]
                 },
@@ -1202,5 +1227,5 @@
             ]
         }
     ],
-    "content_revision": "45288a4d8dfa"
+    "content_revision": "8e7999e66e60"
 }
