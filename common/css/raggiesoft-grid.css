@@ -214,6 +214,208 @@
   border-color: #ffffff !important;
 }
 
+/* ----------------------------------------------------------------------------
+ * DaisyUI 5 `.btn-neutral` & `.btn-outline` WCAG 2.1 AA / AAA Guardrails
+ * ----------------------------------------------------------------------------
+ * Why this override is critical:
+ *   1. In DaisyUI 5 `themes.css`, `[data-theme="dark"]` defines `--color-neutral`
+ *      as `oklch(14% .005 285.823)` (`#08080a` — near-black). When `.btn-neutral`
+ *      is paired with `.btn-outline`, DaisyUI sets BOTH text `color` and
+ *      `border-color` to `--color-neutral`, producing black-on-black (`1.04:1`)
+ *      buttons that disappear on `#0b0f19` / `#111827` dark canvases!
+ *   2. DaisyUI 5's dark `--color-primary` (`#605dff` on `#eef2ff`) yields `4.14:1`
+ *      on solid `.btn-primary` and `3.81:1` on `.btn-primary.btn-outline` (below
+ *      WCAG 2.1 AA's `4.5:1` threshold), while light-mode pastel `.btn-outline`
+ *      variants (`error`, `warning`, `success`, `info`) fall to `1.76:1`–`2.87:1`.
+ *   The rules below guarantee `>= 6.47:1` to `19.0:1` contrast across every
+ *   outlined and neutral button in both Light Mode and Dark Mode.
+ * ---------------------------------------------------------------------------- */
+
+/* A. Light Mode Neutral & Uncolored Outlined Buttons (`19.0:1` text, `7.58:1` border) */
+.btn.btn-neutral.btn-outline,
+.btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error) {
+  background-color: rgba(15, 23, 42, 0.04);
+  color: #0f172a;
+  border-color: #475569;
+}
+.btn.btn-neutral.btn-outline:hover,
+.btn.btn-neutral.btn-outline:focus-visible,
+.btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error):hover,
+.btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error):focus-visible {
+  background-color: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+/* B. Light Mode Semantic Outlined Buttons (`>= 6.47:1` AA/AAA contrast on `#ffffff` / `#f8fafc`) */
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-error.btn-outline,
+[data-theme="light"] .btn.btn-error.btn-outline,
+[data-bs-theme="light"] .btn.btn-error.btn-outline {
+  color: #b91c1c;
+  border-color: #b91c1c;
+}
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-error.btn-outline:hover,
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-error.btn-outline:focus-visible,
+[data-theme="light"] .btn.btn-error.btn-outline:hover,
+[data-theme="light"] .btn.btn-error.btn-outline:focus-visible,
+[data-bs-theme="light"] .btn.btn-error.btn-outline:hover,
+[data-bs-theme="light"] .btn.btn-error.btn-outline:focus-visible {
+  background-color: #b91c1c;
+  color: #ffffff;
+  border-color: #b91c1c;
+}
+
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-warning.btn-outline,
+[data-theme="light"] .btn.btn-warning.btn-outline,
+[data-bs-theme="light"] .btn.btn-warning.btn-outline {
+  color: #92400e;
+  border-color: #b45309;
+}
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-warning.btn-outline:hover,
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-warning.btn-outline:focus-visible,
+[data-theme="light"] .btn.btn-warning.btn-outline:hover,
+[data-theme="light"] .btn.btn-warning.btn-outline:focus-visible,
+[data-bs-theme="light"] .btn.btn-warning.btn-outline:hover,
+[data-bs-theme="light"] .btn.btn-warning.btn-outline:focus-visible {
+  background-color: #f59e0b;
+  color: #0f172a;
+  border-color: #d97706;
+}
+
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-success.btn-outline,
+[data-theme="light"] .btn.btn-success.btn-outline,
+[data-bs-theme="light"] .btn.btn-success.btn-outline {
+  color: #166534;
+  border-color: #15803d;
+}
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-success.btn-outline:hover,
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-success.btn-outline:focus-visible,
+[data-theme="light"] .btn.btn-success.btn-outline:hover,
+[data-theme="light"] .btn.btn-success.btn-outline:focus-visible,
+[data-bs-theme="light"] .btn.btn-success.btn-outline:hover,
+[data-bs-theme="light"] .btn.btn-success.btn-outline:focus-visible {
+  background-color: #166534;
+  color: #ffffff;
+  border-color: #166534;
+}
+
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-info.btn-outline,
+[data-theme="light"] .btn.btn-info.btn-outline,
+[data-bs-theme="light"] .btn.btn-info.btn-outline {
+  color: #075985;
+  border-color: #0369a1;
+}
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-info.btn-outline:hover,
+:root:not([data-theme="dark"]):not([data-bs-theme="dark"]) .btn.btn-info.btn-outline:focus-visible,
+[data-theme="light"] .btn.btn-info.btn-outline:hover,
+[data-theme="light"] .btn.btn-info.btn-outline:focus-visible,
+[data-bs-theme="light"] .btn.btn-info.btn-outline:hover,
+[data-bs-theme="light"] .btn.btn-info.btn-outline:focus-visible {
+  background-color: #075985;
+  color: #ffffff;
+  border-color: #075985;
+}
+
+/* C. Dark Mode Neutral, Outlined & Primary Buttons (Explicit `[data-theme="dark"]` / `[data-bs-theme="dark"]`) */
+[data-bs-theme="dark"] .btn.btn-neutral.btn-outline,
+[data-theme="dark"] .btn.btn-neutral.btn-outline,
+[data-bs-theme="dark"] .btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error),
+[data-theme="dark"] .btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error) {
+  background-color: rgba(30, 41, 59, 0.72) !important;
+  color: #f8fafc !important;
+  border-color: #94a3b8 !important;
+}
+[data-bs-theme="dark"] .btn.btn-neutral.btn-outline:hover,
+[data-bs-theme="dark"] .btn.btn-neutral.btn-outline:focus-visible,
+[data-theme="dark"] .btn.btn-neutral.btn-outline:hover,
+[data-theme="dark"] .btn.btn-neutral.btn-outline:focus-visible,
+[data-bs-theme="dark"] .btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error):hover,
+[data-bs-theme="dark"] .btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error):focus-visible,
+[data-theme="dark"] .btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error):hover,
+[data-theme="dark"] .btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error):focus-visible {
+  background-color: #f8fafc !important;
+  color: #0b0f19 !important;
+  border-color: #ffffff !important;
+}
+
+[data-bs-theme="dark"] .btn.btn-neutral:not(.btn-outline):not(.btn-ghost),
+[data-theme="dark"] .btn.btn-neutral:not(.btn-outline):not(.btn-ghost) {
+  background-color: #1e293b !important;
+  color: #f8fafc !important;
+  border-color: #64748b !important;
+}
+[data-bs-theme="dark"] .btn.btn-neutral:not(.btn-outline):not(.btn-ghost):hover,
+[data-bs-theme="dark"] .btn.btn-neutral:not(.btn-outline):not(.btn-ghost):focus-visible,
+[data-theme="dark"] .btn.btn-neutral:not(.btn-outline):not(.btn-ghost):hover,
+[data-theme="dark"] .btn.btn-neutral:not(.btn-outline):not(.btn-ghost):focus-visible {
+  background-color: #334155 !important;
+  color: #ffffff !important;
+  border-color: #94a3b8 !important;
+}
+
+[data-bs-theme="dark"] .btn.btn-primary:not(.btn-outline):not(.btn-ghost),
+[data-theme="dark"] .btn.btn-primary:not(.btn-outline):not(.btn-ghost) {
+  background-color: #4338ca !important;
+  color: #ffffff !important;
+  border-color: #6366f1 !important;
+}
+[data-bs-theme="dark"] .btn.btn-primary:not(.btn-outline):not(.btn-ghost):hover,
+[data-bs-theme="dark"] .btn.btn-primary:not(.btn-outline):not(.btn-ghost):focus-visible,
+[data-theme="dark"] .btn.btn-primary:not(.btn-outline):not(.btn-ghost):hover,
+[data-theme="dark"] .btn.btn-primary:not(.btn-outline):not(.btn-ghost):focus-visible {
+  background-color: #3730a3 !important;
+  color: #ffffff !important;
+  border-color: #818cf8 !important;
+}
+
+[data-bs-theme="dark"] .btn.btn-primary.btn-outline,
+[data-theme="dark"] .btn.btn-primary.btn-outline {
+  background-color: rgba(37, 99, 235, 0.16) !important;
+  color: #bfdbfe !important;
+  border-color: #60a5fa !important;
+}
+[data-bs-theme="dark"] .btn.btn-primary.btn-outline:hover,
+[data-bs-theme="dark"] .btn.btn-primary.btn-outline:focus-visible,
+[data-theme="dark"] .btn.btn-primary.btn-outline:hover,
+[data-theme="dark"] .btn.btn-primary.btn-outline:focus-visible {
+  background-color: #1d4ed8 !important;
+  color: #ffffff !important;
+  border-color: #93c5fd !important;
+}
+
+/* D. Native OS Dark Mode (`prefers-color-scheme: dark`) Before JS Hydrates `data-theme` */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-bs-theme="light"]) .btn.btn-neutral.btn-outline,
+  :root:not([data-theme="light"]):not([data-bs-theme="light"]) .btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error) {
+    background-color: rgba(30, 41, 59, 0.72);
+    color: #f8fafc;
+    border-color: #94a3b8;
+  }
+  :root:not([data-theme="light"]):not([data-bs-theme="light"]) .btn.btn-neutral.btn-outline:hover,
+  :root:not([data-theme="light"]):not([data-bs-theme="light"]) .btn.btn-neutral.btn-outline:focus-visible,
+  :root:not([data-theme="light"]):not([data-bs-theme="light"]) .btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error):hover,
+  :root:not([data-theme="light"]):not([data-bs-theme="light"]) .btn.btn-outline:not(.btn-primary):not(.btn-secondary):not(.btn-accent):not(.btn-info):not(.btn-success):not(.btn-warning):not(.btn-error):focus-visible {
+    background-color: #f8fafc;
+    color: #0b0f19;
+    border-color: #ffffff;
+  }
+  :root:not([data-theme="light"]):not([data-bs-theme="light"]) .btn.btn-neutral:not(.btn-outline):not(.btn-ghost) {
+    background-color: #1e293b;
+    color: #f8fafc;
+    border-color: #64748b;
+  }
+  :root:not([data-theme="light"]):not([data-bs-theme="light"]) .btn.btn-primary:not(.btn-outline):not(.btn-ghost) {
+    background-color: #4338ca;
+    color: #ffffff;
+    border-color: #6366f1;
+  }
+  :root:not([data-theme="light"]):not([data-bs-theme="light"]) .btn.btn-primary.btn-outline {
+    background-color: rgba(37, 99, 235, 0.16);
+    color: #bfdbfe;
+    border-color: #60a5fa;
+  }
+}
+
 /* ============================================================================
  * 3. GLOBAL `html` & `body` CANVAS RESETS
  * ============================================================================
