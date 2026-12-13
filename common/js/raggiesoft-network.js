@@ -56,7 +56,7 @@
  * WHAT INPUTS IT CONSUMES:
  *   - `window.location.hostname`, `pathname`, and `search` (`?holiday=preview`).
  *   - System clock (`Date.now()`, `Temporal` / `Intl.DateTimeFormat` in `America/New_York`).
- *   - `localStorage` (`rs_holiday_snow_pref`) and `sessionStorage` (`rs_holiday_preview_mode`).
+ *   - `sessionStorage` (`rs_holiday_preview_mode`).
  *   - OS media queries (`prefers-reduced-motion`, `(hover: hover)`, PWA `display-mode`).
  *   - Existing `.rs-network-bar` and mobile menu containers (`#primary-navigation`,
  *     `#header-navigation-panel`, `#navbarCollapse`, `#music-mobile-navigation`, `#stardust-sidebar`).
@@ -69,7 +69,7 @@
  *     into each site's mobile hamburger menu so phones never have double hamburger bars.
  *   - Displays the auto-expiring 30-day Sir Patrick Stewart *In Memoriam* ribbon
  *     through `2026-11-28T23:59:59-05:00`, followed automatically on Nov 29, 2026
- *     by the yearly Holiday Season ribbon & pauseable GPU snowfall through Jan 1.
+ *     by the yearly Holiday Season greeting ribbon (`.rs-holiday-bar`, zero snowfall) through Jan 1.
  *   - Injects `<style id="rs-network-core-css">` and `<script type="application/ld+json" id="rs-ecosystem-jsonld">`.
  *   - Hides cross-site navigation chrome automatically inside installed OS PWAs.
  *
@@ -95,15 +95,11 @@
    *    October 28, 2026). After `2026-11-28T23:59:59-05:00`, `isMemoriamActive()`
    *    returns `false` automatically on every visitor's browser without needing
    *    a server redeploy!
-   * 2. `SNOW_STORAGE_KEY`: `localStorage` key remembering whether the visitor
-   *    clicked "Pause Snow" (`'paused'`) or "Play Snow" (`'playing'`) across visits.
-   * 3. `HOLIDAY_PREVIEW_SESSION_KEY`: `sessionStorage` key letting developers
+   * 2. `HOLIDAY_PREVIEW_SESSION_KEY`: `sessionStorage` key letting developers
    *    test `?holiday=preview` in a single tab without affecting normal tabs.
    */
   var MEMORIAM_EXPIRES_ISO = '2026-11-28T23:59:59-05:00';
-  var SNOW_STORAGE_KEY = 'rs_holiday_snow_pref';
   var HOLIDAY_PREVIEW_SESSION_KEY = 'rs_holiday_preview_mode';
-  var PWA_SNOW_PILL_HIDDEN_SESSION_KEY = 'rs_pwa_snow_pill_hidden';
 
   /**
    * Checks whether the current moment (or an optional `customDate` passed by unit tests)
@@ -220,7 +216,7 @@
   }
 
   /**
-   * Determines whether the annual Holiday Season ribbon & snowfall should display:
+   * Determines whether the annual Holiday Season greeting ribbon should display:
    *   1. Honors `?holiday=preview|off` when testing interactively.
    *   2. Respectful Tribute Rule: NEVER overlaps with Sir Patrick Stewart's 30-day
    *      In Memoriam window (so in November 2026, Holiday Mode waits until `00:00:00 EST`
@@ -251,101 +247,6 @@
       return cal.day >= getBlackFridayDay(cal.year);
     }
     return false;
-  }
-
-  /* Safely checks OS/browser `prefers-reduced-motion: reduce` accessibility setting. */
-  function prefersReducedMotion() {
-    try {
-      return Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-    } catch (e) {
-      return false;
-    }
-  }
-
-  /**
-   * Resolves whether falling snow should currently be paused:
-   *   - Explicit user choice in `localStorage` (`'paused'` vs `'playing'`) wins first!
-   *   - If the user hasn't clicked the snow button yet (`pref === null`), default to
-   *     paused when OS `prefers-reduced-motion: reduce` is enabled, or playing otherwise.
-   */
-  function isSnowPaused() {
-    var pref = null;
-    try {
-      pref = localStorage.getItem(SNOW_STORAGE_KEY);
-    } catch (e) {}
-    if (pref === 'paused') return true;
-    if (pref === 'playing') return false;
-    return prefersReducedMotion();
-  }
-
-  /**
-   * Syncs root `<html>` classes (`rs-snow-paused`, `rs-snow-force-play`) and updates
-   * every `.rs-holiday-snow-btn` button's `aria-pressed`, `aria-label`, and visible label.
-   *
-   * Accessibility Note:
-   * `aria-pressed="true|false"` turns `<button>` into an accessible WAI-ARIA toggle
-   * button so screen readers announce its current state clearly.
-   */
-  function applySnowPlaybackState() {
-    var root = document.documentElement;
-    if (!root) return;
-    var pref = null;
-    try {
-      pref = localStorage.getItem(SNOW_STORAGE_KEY);
-    } catch (e) {}
-    var paused = isSnowPaused();
-    root.classList.toggle('rs-snow-paused', paused);
-    root.classList.toggle('rs-snow-force-play', !paused && pref === 'playing');
-
-    /* Directly toggle `#rs-snowfall-layer` visibility in the DOM as well so pausing
-     * stops falling snow on frame 1 even if a browser or PWA cached an older stylesheet! */
-    var snowLayer = document.getElementById('rs-snowfall-layer');
-    if (snowLayer) {
-      snowLayer.hidden = paused;
-      if (paused) {
-        snowLayer.style.setProperty('display', 'none', 'important');
-      } else {
-        snowLayer.style.removeProperty('display');
-      }
-    }
-
-    var btns = document.querySelectorAll('.rs-holiday-snow-btn, [data-rs-snow-toggle]');
-    for (var i = 0; i < btns.length; i++) {
-      var btn = btns[i];
-      btn.setAttribute('aria-pressed', paused ? 'true' : 'false');
-      btn.setAttribute(
-        'aria-label',
-        paused ? 'Turn falling snow back on' : 'Turn off falling snow'
-      );
-      if (btn.getAttribute('data-rs-snow-custom-label') !== 'true') {
-        var compactSnow = btn.classList.contains('rs-network-snow-pill');
-        btn.innerHTML = paused
-          ? '<span aria-hidden="true">❄️</span><span>' + (compactSnow ? 'Snow' : 'Play Snow') + '</span>'
-          : '<span aria-hidden="true">⏸</span><span>' + (compactSnow ? 'Snow' : 'Pause Snow') + '</span>';
-      }
-    }
-
-    if (typeof window !== 'undefined' && typeof window.CustomEvent === 'function') {
-      try {
-        window.dispatchEvent(new CustomEvent('raggiesoft:snowchange', { detail: { paused: paused } }));
-      } catch (e2) {}
-    }
-  }
-
-  /* Explicitly sets snow playback (`true` = paused/off, `false` = playing/on), saves to
-   * `localStorage` (wrapped in `try/catch` for Safari Private Browsing), and syncs the DOM. */
-  function setSnowPaused(nextPaused) {
-    var shouldPause = Boolean(nextPaused);
-    try {
-      localStorage.setItem(SNOW_STORAGE_KEY, shouldPause ? 'paused' : 'playing');
-    } catch (e) {}
-    applySnowPlaybackState();
-  }
-
-  /* Flips snow playback between `'paused'` and `'playing'`, saves to `localStorage`
-   * (wrapped in `try/catch` for Safari Private Browsing), and updates the DOM immediately. */
-  function toggleSnowPlayback() {
-    setSnowPaused(!isSnowPaused());
   }
 
   /**
@@ -993,7 +894,7 @@
       '[slot="banner"], .bs-banner-slot { display: flex !important; flex-direction: column !important; align-items: stretch !important; width: 100% !important; max-width: 100% !important; position: relative !important; z-index: 10 !important; overflow: visible !important; }',
       '.rs-network-bar { display: block !important; width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; flex: 0 0 100% !important; position: relative; z-index: 10 !important; overflow: visible !important; background-color: #060913 !important; color: #f8fafc !important; border-bottom: 1px solid rgba(148, 163, 184, 0.32) !important; font-size: 0.72rem; line-height: 1.2; }',
       '.rs-network-bar:hover, .rs-network-bar:focus-within, .rs-network-bar.is-open, .rs-network-bar:has(.rs-network-dropdown.is-open), [slot="banner"]:hover, [slot="banner"]:focus-within, [slot="banner"]:has(.rs-network-dropdown.is-open), .bs-banner-slot:hover, .bs-banner-slot:focus-within, .bs-banner-slot:has(.rs-network-dropdown.is-open) { z-index: 1038 !important; }',
-      'html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-network-bar, html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) [slot="banner"], html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .bs-banner-slot, html:has(dialog[open]) .rs-network-bar, html:has(dialog[open]) [slot="banner"], html:has(dialog[open]) .bs-banner-slot, html:has(wa-dialog[open]) .rs-network-bar, html:has(wa-dialog[open]) [slot="banner"], html:has(wa-dialog[open]) .bs-banner-slot, html:has(wa-drawer[open]) .rs-network-bar, html:has(wa-drawer[open]) [slot="banner"], html:has(wa-drawer[open]) .bs-banner-slot, html:has(.modal.show) .rs-network-bar, html:has(.offcanvas.show) .rs-network-bar, html:has(.reader-sidebar.open) .rs-network-bar, html:has(.rs-sidebar.open) .rs-network-bar { z-index: 0 !important; pointer-events: none !important; }',
+      'html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-network-bar, html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-holiday-bar, html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) [slot="banner"], html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .bs-banner-slot, html:has(dialog[open]) .rs-network-bar, html:has(dialog[open]) .rs-holiday-bar, html:has(dialog[open]) [slot="banner"], html:has(dialog[open]) .bs-banner-slot, html:has(wa-dialog[open]) .rs-network-bar, html:has(wa-dialog[open]) .rs-holiday-bar, html:has(wa-dialog[open]) [slot="banner"], html:has(wa-dialog[open]) .bs-banner-slot, html:has(wa-drawer[open]) .rs-network-bar, html:has(wa-drawer[open]) .rs-holiday-bar, html:has(wa-drawer[open]) [slot="banner"], html:has(wa-drawer[open]) .bs-banner-slot, html:has(.modal.show) .rs-network-bar, html:has(.modal.show) .rs-holiday-bar, html:has(.offcanvas.show) .rs-network-bar, html:has(.offcanvas.show) .rs-holiday-bar, html:has(.reader-sidebar.open) .rs-network-bar, html:has(.reader-sidebar.open) .rs-holiday-bar, html:has(.rs-sidebar.open) .rs-network-bar, html:has(.rs-sidebar.open) .rs-holiday-bar { z-index: 0 !important; pointer-events: none !important; }',
       'html[data-bs-theme="light"] .rs-network-bar, html[data-theme="light"] .rs-network-bar, html[data-color-scheme="light"] .rs-network-bar { background-color: #0b1120 !important; color: #f8fafc !important; border-bottom: 1px solid #1e293b !important; }',
       '.rs-network-bar-inner, .rs-network-bar > div { width: 100% !important; max-width: none !important; box-sizing: border-box !important; margin: 0 !important; min-height: 28px; padding: 0.15rem 0.9rem !important; display: flex; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 0.25rem 0.5rem; }',
       '.rs-network-bar-inner, .rs-network-links, .rs-network-bar > div, .rs-network-bar > div > ul { overflow: visible !important; }',
@@ -1069,18 +970,17 @@
       '.rs-memoriam-link:hover, .rs-memoriam-link:focus-visible { background-color: #fbbf24 !important; color: #090d16 !important; border-color: #fbbf24 !important; }',
       '.rs-memoriam-link:focus-visible { outline: 3px solid #38bdf8 !important; outline-offset: 2px !important; }',
       '@media (max-width: 767.98px) { .rs-memoriam-inner { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 0.5rem; padding: 0.3rem 0.75rem !important; } .rs-memoriam-text { font-size: 0.72rem; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; } .rs-memoriam-sep, .rs-memoriam-quote { display: none !important; } .rs-memoriam-link { padding: 0.16rem 0.55rem; min-block-size: 24px; font-size: 0.7rem; flex-shrink: 0; } }',
-      '.rs-holiday-bar { display: none !important; }',
-      '.rs-holiday-snow-btn { display: inline-flex; align-items: center; gap: 0.25rem; min-block-size: 22px; padding: 0.12rem 0.5rem; border-radius: 999px; font-family: inherit; font-size: 0.7rem; font-weight: 700; line-height: 1.2; text-decoration: none !important; white-space: nowrap; cursor: pointer; background-color: rgba(15, 23, 42, 0.78) !important; color: #f8fafc !important; border: 1px solid rgba(148, 163, 184, 0.5) !important; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease; }',
-      '.rs-holiday-snow-btn:hover, .rs-holiday-snow-btn:focus-visible { background-color: #f8fafc !important; color: #090d16 !important; border-color: #f8fafc !important; }',
-      '.rs-holiday-snow-btn:focus-visible { outline: 3px solid #38bdf8 !important; outline-offset: 2px !important; }',
-      '@media (forced-colors: active) { .rs-memoriam-bar { background: Canvas !important; color: CanvasText !important; border-bottom: 2px solid CanvasText !important; } .rs-holiday-snow-btn, .rs-memoriam-link { background: ButtonFace !important; color: ButtonText !important; border: 1px solid ButtonText !important; } .rs-snowfall-layer { display: none !important; } }',
-      '.rs-snowfall-layer { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none !important; user-select: none !important; overflow: hidden; z-index: 9990; contain: strict; }',
-      '.rs-snowflake { position: absolute; top: 0; left: var(--rs-flake-x, 50%); width: var(--rs-flake-size, 6px); height: var(--rs-flake-size, 6px); border-radius: 50%; background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(224, 242, 254, 0.72) 65%, rgba(224, 242, 254, 0) 100%); box-shadow: 0 0 4px rgba(15, 23, 42, 0.28); opacity: var(--rs-flake-alpha, 0.72); transform: translate3d(0, -12vh, 0); will-change: transform, opacity; animation: rs-snow-fall var(--rs-flake-dur, 14s) linear var(--rs-flake-delay, 0s) infinite; }',
-      'html[data-bs-theme="light"] .rs-snowflake, html[data-theme="light"] .rs-snowflake, html[data-color-scheme="light"] .rs-snowflake, html.light .rs-snowflake { background: radial-gradient(circle, rgba(255, 255, 255, 0.98) 0%, rgba(186, 230, 253, 0.92) 62%, rgba(56, 189, 248, 0.25) 100%); box-shadow: 0 0 4px rgba(14, 116, 144, 0.35); }',
-      '@keyframes rs-snow-fall { 0% { transform: translate3d(0, -12vh, 0); opacity: 0; } 10% { opacity: var(--rs-flake-alpha, 0.72); } 50% { transform: translate3d(var(--rs-flake-drift, 18px), 50vh, 0); } 90% { opacity: var(--rs-flake-alpha, 0.72); } 100% { transform: translate3d(calc(var(--rs-flake-drift, 18px) * -0.6), 108vh, 0); opacity: 0; } }',
-      'html.rs-snow-paused .rs-snowfall-layer, html:not(.rs-holiday-season) .rs-snowfall-layer { display: none !important; }',
-      'html.rs-tab-hidden .rs-snowflake { animation-play-state: paused !important; }',
-      '@media (prefers-reduced-motion: reduce) { .rs-holiday-link, .rs-holiday-snow-btn { transition: none !important; } html:not(.rs-snow-force-play) .rs-snowfall-layer { display: none !important; } html:not(.rs-snow-force-play) .rs-snowflake { animation: none !important; } }',
+      '.rs-holiday-bar { display: block !important; width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; flex: 0 0 100% !important; background: linear-gradient(90deg, #062217 0%, #0f3926 52%, #4c0d19 100%) !important; color: #f8fafc !important; border-bottom: 1px solid rgba(251, 191, 36, 0.45) !important; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 0.76rem; line-height: 1.4; z-index: 9; position: relative; }',
+      'html[data-bs-theme="light"] .rs-holiday-bar, html[data-theme="light"] .rs-holiday-bar, html[data-color-scheme="light"] .rs-holiday-bar { background: linear-gradient(90deg, #07291b 0%, #11422c 52%, #59101e 100%) !important; color: #f8fafc !important; border-bottom: 1px solid #b45309 !important; }',
+      '.rs-holiday-inner { width: 100% !important; max-width: none !important; box-sizing: border-box !important; margin: 0 !important; padding: 0.32rem 1.25rem !important; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.35rem 0.75rem; text-align: center; }',
+      '.rs-holiday-text { margin: 0 !important; padding: 0 !important; color: #f8fafc !important; font-size: 0.76rem; line-height: 1.4; text-wrap: pretty; }',
+      '.rs-holiday-icon { margin-right: 0.35rem; font-size: 0.85rem; }',
+      '.rs-holiday-label { color: #fde68a !important; font-weight: 700; letter-spacing: 0.02em; }',
+      '.rs-holiday-sep { color: #cbd5e1 !important; margin: 0 0.35rem; }',
+      '.rs-holiday-message { color: #f1f5f9 !important; }',
+      '@media (max-width: 767.98px) { .rs-holiday-inner { padding: 0.26rem 0.75rem !important; flex-wrap: nowrap; } .rs-holiday-text { font-size: 0.72rem; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; } .rs-holiday-sep, .rs-holiday-message { display: none !important; } }',
+      '@media (forced-colors: active) { .rs-memoriam-bar, .rs-holiday-bar { background: Canvas !important; color: CanvasText !important; border-bottom: 2px solid CanvasText !important; } .rs-memoriam-link { background: ButtonFace !important; color: ButtonText !important; border: 1px solid ButtonText !important; } }',
+      '.rs-snowfall-layer, .rs-snowflake, .rs-holiday-snow-btn, .rs-pwa-snow-fab { display: none !important; }',
       'html[data-bs-theme="dark"] .btn-ghost:not(.btn-primary):not(.btn-warning):not(.btn-info):not(.btn-success):not(.btn-danger) { color: #f1f5f9 !important; }',
       'html[data-bs-theme="light"] .btn-ghost:not(.btn-primary):not(.btn-warning):not(.btn-info):not(.btn-success):not(.btn-danger) { color: #0f172a !important; }',
       '[data-bs-theme="dark"] .btn-outline-light, [data-theme="dark"] .btn-outline-light, .memoriam-hero .btn-outline-light { color: #ffffff !important; background-color: rgba(15, 23, 42, 0.88) !important; border: 1.5px solid rgba(248, 250, 252, 0.85) !important; }',
@@ -1088,13 +988,6 @@
       '.rs-network-links > li > a.rs-network-memoriam-pill { background-color: rgba(251, 191, 36, 0.14) !important; color: #fde68a !important; border: 1px solid rgba(251, 191, 36, 0.55) !important; font-weight: 700; }',
       '.rs-network-links > li > a.rs-network-memoriam-pill:hover, .rs-network-links > li > a.rs-network-memoriam-pill:focus-visible { background-color: #fbbf24 !important; color: #090d16 !important; border-color: #fbbf24 !important; }',
       '@media print { .rs-memoriam-bar, .rs-holiday-bar, .rs-pwa-snow-fab, .rs-snowfall-layer, .rs-network-bar, .rs-mobile-network-section { display: none !important; } }',
-      '@media (forced-colors: active) { .rs-pwa-snow-fab { background: ButtonFace !important; color: ButtonText !important; border: 1px solid ButtonText !important; } }',
-      '.rs-pwa-snow-fab { position: fixed; right: max(0.85rem, env(safe-area-inset-right, 0px)); bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px)); z-index: 9991; display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.25rem 0.35rem 0.25rem 0.4rem; border-radius: 999px; background-color: rgba(15, 23, 42, 0.94) !important; color: #f8fafc !important; border: 1px solid rgba(226, 232, 240, 0.55) !important; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }',
-      '.rs-pwa-snow-fab .rs-holiday-snow-btn { min-block-size: 32px; padding: 0.28rem 0.72rem; background-color: transparent !important; border-color: transparent !important; font-size: 0.76rem; }',
-      '.rs-pwa-snow-fab .rs-holiday-snow-btn:hover, .rs-pwa-snow-fab .rs-holiday-snow-btn:focus-visible { background-color: #f8fafc !important; color: #090d16 !important; }',
-      '.rs-pwa-snow-dismiss-btn { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; min-width: 28px; min-height: 28px; padding: 0; border-radius: 999px; border: 1px solid transparent; background: rgba(148, 163, 184, 0.18); color: #cbd5e1; font-size: 0.78rem; font-weight: 700; line-height: 1; cursor: pointer; }',
-      '.rs-pwa-snow-dismiss-btn:hover, .rs-pwa-snow-dismiss-btn:focus-visible { background: #f8fafc; color: #090d16; }',
-      '.rs-pwa-snow-dismiss-btn:focus-visible { outline: 3px solid #38bdf8 !important; outline-offset: 2px !important; }',
       'html:not(.rs-holiday-season) [data-rs-holiday-only="true"] { display: none !important; }',
       '@media (display-mode: standalone), (display-mode: window-controls-overlay), (display-mode: minimal-ui), (display-mode: fullscreen) { .rs-memoriam-bar, .rs-holiday-bar, .rs-network-bar, .rs-mobile-network-section { display: none !important; } }',
       'html.is-pwa-standalone .rs-memoriam-bar, html.is-pwa-standalone .rs-holiday-bar, html.is-pwa-standalone .rs-network-bar, html.is-pwa-standalone .rs-mobile-network-section, body.is-pwa-standalone .rs-memoriam-bar, body.is-pwa-standalone .rs-holiday-bar, body.is-pwa-standalone .rs-network-bar, body.is-pwa-standalone .rs-mobile-network-section { display: none !important; }'
@@ -1550,12 +1443,6 @@
           (isMemoriamPage ? ' aria-current="page"' : '') +
           ' data-no-spa="true">✦ In Memoriam</a></li>'
       );
-    } else if (isHolidaySeasonActive()) {
-      links.push(
-        '<li><button type="button" class="rs-holiday-snow-btn rs-network-snow-pill" data-rs-snow-toggle="true" aria-pressed="false">' +
-          '<span aria-hidden="true">⏸</span><span>Snow</span>' +
-          '</button></li>'
-      );
     }
 
     return links.join('');
@@ -1774,7 +1661,7 @@
 
     var currentHost = getCurrentHost();
     var currentPath = getCurrentPathname();
-    var stateKey = currentHost + '::' + currentPath + '::' + (isHolidaySeasonActive() ? 'hol1' : 'hol0');
+    var stateKey = currentHost + '::' + currentPath;
 
     var dropdownCount = linksList.querySelectorAll(':scope > li.rs-network-dropdown').length;
     if (dropdownCount < 5 || linksList.getAttribute('data-rs-state') !== stateKey) {
@@ -1980,13 +1867,9 @@
       );
     }).join('');
 
-    var mobileSnowControlHtml = isHolidaySeasonActive()
-      ? '<button type="button" class="rs-holiday-snow-btn rs-network-snow-pill" style="margin-left:auto;" data-rs-snow-toggle="true" aria-pressed="false"><span aria-hidden="true">⏸</span><span>Snow</span></button>'
-      : '';
-
     return (
       '<div class="rs-mobile-network-section" data-rs-breakpoint="' + breakpointAttr + '" role="region" aria-label="RaggieSoft Ecosystem Switcher">' +
-      '<div class="rs-mobile-network-title"><span>✦ Switch RaggieSoft Property</span>' + mobileSnowControlHtml + '</div>' +
+      '<div class="rs-mobile-network-title"><span>✦ Switch RaggieSoft Property</span></div>' +
       '<ul class="rs-mobile-network-grid">' +
       itemsHtml +
       '</ul>' +
@@ -2303,185 +2186,21 @@
   }
 
   /**
-   * Builds (or removes) `#rs-snowfall-layer` containing 28 `<span class="rs-snowflake">`
-   * elements. Notice how `xPct`, `sizePx`, `durSec`, and negative `delaySec` use
-   * deterministic modular arithmetic (`(i * 37 + 11) % 98`) instead of `Math.random()`:
-   *   - Even distribution across `1%..99%` of the screen width with zero ugly clumping!
-   *   - Negative `animation-delay` starts snowflakes mid-air across the screen on frame 1
-   *     instead of dropping all 28 flakes from the top edge in a single horizontal line!
-   */
-  function ensureSnowfallLayer(active) {
-    if (!document.body) return;
-    var existing = document.getElementById('rs-snowfall-layer');
-    if (!active) {
-      if (existing && existing.parentNode) {
-        existing.parentNode.removeChild(existing);
-      }
-      return;
-    }
-
-    if (existing) {
-      return;
-    }
-
-    var layer = document.createElement('div');
-    layer.id = 'rs-snowfall-layer';
-    layer.className = 'rs-snowfall-layer';
-    layer.setAttribute('aria-hidden', 'true');
-    layer.setAttribute('role', 'presentation');
-
-    var count = 28;
-    for (var i = 0; i < count; i++) {
-      var flake = document.createElement('span');
-      flake.className = 'rs-snowflake';
-      var xPct = ((i * 37 + 11) % 98) + 1;
-      var sizePx = 4 + (i % 5) * 1.5;
-      var alpha = (0.42 + (i % 5) * 0.11).toFixed(2);
-      var durSec = 11 + (i % 7) * 2.1;
-      var delaySec = -((i * 1.73) % durSec).toFixed(2);
-      var driftSign = i % 2 === 0 ? 1 : -1;
-      var driftPx = driftSign * (12 + (i % 4) * 7);
-
-      flake.style.setProperty('--rs-flake-x', xPct + '%');
-      flake.style.setProperty('--rs-flake-size', sizePx + 'px');
-      flake.style.setProperty('--rs-flake-alpha', alpha);
-      flake.style.setProperty('--rs-flake-dur', durSec.toFixed(1) + 's');
-      flake.style.setProperty('--rs-flake-delay', delaySec + 's');
-      flake.style.setProperty('--rs-flake-drift', driftPx + 'px');
-      layer.appendChild(flake);
-    }
-
-    document.body.appendChild(layer);
-  }
-
-  /* Binds tab-visibility battery saver (`visibilitychange` -> `rs-tab-hidden`) and
-   * live OS `prefers-reduced-motion` listener once per browser tab. */
-  var holidayListenersBound = false;
-  function bindHolidayEnvironmentListeners() {
-    if (holidayListenersBound || typeof document === 'undefined') return;
-    holidayListenersBound = true;
-
-    document.addEventListener('visibilitychange', function () {
-      if (!document.documentElement) return;
-      document.documentElement.classList.toggle('rs-tab-hidden', document.hidden === true);
-    });
-
-    /* Capture-phase (`true`) + `composedPath()` delegated click listener for any
-     * `[data-rs-snow-toggle]` or `.rs-holiday-snow-btn` button—including inside
-     * Web Awesome `<wa-drawer>` Shadow DOM, off-canvas sidebars, or `#rs-pwa-snow-fab`! */
-    document.addEventListener(
-      'click',
-      function (ev) {
-        var snowTrigger = null;
-        if (typeof ev.composedPath === 'function') {
-          var path = ev.composedPath();
-          for (var pIdx = 0; pIdx < path.length; pIdx++) {
-            var node = path[pIdx];
-            if (
-              node &&
-              node.nodeType === 1 &&
-              typeof node.matches === 'function' &&
-              node.matches('[data-rs-snow-toggle], .rs-holiday-snow-btn')
-            ) {
-              snowTrigger = node;
-              break;
-            }
-          }
-        }
-        if (!snowTrigger && ev.target && typeof ev.target.closest === 'function') {
-          snowTrigger = ev.target.closest('[data-rs-snow-toggle], .rs-holiday-snow-btn');
-        }
-        if (!snowTrigger) return;
-        ev.preventDefault();
-        ev.stopPropagation();
-        toggleSnowPlayback();
-      },
-      true
-    );
-
-    try {
-      if (window.matchMedia) {
-        var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-        if (typeof mq.addEventListener === 'function') {
-          mq.addEventListener('change', applySnowPlaybackState);
-        } else if (typeof mq.addListener === 'function') {
-          mq.addListener(applySnowPlaybackState);
-        }
-      }
-    } catch (e) {}
-  }
-
-  /**
-   * Ensures installed Standalone PWAs (which hide `.rs-network-bar` and `.rs-holiday-bar`)
-   * always have a direct, accessible one-tap button (`#rs-pwa-snow-fab`) to pause or resume
-   * the falling snow effect—plus a session dismiss (`✕`) once they've set their preference!
-   */
-  function ensureStandalonePwaSnowControl(active) {
-    if (!document.body) return;
-    var existingFab = document.getElementById('rs-pwa-snow-fab');
-    var shouldShow = Boolean(active && isStandalonePwa());
-
-    if (shouldShow) {
-      try {
-        if (sessionStorage.getItem(PWA_SNOW_PILL_HIDDEN_SESSION_KEY) === '1') {
-          shouldShow = false;
-        }
-      } catch (e) {}
-    }
-
-    if (!shouldShow) {
-      if (existingFab && existingFab.parentNode) {
-        existingFab.parentNode.removeChild(existingFab);
-      }
-      return;
-    }
-
-    if (existingFab) {
-      return;
-    }
-
-    var fab = document.createElement('div');
-    fab.id = 'rs-pwa-snow-fab';
-    fab.className = 'rs-pwa-snow-fab';
-    fab.setAttribute('role', 'region');
-    fab.setAttribute('aria-label', 'Snowfall Controls');
-    fab.innerHTML =
-      '<button type="button" class="rs-holiday-snow-btn" data-rs-snow-toggle="true" aria-pressed="false">' +
-      '<span aria-hidden="true">⏸</span><span>Pause Snow</span>' +
-      '</button>' +
-      '<button type="button" class="rs-pwa-snow-dismiss-btn" aria-label="Hide snow button for this session" title="Hide button">' +
-      '<span aria-hidden="true">✕</span>' +
-      '</button>';
-
-    var dismissBtn = fab.querySelector('.rs-pwa-snow-dismiss-btn');
-    if (dismissBtn) {
-      dismissBtn.addEventListener('click', function (ev) {
-        ev.preventDefault();
-        try {
-          sessionStorage.setItem(PWA_SNOW_PILL_HIDDEN_SESSION_KEY, '1');
-        } catch (e2) {}
-        if (fab.parentNode) {
-          fab.parentNode.removeChild(fab);
-        }
-      });
-    }
-
-    document.body.appendChild(fab);
-  }
-
-  /**
-   * Synchronizes the yearly Holiday Snowfall Mode across all RaggieSoft web properties:
+   * Synchronizes the yearly Holiday Season greeting ribbon across RaggieSoft web properties:
    * - Toggles `html.rs-holiday-season` + `data-rs-holiday="active"` and dispatches
    *   `raggiesoft:holidaychange` so host apps (like StoreTrainer's Quantum OS 98)
    *   can activate seasonal themes in lockstep.
-   * - Injects `.rs-snowfall-layer` and keeps snow controls inline inside `.rs-network-bar`
-   *   (zero extra horizontal banner row and zero holiday music promo!).
+   * - Renders the slim `.rs-holiday-bar` seasonal greeting message directly beneath
+   *   `.rs-network-bar` (with zero falling snow overlay and zero promotional clutter).
+   * - Defensively removes any legacy `#rs-snowfall-layer` or `#rs-pwa-snow-fab` elements.
    * - Automatically packs everything away on January 2 (`America/New_York`).
    */
   function syncHolidaySeason() {
     var root = document.documentElement;
     if (!root) return;
-    bindHolidayEnvironmentListeners();
+
+    /* Clean up any legacy snow classes from cached SPA states */
+    root.classList.remove('rs-snow-paused', 'rs-snow-force-play');
 
     var active = isHolidaySeasonActive();
     var wasActive = root.classList.contains('rs-holiday-season');
@@ -2500,19 +2219,78 @@
 
     if (!document.body) return;
 
-    ensureSnowfallLayer(active);
-    ensureStandalonePwaSnowControl(active);
-
-    /* Remove any legacy `.rs-holiday-bar` DOM nodes so top-of-page vertical height stays minimal! */
-    var existingBars = document.querySelectorAll('.rs-holiday-bar');
-    for (var k = 0; k < existingBars.length; k++) {
-      if (existingBars[k] && existingBars[k].parentNode) {
-        existingBars[k].parentNode.removeChild(existingBars[k]);
-      }
+    /* Defensively remove any legacy snowfall overlay or standalone snow FAB nodes */
+    var legacySnowLayer = document.getElementById('rs-snowfall-layer');
+    if (legacySnowLayer && legacySnowLayer.parentNode) {
+      legacySnowLayer.parentNode.removeChild(legacySnowLayer);
+    }
+    var legacySnowFab = document.getElementById('rs-pwa-snow-fab');
+    if (legacySnowFab && legacySnowFab.parentNode) {
+      legacySnowFab.parentNode.removeChild(legacySnowFab);
     }
 
-    if (active) {
-      applySnowPlaybackState();
+    var existingBars = document.querySelectorAll('.rs-holiday-bar');
+    if (!active || isStandalonePwa()) {
+      for (var k = 0; k < existingBars.length; k++) {
+        if (existingBars[k] && existingBars[k].parentNode) {
+          existingBars[k].parentNode.removeChild(existingBars[k]);
+        }
+      }
+      return;
+    }
+
+    var networkBar = document.querySelector('.rs-network-bar');
+    /* On SPA root hosts, wait until `.rs-network-bar` mounts so `.rs-holiday-bar` never renders above it */
+    if (!networkBar && document.querySelector('mpr-root, app-root')) {
+      return;
+    }
+
+    var currentHost = getCurrentHost();
+    var greetingLabel = 'Happy Holidays from RaggieSoft';
+    var greetingMessage = 'Wishing you and your family a warm, peaceful holiday season and a wonderful New Year.';
+    if (currentHost === 'storetrainer.raggiesoft.com') {
+      greetingMessage = 'Wishing you a warm holiday season — Quantum OS 98 Holiday Desktop Edition is active below.';
+    }
+
+    var ribbon;
+    if (existingBars.length > 0) {
+      for (var m = 1; m < existingBars.length; m++) {
+        if (existingBars[m] && existingBars[m].parentNode) {
+          existingBars[m].parentNode.removeChild(existingBars[m]);
+        }
+      }
+      ribbon = existingBars[0];
+    } else {
+      ribbon = document.createElement('div');
+      ribbon.className = 'rs-holiday-bar';
+      ribbon.setAttribute('role', 'region');
+      ribbon.setAttribute('aria-label', 'Seasonal Holiday Greeting');
+    }
+
+    ribbon.innerHTML =
+      '<div class="rs-holiday-inner">' +
+      '<p class="rs-holiday-text">' +
+      '<span class="rs-holiday-icon" aria-hidden="true">🎄</span>' +
+      '<strong class="rs-holiday-label">' + greetingLabel + '</strong>' +
+      '<span class="rs-holiday-sep" aria-hidden="true">—</span>' +
+      '<span class="rs-holiday-message">' + greetingMessage + '</span>' +
+      '</p>' +
+      '</div>';
+
+    if (networkBar && networkBar.parentNode) {
+      if (networkBar.nextElementSibling !== ribbon) {
+        if (networkBar.nextSibling) {
+          networkBar.parentNode.insertBefore(ribbon, networkBar.nextSibling);
+        } else {
+          networkBar.parentNode.appendChild(ribbon);
+        }
+      }
+    } else if (!ribbon.parentNode) {
+      if (document.body.firstChild) {
+        document.body.insertBefore(ribbon, document.body.firstChild);
+      } else {
+        document.body.appendChild(ribbon);
+      }
     }
   }
 
@@ -2709,15 +2487,16 @@
     setupStandaloneNetworkBar();
   }
 
-  /* Expose public hooks on `window` so SPA routers and seasonal widgets can call them directly. */
+  /* Expose public hooks on `window` so SPA routers and seasonal widgets can call them directly.
+   * Snowfall helpers remain safe no-op stubs so any cached SPA script never throws a `TypeError`. */
   if (typeof window !== 'undefined') {
     window.initRaggieSoftNetworkMenu = initRaggieSoftNetworkMenu;
     window.RaggieSoftHoliday = {
       isActive: isHolidaySeasonActive,
       getBlackFridayDay: getBlackFridayDay,
-      isSnowPaused: isSnowPaused,
-      setSnowPaused: setSnowPaused,
-      toggleSnow: toggleSnowPlayback,
+      isSnowPaused: function () { return true; },
+      setSnowPaused: function () {},
+      toggleSnow: function () {},
       sync: syncHolidaySeason
     };
   }
@@ -2741,8 +2520,7 @@
 
   /* 100-Level DOM Concept — `MutationObserver`:
    * When RaggieSoft Book Reader (`#stardust-app`) swaps `#stardust-sidebar` via AJAX,
-   * `MutationObserver` fires automatically as soon as child DOM nodes are inserted—
-   * including syncing `[data-rs-snow-toggle]` button labels inside standalone PWAs! */
+   * `MutationObserver` fires automatically as soon as child DOM nodes are inserted! */
   var stardustApp = document.getElementById('stardust-app');
   if (stardustApp && typeof MutationObserver !== 'undefined') {
     var obs = new MutationObserver(function () {

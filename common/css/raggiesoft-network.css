@@ -23,8 +23,8 @@
  * WHAT INPUTS IT CONSUMES:
  *   1. DOM elements built or upgraded by `raggiesoft-network.js`:
  *      - `.rs-memoriam-bar` (Sir Patrick Stewart 30-day cosmic tribute ribbon)
- *      - `.rs-holiday-bar` & `.rs-snowfall-layer` (yearly Black Friday – Jan 1 season)
- *      - `.rs-network-bar` & `.rs-network-dropdown` (desktop omnibar + 3 dropdowns)
+ *      - `.rs-holiday-bar` (yearly Black Friday – Jan 1 seasonal greeting ribbon)
+ *      - `.rs-network-bar` & `.rs-network-dropdown` (desktop omnibar + 5 dropdowns)
  *      - `.rs-mobile-network-section` & `.rs-mobile-submenu` (mobile 2-col grid + accordions)
  *   2. Theme attributes (`data-bs-theme`, `data-theme`, `data-color-scheme`, `body.theme-*`)
  *      and OS media queries (`prefers-color-scheme`, `prefers-reduced-motion`,
@@ -33,7 +33,7 @@
  * WHAT VISIBLE UI IT PRODUCES:
  *   - Top ecosystem switcher bar with accessible hover/click dropdown menus.
  *   - Unified single-hamburger mobile navigation with iOS `100dvh` scroll safety.
- *   - Compositor-only GPU snowfall (`translate3d` + `opacity`) with pause & reduced-motion support.
+ *   - Slim, distraction-free seasonal holiday greeting ribbon (zero falling snow).
  *   - Strict >= 4.5:1 WCAG 2.1 AA text/badge/button contrast across Light & Dark Mode.
  *   - Automatic chrome hiding when installed as a native OS Progressive Web App (PWA) or printed.
  *
@@ -44,7 +44,6 @@
  *     Applying CSS `:hover` dropdowns ONLY on real mouse/trackpad devices, never touchscreens.
  *   - Windows High Contrast Mode (`@media (forced-colors: active)`): Mapping custom
  *     gradients to OS system color keywords (`Canvas`, `CanvasText`, `ButtonFace`, `ButtonText`).
- *   - GPU Compositor Animations (`translate3d` + `contain: strict` + `animation-play-state`).
  *   - Dynamic Viewport Height (`100dvh`) & iOS Safe-Area Insets (`env(safe-area-inset-*)`).
  * ============================================================================
  */
@@ -227,161 +226,126 @@ html[data-color-scheme="light"] .rs-memoriam-bar {
 }
 
 /* ==========================================================================
-   0B. Yearly Automatic Holiday Season Snowfall & Inline Snow Toggle Pill
+   0B. Yearly Automatic Holiday Season Greeting Ribbon (`.rs-holiday-bar`)
        Active Black Friday (Nov 29 in 2026) through New Year's Day (packs away Jan 2)
    ==========================================================================
-   Compact accessible "Pause Snow / Play Snow" toggle button (`aria-pressed`)
-   rendered inline inside `.rs-network-bar` (desktop), `.rs-mobile-network-title`
-   (mobile drawer), and `#rs-pwa-snow-fab` (standalone PWAs)—zero extra top bar!
+   Slim, distraction-free evergreen-to-cranberry greeting bar injected right
+   below `.rs-network-bar` (`z-index: 9`, beneath `.rs-network-bar`'s open
+   dropdowns at `1038`) with zero falling snow overlay!
    ========================================================================== */
 .rs-holiday-bar {
-  display: none !important;
-}
-
-/* Compact pill geometry for the `<button class="rs-holiday-snow-btn">` snow toggle. */
-.rs-holiday-snow-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  min-block-size: 22px;
-  padding: 0.12rem 0.5rem;
-  border-radius: 999px;
-  font-family: inherit;
-  font-size: 0.7rem;
-  font-weight: 700;
-  line-height: 1.2;
-  text-decoration: none !important;
-  white-space: nowrap;
-  cursor: pointer;
-  background-color: rgba(15, 23, 42, 0.78) !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  flex: 0 0 100% !important;
+  background: linear-gradient(90deg, #062217 0%, #0f3926 52%, #4c0d19 100%) !important;
   color: #f8fafc !important;
-  border: 1px solid rgba(148, 163, 184, 0.5) !important;
-  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  border-bottom: 1px solid rgba(251, 191, 36, 0.45) !important;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  z-index: 9;
+  position: relative;
 }
 
-.rs-holiday-snow-btn:hover,
-.rs-holiday-snow-btn:focus-visible {
-  background-color: #f8fafc !important;
-  color: #090d16 !important;
-  border-color: #f8fafc !important;
+html[data-bs-theme="light"] .rs-holiday-bar,
+html[data-theme="light"] .rs-holiday-bar,
+html[data-color-scheme="light"] .rs-holiday-bar {
+  background: linear-gradient(90deg, #07291b 0%, #11422c 52%, #59101e 100%) !important;
+  color: #f8fafc !important;
+  border-bottom: 1px solid #b45309 !important;
 }
 
-.rs-holiday-snow-btn:focus-visible {
-  outline: 3px solid #38bdf8 !important;
-  outline-offset: 2px !important;
+.rs-holiday-inner {
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0.32rem 1.25rem !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  text-align: center;
+}
+
+.rs-holiday-text {
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #f8fafc !important;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+.rs-holiday-icon {
+  margin-right: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.rs-holiday-label {
+  color: #fde68a !important;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.rs-holiday-sep {
+  color: #cbd5e1 !important;
+  margin: 0 0.35rem;
+}
+
+.rs-holiday-message {
+  color: #f1f5f9 !important;
+}
+
+@media (max-width: 767.98px) {
+  .rs-holiday-inner {
+    padding: 0.26rem 0.75rem !important;
+    flex-wrap: nowrap;
+  }
+
+  .rs-holiday-text {
+    font-size: 0.72rem;
+    line-height: 1.25;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    min-width: 0;
+  }
+
+  .rs-holiday-sep,
+  .rs-holiday-message {
+    display: none !important;
+  }
 }
 
 /* 100-Level Accessibility Lesson — Windows High Contrast Mode (`forced-colors: active`):
  * Low-vision users on Windows can enable OS Contrast Themes that strip decorative
  * background gradients. Using CSS System Color keywords (`Canvas`, `CanvasText`,
- * `ButtonFace`, `ButtonText`) honors the user's exact OS contrast colors and hides
- * decorative falling snow so text stays 100% crisp! */
+ * `ButtonFace`, `ButtonText`) honors the user's exact OS contrast colors! */
 @media (forced-colors: active) {
-  .rs-memoriam-bar {
+  .rs-memoriam-bar,
+  .rs-holiday-bar {
     background: Canvas !important;
     color: CanvasText !important;
     border-bottom: 2px solid CanvasText !important;
   }
-  .rs-holiday-snow-btn,
   .rs-memoriam-link {
     background: ButtonFace !important;
     color: ButtonText !important;
     border: 1px solid ButtonText !important;
   }
-  .rs-snowfall-layer {
-    display: none !important;
-  }
 }
 
-/* Compositor-Only Ambient Snowfall Overlay:
- * - `pointer-events: none` ensures snowflakes NEVER intercept clicks, taps, or text selection!
- * - `contain: strict` isolates layout/paint inside this fixed overlay so snowflakes
- *   never trigger document-wide browser recalculations.
- * - Each `.rs-snowflake` reads per-flake CSS variables (`--rs-flake-x`, `--rs-flake-size`,
- *   `--rs-flake-dur`, `--rs-flake-delay`, `--rs-flake-drift`) set by `raggiesoft-network.js`,
- *   animating ONLY `transform: translate3d(...)` and `opacity` on the GPU compositor thread! */
-.rs-snowfall-layer {
-  position: fixed;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none !important;
-  user-select: none !important;
-  overflow: hidden;
-  z-index: 9990;
-  contain: strict;
-}
-
-.rs-snowflake {
-  position: absolute;
-  top: 0;
-  left: var(--rs-flake-x, 50%);
-  width: var(--rs-flake-size, 6px);
-  height: var(--rs-flake-size, 6px);
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(224, 242, 254, 0.72) 65%, rgba(224, 242, 254, 0) 100%);
-  box-shadow: 0 0 4px rgba(15, 23, 42, 0.28);
-  opacity: var(--rs-flake-alpha, 0.72);
-  transform: translate3d(0, -12vh, 0);
-  will-change: transform, opacity;
-  animation: rs-snow-fall var(--rs-flake-dur, 14s) linear var(--rs-flake-delay, 0s) infinite;
-}
-
-/* Add a faint ice-blue outer rim + cyan shadow in Light Mode so white snowflakes
- * remain subtly visible against pure `#ffffff` page backgrounds. */
-html[data-bs-theme="light"] .rs-snowflake,
-html[data-theme="light"] .rs-snowflake,
-html[data-color-scheme="light"] .rs-snowflake,
-html.light .rs-snowflake {
-  background: radial-gradient(circle, rgba(255, 255, 255, 0.98) 0%, rgba(186, 230, 253, 0.92) 62%, rgba(56, 189, 248, 0.25) 100%);
-  box-shadow: 0 0 4px rgba(14, 116, 144, 0.35);
-}
-
-/* Gentle S-curve horizontal sway (`drift` -> `-0.6 * drift`) while falling from `-12vh` above top to `108vh` below bottom. */
-@keyframes rs-snow-fall {
-  0% {
-    transform: translate3d(0, -12vh, 0);
-    opacity: 0;
-  }
-  10% {
-    opacity: var(--rs-flake-alpha, 0.72);
-  }
-  50% {
-    transform: translate3d(var(--rs-flake-drift, 18px), 50vh, 0);
-  }
-  90% {
-    opacity: var(--rs-flake-alpha, 0.72);
-  }
-  100% {
-    transform: translate3d(calc(var(--rs-flake-drift, 18px) * -0.6), 108vh, 0);
-    opacity: 0;
-  }
-}
-
-/* Hide snowfall when paused by the user (`html.rs-snow-paused`) or outside Holiday Season. */
-html.rs-snow-paused .rs-snowfall-layer,
-html:not(.rs-holiday-season) .rs-snowfall-layer {
+/* Defensive suppression for any legacy cached snow elements or toggle pills:
+ * Falling snow has been retired across all RaggieSoft websites so pages stay calm and distraction-free. */
+.rs-snowfall-layer,
+.rs-snowflake,
+.rs-holiday-snow-btn,
+.rs-pwa-snow-fab {
   display: none !important;
-}
-
-/* Save laptop/phone battery by freezing GPU keyframes whenever this browser tab is in the background! */
-html.rs-tab-hidden .rs-snowflake {
-  animation-play-state: paused !important;
-}
-
-/* Respect OS `prefers-reduced-motion: reduce` by default—UNLESS the user explicitly
- * clicked "Play Snow" (`html.rs-snow-force-play`) to opt in manually! */
-@media (prefers-reduced-motion: reduce) {
-  .rs-holiday-link,
-  .rs-holiday-snow-btn {
-    transition: none !important;
-  }
-  html:not(.rs-snow-force-play) .rs-snowfall-layer {
-    display: none !important;
-  }
-  html:not(.rs-snow-force-play) .rs-snowflake {
-    animation: none !important;
-  }
 }
 
 /* ==========================================================================
@@ -441,9 +405,17 @@ html:has(wa-drawer[open]) .rs-network-bar,
 html:has(wa-drawer[open]) [slot="banner"],
 html:has(wa-drawer[open]) .bs-banner-slot,
 html:has(.modal.show) .rs-network-bar,
+html:has(.modal.show) .rs-holiday-bar,
 html:has(.offcanvas.show) .rs-network-bar,
+html:has(.offcanvas.show) .rs-holiday-bar,
 html:has(.reader-sidebar.open) .rs-network-bar,
-html:has(.rs-sidebar.open) .rs-network-bar {
+html:has(.reader-sidebar.open) .rs-holiday-bar,
+html:has(.rs-sidebar.open) .rs-network-bar,
+html:has(.rs-sidebar.open) .rs-holiday-bar,
+html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-holiday-bar,
+html:has(dialog[open]) .rs-holiday-bar,
+html:has(wa-dialog[open]) .rs-holiday-bar,
+html:has(wa-drawer[open]) .rs-holiday-bar {
   z-index: 0 !important;
   pointer-events: none !important;
 }
@@ -1505,88 +1477,18 @@ html[data-bs-theme="light"] .terminal-card .text-muted {
 }
 
 /* ==========================================================================
-   4. Native PWA Immersion Mode & Standalone Snowfall Pill
+   4. Native PWA Immersion Mode
    ==========================================================================
    When RaggieSoft Book Reader (books.raggiesoft.com), The Listening Room
    (music.raggiesoft.com), Backstage (backstage.raggiesoft.com), or any other
    RaggieSoft property is installed to a user's Dock / Taskbar / Home Screen
    as a Progressive Web App, CSS `@media (display-mode: standalone)` hides the
-   cross-site browser network bar & ribbons so the app feels 100% native—while
-   `.rs-pwa-snow-fab` gives standalone PWA users a compact, high-contrast
-   one-tap control to pause or resume seasonal snowfall!
+   cross-site browser network bar & top ribbons so the app feels 100% native.
    ========================================================================== */
-.rs-pwa-snow-fab {
-  position: fixed;
-  right: max(0.85rem, env(safe-area-inset-right, 0px));
-  bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px));
-  z-index: 9991;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  padding: 0.25rem 0.35rem 0.25rem 0.4rem;
-  border-radius: 999px;
-  background-color: rgba(15, 23, 42, 0.94) !important;
-  color: #f8fafc !important;
-  border: 1px solid rgba(226, 232, 240, 0.55) !important;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-}
-
-.rs-pwa-snow-fab .rs-holiday-snow-btn {
-  min-block-size: 32px;
-  padding: 0.28rem 0.72rem;
-  background-color: transparent !important;
-  border-color: transparent !important;
-  font-size: 0.76rem;
-}
-
-.rs-pwa-snow-fab .rs-holiday-snow-btn:hover,
-.rs-pwa-snow-fab .rs-holiday-snow-btn:focus-visible {
-  background-color: #f8fafc !important;
-  color: #090d16 !important;
-}
-
-.rs-pwa-snow-dismiss-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 28px;
-  min-width: 28px;
-  min-height: 28px;
-  padding: 0;
-  border-radius: 999px;
-  border: 1px solid transparent;
-  background: rgba(148, 163, 184, 0.18);
-  color: #cbd5e1;
-  font-size: 0.78rem;
-  font-weight: 700;
-  line-height: 1;
-  cursor: pointer;
-}
-
-.rs-pwa-snow-dismiss-btn:hover,
-.rs-pwa-snow-dismiss-btn:focus-visible {
-  background: #f8fafc;
-  color: #090d16;
-}
-
-.rs-pwa-snow-dismiss-btn:focus-visible {
-  outline: 3px solid #38bdf8 !important;
-  outline-offset: 2px !important;
-}
-
 html:not(.rs-holiday-season) [data-rs-holiday-only="true"] {
   display: none !important;
 }
 
-@media (forced-colors: active) {
-  .rs-pwa-snow-fab {
-    background: ButtonFace !important;
-    color: ButtonText !important;
-    border: 1px solid ButtonText !important;
-  }
-}
 @media (display-mode: standalone),
        (display-mode: window-controls-overlay),
        (display-mode: minimal-ui),
