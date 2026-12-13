@@ -6046,6 +6046,11 @@ function initOceanViewReader() {
             clone.querySelectorAll('.sms-message').forEach((n) => { n.textContent = 'Text message: ' + n.textContent; });
             clone.querySelectorAll('.pa-announcement').forEach((n) => { n.textContent = 'Over intercom: ' + n.textContent; });
             clone.querySelectorAll('.led-sign').forEach((n) => { n.textContent = 'Destination sign: ' + n.textContent; });
+            // Substitute explicit `aria-label` pronunciations on inline `<span>` tags (e.g. `<span aria-label="€96.40">EUR 96.40</span>`)
+            clone.querySelectorAll('span[aria-label]').forEach((n) => {
+                const spoken = n.getAttribute('aria-label');
+                if (spoken) n.textContent = spoken;
+            });
             const foreignSpan = blockEl.querySelector('.foreign-language[lang]');
             const detectedLang = (foreignSpan && foreignSpan.dataset.currentMode !== 'translated')
                 ? (foreignSpan.getAttribute('lang') || 'en-US')

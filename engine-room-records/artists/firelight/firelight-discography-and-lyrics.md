@@ -1,6 +1,6 @@
 
 # Firelight - Master Discography & Lore
-Compiled on: 12-08-2026 10:33:02 PM
+Compiled on: 12-12-2026 10:07:53 PM
 
 # The Silver Gauntlet of Aethel (Theatrical Soundtrack) (1987) [SoundtrackAlbum]
 * **Narrative Era:** 1987

@@ -17,17 +17,17 @@
         "text_epub": "153 KB",
         "text_pdf": "428 KB",
         "package_7z": "121 KB",
-        "epub_bytes": 6018710,
-        "pdf_bytes": 2943740,
-        "text_epub_bytes": 156230,
-        "text_pdf_bytes": 438089,
-        "package_7z_bytes": 123483
+        "epub_bytes": 6018739,
+        "pdf_bytes": 2943738,
+        "text_epub_bytes": 156257,
+        "text_pdf_bytes": 438073,
+        "package_7z_bytes": 123506
     },
     "illustration_count": 17,
     "word_stats": {
-        "story_word_count": 49999,
+        "story_word_count": 49995,
         "lore_word_count": 287,
-        "combined_word_count": 50286,
+        "combined_word_count": 50282,
         "story_page_count": 182,
         "combined_page_count": 183,
         "reading_hours": 3.3,
@@ -57,7 +57,7 @@
             "part_count": 25,
             "backstage_count": 4,
             "stop_count": 29,
-            "word_count": 52934,
+            "word_count": 52930,
             "reading_minutes": 212,
             "reading_hours": 3.5,
             "stops": [
@@ -153,7 +153,7 @@
                     "image": "/raggiesoft-books/images/covers/og/pieralta.jpg",
                     "url": "/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack/ninety-six-euros-and-forty-cents",
                     "arc_url": "/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack/ninety-six-euros-and-forty-cents?arc=pieralta-directors-cut-complete",
-                    "word_count": 2103,
+                    "word_count": 2102,
                     "reading_minutes": 9
                 },
                 {
@@ -400,7 +400,7 @@
                     "image": "/raggiesoft-books/images/scenes/pieralta/e004-c001-p001a-rebuilt-limestone-residence.jpg",
                     "url": "/pieralta/episode-4-the-living-fortress/limestone-slate-and-two-queen-beds/limestone-slate-and-two-queen-beds",
                     "arc_url": "/pieralta/episode-4-the-living-fortress/limestone-slate-and-two-queen-beds/limestone-slate-and-two-queen-beds?arc=pieralta-directors-cut-complete",
-                    "word_count": 2034,
+                    "word_count": 2033,
                     "reading_minutes": 9
                 },
                 {
@@ -476,7 +476,7 @@
                     "image": "/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg",
                     "url": "/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey/part-1-seventy-five-centimeters",
                     "arc_url": "/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey/part-1-seventy-five-centimeters?arc=pieralta-directors-cut-complete",
-                    "word_count": 1360,
+                    "word_count": 1359,
                     "reading_minutes": 6
                 },
                 {
@@ -514,7 +514,7 @@
                     "image": "/raggiesoft-books/images/covers/og/pieralta.jpg",
                     "url": "/pieralta/episode-5-the-sanctuary-count/the-golden-star-protocol/the-golden-star-protocol",
                     "arc_url": "/pieralta/episode-5-the-sanctuary-count/the-golden-star-protocol/the-golden-star-protocol?arc=pieralta-directors-cut-complete",
-                    "word_count": 1654,
+                    "word_count": 1653,
                     "reading_minutes": 7
                 },
                 {
@@ -944,21 +944,21 @@
             "era_title": "Episode 2: The Ninety-Six-Euro Scam",
             "era_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam",
             "illustration_count": 1,
-            "word_count": 12343,
+            "word_count": 12342,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "The Shred Sunday Stack",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack",
                     "illustration_count": 0,
-                    "word_count": 2103,
+                    "word_count": 2102,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Ninety-Six Euros and Forty Cents",
                             "file_path": "e002/c001/p001.md",
                             "url": "/pieralta/episode-2-the-ninety-six-euro-scam/the-shred-sunday-stack/ninety-six-euros-and-forty-cents",
-                            "word_count": 2103,
+                            "word_count": 2102,
                             "reading_minutes": 9,
                             "date": "2003-03-16",
                             "start_time": "18:50",
@@ -1265,21 +1265,21 @@
             "era_title": "Episode 4: The Living Fortress",
             "era_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress",
             "illustration_count": 5,
-            "word_count": 8815,
+            "word_count": 8813,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Limestone, Slate, and Two Queen Beds",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress/limestone-slate-and-two-queen-beds",
                     "illustration_count": 3,
-                    "word_count": 2034,
+                    "word_count": 2033,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Limestone, Slate, and Two Queen Beds",
                             "file_path": "e004/c001/p001.md",
                             "url": "/pieralta/episode-4-the-living-fortress/limestone-slate-and-two-queen-beds/limestone-slate-and-two-queen-beds",
-                            "word_count": 2034,
+                            "word_count": 2033,
                             "reading_minutes": 9,
                             "date": "2003-09-06",
                             "start_time": "15:00",
@@ -1364,14 +1364,14 @@
                     "chap_title": "La Galaria del Tes\u00f2r and Torchlight in the Bailey",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey",
                     "illustration_count": 1,
-                    "word_count": 2870,
+                    "word_count": 2869,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: Seventy-Five Centimeters",
                             "file_path": "e004/c004/p001.md",
                             "url": "/pieralta/episode-4-the-living-fortress/la-galaria-del-tes-r-and-torchlight-in-the-bailey/part-1-seventy-five-centimeters",
-                            "word_count": 1360,
+                            "word_count": 1359,
                             "reading_minutes": 6,
                             "date": "2003-11-29",
                             "start_time": "10:00",
@@ -1408,21 +1408,21 @@
             "era_title": "Episode 5: The Sanctuary Count",
             "era_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count",
             "illustration_count": 2,
-            "word_count": 8359,
+            "word_count": 8358,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "The Golden Star Protocol",
                     "chap_url": "/raggiesoft-books/books/pieralta/episode-5-the-sanctuary-count/the-golden-star-protocol",
                     "illustration_count": 0,
-                    "word_count": 1654,
+                    "word_count": 1653,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Golden Star Protocol",
                             "file_path": "e005/c001/p001.md",
                             "url": "/pieralta/episode-5-the-sanctuary-count/the-golden-star-protocol/the-golden-star-protocol",
-                            "word_count": 1654,
+                            "word_count": 1653,
                             "reading_minutes": 7,
                             "date": "2004-01-22",
                             "start_time": "10:45",
@@ -1530,5 +1530,5 @@
             ]
         }
     ],
-    "content_revision": "54ec43415e7f"
+    "content_revision": "96eb1881d518"
 }
