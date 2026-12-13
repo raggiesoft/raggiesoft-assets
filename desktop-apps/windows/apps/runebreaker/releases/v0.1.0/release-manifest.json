@@ -1,73 +1,76 @@
 {
-  "schemaVersion": 2,
-  "product": "Runebreaker: The Grand Decree",
-  "version": "0.1.0",
-  "build": "0.1.0.7",
-  "unifiedSetupExe": {
-    "file": "runebreaker-v0.1.0-setup.exe",
-    "sizeBytes": 655872,
-    "sha256": "f17fe317b8c17e9bef36f3f14cbe36f1904c5392b2cc7d959b482081f4e398c1"
-  },
-  "collectorExtras": {
-    "file": "runebreaker-collector-extras.zip",
-    "sizeBytes": 11961269,
-    "sha256": "27f0ea9e4ca57b43315a5bc014928a41eb6b31155c2ab7294c3e8f9b773c9381"
-  },
-  "gameMsiArm64": {
-    "file": "runebreaker-web-arm64.msi",
-    "sizeBytes": 208617845,
-    "sha256": "b8fe6ee0cff757d06738ecf59820d8142b02a7c774eec498881c3923456e68b1"
-  },
-  "gameMsiX64": {
-    "file": "runebreaker-web-x64.msi",
-    "sizeBytes": 208642415,
-    "sha256": "fc276ad02d3b3280634326177a375105c24f5d23724ad63a46555352d22e1010"
-  },
-  "wineBundleX64": {
-    "file": "runebreaker-wine-x64-bundle.zip",
-    "sizeBytes": 255505195,
-    "sha256": "a07b39550b65aaa66706945b48ae6349cdf82b08ce689436f902d15a39273d72"
-  },
-  "collectorsDvdIso": {
-    "file": "runebreaker-v0.1.0-collectors-dvd.iso",
-    "sizeBytes": 2186346496,
-    "sha256": "41044af8a073eab51a121912a8df7ab82f89e5175b05ba1ab4ec1eaf000420df"
-  },
-  "soundtrackAudioCdZip": {
-    "file": "runebreaker-v0.1.0-soundtrack-1992-audiocd-bincue.zip",
-    "sizeBytes": 714678202,
-    "sha256": "9820a07dcfc0fe48c50c1c61ddbd06e584757e4467139336c9a84f9b57a273a6"
-  },
-  "act2": {
-    "file": "runebreaker-realm-act2.zip",
-    "sizeBytes": 21181586,
-    "sha256": "5ccdc53d627828fdc3f43186b3536d82d571c38a449c3984232cbb088b1a4820"
-  },
-  "act3": {
-    "file": "runebreaker-realm-act3.zip",
-    "sizeBytes": 23633018,
-    "sha256": "0a0aa0cfbcfb222cceb4728d41b95f77c1362cefe3f34ec83cde0bd929dc158d"
-  },
-  "soundtrack1992": {
-    "file": "runebreaker-realm-soundtrack1992.zip",
-    "sizeBytes": 136690738,
-    "sha256": "19ce09e2d8c5e703a8e934c1d0f3477d465df2ab028d8f74aca41b6df343b85f"
-  },
-  "realmPacks": {
-    "act2": {
-      "file": "runebreaker-realm-act2.zip",
-      "sizeBytes": 21181586,
-      "sha256": "5ccdc53d627828fdc3f43186b3536d82d571c38a449c3984232cbb088b1a4820"
-    },
-    "act3": {
-      "file": "runebreaker-realm-act3.zip",
-      "sizeBytes": 23633018,
-      "sha256": "0a0aa0cfbcfb222cceb4728d41b95f77c1362cefe3f34ec83cde0bd929dc158d"
-    },
-    "soundtrack1992": {
-      "file": "runebreaker-realm-soundtrack1992.zip",
-      "sizeBytes": 136690738,
-      "sha256": "19ce09e2d8c5e703a8e934c1d0f3477d465df2ab028d8f74aca41b6df343b85f"
-    }
-  }
+    "$schema":  "https://raggiesoftstudio.com/schemas/v1/release-manifest.schema.json",
+    "schemaVersion":  "1.0",
+    "generator":  "RaggieSoft Delivery Studio (rsdeliver.exe 0.1.0)",
+    "productName":  "Runebreaker: The Grand Decree",
+    "version":  "0.1.0",
+    "publisher":  "RaggieSoft Media",
+    "upgradeCode":  "{C9219920-1030-4D62-9B44-52554E454252}",
+    "stage2X64Url":  "https://assets.raggiesoft.com/desktop-apps/windows/apps/runebreaker/releases/v0.1.0/runebreaker-v0.1.0-x64-setup.exe",
+    "stage2X64Sha256":  "14c75e8db02c261ccfdd7ee13be093b1a7d8960bafae85e04392bb17fa07b9af",
+    "stage2Arm64Url":  "https://assets.raggiesoft.com/desktop-apps/windows/apps/runebreaker/releases/v0.1.0/runebreaker-v0.1.0-arm64-setup.exe",
+    "stage2Arm64Sha256":  "367800ee86bb15f998f7d1b8405e255f8183b0e2302e4c6b97e7355e0bd22e94",
+    "stage2SetupUrl":  "https://assets.raggiesoft.com/desktop-apps/windows/apps/runebreaker/releases/v0.1.0/runebreaker-v0.1.0-x64-setup.exe",
+    "stage2SetupSha256":  "14c75e8db02c261ccfdd7ee13be093b1a7d8960bafae85e04392bb17fa07b9af",
+    "stage2AssetsZipUrl":  "",
+    "stage2AssetsZipSha256":  "",
+    "downloadAssets":  [
+                           {
+                               "id":  "CollectorsDvdIso",
+                               "title":  "\u0026Collector\u0027s Edition Archival DVD Disc (.ISO)",
+                               "description":  "Complete offline Collector\u0027s Edition DVD disc image ready to mount or burn.",
+                               "url":  "https://assets.raggiesoft.com/desktop-apps/windows/apps/runebreaker/releases/v0.1.0/runebreaker-v0.1.0-collectors-dvd.iso",
+                               "fileName":  "runebreaker-v0.1.0-collectors-dvd.iso",
+                               "sha256":  "2adfe7a3893acfed1735a9b77a7e92117ce9b9e6266f5f0ec0e3c967d99946d4",
+                               "sizeBytes":  2572353536
+                           },
+                           {
+                               "id":  "AudioCdBinCueZip",
+                               "title":  "\u00261992 Soundtrack Pressed Audio CD Disc 2 (.ZIP)",
+                               "description":  "Archival Collector\u0027s Edition Disc 2 Audio CD image ready to play, mount, or burn.",
+                               "url":  "https://assets.raggiesoft.com/desktop-apps/windows/apps/runebreaker/releases/v0.1.0/runebreaker-v0.1.0-soundtrack-1992-audiocd-bincue.zip",
+                               "fileName":  "runebreaker-v0.1.0-soundtrack-1992-audiocd-bincue.zip",
+                               "sha256":  "9820a07dcfc0fe48c50c1c61ddbd06e584757e4467139336c9a84f9b57a273a6",
+                               "sizeBytes":  714678202
+                           },
+                           {
+                               "id":  "SoundtrackArchiveZip",
+                               "title":  "\u00261992 Original Soundtrack Collector Archive (.ZIP)",
+                               "description":  "Full 23-track Mana Canvas 1992 Original Soundtrack \u0026 liner archive for offline listening.",
+                               "url":  "https://assets.raggiesoft.com/desktop-apps/windows/apps/runebreaker/releases/v0.1.0/runebreaker-realm-soundtrack1992.zip",
+                               "fileName":  "runebreaker-realm-soundtrack1992.zip",
+                               "sha256":  "19ce09e2d8c5e703a8e934c1d0f3477d465df2ab028d8f74aca41b6df343b85f",
+                               "sizeBytes":  136690738
+                           }
+                       ],
+    "updateFeedUrl":  "https://assets.raggiesoft.com/desktop-apps/windows/apps/runebreaker/releases/v0.1.0/release-manifest.json",
+    "news":  [
+                 {
+                     "id":  "UnifiedCollectorLaunch",
+                     "date":  "2026-12-12",
+                     "badge":  "COLLECTOR",
+                     "title":  "Welcome to the Unified Collector\u0027s Edition Hub",
+                     "summary":  "One seamless Dream Kingdom front door for setup, bonus lore, soundtrack jukebox, and updates.",
+                     "body":  "Step through the October 30, 1992 television portal with Ocea to rescue Tay across the Crystal Plains and Obsidian Spire. Browse the 1992 Mana Canvas soundtrack, 11-plate sketch vault, and complete novel right from this Collector\u0027s Hub before or after installing.",
+                     "url":  "https://raggiesoft.com"
+                 },
+                 {
+                     "id":  "EchoesOfSanctuaryDlc",
+                     "date":  "2026-12-10",
+                     "badge":  "EXPANSION",
+                     "title":  "Echoes of Sanctuary Expansion Pack Preview",
+                     "summary":  "Discover hidden clockwork vaults beneath Sanctuary Village in our upcoming story expansion.",
+                     "body":  "Echoes of Sanctuary installs directly into your Runebreaker folder, unlocks new Crystal Sage observatory trials, and travels cleanly alongside your main game installation.",
+                     "url":  "https://books.raggiesoft.com"
+                 },
+                 {
+                     "id":  "ManaCanvasSoundtrack",
+                     "date":  "2026-12-06",
+                     "badge":  "SOUNDTRACK",
+                     "title":  "Mana Canvas 1992 Original Soundtrack Remastered",
+                     "summary":  "All 23 tracks with synchronized lyrics and composer notes included in your Collector\u0027s Vault.",
+                     "body":  "Listen to Static and Pixels, Half a Medallion, and The Grand Decree inside the built-in Collector Jukebox or stream the full album anytime at RaggieSoft Music.",
+                     "url":  "https://music.raggiesoft.com"
+                 }
+             ]
 }

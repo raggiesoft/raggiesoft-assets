@@ -1,0 +1,72 @@
+{
+  "$schema": "https://raggiesoftstudio.com/schemas/v1/disc-manifest.schema.json",
+  "schemaVersion": "1.0",
+  "generator": "RaggieSoft Delivery Studio (rsdeliver.exe 0.1.0)",
+  "productName": "Runebreaker: The Grand Decree",
+  "version": "0.1.0",
+  "publisher": "RaggieSoft Media",
+  "upgradeCode": "{C9219920-1030-4D62-9B44-52554E454252}",
+  "installers": {
+    "x64": "runebreaker-v0.1.0-x64-setup.exe",
+    "arm64": "runebreaker-v0.1.0-arm64-setup.exe"
+  },
+  "mainExecutable": "Runebreaker.exe",
+  "downloadAssets": [
+    {
+      "id": "CollectorsDvdIso",
+      "title": "&Collector's Edition Archival DVD Disc (.ISO)",
+      "description": "Complete offline Collector's Edition DVD disc image ready to mount or burn.",
+      "url": "https://assets.raggiesoft.com/desktop-apps/windows/apps/runebreaker/releases/v0.1.0/runebreaker-v0.1.0-collectors-dvd.iso",
+      "fileName": "runebreaker-v0.1.0-collectors-dvd.iso",
+      "sha256": "41044af8a073eab51a121912a8df7ab82f89e5175b05ba1ab4ec1eaf000420df",
+      "sizeBytes": 0
+    },
+    {
+      "id": "AudioCdBinCueZip",
+      "title": "&1992 Soundtrack Pressed Audio CD Disc 2 (.ZIP)",
+      "description": "Archival Collector's Edition Disc 2 Audio CD image ready to play, mount, or burn.",
+      "url": "https://assets.raggiesoft.com/desktop-apps/windows/apps/runebreaker/releases/v0.1.0/runebreaker-v0.1.0-soundtrack-1992-audiocd-bincue.zip",
+      "fileName": "runebreaker-v0.1.0-soundtrack-1992-audiocd-bincue.zip",
+      "sha256": "9820a07dcfc0fe48c50c1c61ddbd06e584757e4467139336c9a84f9b57a273a6",
+      "sizeBytes": 714678202
+    },
+    {
+      "id": "SoundtrackArchiveZip",
+      "title": "&1992 Original Soundtrack Collector Archive (.ZIP)",
+      "description": "Full 23-track Mana Canvas 1992 Original Soundtrack & liner archive for offline listening.",
+      "url": "https://assets.raggiesoft.com/desktop-apps/windows/apps/runebreaker/releases/v0.1.0/runebreaker-realm-soundtrack1992.zip",
+      "fileName": "runebreaker-realm-soundtrack1992.zip",
+      "sha256": "19ce09e2d8c5e703a8e934c1d0f3477d465df2ab028d8f74aca41b6df343b85f",
+      "sizeBytes": 136690738
+    }
+  ],
+  "news": [
+    {
+      "id": "UnifiedCollectorLaunch",
+      "date": "2026-12-12",
+      "badge": "COLLECTOR",
+      "title": "Welcome to the Unified Collector's Edition Hub",
+      "summary": "One seamless Dream Kingdom front door for setup, bonus lore, soundtrack jukebox, and updates.",
+      "body": "Step through the October 30, 1992 television portal with Ocea to rescue Tay across the Crystal Plains and Obsidian Spire. Browse the 1992 Mana Canvas soundtrack, 11-plate sketch vault, and complete novel right from this Collector's Hub before or after installing.",
+      "url": "https://raggiesoft.com"
+    },
+    {
+      "id": "EchoesOfSanctuaryDlc",
+      "date": "2026-12-10",
+      "badge": "EXPANSION",
+      "title": "Echoes of Sanctuary Expansion Pack Preview",
+      "summary": "Discover hidden clockwork vaults beneath Sanctuary Village in our upcoming story expansion.",
+      "body": "Echoes of Sanctuary installs directly into your Runebreaker folder, unlocks new Crystal Sage observatory trials, and travels cleanly alongside your main game installation.",
+      "url": "https://books.raggiesoft.com"
+    },
+    {
+      "id": "ManaCanvasSoundtrack",
+      "date": "2026-12-06",
+      "badge": "SOUNDTRACK",
+      "title": "Mana Canvas 1992 Original Soundtrack Remastered",
+      "summary": "All 23 tracks with synchronized lyrics and composer notes included in your Collector's Vault.",
+      "body": "Listen to Static and Pixels, Half a Medallion, and The Grand Decree inside the built-in Collector Jukebox or stream the full album anytime at RaggieSoft Music.",
+      "url": "https://music.raggiesoft.com"
+    }
+  ]
+}
