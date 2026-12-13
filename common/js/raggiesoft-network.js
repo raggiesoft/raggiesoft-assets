@@ -111,30 +111,53 @@
   var VALDAURA_LOCALE_COOKIE_KEY = 'rs_valdaura_locale';
 
   /**
-   * Supported languages synchronized across `raggiesoft.com` (Hub),
-   * `valdaura.raggiesoft.com` (Republica de Valdaura), and
-   * `pieralta.raggiesoft.com` (Castèld de Pieralta).
-   *   - `portalSynced: true` means `valdaura.` and `pieralta.` serve `/<code >` full-site routes.
-   *   - `cs` (Čeština) has a dedicated `/cs` Hub front-door route + 9th-language Lexicòn dictionary column.
+   * Supported languages synchronized across the entire `.raggiesoft.com` network
+   * (`raggiesoft.com` Hub, `valdaura.raggiesoft.com`, `pieralta.raggiesoft.com`,
+   * and remembered across every RaggieSoft Network property via `rs_valdaura_locale`).
    */
-  var SYNCED_VALDAURA_LOCALES = {
-    'en-us': { hubPrefix: '', portalPrefix: '/en-us', portalSynced: true },
-    'x-valdauran': { hubPrefix: '/x-valdauran', portalPrefix: '/x-valdauran', portalSynced: true },
-    'fr-ca': { hubPrefix: '/fr-ca', portalPrefix: '/fr-ca', portalSynced: true },
-    'en-gb': { hubPrefix: '/en-gb', portalPrefix: '/en-gb', portalSynced: true },
-    'en-ca': { hubPrefix: '/en-ca', portalPrefix: '/en-ca', portalSynced: true },
-    'de': { hubPrefix: '/de', portalPrefix: '/de', portalSynced: true },
-    'fr': { hubPrefix: '/fr', portalPrefix: '/fr', portalSynced: true },
-    'cs': { hubPrefix: '/cs', portalPrefix: '', portalSynced: false },
-    'la': { hubPrefix: '/la', portalPrefix: '/la', portalSynced: true }
+  var NETWORK_FLAG_SVGS = {
+    'en-us': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.8"/><circle cx="7.6" cy="2.6" r="0.8"/><circle cx="12.2" cy="2.6" r="0.8"/><circle cx="5.3" cy="6.4" r="0.8"/><circle cx="9.9" cy="6.4" r="0.8"/><circle cx="3" cy="10.2" r="0.8"/><circle cx="7.6" cy="10.2" r="0.8"/><circle cx="12.2" cy="10.2" r="0.8"/></g></svg>',
+    'x-valdauran': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/></svg>',
+    'fr-ca': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#003399"/><rect width="36" height="4" y="10" fill="#ffffff"/><rect width="4" height="24" x="16" fill="#ffffff"/><g fill="#ffffff"><circle cx="8" cy="5.5" r="1.8"/><circle cx="28" cy="5.5" r="1.8"/><circle cx="8" cy="18.5" r="1.8"/><circle cx="28" cy="18.5" r="1.8"/></g></svg>',
+    'en-gb': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#012169"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#ffffff" stroke-width="4.5"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#c8102e" stroke-width="2.2"/><path d="M18,0 V24 M0,12 H36" stroke="#ffffff" stroke-width="7.5"/><path d="M18,0 V24 M0,12 H36" stroke="#c8102e" stroke-width="4.5"/></svg>',
+    'en-ca': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><polygon points="18,5 20,10 23.5,10 20.8,13 22,17.5 18,15.2 14,17.5 15.2,13 12.5,10 16,10" fill="#d80621"/></svg>',
+    'de': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#111111"/><rect width="36" height="8" y="8" fill="#dd0000"/><rect width="36" height="8" y="16" fill="#ffce00"/></svg>',
+    'fr': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="12" height="24" x="0" fill="#002395"/><rect width="12" height="24" x="12" fill="#ffffff"/><rect width="12" height="24" x="24" fill="#ed2939"/></svg>',
+    'cs': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="12" y="0" fill="#ffffff"/><rect width="36" height="12" y="12" fill="#d7141a"/><polygon points="0,0 18,12 0,24" fill="#11457e"/></svg>',
+    'la': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#8b1a20"/><rect x="1.5" y="1.5" width="33" height="21" rx="1" fill="none" stroke="#e5b53a" stroke-width="1.4"/><text x="18" y="15.2" text-anchor="middle" fill="#f7d56e" font-family="Georgia,serif" font-size="8.4" font-weight="700">SPQR</text></svg>'
   };
+
+  var NETWORK_LOCALE_ORDER = ['en-us', 'x-valdauran', 'fr-ca', 'en-gb', 'en-ca', 'de', 'fr', 'cs', 'la'];
+
+  var SYNCED_VALDAURA_LOCALES = {
+    'en-us': { code: 'en-us', shortCode: 'EN-US', nativeName: 'English (US)', hubPrefix: '', portalPrefix: '/en-us', portalSynced: true },
+    'x-valdauran': { code: 'x-valdauran', shortCode: 'VA', nativeName: 'Valdauràn', hubPrefix: '/x-valdauran', portalPrefix: '/x-valdauran', portalSynced: true, suppressTranslate: true },
+    'fr-ca': { code: 'fr-ca', shortCode: 'FR-CA', nativeName: 'Français (CA)', hubPrefix: '/fr-ca', portalPrefix: '/fr-ca', portalSynced: true },
+    'en-gb': { code: 'en-gb', shortCode: 'EN-GB', nativeName: 'English (UK)', hubPrefix: '/en-gb', portalPrefix: '/en-gb', portalSynced: true },
+    'en-ca': { code: 'en-ca', shortCode: 'EN-CA', nativeName: 'English (CA)', hubPrefix: '/en-ca', portalPrefix: '/en-ca', portalSynced: true },
+    'de': { code: 'de', shortCode: 'DE', nativeName: 'Deutsch', hubPrefix: '/de', portalPrefix: '/de', portalSynced: true },
+    'fr': { code: 'fr', shortCode: 'FR', nativeName: 'Français', hubPrefix: '/fr', portalPrefix: '/fr', portalSynced: true },
+    'cs': { code: 'cs', shortCode: 'CS', nativeName: 'Čeština', hubPrefix: '/cs', portalPrefix: '', portalSynced: false },
+    'la': { code: 'la', shortCode: 'LA', nativeName: 'Latina (Romana)', hubPrefix: '/la', portalPrefix: '/la', portalSynced: true }
+  };
+
+  function persistNetworkLocalePreference(code) {
+    var normalized = String(code || '').toLowerCase();
+    if (!SYNCED_VALDAURA_LOCALES[normalized]) return;
+    try { localStorage.setItem(VALDAURA_LOCALE_COOKIE_KEY, normalized); } catch (e) {}
+    try {
+      var host = getCurrentHost();
+      var domAttr = (host === 'raggiesoft.com' || /\.raggiesoft\.com$/.test(host)) ? '; Domain=.raggiesoft.com' : '';
+      var secAttr = window.location.protocol === 'https:' ? '; Secure' : '';
+      document.cookie =
+        VALDAURA_LOCALE_COOKIE_KEY + '=' + encodeURIComponent(normalized) +
+        domAttr + '; Path=/; Max-Age=31536000; SameSite=Lax' + secAttr;
+    } catch (e2) {}
+  }
 
   /**
    * Reads, normalizes, and mirrors the visitor's active Valdaura-ecosystem language
-   * across `document.cookie` (`Domain=.raggiesoft.com`) and `window.localStorage`,
-   * then updates cross-site links in `.rs-network-bar` and `.rs-mobile-network-section`
-   * pointing to `raggiesoft.com`, `valdaura.raggiesoft.com`, and `pieralta.raggiesoft.com`
-   * so hopping between Hub, Country, and Castle carries their language automatically!
+   * across `document.cookie` (`Domain=.raggiesoft.com`) and `window.localStorage`.
    */
   function resolveAndMirrorSyncedLocale() {
     var host = getCurrentHost();
@@ -183,18 +206,20 @@
     if (!active || !SYNCED_VALDAURA_LOCALES[active]) return '';
 
     /* Mirror into both `localStorage` and `Domain=.raggiesoft.com` cookie if either side was missing/stale */
-    if (storageVal !== active) {
-      try { localStorage.setItem(VALDAURA_LOCALE_COOKIE_KEY, active); } catch (e3) {}
-    }
-    if (cookieVal !== active && (host === 'raggiesoft.com' || /\.raggiesoft\.com$/.test(host))) {
-      try {
-        var secureAttr = window.location.protocol === 'https:' ? '; Secure' : '';
-        document.cookie =
-          VALDAURA_LOCALE_COOKIE_KEY + '=' + encodeURIComponent(active) +
-          '; Domain=.raggiesoft.com; Path=/; Max-Age=31536000; SameSite=Lax' + secureAttr;
-      } catch (e4) {}
+    if (storageVal !== active || cookieVal !== active) {
+      persistNetworkLocalePreference(active);
     }
     return active;
+  }
+
+  function getEffectiveNetworkLocale() {
+    var saved = resolveAndMirrorSyncedLocale();
+    if (saved && SYNCED_VALDAURA_LOCALES[saved]) return saved;
+    var host = getCurrentHost();
+    if (host === 'valdaura.raggiesoft.com' || host === 'pieralta.raggiesoft.com') {
+      return 'x-valdauran';
+    }
+    return 'en-us';
   }
 
   function stripKnownLocalePrefix(pathStr) {
@@ -206,32 +231,157 @@
     return clean === '/' ? '' : clean;
   }
 
+  function rewriteMultilingualHref(rawHref, activeLocale) {
+    if (!rawHref || !activeLocale || !SYNCED_VALDAURA_LOCALES[activeLocale]) return rawHref;
+    var spec = SYNCED_VALDAURA_LOCALES[activeLocale];
+    try {
+      var u = new URL(rawHref, window.location.origin);
+      var h = u.hostname.toLowerCase().replace(/^www\./, '');
+      if (h === 'valdaura.raggiesoft.com' || h === 'pieralta.raggiesoft.com') {
+        if (!spec.portalSynced) return rawHref;
+        var p = u.pathname || '/';
+        if (p.indexOf('/api/') === 0 || p.indexOf('/assets/') === 0 || p === '/sw.js' || p === '/404.html') {
+          return rawHref;
+        }
+        var sub = stripKnownLocalePrefix(p);
+        u.pathname = spec.portalPrefix + sub;
+        return u.toString();
+      }
+      if (h === 'raggiesoft.com') {
+        var hp = u.pathname || '/';
+        if (hp.indexOf('/assets/') === 0 || hp === '/sitemap.xml' || hp === '/robots.txt') {
+          return rawHref;
+        }
+        var hSub = stripKnownLocalePrefix(hp);
+        u.pathname = (spec.hubPrefix || '') + (hSub || '/');
+        return u.toString();
+      }
+    } catch (e) {}
+    return rawHref;
+  }
+
+  /**
+   * Rewrites cross-domain links to `raggiesoft.com`, `valdaura.raggiesoft.com`,
+   * and `pieralta.raggiesoft.com` across the ENTIRE document so hopping across
+   * ANY property in the RaggieSoft Network remembers your chosen language!
+   */
   function syncValdauraCrossPortalLinks() {
     var active = resolveAndMirrorSyncedLocale();
+    var host = getCurrentHost();
+    if (!active && (host === 'valdaura.raggiesoft.com' || host === 'pieralta.raggiesoft.com')) {
+      active = 'x-valdauran';
+    }
     if (!active || !SYNCED_VALDAURA_LOCALES[active]) return;
-    var spec = SYNCED_VALDAURA_LOCALES[active];
 
-    var containers = document.querySelectorAll('.rs-network-bar, .rs-mobile-network-section');
-    for (var c = 0; c < containers.length; c++) {
-      var links = containers[c].querySelectorAll('a[href]');
-      for (var i = 0; i < links.length; i++) {
-        var a = links[i];
-        var rawHref = a.getAttribute('href') || '';
-        if (rawHref.indexOf('https://valdaura.raggiesoft.com') === 0 && spec.portalSynced) {
-          var vSub = stripKnownLocalePrefix(rawHref.slice('https://valdaura.raggiesoft.com'.length));
-          a.setAttribute('href', 'https://valdaura.raggiesoft.com' + spec.portalPrefix + vSub);
-        } else if (rawHref.indexOf('https://pieralta.raggiesoft.com') === 0 && spec.portalSynced) {
-          var pSub = stripKnownLocalePrefix(rawHref.slice('https://pieralta.raggiesoft.com'.length));
-          a.setAttribute('href', 'https://pieralta.raggiesoft.com' + spec.portalPrefix + pSub);
-        } else if (
-          rawHref === 'https://raggiesoft.com' ||
-          rawHref === 'https://raggiesoft.com/' ||
-          /^https:\/\/raggiesoft\.com\/([a-z]{2}(?:-[a-z]{2})?|x-valdauran)\/?$/i.test(rawHref)
-        ) {
-          a.setAttribute('href', 'https://raggiesoft.com' + (spec.hubPrefix || '/'));
+    var links = document.querySelectorAll(
+      'a[href^="https://raggiesoft.com"], a[href^="https://valdaura.raggiesoft.com"], a[href^="https://pieralta.raggiesoft.com"]'
+    );
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i];
+      if (
+        a.hasAttribute('data-set-locale') ||
+        a.hasAttribute('data-switch-locale') ||
+        a.hasAttribute('data-rs-net-lang')
+      ) {
+        continue;
+      }
+      var rawHref = a.getAttribute('href') || '';
+      var nextHref = rewriteMultilingualHref(rawHref, active);
+      if (nextHref && nextHref !== rawHref) {
+        a.setAttribute('href', nextHref);
+      }
+    }
+  }
+
+  function buildNetworkLocaleTargetHref(targetCode, currentHost, currentPath) {
+    var spec = SYNCED_VALDAURA_LOCALES[targetCode] || SYNCED_VALDAURA_LOCALES['en-us'];
+    var baseSub = stripKnownLocalePrefix(currentPath);
+    if (currentHost === 'raggiesoft.com') {
+      if (targetCode === 'en-us') {
+        return (baseSub || '/') + '?lang=en-us';
+      }
+      return spec.hubPrefix + baseSub;
+    }
+    if (currentHost === 'valdaura.raggiesoft.com' || currentHost === 'pieralta.raggiesoft.com') {
+      if (!spec.portalSynced) {
+        return 'https://valdaura.raggiesoft.com/learn/lexicon';
+      }
+      return spec.portalPrefix + baseSub;
+    }
+    return '#rs-lang-' + targetCode;
+  }
+
+  function ensureGlobalNetworkLocaleHandlers() {
+    if (window.__rsNetworkLocaleBound) return;
+    window.__rsNetworkLocaleBound = true;
+
+    /* 1. Capture any `[data-set-locale]` click across any site to persist `rs_valdaura_locale` */
+    function handleSetLocaleClick(ev) {
+      var target = ev.target;
+      if (!target || typeof target.closest !== 'function') return;
+
+      var directTrigger = target.closest('[data-set-locale]');
+      if (directTrigger) {
+        var directCode = (directTrigger.getAttribute('data-set-locale') || '').toLowerCase();
+        if (SYNCED_VALDAURA_LOCALES[directCode]) {
+          persistNetworkLocalePreference(directCode);
+        }
+      }
+
+      var netBtn = target.closest('[data-rs-net-lang]');
+      if (netBtn) {
+        var chosen = (netBtn.getAttribute('data-rs-net-lang') || '').toLowerCase();
+        if (!SYNCED_VALDAURA_LOCALES[chosen]) return;
+        persistNetworkLocalePreference(chosen);
+
+        var host = getCurrentHost();
+        var isMultilingualHost =
+          host === 'raggiesoft.com' ||
+          host === 'valdaura.raggiesoft.com' ||
+          host === 'pieralta.raggiesoft.com';
+
+        if (!isMultilingualHost) {
+          /* On non-multilingual properties (e.g., Books, Music, Updates, Waystation),
+           * save the preference in-place without forcing an unwanted redirect, refresh
+           * the Network Bar flag pill immediately, and rewrite all cross-site links! */
+          ev.preventDefault();
+          var linksLists = document.querySelectorAll('.rs-network-links[data-rs-state]');
+          for (var i = 0; i < linksLists.length; i++) {
+            linksLists[i].removeAttribute('data-rs-state');
+          }
+          var mobSects = document.querySelectorAll('.rs-mobile-network-section');
+          for (var m = 0; m < mobSects.length; m++) {
+            if (mobSects[m].parentNode) mobSects[m].parentNode.removeChild(mobSects[m]);
+          }
+          initRaggieSoftNetworkMenu();
         }
       }
     }
+
+    document.addEventListener('click', handleSetLocaleClick, true);
+    document.addEventListener('auxclick', handleSetLocaleClick, true);
+
+    /* 2. Dynamic SPA hover link safeguard (`pointerover`) */
+    document.addEventListener('pointerover', function (ev) {
+      var target = ev.target;
+      if (!target || typeof target.closest !== 'function') return;
+      var a = target.closest('a[href*="raggiesoft.com"]');
+      if (
+        !a ||
+        a.hasAttribute('data-set-locale') ||
+        a.hasAttribute('data-switch-locale') ||
+        a.hasAttribute('data-rs-net-lang')
+      ) {
+        return;
+      }
+      var active = resolveAndMirrorSyncedLocale();
+      if (!active) return;
+      var cur = a.getAttribute('href') || '';
+      var next = rewriteMultilingualHref(cur, active);
+      if (next && next !== cur) {
+        a.setAttribute('href', next);
+      }
+    });
   }
 
   /**
@@ -1100,7 +1250,10 @@
       '.rs-network-dropdown-sub { font-size: 0.67rem; font-weight: 500; color: #cbd5e1 !important; padding: 0 0.55rem 0.3rem; line-height: 1.25; white-space: nowrap; }',
       '.rs-network-dropdown-footer { margin-top: 0.4rem; padding-top: 0.35rem; border-top: 1px solid rgba(148, 163, 184, 0.24); display: grid; grid-template-columns: 1fr; gap: 0.2rem; }',
       '@media (min-width: 640px) { .rs-network-dropdown-footer { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem; } }',
-      '@media (min-width: 768px) { .rs-network-bar .rs-network-dropdown:last-child > .rs-network-dropdown-menu, .rs-network-bar .rs-network-dropdown[data-rs-dropdown="portfolio"] > .rs-network-dropdown-menu, .rs-network-bar .rs-network-dropdown[data-rs-dropdown="products"] > .rs-network-dropdown-menu, .rs-network-bar .rs-network-dropdown[data-rs-dropdown="governance"] > .rs-network-dropdown-menu, .rs-network-dropdown:last-child > .rs-network-dropdown-menu, .rs-network-dropdown[data-rs-dropdown="portfolio"] > .rs-network-dropdown-menu, .rs-network-dropdown[data-rs-dropdown="products"] > .rs-network-dropdown-menu, .rs-network-dropdown[data-rs-dropdown="governance"] > .rs-network-dropdown-menu { left: auto !important; right: 0 !important; } }',
+      '@media (min-width: 768px) { .rs-network-bar .rs-network-dropdown:last-child > .rs-network-dropdown-menu, .rs-network-bar .rs-network-dropdown[data-rs-dropdown="portfolio"] > .rs-network-dropdown-menu, .rs-network-bar .rs-network-dropdown[data-rs-dropdown="products"] > .rs-network-dropdown-menu, .rs-network-bar .rs-network-dropdown[data-rs-dropdown="governance"] > .rs-network-dropdown-menu, .rs-network-bar .rs-network-dropdown[data-rs-dropdown="language"] > .rs-network-dropdown-menu, .rs-network-dropdown:last-child > .rs-network-dropdown-menu, .rs-network-dropdown[data-rs-dropdown="portfolio"] > .rs-network-dropdown-menu, .rs-network-dropdown[data-rs-dropdown="products"] > .rs-network-dropdown-menu, .rs-network-dropdown[data-rs-dropdown="governance"] > .rs-network-dropdown-menu, .rs-network-dropdown[data-rs-dropdown="language"] > .rs-network-dropdown-menu { left: auto !important; right: 0 !important; } }',
+      '.rs-net-flag-svg { display: inline-block; vertical-align: middle; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.25); flex-shrink: 0; }',
+      '.rs-network-lang-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.22rem; list-style: none !important; margin: 0 !important; padding: 0.2rem 0.15rem !important; }',
+      '.rs-network-lang-note { font-size: 0.68rem !important; line-height: 1.35 !important; color: #cbd5e1 !important; padding: 0.35rem 0.5rem 0.2rem !important; border-top: 1px solid rgba(148, 163, 184, 0.22); margin-top: 0.2rem; }',
       '.rs-network-dropdown-menu::before { content: ""; position: absolute; top: -0.65rem; left: -0.75rem; right: -0.75rem; height: 0.75rem; background: transparent; }',
       '.rs-network-bar .rs-network-dropdown.is-open > .rs-network-dropdown-menu, .rs-network-dropdown.is-open > .rs-network-dropdown-menu { display: block !important; }',
       '@media (hover: hover) and (pointer: fine) { .rs-network-bar .rs-network-dropdown:hover > .rs-network-dropdown-menu, .rs-network-dropdown:hover > .rs-network-dropdown-menu { display: block !important; } }',
@@ -1560,6 +1713,66 @@
   }
 
   /**
+   * 6. Builds the Network-Wide Language Memory Dropdown (`[Flag] EN-US ▾`) on `.rs-network-bar`:
+   *    Remembers the visitor's preferred language across ALL `.raggiesoft.com` properties,
+   *    switches in-place on single-language sites, and navigates directly on `raggiesoft.com`,
+   *    `valdaura.raggiesoft.com`, and `pieralta.raggiesoft.com`.
+   */
+  function buildLanguageDropdownLiHtml(currentHost, currentPath) {
+    var activeCode = getEffectiveNetworkLocale();
+    var activeSpec = SYNCED_VALDAURA_LOCALES[activeCode] || SYNCED_VALDAURA_LOCALES['en-us'];
+    var hasSavedPref = !!resolveAndMirrorSyncedLocale();
+
+    var langItemsHtml = NETWORK_LOCALE_ORDER.map(function (code) {
+      var spec = SYNCED_VALDAURA_LOCALES[code];
+      var isCurrent = code === activeCode;
+      var href = buildNetworkLocaleTargetHref(code, currentHost, currentPath);
+      var noTrans = spec.suppressTranslate ? ' lang="x-valdauran" translate="no"' : '';
+      return (
+        '<li>' +
+        '<a href="' + href + '" data-rs-net-lang="' + code + '"' +
+        (isCurrent ? ' class="is-active" aria-current="true"' : '') +
+        ' data-no-spa="true"' + noTrans + '>' +
+        (NETWORK_FLAG_SVGS[code] || '') +
+        '<span>' + spec.nativeName + '</span>' +
+        '</a>' +
+        '</li>'
+      );
+    }).join('');
+
+    var hubDest = rewriteMultilingualHref('https://raggiesoft.com/', activeCode);
+    var valdauraDest = rewriteMultilingualHref('https://valdaura.raggiesoft.com/', activeCode);
+    var pieraltaDest = rewriteMultilingualHref('https://pieralta.raggiesoft.com/', activeCode);
+
+    return (
+      '<li class="rs-network-dropdown" data-rs-dropdown="language">' +
+      '<button type="button" class="rs-network-dropdown-toggle' +
+      (hasSavedPref && activeCode !== 'en-us' ? ' is-active' : '') +
+      '" aria-expanded="false" aria-controls="rs-dropdown-language" aria-label="Network Language: ' +
+      activeSpec.nativeName + '">' +
+      (NETWORK_FLAG_SVGS[activeCode] || '') +
+      '<span>' + activeSpec.shortCode + '</span>' +
+      '<span class="rs-network-caret" aria-hidden="true">▾</span>' +
+      '</button>' +
+      '<div id="rs-dropdown-language" class="rs-network-dropdown-menu" style="min-width: 310px;" role="region" aria-label="Network Language Preference">' +
+      '<div class="rs-network-dropdown-header" aria-hidden="true">✦ Network Language (Remembered Everywhere)</div>' +
+      '<ul class="rs-network-lang-grid">' +
+      langItemsHtml +
+      '</ul>' +
+      '<div class="rs-network-dropdown-divider" aria-hidden="true"></div>' +
+      '<div class="rs-network-dropdown-header" aria-hidden="true">✦ Multilingual Portals</div>' +
+      '<ul style="list-style:none;margin:0;padding:0;">' +
+      '<li><a href="' + hubDest + '" data-no-spa="true"><span aria-hidden="true">🌐</span><span>RaggieSoft Hub (9 Languages)</span></a></li>' +
+      '<li><a href="' + valdauraDest + '" data-no-spa="true"><span aria-hidden="true">🏔️</span><span lang="x-valdauran" translate="no">Republica de Valdaura</span></a></li>' +
+      '<li><a href="' + pieraltaDest + '" data-no-spa="true"><span aria-hidden="true">🏰</span><span lang="x-valdauran" translate="no">Castèld de Pieralta</span></a></li>' +
+      '</ul>' +
+      '<div class="rs-network-lang-note">Saved automatically across RaggieSoft Hub, Valdaura, and Castèld de Pieralta.</div>' +
+      '</div>' +
+      '</li>'
+    );
+  }
+
+  /**
    * Builds the complete canonical `<ul>` innerHTML for `.rs-network-links`.
    */
   function buildDesktopNetworkLinksHtml(currentHost, currentPath) {
@@ -1609,7 +1822,8 @@
         (isWaystationActive ? ' aria-current="page" class="is-active"' : '') +
         ' data-no-spa="true">🔮 Directory</a></li>',
       buildPortfolioDropdownLiHtml(currentHost, currentPath),
-      buildGovernanceDropdownLiHtml(currentHost, currentPath)
+      buildGovernanceDropdownLiHtml(currentHost, currentPath),
+      buildLanguageDropdownLiHtml(currentHost, currentPath)
     ];
 
     var memoriamPhase = getMemoriamPhase();
@@ -1845,10 +2059,17 @@
 
     var currentHost = getCurrentHost();
     var currentPath = getCurrentPathname();
-    var stateKey = currentHost + '::' + currentPath + '::' + (getMemoriamPhase() || 'none');
+    var stateKey =
+      currentHost +
+      '::' +
+      currentPath +
+      '::' +
+      (getMemoriamPhase() || 'none') +
+      '::' +
+      getEffectiveNetworkLocale();
 
     var dropdownCount = linksList.querySelectorAll(':scope > li.rs-network-dropdown').length;
-    if (dropdownCount < 5 || linksList.getAttribute('data-rs-state') !== stateKey) {
+    if (dropdownCount < 6 || linksList.getAttribute('data-rs-state') !== stateKey) {
       linksList.setAttribute('data-rs-upgraded', 'true');
       linksList.setAttribute('data-rs-state', stateKey);
       linksList.innerHTML = buildDesktopNetworkLinksHtml(currentHost, currentPath);
@@ -2051,6 +2272,47 @@
       );
     }).join('');
 
+    var activeMobCode = getEffectiveNetworkLocale();
+    var activeMobSpec = SYNCED_VALDAURA_LOCALES[activeMobCode] || SYNCED_VALDAURA_LOCALES['en-us'];
+    var hasDedicatedMobileLangUi =
+      currentHost === 'raggiesoft.com' ||
+      currentHost === 'valdaura.raggiesoft.com' ||
+      currentHost === 'pieralta.raggiesoft.com';
+
+    var mobileLangBlockHtml = '';
+    if (!hasDedicatedMobileLangUi) {
+      var mobLangLinks = NETWORK_LOCALE_ORDER.map(function (code) {
+        var spec = SYNCED_VALDAURA_LOCALES[code];
+        var isCur = code === activeMobCode;
+        var href = buildNetworkLocaleTargetHref(code, currentHost, currentPath);
+        var noTrans = spec.suppressTranslate ? ' lang="x-valdauran" translate="no"' : '';
+        return (
+          '<li>' +
+          '<a href="' + href + '" data-rs-net-lang="' + code + '" class="rs-mobile-network-link' +
+          (isCur ? ' is-active' : '') + '"' +
+          (isCur ? ' aria-current="true"' : '') +
+          ' data-no-spa="true"' + noTrans + '>' +
+          '<span class="rs-mobile-network-icon" aria-hidden="true">' + (NETWORK_FLAG_SVGS[code] || '') + '</span>' +
+          '<span class="rs-mobile-network-text">' + spec.nativeName + '</span>' +
+          '</a>' +
+          '</li>'
+        );
+      }).join('');
+
+      mobileLangBlockHtml =
+        '<div class="rs-mobile-submenu">' +
+        '<button type="button" class="rs-mobile-submenu-summary" aria-expanded="false" aria-controls="rs-mob-lang-' + uid + '">' +
+        '<span>' + (NETWORK_FLAG_SVGS[activeMobCode] || '🌐') + ' Network Language — ' + activeMobSpec.nativeName + '</span>' +
+        '<span class="rs-mobile-submenu-caret" aria-hidden="true">▾</span>' +
+        '</button>' +
+        '<div id="rs-mob-lang-' + uid + '" class="rs-mobile-submenu-body" hidden>' +
+        '<ul class="rs-mobile-network-grid">' +
+        mobLangLinks +
+        '</ul>' +
+        '</div>' +
+        '</div>';
+    }
+
     return (
       '<div class="rs-mobile-network-section" data-rs-breakpoint="' + breakpointAttr + '" role="region" aria-label="RaggieSoft Ecosystem Switcher">' +
       '<div class="rs-mobile-network-title"><span>✦ Switch RaggieSoft Property</span></div>' +
@@ -2128,6 +2390,7 @@
       '</ul>' +
       '</div>' +
       '</div>' +
+      mobileLangBlockHtml +
       '</div>' +
       '</div>'
     );
@@ -2616,6 +2879,7 @@
     ensureNetworkStylesInjected();
     ensureEcosystemJsonLdInjected();
     ensureStandaloneExternalLinkRouting();
+    ensureGlobalNetworkLocaleHandlers();
     /* Bind `[data-rs-mobile-toggle]` -> `#header-navigation-panel` BEFORE the standalone
        PWA early-return below so every installed Home Screen / Desktop PWA (`books.`,
        `backstage.`, `launcher.`, `storetrainer.`, etc.) still opens its own in-app

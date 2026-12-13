@@ -735,10 +735,12 @@ html[data-color-scheme="light"] .rs-network-bar {
   .rs-network-bar .rs-network-dropdown[data-rs-dropdown="portfolio"] > .rs-network-dropdown-menu,
   .rs-network-bar .rs-network-dropdown[data-rs-dropdown="products"] > .rs-network-dropdown-menu,
   .rs-network-bar .rs-network-dropdown[data-rs-dropdown="governance"] > .rs-network-dropdown-menu,
+  .rs-network-bar .rs-network-dropdown[data-rs-dropdown="language"] > .rs-network-dropdown-menu,
   .rs-network-dropdown:last-child > .rs-network-dropdown-menu,
   .rs-network-dropdown[data-rs-dropdown="portfolio"] > .rs-network-dropdown-menu,
   .rs-network-dropdown[data-rs-dropdown="products"] > .rs-network-dropdown-menu,
-  .rs-network-dropdown[data-rs-dropdown="governance"] > .rs-network-dropdown-menu {
+  .rs-network-dropdown[data-rs-dropdown="governance"] > .rs-network-dropdown-menu,
+  .rs-network-dropdown[data-rs-dropdown="language"] > .rs-network-dropdown-menu {
     left: auto;
     right: 0;
   }

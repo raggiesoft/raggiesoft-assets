@@ -4780,18 +4780,56 @@ function initOceanViewReader() {
                 }
             }, { signal: audioSignal });
 
-            // Horizontal swipe page turns for iOS/iPadOS/Android touchscreens (uses Option A Boundary Pause!)
+            // Horizontal AND vertical swipe page turns for iOS/iPadOS/Android touchscreens
+            // (so both Kindle-style left/right swipes AND natural thumb-scroll up/down flicks
+            // turn pages cleanly in Book Pages mode, while preserving inner scrollable boxes
+            // like Story Crossroads spreads or `<pre>` code blocks and pinch-to-zoom!)
             let pgTouchX = null;
             let pgTouchY = null;
+            let pgTouchInScrollable = false;
+
+            const isTouchInsideScrollableChild = (targetEl) => {
+                let node = (targetEl && targetEl.nodeType === 1) ? targetEl : (targetEl ? targetEl.parentElement : null);
+                while (node && node !== pagedViewport && pagedViewport.contains(node)) {
+                    if (node.classList && node.classList.contains('rs-crossroads-spread-stage') && !node.hidden) {
+                        return true;
+                    }
+                    const cs = window.getComputedStyle ? window.getComputedStyle(node) : null;
+                    if (cs && (cs.overflowY === 'auto' || cs.overflowY === 'scroll') && node.scrollHeight > node.clientHeight + 2) {
+                        return true;
+                    }
+                    if (cs && (cs.overflowX === 'auto' || cs.overflowX === 'scroll') && node.scrollWidth > node.clientWidth + 2) {
+                        return true;
+                    }
+                    node = node.parentElement;
+                }
+                return false;
+            };
+
             pagedViewport.addEventListener('touchstart', (e) => {
-                if (!isPagedModeActive() || !e.touches || e.touches.length !== 1) return;
-                if (e.target && e.target.closest && e.target.closest('[data-hero-carousel], input, a, button')) {
+                if (!isPagedModeActive() || !e.touches || e.touches.length !== 1) {
                     pgTouchX = null;
+                    pgTouchY = null;
                     return;
                 }
+                if (e.target && e.target.closest && e.target.closest('[data-hero-carousel], input, select, textarea')) {
+                    pgTouchX = null;
+                    pgTouchY = null;
+                    return;
+                }
+                pgTouchInScrollable = isTouchInsideScrollableChild(e.target);
                 pgTouchX = e.touches[0].clientX;
                 pgTouchY = e.touches[0].clientY;
             }, { passive: true, signal: audioSignal });
+
+            pagedViewport.addEventListener('touchmove', (e) => {
+                if (!isPagedModeActive() || pgTouchX === null || !e.touches || e.touches.length !== 1) return;
+                if (pgTouchInScrollable || document.querySelector('dialog[open]')) return;
+                const sel = window.getSelection ? String(window.getSelection() || '').trim() : '';
+                if (sel.length > 0) return;
+                // Prevent mobile browser rubber-band scroll bounce while swiping pages in Book Mode
+                if (e.cancelable) e.preventDefault();
+            }, { passive: false, signal: audioSignal });
 
             pagedViewport.addEventListener('touchend', (e) => {
                 if (!isPagedModeActive() || pgTouchX === null || pgTouchY === null) return;
@@ -4799,12 +4837,19 @@ function initOceanViewReader() {
                 if (!sel && e.changedTouches && e.changedTouches.length === 1) {
                     const dx = e.changedTouches[0].clientX - pgTouchX;
                     const dy = e.changedTouches[0].clientY - pgTouchY;
-                    if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+                    const absX = Math.abs(dx);
+                    const absY = Math.abs(dy);
+                    if (absX > 34 && absX >= absY) {
+                        // Horizontal swipe: left (`dx < 0`) -> next page, right (`dx > 0`) -> previous page
                         window.rsStepBookPage(dx < 0 ? 1 : -1, { source: 'swipe' });
+                    } else if (!pgTouchInScrollable && absY > 44 && absY > absX * 1.15) {
+                        // Vertical thumb-scroll flick: upward (`dy < 0`) -> next page, downward (`dy > 0`) -> previous page
+                        window.rsStepBookPage(dy < 0 ? 1 : -1, { source: 'swipe' });
                     }
                 }
                 pgTouchX = null;
                 pgTouchY = null;
+                pgTouchInScrollable = false;
             }, { passive: true, signal: audioSignal });
 
             // =========================================================================
@@ -4932,9 +4977,13 @@ function initOceanViewReader() {
             if (typeof ResizeObserver !== 'undefined') {
                 const ro = new ResizeObserver(() => window.rsSchedulePaginationRecalc(true));
                 ro.observe(readingPaneEl);
+                ro.observe(pagedViewport);
                 audioSignal.addEventListener('abort', () => ro.disconnect(), { once: true });
             } else {
                 window.addEventListener('resize', () => window.rsSchedulePaginationRecalc(true), { passive: true, signal: audioSignal });
+            }
+            if (window.visualViewport) {
+                window.visualViewport.addEventListener('resize', () => window.rsSchedulePaginationRecalc(true), { passive: true, signal: audioSignal });
             }
         }
 

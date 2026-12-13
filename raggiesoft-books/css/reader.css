@@ -2339,6 +2339,61 @@ html[data-reading-flow="scroll"] .rs-page-turn-bar {
     display: none !important;
 }
 
+/* Responsive Chapter Top Bar (`.reader-nav`):
+ * - Desktop / Tablet (`>= 768px`): Single horizontal row with breadcrumbs on the left
+ *   and reading-mode / menu controls on the right.
+ * - Mobile (`< 768px`): Stacks cleanly into two full-width horizontal rows so the 4-button
+ *   toolbar never crushes long book & chapter breadcrumbs into a 1-word-per-line vertical column! */
+.reader-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.75rem;
+}
+.reader-nav-breadcrumbs {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-width: 0;
+    flex: 1 1 auto;
+}
+.reader-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    flex-shrink: 0;
+}
+@media (max-width: 767.98px) {
+    .reader-nav {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 0.5rem !important;
+        margin-bottom: 0.9rem !important;
+    }
+    .reader-nav-breadcrumbs {
+        width: 100% !important;
+        flex: 0 0 auto !important;
+    }
+    .reader-nav-breadcrumbs nav,
+    .reader-breadcrumb-trail {
+        font-size: 0.82rem !important;
+        line-height: 1.38 !important;
+        overflow-wrap: break-word;
+    }
+    .reader-nav-actions {
+        width: 100% !important;
+        justify-content: flex-end !important;
+        flex-wrap: wrap !important;
+        gap: 0.38rem !important;
+    }
+    .reader-nav-actions .rs-btn {
+        min-height: 36px;
+        padding: 0.38rem 0.65rem !important;
+        font-size: 0.8rem !important;
+    }
+}
+
 html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) {
     overflow: hidden !important;
     /* `overscroll-behavior: none` stops macOS Chrome, Safari, and installed Dock PWAs
@@ -2350,6 +2405,48 @@ html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:no
     align-items: center !important;
     padding-top: 0 !important;
     padding-bottom: 0 !important;
+}
+
+/* Mobile & Tablet Portrait Book Pages Viewport Lock (`<= 991px`):
+ * Overrides the Continuous-Scroll `height: auto !important; overflow: visible !important;`
+ * rules from Section 4 whenever Book Pages mode (`html:not([data-reading-flow="scroll"])`)
+ * is active on a chapter! Making `body` a `100dvh` flex column automatically accounts for
+ * any seasonal/network top banner so `#rs-paged-viewport` and `#rs-page-turn-bar` fit
+ * inside one exact mobile screen with zero vertical overflow or clipping. */
+@media (max-width: 991px) {
+    html:not([data-reading-flow="scroll"]):has(#stardust-reading-pane[data-file-path]:not([data-file-path=""])) {
+        height: 100vh !important;
+        height: 100dvh !important;
+        overflow: hidden !important;
+        overscroll-behavior: none !important;
+    }
+    html:not([data-reading-flow="scroll"]):has(#stardust-reading-pane[data-file-path]:not([data-file-path=""])) body {
+        display: flex !important;
+        flex-direction: column !important;
+        height: 100vh !important;
+        height: 100dvh !important;
+        min-height: 0 !important;
+        overflow: hidden !important;
+        overscroll-behavior: none !important;
+    }
+    html:not([data-reading-flow="scroll"]) #stardust-app:has(#stardust-reading-pane[data-file-path]:not([data-file-path=""])) {
+        flex: 1 1 0% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        overflow: hidden !important;
+    }
+    html:not([data-reading-flow="scroll"]) #stardust-main-wrapper:has(#stardust-reading-pane[data-file-path]:not([data-file-path=""])) {
+        flex: 1 1 0% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        overflow: hidden !important;
+    }
+    html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) {
+        flex: 1 1 0% !important;
+        height: 100% !important;
+        min-height: 0 !important;
+        overflow: hidden !important;
+    }
 }
 
 html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) > .reader-page {
@@ -2366,16 +2463,20 @@ html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:no
     max-width: min(1460px, 96vw) !important;
 }
 
-/* Clear the mobile iOS/Android bottom tab bar (`bottom-nav.php`) on `< 768px` screens */
+/* Clear the iPhone / Android home-indicator safe area cleanly on chapter views (`oliver.php` has no `.ios-tab-bar`) */
 @media (max-width: 767.98px) {
     html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) > .reader-page {
-        padding-bottom: calc(4.2rem + env(safe-area-inset-bottom, 0px)) !important;
+        padding-top: max(0.75rem, calc(env(safe-area-inset-top, 0px) + 0.35rem)) !important;
+        padding-bottom: max(0.6rem, calc(env(safe-area-inset-bottom, 0px) + 0.35rem)) !important;
+    }
+    html[data-os="ios"].is-pwa-standalone:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) > .reader-page {
+        padding-top: max(3.4rem, calc(env(safe-area-inset-top, 0px) + 0.65rem)) !important;
     }
 }
 
 /* Keep top breadcrumb bar compact in Book Pages mode so maximum height goes to book prose */
 html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) .reader-nav {
-    margin-bottom: 0.55rem !important;
+    margin-bottom: 0.45rem !important;
     flex-shrink: 0;
 }
 
@@ -2384,9 +2485,9 @@ html:not([data-reading-flow="scroll"]) .rs-paged-viewport {
     min-height: 0;
     width: 100%;
     overflow: hidden;
-    /* Lock horizontal & vertical overscroll inside the two-page book spread so trackpad
-     * gestures stay strictly inside our inertia-latched page-turn controller in `reader.js`. */
+    /* Lock horizontal & vertical overscroll inside the book spread while preserving native accessibility pinch-zoom! */
     overscroll-behavior: none;
+    touch-action: pinch-zoom;
     position: relative;
 }
 
