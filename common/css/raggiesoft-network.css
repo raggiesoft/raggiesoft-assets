@@ -49,9 +49,10 @@
  */
 
 /* ==========================================================================
-   0. Auto-Expiring "Second Star to the Right" In Memoriam Ribbon
+   0. "Second Star to the Right" Tribute Ribbon (`.rs-memoriam-bar`)
       Honoring Sir Patrick Stewart (July 13, 1940 – October 28, 2026)
-      Automatically injected by raggiesoft-network.js through 2026-11-28.
+      Active through 2026-11-28, returning for 24 hours on Oct 28, 2027
+      (1st anniversary) and every summer on July 13 (his birthday).
    ==========================================================================
    - Uses a deep starfield navy horizontal `linear-gradient` with a subtle warm
      gold bottom border (`rgba(251, 191, 36, 0.45)`) and `z-index: 1054` (just
@@ -405,16 +406,24 @@ html:has(wa-drawer[open]) .rs-network-bar,
 html:has(wa-drawer[open]) [slot="banner"],
 html:has(wa-drawer[open]) .bs-banner-slot,
 html:has(.modal.show) .rs-network-bar,
+html:has(.modal.show) .rs-memoriam-bar,
 html:has(.modal.show) .rs-holiday-bar,
 html:has(.offcanvas.show) .rs-network-bar,
+html:has(.offcanvas.show) .rs-memoriam-bar,
 html:has(.offcanvas.show) .rs-holiday-bar,
 html:has(.reader-sidebar.open) .rs-network-bar,
+html:has(.reader-sidebar.open) .rs-memoriam-bar,
 html:has(.reader-sidebar.open) .rs-holiday-bar,
 html:has(.rs-sidebar.open) .rs-network-bar,
+html:has(.rs-sidebar.open) .rs-memoriam-bar,
 html:has(.rs-sidebar.open) .rs-holiday-bar,
+html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-memoriam-bar,
 html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-holiday-bar,
+html:has(dialog[open]) .rs-memoriam-bar,
 html:has(dialog[open]) .rs-holiday-bar,
+html:has(wa-dialog[open]) .rs-memoriam-bar,
 html:has(wa-dialog[open]) .rs-holiday-bar,
+html:has(wa-drawer[open]) .rs-memoriam-bar,
 html:has(wa-drawer[open]) .rs-holiday-bar {
   z-index: 0 !important;
   pointer-events: none !important;

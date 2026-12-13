@@ -54,9 +54,9 @@
  *          • Front-Controller Router — elara.php (michaelpragsdale.com/build-team/amanda-elara)
  *
  * WHAT INPUTS IT CONSUMES:
- *   - `window.location.hostname`, `pathname`, and `search` (`?holiday=preview`).
+ *   - `window.location.hostname`, `pathname`, and `search` (`?holiday=preview`, `?tribute=preview`).
  *   - System clock (`Date.now()`, `Temporal` / `Intl.DateTimeFormat` in `America/New_York`).
- *   - `sessionStorage` (`rs_holiday_preview_mode`).
+ *   - `sessionStorage` (`rs_holiday_preview_mode`, `rs_tribute_preview_mode`).
  *   - OS media queries (`prefers-reduced-motion`, `(hover: hover)`, PWA `display-mode`).
  *   - Existing `.rs-network-bar` and mobile menu containers (`#primary-navigation`,
  *     `#header-navigation-panel`, `#navbarCollapse`, `#music-mobile-navigation`, `#stardust-sidebar`).
@@ -67,9 +67,12 @@
  *     `👔 Portfolio & Resume ▾`, and `⚖️ Governance ▾`).
  *   - Injects a 2-column `.rs-mobile-network-section` switcher + collapsible accordions
  *     into each site's mobile hamburger menu so phones never have double hamburger bars.
- *   - Displays the auto-expiring 30-day Sir Patrick Stewart *In Memoriam* ribbon
- *     through `2026-11-28T23:59:59-05:00`, followed automatically on Nov 29, 2026
- *     by the yearly Holiday Season greeting ribbon (`.rs-holiday-bar`, zero snowfall) through Jan 1.
+ *   - Displays the "Second Star to the Right" Sir Patrick Stewart tribute ribbon:
+ *     initially for 30 days through `2026-11-28T23:59:59-05:00`, returning quietly
+ *     for 24 hours on `2027-10-28` (1st anniversary) and every summer on `July 13`
+ *     (his birthday) as *"Remembering Sir Patrick Stewart (1940–2026)"*.
+ *   - Displays the yearly Holiday Season greeting ribbon (`.rs-holiday-bar`, zero snowfall)
+ *     from Black Friday (Nov 29 in 2026) through Jan 1.
  *   - Injects `<style id="rs-network-core-css">` and `<script type="application/ld+json" id="rs-ecosystem-jsonld">`.
  *   - Hides cross-site navigation chrome automatically inside installed OS PWAs.
  *
@@ -91,36 +94,88 @@
    * SECTION 0: TIME-GATED MEMORIAL RIBBON & YEARLY HOLIDAY SCHEDULE
    * ==========================================================================
    * 1. `MEMORIAM_EXPIRES_ISO`: Fixed ISO-8601 timestamp with `-05:00` (US Eastern
-   *    Standard Time) offset honoring Sir Patrick Stewart (July 13, 1940 –
-   *    October 28, 2026). After `2026-11-28T23:59:59-05:00`, `isMemoriamActive()`
-   *    returns `false` automatically on every visitor's browser without needing
-   *    a server redeploy!
-   * 2. `HOLIDAY_PREVIEW_SESSION_KEY`: `sessionStorage` key letting developers
-   *    test `?holiday=preview` in a single tab without affecting normal tabs.
+   *    Standard Time) offset marking the end of the initial 30-day mourning window
+   *    for Sir Patrick Stewart (July 13, 1940 – October 28, 2026). After
+   *    `2026-11-28T23:59:59-05:00`, the "Second Star to the Right" ribbon returns
+   *    quietly for 24 hours (`America/New_York`) on:
+   *      - `October 28, 2027` (one-time 1st anniversary of his passing), and
+   *      - `July 13` every summer (`year >= 2027`, his birthday),
+   *    using the softened label *"Remembering Sir Patrick Stewart (1940–2026)"*.
+   * 2. `HOLIDAY_PREVIEW_SESSION_KEY` & `TRIBUTE_PREVIEW_SESSION_KEY`: `sessionStorage`
+   *    keys letting developers test `?holiday=preview` or `?tribute=preview` in a
+   *    single tab without affecting normal tabs.
    */
   var MEMORIAM_EXPIRES_ISO = '2026-11-28T23:59:59-05:00';
   var HOLIDAY_PREVIEW_SESSION_KEY = 'rs_holiday_preview_mode';
+  var TRIBUTE_PREVIEW_SESSION_KEY = 'rs_tribute_preview_mode';
 
   /**
-   * Checks whether the current moment (or an optional `customDate` passed by unit tests)
-   * is on or before `2026-11-28T23:59:59-05:00`.
-   *
-   * How ISO timestamp comparison works in JS:
-   *   - `Date.parse('2026-11-28T23:59:59-05:00')` converts that exact Eastern Time
-   *     instant into UTC epoch milliseconds (milliseconds since Jan 1, 1970 00:00:00 UTC).
-   *   - `Date.now()` returns the current UTC epoch milliseconds.
-   *   - Comparing two UTC millisecond integers (`checkMs <= expiryMs`) is 100% immune
-   *     to whatever local timezone the visitor's laptop or phone is set to!
+   * Developer / Creator Preview Override for the 24-hour Remembrance Ribbon (`?tribute=preview`):
+   *   - Visiting `?tribute=preview` (or `?memoriam=preview`) stores `'on'` in `sessionStorage`
+   *     for the current tab so the softened *"Remembering Sir Patrick Stewart (1940–2026)"*
+   *     ribbon can be previewed on any day of the year.
+   *   - Visiting `?tribute=off` clears `sessionStorage` and restores normal calendar rules.
    */
-  function isMemoriamActive(customDate) {
+  function getTributePreviewOverride() {
+    try {
+      var params = new URLSearchParams(window.location.search || '');
+      var raw = (params.get('tribute') || params.get('memoriam') || '').toLowerCase();
+      if (raw === '1' || raw === 'true' || raw === 'on' || raw === 'preview') {
+        try { sessionStorage.setItem(TRIBUTE_PREVIEW_SESSION_KEY, 'on'); } catch (e) {}
+        return true;
+      }
+      if (raw === '0' || raw === 'false' || raw === 'off' || raw === 'normal') {
+        try { sessionStorage.removeItem(TRIBUTE_PREVIEW_SESSION_KEY); } catch (e2) {}
+        return false;
+      }
+      var saved = sessionStorage.getItem(TRIBUTE_PREVIEW_SESSION_KEY);
+      if (saved === 'on') return true;
+    } catch (e3) {}
+    return null;
+  }
+
+  /**
+   * Resolves the active Sir Patrick Stewart tribute phase (`'initial'`, `'remembrance'`, or `null`)
+   * strictly in `America/New_York` Eastern Time:
+   *   - `'initial'`:     Initial 30-day mourning period (`<= 2026-11-28T23:59:59-05:00`).
+   *   - `'remembrance'`: Quiet 24-hour return on `2027-10-28` (one-time 1st anniversary)
+   *                      and every summer on `July 13` (`year >= 2027`, his birthday),
+   *                      or when previewing via `?tribute=preview`.
+   *   - `null`:          Inactive (all other days; `/in-memoriam` stays permanently in the archive).
+   */
+  function getMemoriamPhase(customDate) {
+    if (!(customDate instanceof Date)) {
+      var preview = getTributePreviewOverride();
+      if (preview === true) return 'remembrance';
+      if (preview === false) return null;
+    }
+
     try {
       var expiryMs = Date.parse(MEMORIAM_EXPIRES_ISO);
-      if (isNaN(expiryMs)) return false;
       var checkMs = customDate instanceof Date ? customDate.getTime() : Date.now();
-      return checkMs <= expiryMs;
-    } catch (e) {
-      return false;
+      if (!isNaN(expiryMs) && checkMs <= expiryMs) {
+        return 'initial';
+      }
+    } catch (e) {}
+
+    var cal = getEasternCalendarDate(customDate);
+    /* One-time 24-hour 1st anniversary of passing: October 28, 2027 (Eastern Time) */
+    if (cal.year === 2027 && cal.month === 10 && cal.day === 28) {
+      return 'remembrance';
     }
+    /* Permanent annual 24-hour summer birthday celebration: July 13 every year (2027+) */
+    if (cal.year >= 2027 && cal.month === 7 && cal.day === 13) {
+      return 'remembrance';
+    }
+    return null;
+  }
+
+  /**
+   * Returns `true` whenever either the initial 30-day tribute or a 24-hour annual
+   * remembrance day (`Oct 28, 2027` or `July 13`) is active.
+   */
+  function isMemoriamActive(customDate) {
+    return getMemoriamPhase(customDate) !== null;
   }
 
   /**
@@ -894,7 +949,7 @@
       '[slot="banner"], .bs-banner-slot { display: flex !important; flex-direction: column !important; align-items: stretch !important; width: 100% !important; max-width: 100% !important; position: relative !important; z-index: 10 !important; overflow: visible !important; }',
       '.rs-network-bar { display: block !important; width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; flex: 0 0 100% !important; position: relative; z-index: 10 !important; overflow: visible !important; background-color: #060913 !important; color: #f8fafc !important; border-bottom: 1px solid rgba(148, 163, 184, 0.32) !important; font-size: 0.72rem; line-height: 1.2; }',
       '.rs-network-bar:hover, .rs-network-bar:focus-within, .rs-network-bar.is-open, .rs-network-bar:has(.rs-network-dropdown.is-open), [slot="banner"]:hover, [slot="banner"]:focus-within, [slot="banner"]:has(.rs-network-dropdown.is-open), .bs-banner-slot:hover, .bs-banner-slot:focus-within, .bs-banner-slot:has(.rs-network-dropdown.is-open) { z-index: 1038 !important; }',
-      'html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-network-bar, html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-holiday-bar, html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) [slot="banner"], html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .bs-banner-slot, html:has(dialog[open]) .rs-network-bar, html:has(dialog[open]) .rs-holiday-bar, html:has(dialog[open]) [slot="banner"], html:has(dialog[open]) .bs-banner-slot, html:has(wa-dialog[open]) .rs-network-bar, html:has(wa-dialog[open]) .rs-holiday-bar, html:has(wa-dialog[open]) [slot="banner"], html:has(wa-dialog[open]) .bs-banner-slot, html:has(wa-drawer[open]) .rs-network-bar, html:has(wa-drawer[open]) .rs-holiday-bar, html:has(wa-drawer[open]) [slot="banner"], html:has(wa-drawer[open]) .bs-banner-slot, html:has(.modal.show) .rs-network-bar, html:has(.modal.show) .rs-holiday-bar, html:has(.offcanvas.show) .rs-network-bar, html:has(.offcanvas.show) .rs-holiday-bar, html:has(.reader-sidebar.open) .rs-network-bar, html:has(.reader-sidebar.open) .rs-holiday-bar, html:has(.rs-sidebar.open) .rs-network-bar, html:has(.rs-sidebar.open) .rs-holiday-bar { z-index: 0 !important; pointer-events: none !important; }',
+      'html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-network-bar, html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-memoriam-bar, html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-holiday-bar, html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) [slot="banner"], html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .bs-banner-slot, html:has(dialog[open]) .rs-network-bar, html:has(dialog[open]) .rs-memoriam-bar, html:has(dialog[open]) .rs-holiday-bar, html:has(dialog[open]) [slot="banner"], html:has(dialog[open]) .bs-banner-slot, html:has(wa-dialog[open]) .rs-network-bar, html:has(wa-dialog[open]) .rs-memoriam-bar, html:has(wa-dialog[open]) .rs-holiday-bar, html:has(wa-dialog[open]) [slot="banner"], html:has(wa-dialog[open]) .bs-banner-slot, html:has(wa-drawer[open]) .rs-network-bar, html:has(wa-drawer[open]) .rs-memoriam-bar, html:has(wa-drawer[open]) .rs-holiday-bar, html:has(wa-drawer[open]) [slot="banner"], html:has(wa-drawer[open]) .bs-banner-slot, html:has(.modal.show) .rs-network-bar, html:has(.modal.show) .rs-memoriam-bar, html:has(.modal.show) .rs-holiday-bar, html:has(.offcanvas.show) .rs-network-bar, html:has(.offcanvas.show) .rs-memoriam-bar, html:has(.offcanvas.show) .rs-holiday-bar, html:has(.reader-sidebar.open) .rs-network-bar, html:has(.reader-sidebar.open) .rs-memoriam-bar, html:has(.reader-sidebar.open) .rs-holiday-bar, html:has(.rs-sidebar.open) .rs-network-bar, html:has(.rs-sidebar.open) .rs-memoriam-bar, html:has(.rs-sidebar.open) .rs-holiday-bar { z-index: 0 !important; pointer-events: none !important; }',
       'html[data-bs-theme="light"] .rs-network-bar, html[data-theme="light"] .rs-network-bar, html[data-color-scheme="light"] .rs-network-bar { background-color: #0b1120 !important; color: #f8fafc !important; border-bottom: 1px solid #1e293b !important; }',
       '.rs-network-bar-inner, .rs-network-bar > div { width: 100% !important; max-width: none !important; box-sizing: border-box !important; margin: 0 !important; min-height: 28px; padding: 0.15rem 0.9rem !important; display: flex; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 0.25rem 0.5rem; }',
       '.rs-network-bar-inner, .rs-network-links, .rs-network-bar > div, .rs-network-bar > div > ul { overflow: visible !important; }',
@@ -1432,8 +1487,10 @@
       buildGovernanceDropdownLiHtml(currentHost, currentPath)
     ];
 
-    if (isMemoriamActive()) {
+    var memoriamPhase = getMemoriamPhase();
+    if (memoriamPhase) {
       var memoriamHref = currentHost === 'raggiesoft.com' ? '/in-memoriam' : 'https://raggiesoft.com/in-memoriam';
+      var memoriamPillText = memoriamPhase === 'initial' ? '✦ In Memoriam' : '✦ Tribute';
       links.push(
         '<li><a href="' +
           memoriamHref +
@@ -1441,7 +1498,9 @@
           (isMemoriamPage ? ' is-active' : '') +
           '"' +
           (isMemoriamPage ? ' aria-current="page"' : '') +
-          ' data-no-spa="true">✦ In Memoriam</a></li>'
+          ' data-no-spa="true">' +
+          memoriamPillText +
+          '</a></li>'
       );
     }
 
@@ -1661,7 +1720,7 @@
 
     var currentHost = getCurrentHost();
     var currentPath = getCurrentPathname();
-    var stateKey = currentHost + '::' + currentPath;
+    var stateKey = currentHost + '::' + currentPath + '::' + (getMemoriamPhase() || 'none');
 
     var dropdownCount = linksList.querySelectorAll(':scope > li.rs-network-dropdown').length;
     if (dropdownCount < 5 || linksList.getAttribute('data-rs-state') !== stateKey) {
@@ -2086,19 +2145,23 @@
 
   /**
    * ==========================================================================
-   * SECTION 5: AUTO-EXPIRING IN MEMORIAM RIBBON & HOLIDAY SNOWFALL ENGINE
+   * SECTION 5: "SECOND STAR TO THE RIGHT" TRIBUTE & HOLIDAY GREETING RIBBONS
    * ==========================================================================
    * `syncMemoriamRibbon()`:
-   *   - If past `2026-11-28T23:59:59-05:00`, in Holiday Preview, or inside a standalone
-   *     PWA, removes any `.rs-memoriam-bar` from the DOM immediately.
-   *   - Otherwise creates/updates `.rs-memoriam-bar` and enforces exact vertical
-   *     DOM order: `.rs-network-bar` first -> `.rs-memoriam-bar` second -> `<header>` third!
+   *   - Active during the initial 30-day window (`<= 2026-11-28T23:59:59-05:00`),
+   *     then returns quietly for 24 hours (`America/New_York`) on `2027-10-28`
+   *     (1st anniversary) and every summer on `July 13` (his birthday, `2027+`)
+   *     with the softened label *"Remembering Sir Patrick Stewart (1940–2026)"*.
+   *   - Outside those dates, in Holiday Preview (`?holiday=preview`), or inside a
+   *     standalone PWA, removes any `.rs-memoriam-bar` from the DOM immediately.
+   *   - Enforces canonical vertical DOM order: `.rs-network-bar` -> `.rs-memoriam-bar` -> `<header>`.
    */
   function syncMemoriamRibbon() {
     if (!document.body) return;
     var existingBars = document.querySelectorAll('.rs-memoriam-bar');
+    var memoriamPhase = getMemoriamPhase();
 
-    if (!isMemoriamActive() || getHolidayPreviewOverride() === true || isStandalonePwa()) {
+    if (!memoriamPhase || getHolidayPreviewOverride() === true || isStandalonePwa()) {
       for (var i = 0; i < existingBars.length; i++) {
         if (existingBars[i] && existingBars[i].parentNode) {
           existingBars[i].parentNode.removeChild(existingBars[i]);
@@ -2114,12 +2177,16 @@
       (currentPath === '/in-memoriam' || currentPath === '/about/in-memoriam');
     var tributeHref =
       currentHost === 'raggiesoft.com' ? '/in-memoriam' : 'https://raggiesoft.com/in-memoriam';
+    var headingLabel =
+      memoriamPhase === 'initial'
+        ? 'In Memoriam: Sir Patrick Stewart (1940–2026)'
+        : 'Remembering Sir Patrick Stewart (1940–2026)';
 
     var innerHtml =
       '<div class="rs-memoriam-inner">' +
       '<p class="rs-memoriam-text">' +
       '<span class="rs-memoriam-star" aria-hidden="true">✦</span>' +
-      '<strong class="rs-memoriam-label">In Memoriam: Sir Patrick Stewart (1940–2026)</strong>' +
+      '<strong class="rs-memoriam-label">' + headingLabel + '</strong>' +
       '<span class="rs-memoriam-sep" aria-hidden="true">—</span>' +
       '<span class="rs-memoriam-quote">&ldquo;Thank you for teaching a kid watching weeknight television with his family to look up at the cosmos and wonder what is out there. <em>Ad Astra.</em>&rdquo;</span>' +
       '</p>' +
@@ -2155,14 +2222,14 @@
         }
       }
       ribbon = existingBars[0];
-      ribbon.setAttribute('data-rs-memoriam-expires', MEMORIAM_EXPIRES_ISO);
-      ribbon.innerHTML = innerHtml;
     } else {
       ribbon = document.createElement('div');
       ribbon.className = 'rs-memoriam-bar';
-      ribbon.setAttribute('data-rs-memoriam-expires', MEMORIAM_EXPIRES_ISO);
-      ribbon.innerHTML = innerHtml;
     }
+    ribbon.setAttribute('role', 'region');
+    ribbon.setAttribute('aria-label', headingLabel);
+    ribbon.setAttribute('data-rs-memoriam-phase', memoriamPhase);
+    ribbon.innerHTML = innerHtml;
 
     /* Always enforce canonical top-of-page order:
        1. `.rs-network-bar` (Top Network Switcher)
@@ -2491,6 +2558,11 @@
    * Snowfall helpers remain safe no-op stubs so any cached SPA script never throws a `TypeError`. */
   if (typeof window !== 'undefined') {
     window.initRaggieSoftNetworkMenu = initRaggieSoftNetworkMenu;
+    window.RaggieSoftTribute = {
+      isActive: isMemoriamActive,
+      getPhase: getMemoriamPhase,
+      sync: syncMemoriamRibbon
+    };
     window.RaggieSoftHoliday = {
       isActive: isHolidaySeasonActive,
       getBlackFridayDay: getBlackFridayDay,
