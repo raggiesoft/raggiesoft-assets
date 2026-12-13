@@ -108,6 +108,131 @@
   var MEMORIAM_EXPIRES_ISO = '2026-11-28T23:59:59-05:00';
   var HOLIDAY_PREVIEW_SESSION_KEY = 'rs_holiday_preview_mode';
   var TRIBUTE_PREVIEW_SESSION_KEY = 'rs_tribute_preview_mode';
+  var VALDAURA_LOCALE_COOKIE_KEY = 'rs_valdaura_locale';
+
+  /**
+   * Supported languages synchronized across `raggiesoft.com` (Hub),
+   * `valdaura.raggiesoft.com` (Republica de Valdaura), and
+   * `pieralta.raggiesoft.com` (Castèld de Pieralta).
+   *   - `portalSynced: true` means `valdaura.` and `pieralta.` serve `/<code >` full-site routes.
+   *   - `cs` (Čeština) has a dedicated `/cs` Hub front-door route + 9th-language Lexicòn dictionary column.
+   */
+  var SYNCED_VALDAURA_LOCALES = {
+    'en-us': { hubPrefix: '', portalPrefix: '/en-us', portalSynced: true },
+    'x-valdauran': { hubPrefix: '/x-valdauran', portalPrefix: '/x-valdauran', portalSynced: true },
+    'fr-ca': { hubPrefix: '/fr-ca', portalPrefix: '/fr-ca', portalSynced: true },
+    'en-gb': { hubPrefix: '/en-gb', portalPrefix: '/en-gb', portalSynced: true },
+    'en-ca': { hubPrefix: '/en-ca', portalPrefix: '/en-ca', portalSynced: true },
+    'de': { hubPrefix: '/de', portalPrefix: '/de', portalSynced: true },
+    'fr': { hubPrefix: '/fr', portalPrefix: '/fr', portalSynced: true },
+    'cs': { hubPrefix: '/cs', portalPrefix: '', portalSynced: false },
+    'la': { hubPrefix: '/la', portalPrefix: '/la', portalSynced: true }
+  };
+
+  /**
+   * Reads, normalizes, and mirrors the visitor's active Valdaura-ecosystem language
+   * across `document.cookie` (`Domain=.raggiesoft.com`) and `window.localStorage`,
+   * then updates cross-site links in `.rs-network-bar` and `.rs-mobile-network-section`
+   * pointing to `raggiesoft.com`, `valdaura.raggiesoft.com`, and `pieralta.raggiesoft.com`
+   * so hopping between Hub, Country, and Castle carries their language automatically!
+   */
+  function resolveAndMirrorSyncedLocale() {
+    var host = getCurrentHost();
+    var pathname = getCurrentPathname();
+    var detected = '';
+
+    /* 1. If currently on Hub, Valdaura, or Pieralta with an explicit `/<locale>` URL segment or `?lang=`, treat it as authoritative */
+    if (
+      host === 'raggiesoft.com' ||
+      host === 'valdaura.raggiesoft.com' ||
+      host === 'pieralta.raggiesoft.com'
+    ) {
+      try {
+        var qp = new URLSearchParams(window.location.search || '');
+        var qLang = (qp.get('lang') || qp.get('locale') || '').toLowerCase();
+        if (qLang && SYNCED_VALDAURA_LOCALES[qLang]) {
+          detected = qLang;
+        }
+      } catch (e0) {}
+      if (!detected) {
+        var segMatch = pathname.match(/^\/([a-z]{2}(?:-[a-z]{2})?|x-valdauran)(?:\/|$)/i);
+        if (segMatch && SYNCED_VALDAURA_LOCALES[segMatch[1].toLowerCase()]) {
+          detected = segMatch[1].toLowerCase();
+        }
+      }
+    }
+
+    /* 2. Check shared `.raggiesoft.com` cookie (`rs_valdaura_locale`) */
+    var cookieVal = '';
+    try {
+      var cm = (document.cookie || '').match(/(?:^|;\s*)rs_valdaura_locale=([^;]+)/);
+      if (cm) {
+        var candidate = decodeURIComponent(cm[1]).toLowerCase();
+        if (SYNCED_VALDAURA_LOCALES[candidate]) cookieVal = candidate;
+      }
+    } catch (e) {}
+
+    /* 3. Check `localStorage['rs_valdaura_locale']` on the current origin */
+    var storageVal = '';
+    try {
+      var rawStored = (localStorage.getItem(VALDAURA_LOCALE_COOKIE_KEY) || '').toLowerCase();
+      if (SYNCED_VALDAURA_LOCALES[rawStored]) storageVal = rawStored;
+    } catch (e2) {}
+
+    var active = detected || cookieVal || storageVal;
+    if (!active || !SYNCED_VALDAURA_LOCALES[active]) return '';
+
+    /* Mirror into both `localStorage` and `Domain=.raggiesoft.com` cookie if either side was missing/stale */
+    if (storageVal !== active) {
+      try { localStorage.setItem(VALDAURA_LOCALE_COOKIE_KEY, active); } catch (e3) {}
+    }
+    if (cookieVal !== active && (host === 'raggiesoft.com' || /\.raggiesoft\.com$/.test(host))) {
+      try {
+        var secureAttr = window.location.protocol === 'https:' ? '; Secure' : '';
+        document.cookie =
+          VALDAURA_LOCALE_COOKIE_KEY + '=' + encodeURIComponent(active) +
+          '; Domain=.raggiesoft.com; Path=/; Max-Age=31536000; SameSite=Lax' + secureAttr;
+      } catch (e4) {}
+    }
+    return active;
+  }
+
+  function stripKnownLocalePrefix(pathStr) {
+    var clean = pathStr || '';
+    var m = clean.match(/^\/([a-z]{2}(?:-[a-z]{2})?|x-valdauran)(\/.*)?$/i);
+    if (m && SYNCED_VALDAURA_LOCALES[m[1].toLowerCase()]) {
+      return m[2] || '';
+    }
+    return clean === '/' ? '' : clean;
+  }
+
+  function syncValdauraCrossPortalLinks() {
+    var active = resolveAndMirrorSyncedLocale();
+    if (!active || !SYNCED_VALDAURA_LOCALES[active]) return;
+    var spec = SYNCED_VALDAURA_LOCALES[active];
+
+    var containers = document.querySelectorAll('.rs-network-bar, .rs-mobile-network-section');
+    for (var c = 0; c < containers.length; c++) {
+      var links = containers[c].querySelectorAll('a[href]');
+      for (var i = 0; i < links.length; i++) {
+        var a = links[i];
+        var rawHref = a.getAttribute('href') || '';
+        if (rawHref.indexOf('https://valdaura.raggiesoft.com') === 0 && spec.portalSynced) {
+          var vSub = stripKnownLocalePrefix(rawHref.slice('https://valdaura.raggiesoft.com'.length));
+          a.setAttribute('href', 'https://valdaura.raggiesoft.com' + spec.portalPrefix + vSub);
+        } else if (rawHref.indexOf('https://pieralta.raggiesoft.com') === 0 && spec.portalSynced) {
+          var pSub = stripKnownLocalePrefix(rawHref.slice('https://pieralta.raggiesoft.com'.length));
+          a.setAttribute('href', 'https://pieralta.raggiesoft.com' + spec.portalPrefix + pSub);
+        } else if (
+          rawHref === 'https://raggiesoft.com' ||
+          rawHref === 'https://raggiesoft.com/' ||
+          /^https:\/\/raggiesoft\.com\/([a-z]{2}(?:-[a-z]{2})?|x-valdauran)\/?$/i.test(rawHref)
+        ) {
+          a.setAttribute('href', 'https://raggiesoft.com' + (spec.hubPrefix || '/'));
+        }
+      }
+    }
+  }
 
   /**
    * Developer / Creator Preview Override for the 24-hour Remembrance Ribbon (`?tribute=preview`):
@@ -2528,6 +2653,7 @@
     if (primaryNav) {
       document.body.classList.add('rs-has-primary-nav');
       injectIntoContainer(primaryNav, '1120');
+      syncValdauraCrossPortalLinks();
       return;
     }
 
@@ -2541,6 +2667,7 @@
       if (dossierPanel) injectIntoContainer(dossierPanel, '768');
       if (bootstrapCollapse) injectIntoContainer(bootstrapCollapse, '768');
       if (musicMobileNav) injectIntoContainer(musicMobileNav, '768');
+      syncValdauraCrossPortalLinks();
       return;
     }
 
@@ -2552,6 +2679,7 @@
       injectIntoContainer(bookSidebar, 'always');
     }
     setupStandaloneNetworkBar();
+    syncValdauraCrossPortalLinks();
   }
 
   /* Expose public hooks on `window` so SPA routers and seasonal widgets can call them directly.

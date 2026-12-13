@@ -260,9 +260,15 @@ async function navigateTo(url, pushState = true) {
                 }
             });
 
-            /* 1F. SYNC `<script type="application/ld+json">` STRUCTURED DATA IN `<head>`
-             * Keeps Schema.org SEO metadata accurate for the current page while preserving
-             * the persistent `#rs-ecosystem-jsonld` graph injected by `raggiesoft-network.js`. */
+            /* 1F. SYNC `<script type="application/ld+json">` & `<meta name="google">` IN `<head>`
+             * Keeps Schema.org SEO metadata and `<meta name="google" content="notranslate">`
+             * (used on `x-valdauran` pages to block browser auto-translate from mangling
+             * 6-rule Valdauràn orthography) accurate across soft SPA transitions. */
+            const oldNoTranslateMeta = document.head.querySelector('meta[name="google"]');
+            const newNoTranslateMeta = doc.head.querySelector('meta[name="google"]');
+            if (oldNoTranslateMeta) oldNoTranslateMeta.remove();
+            if (newNoTranslateMeta) document.head.appendChild(newNoTranslateMeta.cloneNode(true));
+
             const newHeadJsonLd = Array.from(doc.head.querySelectorAll('script[type="application/ld+json"]'));
             const oldHeadJsonLd = Array.from(document.head.querySelectorAll('script[type="application/ld+json"]'));
             oldHeadJsonLd.forEach(script => {
