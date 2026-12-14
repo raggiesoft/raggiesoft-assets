@@ -130,16 +130,195 @@
   var NETWORK_LOCALE_ORDER = ['en-us', 'x-valdauran', 'fr-ca', 'en-gb', 'en-ca', 'de', 'fr', 'cs', 'la'];
 
   var SYNCED_VALDAURA_LOCALES = {
-    'en-us': { code: 'en-us', shortCode: 'EN-US', nativeName: 'English (US)', hubPrefix: '', portalPrefix: '/en-us', portalSynced: true },
-    'x-valdauran': { code: 'x-valdauran', shortCode: 'VA', nativeName: 'Valdauràn', hubPrefix: '/x-valdauran', portalPrefix: '/x-valdauran', portalSynced: true, suppressTranslate: true },
-    'fr-ca': { code: 'fr-ca', shortCode: 'FR-CA', nativeName: 'Français (CA)', hubPrefix: '/fr-ca', portalPrefix: '/fr-ca', portalSynced: true },
-    'en-gb': { code: 'en-gb', shortCode: 'EN-GB', nativeName: 'English (UK)', hubPrefix: '/en-gb', portalPrefix: '/en-gb', portalSynced: true },
-    'en-ca': { code: 'en-ca', shortCode: 'EN-CA', nativeName: 'English (CA)', hubPrefix: '/en-ca', portalPrefix: '/en-ca', portalSynced: true },
-    'de': { code: 'de', shortCode: 'DE', nativeName: 'Deutsch', hubPrefix: '/de', portalPrefix: '/de', portalSynced: true },
-    'fr': { code: 'fr', shortCode: 'FR', nativeName: 'Français', hubPrefix: '/fr', portalPrefix: '/fr', portalSynced: true },
-    'cs': { code: 'cs', shortCode: 'CS', nativeName: 'Čeština', hubPrefix: '/cs', portalPrefix: '', portalSynced: false },
-    'la': { code: 'la', shortCode: 'LA', nativeName: 'Latina (Romana)', hubPrefix: '/la', portalPrefix: '/la', portalSynced: true }
+    'en-us': { code: 'en-us', shortCode: 'EN-US', nativeName: 'English (US)', htmlLang: 'en-US', hubPrefix: '', portalPrefix: '/en-us', portalSynced: true },
+    'x-valdauran': { code: 'x-valdauran', shortCode: 'VA', nativeName: 'Valdauràn', htmlLang: 'x-valdauran', hubPrefix: '/x-valdauran', portalPrefix: '/x-valdauran', portalSynced: true, suppressTranslate: true },
+    'fr-ca': { code: 'fr-ca', shortCode: 'FR-CA', nativeName: 'Français (CA)', htmlLang: 'fr-CA', hubPrefix: '/fr-ca', portalPrefix: '/fr-ca', portalSynced: true },
+    'en-gb': { code: 'en-gb', shortCode: 'EN-GB', nativeName: 'English (UK)', htmlLang: 'en-GB', hubPrefix: '/en-gb', portalPrefix: '/en-gb', portalSynced: true },
+    'en-ca': { code: 'en-ca', shortCode: 'EN-CA', nativeName: 'English (CA)', htmlLang: 'en-CA', hubPrefix: '/en-ca', portalPrefix: '/en-ca', portalSynced: true },
+    'de': { code: 'de', shortCode: 'DE', nativeName: 'Deutsch', htmlLang: 'de-DE', hubPrefix: '/de', portalPrefix: '/de', portalSynced: true },
+    'fr': { code: 'fr', shortCode: 'FR', nativeName: 'Français', htmlLang: 'fr-FR', hubPrefix: '/fr', portalPrefix: '/fr', portalSynced: true },
+    'cs': { code: 'cs', shortCode: 'CS', nativeName: 'Čeština', htmlLang: 'cs-CZ', hubPrefix: '/cs', portalPrefix: '', portalSynced: false },
+    'la': { code: 'la', shortCode: 'LA', nativeName: 'Latina (Romana)', htmlLang: 'la', hubPrefix: '/la', portalPrefix: '/la', portalSynced: true }
   };
+
+  /**
+   * Domain-Scope Guardrail:
+   *   - `raggiesoft.dev` and `michaelpragsdale.com` are strictly `en-US` ONLY (zero language picker).
+   *   - `raggiesoftstudio.com` omits `.rs-network-bar` and reserves future localization strictly
+   *     for real-world languages (never fictional `x-valdauran` or `la` Latin).
+   *   - `raggiesoft.com` and all `*.raggiesoft.com` consumer subdomains support all 9 languages!
+   */
+  function isEnUsOnlyHost(host) {
+    var h = String(host || '').toLowerCase().replace(/^www\./, '');
+    return h === 'raggiesoft.dev' || h === 'michaelpragsdale.com' || h === 'raggiesoftstudio.com';
+  }
+
+  /**
+   * 9-Language Dictionary for the Shared `.rs-network-bar`, Mobile Ecosystem Drawer,
+   * Seasonal Holiday Ribbon, and Sir Patrick Stewart Remembrance Ribbon across `*.raggiesoft.com`.
+   */
+  var NETWORK_BAR_I18N = {
+    'en-us': {
+      netLabel: '+ RAGGIESOFT NETWORK:',
+      hub: 'Hub', updates: 'Updates', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
+      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Corporate', products: 'Products',
+      directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', tribute: 'Tribute',
+      langHeader: '✦ Network Language (Remembered Everywhere)',
+      portalsHeader: '✦ Multilingual Portals',
+      langNote: 'Saved automatically across RaggieSoft.com and *.raggiesoft.com.',
+      mobSwitchTitle: '✦ Switch RaggieSoft Property',
+      mobLangPrefix: 'Network Language',
+      holidayTitle: 'Happy Holidays from RaggieSoft',
+      holidayMsg: 'Wishing you and your family a warm, peaceful holiday season and a wonderful New Year.',
+      holidayStoreMsg: 'Wishing you a warm holiday season — Quantum OS 98 Holiday Desktop Edition is active below.',
+      memRemember: 'Remembering Sir Patrick Stewart (1940–2026)',
+      memInitial: 'In Memoriam: Sir Patrick Stewart (1940–2026)',
+      memCta: 'Read Creator’s Tribute', memReading: 'Reading Creator’s Tribute'
+    },
+    'x-valdauran': {
+      netLabel: '+ RÈT RAGGIESOFT:',
+      hub: 'Portàl', updates: 'Novèlas', beyond: 'Grànd Al-Delà', jessica: 'Jessica', nebulae: 'Nebulae',
+      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Ostàl', products: 'Prodùits',
+      directory: 'Directòri', portfolio: 'Portafòli', governance: 'Governànza', tribute: 'Omenàtge',
+      langHeader: '✦ Lèngua de la Rèt (Memorizada Partòt)',
+      portalsHeader: '✦ Portàls Multilèngues',
+      langNote: 'Gardàt automaticamènt sus RaggieSoft.com e *.raggiesoft.com.',
+      mobSwitchTitle: '✦ Cambiàr de Portàl RaggieSoft',
+      mobLangPrefix: 'Lèngua de la Rèt',
+      holidayTitle: 'Bònas Fèstas de RaggieSoft',
+      holidayMsg: 'Vos desiram a vos e a vòstra familha una sasòn de fèstas doza e pacifica e un bèl Àn Nòu.',
+      holidayStoreMsg: 'Vos desiram de bònas fèstas — l’ediziòn d’ivèrn Quantum OS 98 es activa çai-jos.',
+      memRemember: 'En Memòria de Sir Patrick Stewart (1940–2026)',
+      memInitial: 'In Memoriam: Sir Patrick Stewart (1940–2026)',
+      memCta: 'Legìr l’Omenàtge', memReading: 'Omenàtge del Creatòr'
+    },
+    'fr-ca': {
+      netLabel: '+ RÉSEAU RAGGIESOFT :',
+      hub: 'Accueil', updates: 'Nouvelles', beyond: 'Grand Au-Delà', jessica: 'Jessica', nebulae: 'Nebulae',
+      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Maison', products: 'Produits',
+      directory: 'Répertoire', portfolio: 'Portfolio', governance: 'Gouvernance', tribute: 'Hommage',
+      langHeader: '✦ Langue du réseau (mémorisée partout)',
+      portalsHeader: '✦ Portails multilingues',
+      langNote: 'Mémorisée automatiquement sur RaggieSoft.com et *.raggiesoft.com.',
+      mobSwitchTitle: '✦ Changer d’espace RaggieSoft',
+      mobLangPrefix: 'Langue du réseau',
+      holidayTitle: 'Joyeuses Fêtes de la part de RaggieSoft',
+      holidayMsg: 'Nous vous souhaitons, à vous et à votre famille, un temps des Fêtes chaleureux et paisible ainsi qu’une merveilleuse nouvelle année.',
+      holidayStoreMsg: 'Joyeux temps des Fêtes — l’édition hivernale Quantum OS 98 est active ci-dessous.',
+      memRemember: 'À la mémoire de Sir Patrick Stewart (1940–2026)',
+      memInitial: 'In Memoriam : Sir Patrick Stewart (1940–2026)',
+      memCta: 'Lire l’hommage', memReading: 'Lecture de l’hommage'
+    },
+    'en-gb': {
+      netLabel: '+ RAGGIESOFT NETWORK:',
+      hub: 'Hub', updates: 'Updates', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
+      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Corporate', products: 'Products',
+      directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', tribute: 'Tribute',
+      langHeader: '✦ Network Language (Remembered Everywhere)',
+      portalsHeader: '✦ Multilingual Portals',
+      langNote: 'Saved automatically across RaggieSoft.com and *.raggiesoft.com.',
+      mobSwitchTitle: '✦ Switch RaggieSoft Property',
+      mobLangPrefix: 'Network Language',
+      holidayTitle: 'Happy Holidays from RaggieSoft',
+      holidayMsg: 'Wishing you and your family a warm, peaceful festive season and a wonderful New Year.',
+      holidayStoreMsg: 'Wishing you a warm festive season — Quantum OS 98 Holiday Desktop Edition is active below.',
+      memRemember: 'Remembering Sir Patrick Stewart (1940–2026)',
+      memInitial: 'In Memoriam: Sir Patrick Stewart (1940–2026)',
+      memCta: 'Read Creator’s Tribute', memReading: 'Reading Creator’s Tribute'
+    },
+    'en-ca': {
+      netLabel: '+ RAGGIESOFT NETWORK:',
+      hub: 'Hub', updates: 'Updates', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
+      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Corporate', products: 'Products',
+      directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', tribute: 'Tribute',
+      langHeader: '✦ Network Language (Remembered Everywhere)',
+      portalsHeader: '✦ Multilingual Portals',
+      langNote: 'Saved automatically across RaggieSoft.com and *.raggiesoft.com.',
+      mobSwitchTitle: '✦ Switch RaggieSoft Property',
+      mobLangPrefix: 'Network Language',
+      holidayTitle: 'Happy Holidays from RaggieSoft',
+      holidayMsg: 'Wishing you and your family a warm, peaceful holiday season and a wonderful New Year.',
+      holidayStoreMsg: 'Wishing you a warm holiday season — Quantum OS 98 Holiday Desktop Edition is active below.',
+      memRemember: 'Remembering Sir Patrick Stewart (1940–2026)',
+      memInitial: 'In Memoriam: Sir Patrick Stewart (1940–2026)',
+      memCta: 'Read Creator’s Tribute', memReading: 'Reading Creator’s Tribute'
+    },
+    'de': {
+      netLabel: '+ RAGGIESOFT-NETZWERK:',
+      hub: 'Portal', updates: 'Neuigkeiten', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
+      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Unternehmen', products: 'Produkte',
+      directory: 'Verzeichnis', portfolio: 'Portfolio', governance: 'Richtlinien', tribute: 'Würdigung',
+      langHeader: '✦ Netzwerksprache (überall gespeichert)',
+      portalsHeader: '✦ Mehrsprachige Portale',
+      langNote: 'Automatisch auf RaggieSoft.com und *.raggiesoft.com gespeichert.',
+      mobSwitchTitle: '✦ RaggieSoft-Bereich wechseln',
+      mobLangPrefix: 'Netzwerksprache',
+      holidayTitle: 'Frohe Feiertage von RaggieSoft',
+      holidayMsg: 'Wir wünschen Ihnen und Ihrer Familie eine warme, friedliche Weihnachtszeit und ein wunderbares neues Jahr.',
+      holidayStoreMsg: 'Frohe Feiertage — die Quantum OS 98 Winter-Edition ist unten aktiv.',
+      memRemember: 'In Erinnerung an Sir Patrick Stewart (1940–2026)',
+      memInitial: 'In Memoriam: Sir Patrick Stewart (1940–2026)',
+      memCta: 'Würdigung lesen', memReading: 'Würdigung wird gelesen'
+    },
+    'fr': {
+      netLabel: '+ RÉSEAU RAGGIESOFT :',
+      hub: 'Accueil', updates: 'Actualités', beyond: 'Grand Au-Delà', jessica: 'Jessica', nebulae: 'Nebulae',
+      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Maison', products: 'Produits',
+      directory: 'Annuaire', portfolio: 'Portfolio', governance: 'Gouvernance', tribute: 'Hommage',
+      langHeader: '✦ Langue du réseau (mémorisée partout)',
+      portalsHeader: '✦ Portails multilingues',
+      langNote: 'Mémorisée automatiquement sur RaggieSoft.com et *.raggiesoft.com.',
+      mobSwitchTitle: '✦ Changer d’espace RaggieSoft',
+      mobLangPrefix: 'Langue du réseau',
+      holidayTitle: 'Joyeuses Fêtes de la part de RaggieSoft',
+      holidayMsg: 'Nous vous souhaitons, à vous et à vos proches, de chaleureuses et paisibles fêtes de fin d’année ainsi qu’une belle nouvelle année.',
+      holidayStoreMsg: 'Belles fêtes de fin d’année — l’édition hivernale Quantum OS 98 est active ci-dessous.',
+      memRemember: 'En mémoire de Sir Patrick Stewart (1940–2026)',
+      memInitial: 'In Memoriam : Sir Patrick Stewart (1940–2026)',
+      memCta: 'Lire l’hommage', memReading: 'Lecture de l’hommage'
+    },
+    'cs': {
+      netLabel: '+ SÍŤ RAGGIESOFT:',
+      hub: 'Portál', updates: 'Novinky', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
+      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Společnost', products: 'Produkty',
+      directory: 'Rozcestník', portfolio: 'Portfolio', governance: 'Zásady', tribute: 'Pocta',
+      langHeader: '✦ Jazyk sítě (zapamatován všude)',
+      portalsHeader: '✦ Vícejazyčné portály',
+      langNote: 'Automaticky uloženo napříč RaggieSoft.com a *.raggiesoft.com.',
+      mobSwitchTitle: '✦ Přepnout web RaggieSoft',
+      mobLangPrefix: 'Jazyk sítě',
+      holidayTitle: 'Krásné svátky přeje RaggieSoft',
+      holidayMsg: 'Přejeme vám i vaší rodině klidné, hřejivé sváteční dny a šťastný nový rok.',
+      holidayStoreMsg: 'Krásné svátky — zimní edice Quantum OS 98 je aktivní níže.',
+      memRemember: 'Vzpomínka na Sira Patricka Stewarta (1940–2026)',
+      memInitial: 'In Memoriam: Sir Patrick Stewart (1940–2026)',
+      memCta: 'Číst poctu autora', memReading: 'Čtení pocty autora'
+    },
+    'la': {
+      netLabel: '+ RETE RAGGIESOFT:',
+      hub: 'Vestibulum', updates: 'Nuntii', beyond: 'Ultra Magnum', jessica: 'Jessica', nebulae: 'Nebulae',
+      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Domus', products: 'Opera',
+      directory: 'Index', portfolio: 'Tabularium', governance: 'Leges', tribute: 'Memoria',
+      langHeader: '✦ Lingua Retis (Ubique Servata)',
+      portalsHeader: '✦ Portae Multilingues',
+      langNote: 'Sponte servatur per RaggieSoft.com et *.raggiesoft.com.',
+      mobSwitchTitle: '✦ Muta Sedem RaggieSoft',
+      mobLangPrefix: 'Lingua Retis',
+      holidayTitle: 'Fausta Festa ex RaggieSoft',
+      holidayMsg: 'Tibi familiaeque tuae placidum ac felix tempus festum novumque annum faustum optamus.',
+      holidayStoreMsg: 'Fausta festa — editio hiemalis Quantum OS 98 infra viget.',
+      memRemember: 'In Memoriam Equitis Patricii Stewart (1940–2026)',
+      memInitial: 'In Memoriam: Eques Patricius Stewart (1940–2026)',
+      memCta: 'Lege Laudationem', memReading: 'Laudatio Auctoris'
+    }
+  };
+
+  function netUiText(key) {
+    var host = getCurrentHost();
+    var code = isEnUsOnlyHost(host) ? 'en-us' : getEffectiveNetworkLocale();
+    var dict = NETWORK_BAR_I18N[code] || NETWORK_BAR_I18N['en-us'];
+    return dict[key] || NETWORK_BAR_I18N['en-us'][key] || '';
+  }
 
   function purgeLegacySubdomainHostCookie() {
     try {
@@ -243,9 +422,12 @@
   }
 
   function getEffectiveNetworkLocale() {
+    var host = getCurrentHost();
+    if (isEnUsOnlyHost(host)) {
+      return 'en-us';
+    }
     var saved = resolveAndMirrorSyncedLocale();
     if (saved && SYNCED_VALDAURA_LOCALES[saved]) return saved;
-    var host = getCurrentHost();
     if (host === 'valdaura.raggiesoft.com' || host === 'pieralta.raggiesoft.com') {
       return 'x-valdauran';
     }
@@ -376,13 +558,22 @@
     document.addEventListener('click', handleSetLocaleClick, true);
     document.addEventListener('auxclick', handleSetLocaleClick, true);
 
-    /* Refresh the Network Bar language badge & cross-portal links on SPA swaps or tab focus */
-    document.addEventListener('elara:loaded', function () {
+    /* Refresh the Network Bar language badge, cross-portal links, and live SPA listeners on swaps or tab focus */
+    var lastBroadcastLocale = getEffectiveNetworkLocale();
+    function checkAndBroadcastLocaleSync() {
+      var latest = getEffectiveNetworkLocale();
+      if (latest !== lastBroadcastLocale) {
+        lastBroadcastLocale = latest;
+        try {
+          window.dispatchEvent(new CustomEvent('rs:locale-change', { detail: { locale: latest } }));
+        } catch (eSync) {}
+      }
       initRaggieSoftNetworkMenu();
-    });
+    }
+    document.addEventListener('elara:loaded', checkAndBroadcastLocaleSync);
     document.addEventListener('visibilitychange', function () {
       if (document.visibilityState === 'visible') {
-        initRaggieSoftNetworkMenu();
+        checkAndBroadcastLocaleSync();
       }
     });
 
@@ -1399,7 +1590,7 @@
       (isOceanViewGroupActive ? ' is-active' : '') +
       '" aria-expanded="false" aria-controls="rs-dropdown-oceanview">' +
       '<span aria-hidden="true">📚</span>' +
-      '<span>Ocean View</span>' +
+      '<span>' + netUiText('oceanView') + '</span>' +
       '<span class="rs-network-caret" aria-hidden="true">▾</span>' +
       '</button>' +
       '<ul id="rs-dropdown-oceanview" class="rs-network-dropdown-menu" aria-label="Ocean View Archives & Literary Universes">' +
@@ -1462,7 +1653,7 @@
       (isEngineRoomGroupActive ? ' is-active' : '') +
       '" aria-expanded="false" aria-controls="rs-dropdown-engineroom">' +
       '<span aria-hidden="true">⚙️</span>' +
-      '<span>Engine Room</span>' +
+      '<span>' + netUiText('engineRoom') + '</span>' +
       '<span class="rs-network-caret" aria-hidden="true">▾</span>' +
       '</button>' +
       '<ul id="rs-dropdown-engineroom" class="rs-network-dropdown-menu" aria-label="Engine Room Records & Band Roster">' +
@@ -1531,7 +1722,7 @@
       (isPortfolioGroupActive ? ' is-active' : '') +
       '" aria-expanded="false" aria-controls="rs-dropdown-portfolio">' +
       '<span aria-hidden="true">👔</span>' +
-      '<span>Portfolio</span>' +
+      '<span>' + netUiText('portfolio') + '</span>' +
       '<span class="rs-network-caret" aria-hidden="true">▾</span>' +
       '</button>' +
       '<ul id="rs-dropdown-portfolio" class="rs-network-dropdown-menu" aria-label="Michael P. Ragsdale Portfolio, Resume & Build Suite">' +
@@ -1643,7 +1834,7 @@
       (isProductsGroupActive ? ' is-active' : '') +
       '" aria-expanded="false" aria-controls="rs-dropdown-products">' +
       '<span aria-hidden="true">📦</span>' +
-      '<span>Products</span>' +
+      '<span>' + netUiText('products') + '</span>' +
       '<span class="rs-network-caret" aria-hidden="true">▾</span>' +
       '</button>' +
       '<div id="rs-dropdown-products" class="rs-network-dropdown-menu rs-network-dropdown-menu--split" role="region" aria-label="RaggieSoft Home and RaggieSoft Studio Products">' +
@@ -1723,7 +1914,7 @@
       (isGovernanceGroupActive ? ' is-active' : '') +
       '" aria-expanded="false" aria-controls="rs-dropdown-governance">' +
       '<span aria-hidden="true">⚖️</span>' +
-      '<span>Governance</span>' +
+      '<span>' + netUiText('governance') + '</span>' +
       '<span class="rs-network-caret" aria-hidden="true">▾</span>' +
       '</button>' +
       '<ul id="rs-dropdown-governance" class="rs-network-dropdown-menu" aria-label="RaggieSoft Governance, Privacy, Terms &amp; AI Transparency">' +
@@ -1744,6 +1935,9 @@
    *    `valdaura.raggiesoft.com`, and `pieralta.raggiesoft.com`.
    */
   function buildLanguageDropdownLiHtml(currentHost, currentPath) {
+    if (isEnUsOnlyHost(currentHost)) {
+      return '';
+    }
     var activeCode = getEffectiveNetworkLocale();
     var activeSpec = SYNCED_VALDAURA_LOCALES[activeCode] || SYNCED_VALDAURA_LOCALES['en-us'];
     var hasSavedPref = !!resolveAndMirrorSyncedLocale();
@@ -1765,34 +1959,34 @@
       );
     }).join('');
 
-    var hubDest = rewriteMultilingualHref('https://raggiesoft.com/', activeCode);
-    var valdauraDest = rewriteMultilingualHref('https://valdaura.raggiesoft.com/', activeCode);
-    var pieraltaDest = rewriteMultilingualHref('https://pieralta.raggiesoft.com/', activeCode);
+    var hubDest = rewriteMultilingualHref('https://raggiesoft.com/');
+    var valdauraDest = rewriteMultilingualHref('https://valdaura.raggiesoft.com/');
+    var pieraltaDest = rewriteMultilingualHref('https://pieralta.raggiesoft.com/');
 
     return (
       '<li class="rs-network-dropdown" data-rs-dropdown="language">' +
       '<button type="button" class="rs-network-dropdown-toggle' +
       (hasSavedPref && activeCode !== 'en-us' ? ' is-active' : '') +
-      '" aria-expanded="false" aria-controls="rs-dropdown-language" aria-label="Network Language: ' +
-      activeSpec.nativeName + '">' +
+      '" aria-expanded="false" aria-controls="rs-dropdown-language" aria-label="' +
+      netUiText('mobLangPrefix') + ': ' + activeSpec.nativeName + '">' +
       (NETWORK_FLAG_SVGS[activeCode] || '') +
       '<span>' + activeSpec.shortCode + '</span>' +
       '<span class="rs-network-caret" aria-hidden="true">▾</span>' +
       '</button>' +
-      '<div id="rs-dropdown-language" class="rs-network-dropdown-menu" style="min-width: 310px;" role="region" aria-label="Network Language Preference">' +
-      '<div class="rs-network-dropdown-header" aria-hidden="true">✦ Network Language (Remembered Everywhere)</div>' +
+      '<div id="rs-dropdown-language" class="rs-network-dropdown-menu" style="min-width: 310px;" role="region" aria-label="' + netUiText('mobLangPrefix') + '">' +
+      '<div class="rs-network-dropdown-header" aria-hidden="true">' + netUiText('langHeader') + '</div>' +
       '<ul class="rs-network-lang-grid">' +
       langItemsHtml +
       '</ul>' +
       '<div class="rs-network-dropdown-divider" aria-hidden="true"></div>' +
-      '<div class="rs-network-dropdown-header" aria-hidden="true">✦ Multilingual Portals</div>' +
+      '<div class="rs-network-dropdown-header" aria-hidden="true">' + netUiText('portalsHeader') + '</div>' +
       '<ul style="list-style:none;margin:0;padding:0;">' +
-      '<li><a href="' + hubDest + '" data-no-spa="true"><span aria-hidden="true">🌐</span><span>RaggieSoft Hub (9 Languages)</span></a></li>' +
-      '<li><a href="https://store.raggiesoft.com?lang=' + encodeURIComponent(activeLocale) + '" data-no-spa="true"><span aria-hidden="true">🛍️</span><span>RaggieSoft Store (9 Languages)</span></a></li>' +
+      '<li><a href="' + hubDest + '" data-no-spa="true"><span aria-hidden="true">🌐</span><span>RaggieSoft Hub</span></a></li>' +
+      '<li><a href="https://store.raggiesoft.com/" data-no-spa="true"><span aria-hidden="true">🛍️</span><span>RaggieSoft Store</span></a></li>' +
       '<li><a href="' + valdauraDest + '" data-no-spa="true"><span aria-hidden="true">🏔️</span><span lang="x-valdauran" translate="no">Republica de Valdaura</span></a></li>' +
       '<li><a href="' + pieraltaDest + '" data-no-spa="true"><span aria-hidden="true">🏰</span><span lang="x-valdauran" translate="no">Castèld de Pieralta</span></a></li>' +
       '</ul>' +
-      '<div class="rs-network-lang-note">Saved automatically across RaggieSoft Hub, Store, Valdaura, and Castèld de Pieralta.</div>' +
+      '<div class="rs-network-lang-note">' + netUiText('langNote') + '</div>' +
       '</div>' +
       '</li>'
     );
@@ -1825,28 +2019,28 @@
     var links = [
       '<li><a href="https://raggiesoft.com"' +
         (isHubActive ? ' aria-current="page" class="is-active"' : '') +
-        ' data-no-spa="true">🌐 Hub</a></li>',
+        ' data-no-spa="true">🌐 ' + netUiText('hub') + '</a></li>',
       '<li><a href="https://updates.raggiesoft.com"' +
         (isUpdatesActive ? ' aria-current="page" class="is-active"' : '') +
-        ' data-no-spa="true">📰 Updates</a></li>',
+        ' data-no-spa="true">📰 ' + netUiText('updates') + '</a></li>',
       '<li><a href="https://greatbeyond.raggiesoft.com"' +
         (isGreatBeyondActive ? ' aria-current="page" class="is-active"' : '') +
-        ' data-no-spa="true">🚂 Great Beyond</a></li>',
+        ' data-no-spa="true">🚂 ' + netUiText('beyond') + '</a></li>',
       '<li><a href="https://jessica.raggiesoft.com"' +
         (isJessicaActive ? ' aria-current="page" class="is-active"' : '') +
-        ' data-no-spa="true">🛡️ Jessica</a></li>',
+        ' data-no-spa="true">🛡️ ' + netUiText('jessica') + '</a></li>',
       '<li><a href="https://nebulae.raggiesoft.com"' +
         (isNebulaeActive ? ' aria-current="page" class="is-active"' : '') +
-        ' data-no-spa="true">🌌 Nebulae</a></li>',
+        ' data-no-spa="true">🌌 ' + netUiText('nebulae') + '</a></li>',
       buildOceanViewDropdownLiHtml(currentHost, currentPath),
       buildEngineRoomDropdownLiHtml(currentHost, currentPath),
       '<li><a href="https://corporate.raggiesoft.com"' +
         (isCorporateActive ? ' aria-current="page" class="is-active"' : '') +
-        ' data-no-spa="true">🏢 Corporate</a></li>',
+        ' data-no-spa="true">🏢 ' + netUiText('corporate') + '</a></li>',
       buildProductsDropdownLiHtml(currentHost, currentPath),
       '<li><a href="https://waystation.raggiesoft.com"' +
         (isWaystationActive ? ' aria-current="page" class="is-active"' : '') +
-        ' data-no-spa="true">🔮 Directory</a></li>',
+        ' data-no-spa="true">🔮 ' + netUiText('directory') + '</a></li>',
       buildPortfolioDropdownLiHtml(currentHost, currentPath),
       buildGovernanceDropdownLiHtml(currentHost, currentPath),
       buildLanguageDropdownLiHtml(currentHost, currentPath)
@@ -1855,7 +2049,7 @@
     var memoriamPhase = getMemoriamPhase();
     if (memoriamPhase) {
       var memoriamHref = currentHost === 'raggiesoft.com' ? '/in-memoriam' : 'https://raggiesoft.com/in-memoriam';
-      var memoriamPillText = memoriamPhase === 'initial' ? '✦ In Memoriam' : '✦ Tribute';
+      var memoriamPillText = memoriamPhase === 'initial' ? '✦ In Memoriam' : ('✦ ' + netUiText('tribute'));
       links.push(
         '<li><a href="' +
           memoriamHref +
@@ -2073,8 +2267,11 @@
     }
 
     var labelSpan = bar.querySelector('.rs-network-label') || (innerDiv ? innerDiv.querySelector(':scope > span') : null);
-    if (labelSpan && !labelSpan.classList.contains('rs-network-label')) {
-      labelSpan.classList.add('rs-network-label');
+    if (labelSpan) {
+      if (!labelSpan.classList.contains('rs-network-label')) {
+        labelSpan.classList.add('rs-network-label');
+      }
+      labelSpan.textContent = netUiText('netLabel');
     }
 
     var linksList = bar.querySelector('.rs-network-links') || bar.querySelector('ul');
@@ -2301,6 +2498,7 @@
     var activeMobCode = getEffectiveNetworkLocale();
     var activeMobSpec = SYNCED_VALDAURA_LOCALES[activeMobCode] || SYNCED_VALDAURA_LOCALES['en-us'];
     var hasDedicatedMobileLangUi =
+      isEnUsOnlyHost(currentHost) ||
       currentHost === 'raggiesoft.com' ||
       currentHost === 'valdaura.raggiesoft.com' ||
       currentHost === 'pieralta.raggiesoft.com';
@@ -2328,7 +2526,7 @@
       mobileLangBlockHtml =
         '<div class="rs-mobile-submenu">' +
         '<button type="button" class="rs-mobile-submenu-summary" aria-expanded="false" aria-controls="rs-mob-lang-' + uid + '">' +
-        '<span>' + (NETWORK_FLAG_SVGS[activeMobCode] || '🌐') + ' Network Language — ' + activeMobSpec.nativeName + '</span>' +
+        '<span>' + (NETWORK_FLAG_SVGS[activeMobCode] || '🌐') + ' ' + netUiText('mobLangPrefix') + ' — ' + activeMobSpec.nativeName + '</span>' +
         '<span class="rs-mobile-submenu-caret" aria-hidden="true">▾</span>' +
         '</button>' +
         '<div id="rs-mob-lang-' + uid + '" class="rs-mobile-submenu-body" hidden>' +
@@ -2341,7 +2539,7 @@
 
     return (
       '<div class="rs-mobile-network-section" data-rs-breakpoint="' + breakpointAttr + '" role="region" aria-label="RaggieSoft Ecosystem Switcher">' +
-      '<div class="rs-mobile-network-title"><span>✦ Switch RaggieSoft Property</span></div>' +
+      '<div class="rs-mobile-network-title"><span>' + netUiText('mobSwitchTitle') + '</span></div>' +
       '<ul class="rs-mobile-network-grid">' +
       itemsHtml +
       '</ul>' +
@@ -2593,8 +2791,8 @@
       currentHost === 'raggiesoft.com' ? '/in-memoriam' : 'https://raggiesoft.com/in-memoriam';
     var headingLabel =
       memoriamPhase === 'initial'
-        ? 'In Memoriam: Sir Patrick Stewart (1940–2026)'
-        : 'Remembering Sir Patrick Stewart (1940–2026)';
+        ? netUiText('memInitial')
+        : netUiText('memRemember');
 
     var innerHtml =
       '<div class="rs-memoriam-inner">' +
@@ -2611,7 +2809,7 @@
       (currentHost === 'raggiesoft.com' ? '' : ' data-no-spa="true"') +
       '>' +
       '<span>' +
-      (isTributePage ? 'Reading Creator&rsquo;s Tribute' : 'Read Creator&rsquo;s Tribute') +
+      (isTributePage ? netUiText('memReading') : netUiText('memCta')) +
       '</span>' +
       '<span aria-hidden="true">' +
       (isTributePage ? '✦' : '→') +
@@ -2727,10 +2925,10 @@
     }
 
     var currentHost = getCurrentHost();
-    var greetingLabel = 'Happy Holidays from RaggieSoft';
-    var greetingMessage = 'Wishing you and your family a warm, peaceful holiday season and a wonderful New Year.';
+    var greetingLabel = netUiText('holidayTitle');
+    var greetingMessage = netUiText('holidayMsg');
     if (currentHost === 'storetrainer.raggiesoft.com') {
-      greetingMessage = 'Wishing you a warm holiday season — Quantum OS 98 Holiday Desktop Edition is active below.';
+      greetingMessage = netUiText('holidayStoreMsg');
     }
 
     var ribbon;
@@ -2976,6 +3174,49 @@
    * Snowfall helpers remain safe no-op stubs so any cached SPA script never throws a `TypeError`. */
   if (typeof window !== 'undefined') {
     window.initRaggieSoftNetworkMenu = initRaggieSoftNetworkMenu;
+    window.RaggieSoftI18n = {
+      cookieKey: VALDAURA_LOCALE_COOKIE_KEY,
+      order: NETWORK_LOCALE_ORDER.slice(),
+      locales: SYNCED_VALDAURA_LOCALES,
+      flags: NETWORK_FLAG_SVGS,
+      isEnUsOnlyHost: function () { return isEnUsOnlyHost(getCurrentHost()); },
+      getLocale: getEffectiveNetworkLocale,
+      setLocale: function (code) {
+        var normalized = String(code || '').toLowerCase();
+        if (!SYNCED_VALDAURA_LOCALES[normalized] || isEnUsOnlyHost(getCurrentHost())) return;
+        persistNetworkLocalePreference(normalized);
+        try {
+          window.dispatchEvent(new CustomEvent('rs:locale-change', { detail: { locale: normalized } }));
+        } catch (e) {}
+        initRaggieSoftNetworkMenu();
+      },
+      applyHtmlLang: function (code) {
+        if (isEnUsOnlyHost(getCurrentHost())) return;
+        var active = SYNCED_VALDAURA_LOCALES[code] ? code : getEffectiveNetworkLocale();
+        var spec = SYNCED_VALDAURA_LOCALES[active] || SYNCED_VALDAURA_LOCALES['en-us'];
+        var root = document.documentElement;
+        if (!root) return;
+        root.setAttribute('lang', spec.htmlLang || 'en-US');
+        root.setAttribute('data-site-locale', active);
+        var existingMeta = document.head ? document.head.querySelector('meta[name="google"][content="notranslate"]') : null;
+        if (spec.suppressTranslate) {
+          root.setAttribute('translate', 'no');
+          root.classList.add('notranslate');
+          if (!existingMeta && document.head) {
+            var m = document.createElement('meta');
+            m.setAttribute('name', 'google');
+            m.setAttribute('content', 'notranslate');
+            document.head.appendChild(m);
+          }
+        } else {
+          root.removeAttribute('translate');
+          root.classList.remove('notranslate');
+          if (existingMeta && existingMeta.parentNode) {
+            existingMeta.parentNode.removeChild(existingMeta);
+          }
+        }
+      }
+    };
     window.RaggieSoftTribute = {
       isActive: isMemoriamActive,
       getPhase: getMemoriamPhase,
