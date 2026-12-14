@@ -153,7 +153,52 @@
       "discName": "Live at the Chancellery (Charlottesville, VA)",
       "track": 14,
       "loreNote": "**The Historic Torch-Passing Finale (`6:23`).** Refusing to subject a young band to the thankless \"30-minute opening-act box\" Apex Records forced on them during the 1989 *Neon Hearts* tour, Ryan and Cassidy return to the floor of The Chancellery with **two drum kits and two sets of instruments**. Ryan confesses that the unnamed mystery song they slipped into the middle of their sets all year wasn't written by them, and introduces Charlottesville's own hometown heroes from right off Route 29—**Crimson Node**—to close down the night together. Immediately after the show, Holly O'Connell bought midnight airtime on Charlottesville FM rock stations to play the studio master as fans drove home.",
-      "duration": "6:23"
+      "duration": "6:23",
+      "storyCinemaApproved": true,
+      "stageMedia": [
+        {
+          "start": "0:00",
+          "kind": "image",
+          "src": "/raggiesoft-books/images/scenes/crimson-node/e003-c007-p001-blacksburg-cpi-open-house-signing.jpg",
+          "kicker": "August 19, 2000 • Two Wheelchairs on Commonwealth Green",
+          "caption": "\"We had family friends headlining, and they wanted us to jam with them to close the night.\" — Two summers earlier at CPI, Ryan O'Connell and Matt Miller signed Crimson Node onto Engine Room Records beneath the alumni canopy.",
+          "alt": "Beneath a shaded canopy on Commonwealth Green at CPI in August 2000, Ryan O'Connell and Matt Miller meet wheelchair-to-wheelchair surrounded by both bands",
+          "bookSlug": "crimson-node",
+          "bookUrl": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-8-six-tracks-in-blacksburg-august-2000/commonwealth-green-two-wheelchairs-engine-room-records"
+        },
+        {
+          "start": "1:11",
+          "kind": "image",
+          "src": "/raggiesoft-books/images/scenes/crimson-node/e004-c003-p001-chancellery-encore-two-drum-kits.jpg",
+          "kicker": "Saturday, May 18, 2002 • 10:40 PM — Two Drum Kits on The Chancellery Floor",
+          "caption": "\"Two drum kits! Two sets of instruments! Everyone on the floor!\" — Inside Charlottesville's packed 15,000-seat arena, Tyler Wright and Rachel Miller lock into twin drum kits as both bands launch Crimson Node's debut anthem live.",
+          "alt": "At 10:40 PM on May 18, 2002 inside the packed 15,000-seat Chancellery arena in Charlottesville, The Stardust Engine and Crimson Node perform together on dual drum kits and accessible ramps",
+          "bookSlug": "crimson-node",
+          "bookUrl": "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-3-live-at-the-chancellery-release-day-may-to-september-2002/two-drum-kits-midnight-fm-rachel-s-birthday",
+          "ogHero": true,
+          "ogFocusY": 0.2
+        },
+        {
+          "start": "3:05",
+          "kind": "image",
+          "src": "/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
+          "kicker": "From Albemarle Garage Ramp to Fifteen Thousand Voices",
+          "caption": "\"I hold my hand out, wait for the command / We carry the weight, we balance the load\" — Written for Matt's daily tactile double-tap inside the Kids House, the chorus shakes Charlottesville's rafters.",
+          "alt": "Matt Miller and Crimson Node locked into their arena-rock arrangement",
+          "bookSlug": "crimson-node",
+          "bookUrl": "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four"
+        },
+        {
+          "start": "5:27",
+          "kind": "image",
+          "src": "/stardust-engine/images/fleet/2002-sainte-claire-45h3-iron-horse.jpg",
+          "kicker": "\"Thank You, Charlottesville!\" • Rolling Out Aboard The Iron Horse",
+          "caption": "\"The flight path is clear! Thank you, Charlottesville!\" — Outside the stage loading bay, Unit 01's mid-ship hydraulic wheelchair lift awaits under cosmic nebula livery.",
+          "alt": "The Stardust Engine's 2002 Sainte-Claire 45H3 motorcoach 'The Iron Horse' parked curbside at dusk with its passenger-side hydraulic wheelchair platform lift deployed",
+          "bookSlug": "stardust-engine",
+          "bookUrl": "https://books.raggiesoft.com/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell"
+        }
+      ]
     }
   ]
 }

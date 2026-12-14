@@ -10,7 +10,52 @@
       "track": 1,
       "duration": "6:17",
       "loreNote": "This track captures the live arena performance of the villain's signature anthem, recorded at Sanctuary Stadium.",
-      "isrc": "QTAHP2600061"
+      "isrc": "QTAHP2600061",
+      "storyCinemaApproved": true,
+      "stageMedia": [
+        {
+          "start": "0:00",
+          "kind": "image",
+          "src": "/raggiesoft-books/images/scenes/runebreaker/e001-c001-p002-living-room-portal.jpg",
+          "kicker": "1993 Live Concert Expansion • From 16-Bit Cartridge to Roaring Arena",
+          "caption": "Extended shredding chiptune guitars and stadium cheers blow the 1992 living-room CRT portal wide open onto the concert stage.",
+          "alt": "Glowing turquoise CRT television portal bridging 1992 chiptune magic and arena rock",
+          "bookSlug": "runebreaker",
+          "bookUrl": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-1-insert-coin-28th-day-of-the-last-frost-year-404-ec/part-2-insert-coin"
+        },
+        {
+          "start": "2:01",
+          "kind": "image",
+          "src": "/raggiesoft-books/images/scenes/runebreaker/e001-c004-p003-obsidian-spire-portal.jpg",
+          "kicker": "\"By the Power of the Grand Decree!\" • The Obsidian Spire Looms",
+          "caption": "\"The messy little glitches of these human girls and boys / By the power of the Grand Decree!\" — Heavy metal riffs thunder as the villainous anthem comes alive at concert volume.",
+          "alt": "Panoramic Dream Kingdom horizon contrasting the golden portal arch and dark Obsidian Spire",
+          "bookSlug": "runebreaker",
+          "bookUrl": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-4-the-analog-jammer-night-of-the-30th-day-of-the-last-frost-year-404-ec/part-3-the-grand-decree",
+          "ogHero": true,
+          "ogFocusY": 0.22
+        },
+        {
+          "start": "2:53",
+          "kind": "image",
+          "src": "/raggiesoft-books/images/scenes/runebreaker/e001-c003-p003-clockwork-causeway.jpg",
+          "kicker": "Stadium Crowd Chants • Driving Chiptune Pulse",
+          "caption": "Thousands of fists pump in lockstep with the 16-bit synth bass across the Clockwork Causeway.",
+          "alt": "Giant interlocking bronze gears across the subterranean Clockwork Causeway",
+          "bookSlug": "runebreaker",
+          "bookUrl": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-3-across-the-fractured-realm-30th-day-of-the-last-frost-year-404-ec/part-3-the-clockwork-causeway"
+        },
+        {
+          "start": "4:10",
+          "kind": "image",
+          "src": "/raggiesoft-books/images/scenes/runebreaker/e001-c005-p003-grand-cathedral-pipes.jpg",
+          "kicker": "Cathedral Organ & Dual-Guitar Climax",
+          "caption": "Towering turquoise crystal organ chords meet blistering live sweep-picking in the concert finale.",
+          "alt": "Vaulted midnight-indigo cathedral hall with glowing turquoise crystal organ pipes",
+          "bookSlug": "runebreaker",
+          "bookUrl": "https://books.raggiesoft.com/runebreaker/era-1-the-era-of-the-crystal/chapter-5-the-ghost-and-the-gate-31st-day-of-the-last-frost-year-404-ec/part-3-the-corrupted-ceremony-the-wizard-s-ruin"
+        }
+      ]
     }
   ]
 }
