@@ -162,7 +162,7 @@
       netLabel: '+ RAGGIESOFT NETWORK:',
       hub: 'Hub', updates: 'Updates', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
       oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Corporate', products: 'Products',
-      directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', tribute: 'Tribute',
+      directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', settings: 'Settings', tribute: 'Tribute',
       langHeader: '✦ Network Language (Remembered Everywhere)',
       portalsHeader: '✦ Multilingual Portals',
       langNote: 'Saved automatically across RaggieSoft.com and *.raggiesoft.com.',
@@ -179,7 +179,7 @@
       netLabel: '+ RÈT RAGGIESOFT:',
       hub: 'Portàl', updates: 'Novèlas', beyond: 'Grànd Al-Delà', jessica: 'Jessica', nebulae: 'Nebulae',
       oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Ostàl', products: 'Prodùits',
-      directory: 'Directòri', portfolio: 'Portafòli', governance: 'Governànza', tribute: 'Omenàtge',
+      directory: 'Directòri', portfolio: 'Portafòli', governance: 'Governànza', settings: 'Preferèncias', tribute: 'Omenàtge',
       langHeader: '✦ Lèngua de la Rèt (Memorizada Partòt)',
       portalsHeader: '✦ Portàls Multilèngues',
       langNote: 'Gardàt automaticamènt sus RaggieSoft.com e *.raggiesoft.com.',
@@ -196,7 +196,7 @@
       netLabel: '+ RÉSEAU RAGGIESOFT :',
       hub: 'Accueil', updates: 'Nouvelles', beyond: 'Grand Au-Delà', jessica: 'Jessica', nebulae: 'Nebulae',
       oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Maison', products: 'Produits',
-      directory: 'Répertoire', portfolio: 'Portfolio', governance: 'Gouvernance', tribute: 'Hommage',
+      directory: 'Répertoire', portfolio: 'Portfolio', governance: 'Gouvernance', settings: 'Paramètres', tribute: 'Hommage',
       langHeader: '✦ Langue du réseau (mémorisée partout)',
       portalsHeader: '✦ Portails multilingues',
       langNote: 'Mémorisée automatiquement sur RaggieSoft.com et *.raggiesoft.com.',
@@ -213,7 +213,7 @@
       netLabel: '+ RAGGIESOFT NETWORK:',
       hub: 'Hub', updates: 'Updates', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
       oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Corporate', products: 'Products',
-      directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', tribute: 'Tribute',
+      directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', settings: 'Settings', tribute: 'Tribute',
       langHeader: '✦ Network Language (Remembered Everywhere)',
       portalsHeader: '✦ Multilingual Portals',
       langNote: 'Saved automatically across RaggieSoft.com and *.raggiesoft.com.',
@@ -230,7 +230,7 @@
       netLabel: '+ RAGGIESOFT NETWORK:',
       hub: 'Hub', updates: 'Updates', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
       oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Corporate', products: 'Products',
-      directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', tribute: 'Tribute',
+      directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', settings: 'Settings', tribute: 'Tribute',
       langHeader: '✦ Network Language (Remembered Everywhere)',
       portalsHeader: '✦ Multilingual Portals',
       langNote: 'Saved automatically across RaggieSoft.com and *.raggiesoft.com.',
@@ -247,7 +247,7 @@
       netLabel: '+ RAGGIESOFT-NETZWERK:',
       hub: 'Portal', updates: 'Neuigkeiten', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
       oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Unternehmen', products: 'Produkte',
-      directory: 'Verzeichnis', portfolio: 'Portfolio', governance: 'Richtlinien', tribute: 'Würdigung',
+      directory: 'Verzeichnis', portfolio: 'Portfolio', governance: 'Richtlinien', settings: 'Einstellungen', tribute: 'Würdigung',
       langHeader: '✦ Netzwerksprache (überall gespeichert)',
       portalsHeader: '✦ Mehrsprachige Portale',
       langNote: 'Automatisch auf RaggieSoft.com und *.raggiesoft.com gespeichert.',
@@ -264,7 +264,7 @@
       netLabel: '+ RÉSEAU RAGGIESOFT :',
       hub: 'Accueil', updates: 'Actualités', beyond: 'Grand Au-Delà', jessica: 'Jessica', nebulae: 'Nebulae',
       oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Maison', products: 'Produits',
-      directory: 'Annuaire', portfolio: 'Portfolio', governance: 'Gouvernance', tribute: 'Hommage',
+      directory: 'Annuaire', portfolio: 'Portfolio', governance: 'Gouvernance', settings: 'Paramètres', tribute: 'Hommage',
       langHeader: '✦ Langue du réseau (mémorisée partout)',
       portalsHeader: '✦ Portails multilingues',
       langNote: 'Mémorisée automatiquement sur RaggieSoft.com et *.raggiesoft.com.',
@@ -281,7 +281,7 @@
       netLabel: '+ SÍŤ RAGGIESOFT:',
       hub: 'Portál', updates: 'Novinky', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
       oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Společnost', products: 'Produkty',
-      directory: 'Rozcestník', portfolio: 'Portfolio', governance: 'Zásady', tribute: 'Pocta',
+      directory: 'Rozcestník', portfolio: 'Portfolio', governance: 'Zásady', settings: 'Nastavení', tribute: 'Pocta',
       langHeader: '✦ Jazyk sítě (zapamatován všude)',
       portalsHeader: '✦ Vícejazyčné portály',
       langNote: 'Automaticky uloženo napříč RaggieSoft.com a *.raggiesoft.com.',
@@ -298,7 +298,7 @@
       netLabel: '+ RETE RAGGIESOFT:',
       hub: 'Vestibulum', updates: 'Nuntii', beyond: 'Ultra Magnum', jessica: 'Jessica', nebulae: 'Nebulae',
       oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Domus', products: 'Opera',
-      directory: 'Index', portfolio: 'Tabularium', governance: 'Leges', tribute: 'Memoria',
+      directory: 'Index', portfolio: 'Tabularium', governance: 'Leges', settings: 'Temperamenta', tribute: 'Memoria',
       langHeader: '✦ Lingua Retis (Ubique Servata)',
       portalsHeader: '✦ Portae Multilingues',
       langNote: 'Sponte servatur per RaggieSoft.com et *.raggiesoft.com.',
@@ -365,6 +365,7 @@
 
     if (
       host === 'raggiesoft.com' ||
+      host === 'settings.raggiesoft.com' ||
       host === 'valdaura.raggiesoft.com' ||
       host === 'pieralta.raggiesoft.com' ||
       host === 'store.raggiesoft.com'
@@ -448,7 +449,7 @@
     try {
       var u = new URL(rawHref, window.location.origin);
       var h = u.hostname.toLowerCase().replace(/^www\./, '');
-      if (h === 'raggiesoft.com' || h === 'valdaura.raggiesoft.com' || h === 'pieralta.raggiesoft.com') {
+      if (h === 'raggiesoft.com' || h === 'settings.raggiesoft.com' || h === 'valdaura.raggiesoft.com' || h === 'pieralta.raggiesoft.com') {
         var p = u.pathname || '/';
         if (p.indexOf('/api/') === 0 || p.indexOf('/assets/') === 0 || p === '/sw.js' || p === '/404.html' || p === '/sitemap.xml' || p === '/robots.txt') {
           return rawHref;
@@ -512,6 +513,24 @@
       var target = ev.target;
       if (!target || typeof target.closest !== 'function') return;
 
+      var settingsTrigger = target.closest('[data-rs-open-settings]');
+      if (settingsTrigger && isStandalonePwa()) {
+        ev.preventDefault();
+        if (window.RaggieSoftSettings && typeof window.RaggieSoftSettings.openModal === 'function') {
+          window.RaggieSoftSettings.openModal();
+        } else {
+          var sEl = document.createElement('script');
+          sEl.src = 'https://assets.raggiesoft.com/common/js/raggiesoft-settings.js?v=20261213a';
+          sEl.onload = function () {
+            if (window.RaggieSoftSettings && typeof window.RaggieSoftSettings.openModal === 'function') {
+              window.RaggieSoftSettings.openModal();
+            }
+          };
+          document.head.appendChild(sEl);
+        }
+        return;
+      }
+
       var directTrigger = target.closest('[data-set-locale]');
       if (directTrigger) {
         var directCode = (directTrigger.getAttribute('data-set-locale') || '').toLowerCase();
@@ -534,6 +553,7 @@
         var host = getCurrentHost();
         var isMultilingualHost =
           host === 'raggiesoft.com' ||
+          host === 'settings.raggiesoft.com' ||
           host === 'valdaura.raggiesoft.com' ||
           host === 'pieralta.raggiesoft.com';
 
@@ -818,6 +838,7 @@
     { id: 'waystation', href: 'https://waystation.raggiesoft.com', host: 'waystation.raggiesoft.com', icon: '🔮', label: 'Global Directory' },
     { id: 'jessica', href: 'https://jessica.raggiesoft.com', host: 'jessica.raggiesoft.com', icon: '🛡️', label: 'Jessica (Stories)' },
     { id: 'updates', href: 'https://updates.raggiesoft.com', host: 'updates.raggiesoft.com', icon: '📰', label: 'Studio Updates' },
+    { id: 'settings', href: 'https://settings.raggiesoft.com', host: 'settings.raggiesoft.com', icon: '🎛️', label: 'RaggieSoft Settings' },
     { id: 'portfolio', href: 'https://michaelpragsdale.com', host: 'michaelpragsdale.com', icon: '👔', label: 'Portfolio & Resume' }
   ];
 
@@ -1982,6 +2003,7 @@
       '<div class="rs-network-dropdown-header" aria-hidden="true">' + netUiText('portalsHeader') + '</div>' +
       '<ul style="list-style:none;margin:0;padding:0;">' +
       '<li><a href="' + hubDest + '" data-no-spa="true"><span aria-hidden="true">🌐</span><span>RaggieSoft Hub</span></a></li>' +
+      '<li><a href="https://settings.raggiesoft.com/" data-rs-open-settings="true" data-no-spa="true"><span aria-hidden="true">🎛️</span><span>RaggieSoft Settings</span></a></li>' +
       '<li><a href="https://store.raggiesoft.com/" data-no-spa="true"><span aria-hidden="true">🛍️</span><span>RaggieSoft Store</span></a></li>' +
       '<li><a href="' + valdauraDest + '" data-no-spa="true"><span aria-hidden="true">🏔️</span><span lang="x-valdauran" translate="no">Republica de Valdaura</span></a></li>' +
       '<li><a href="' + pieraltaDest + '" data-no-spa="true"><span aria-hidden="true">🏰</span><span lang="x-valdauran" translate="no">Castèld de Pieralta</span></a></li>' +
@@ -2048,6 +2070,11 @@
         ' data-no-spa="true">🔮 ' + netUiText('directory') + '</a></li>',
       buildPortfolioDropdownLiHtml(currentHost, currentPath),
       buildGovernanceDropdownLiHtml(currentHost, currentPath),
+      !isEnUsOnlyHost(currentHost)
+        ? '<li><a href="https://settings.raggiesoft.com"' +
+          (currentHost === 'settings.raggiesoft.com' ? ' aria-current="page" class="is-active"' : '') +
+          ' data-rs-open-settings="true" data-no-spa="true">🎛️ ' + netUiText('settings') + '</a></li>'
+        : '',
       buildLanguageDropdownLiHtml(currentHost, currentPath)
     ];
 
