@@ -437,7 +437,9 @@ html[data-color-scheme="light"] .rs-network-bar {
   border-bottom: 1px solid #1e293b !important;
 }
 
-/* Slim single-row desktop container (~28px tall) aligning the left `"RAGGIESOFT NETWORK"` badge with the right link list. */
+/* Slim desktop container aligning the left `"RAGGIESOFT NETWORK"` badge with the right link list.
+ * `flex-wrap: wrap` guarantees rightmost items (`Governance ▾` & Language Flag `[Flag] EN-US ▾`)
+ * NEVER clip off-screen on 1024px–1440px laptop viewports! */
 .rs-network-bar-inner,
 .rs-network-bar > div {
   width: 100% !important;
@@ -445,12 +447,12 @@ html[data-color-scheme="light"] .rs-network-bar {
   box-sizing: border-box !important;
   margin: 0 !important;
   min-height: 28px;
-  padding: 0.15rem 0.9rem !important;
+  padding: 0.18rem 0.75rem !important;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-wrap: nowrap;
-  gap: 0.25rem 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.18rem 0.45rem;
 }
 
 .rs-network-label,
@@ -467,9 +469,9 @@ html[data-color-scheme="light"] .rs-network-bar {
   white-space: nowrap;
 }
 
-/* Hide the decorative left label on narrower laptop/tablet widths (`768px..1180px`)
- * so the 10 network links + snow toggle stay on ONE single 28px row without wrapping! */
-@media (min-width: 768px) and (max-width: 1180px) {
+/* Hide the decorative left label on laptop/tablet widths (`768px..1460px`)
+ * so all 13 network links + dropdowns + language flag fit comfortably without clipping! */
+@media (min-width: 768px) and (max-width: 1460px) {
   .rs-network-label,
   .rs-network-bar > div > span:first-child {
     display: none !important;
@@ -485,8 +487,9 @@ html[data-color-scheme="light"] .rs-network-bar {
 .rs-network-bar > div > ul:not(.rs-network-dropdown-menu) {
   display: flex;
   align-items: center;
-  flex-wrap: nowrap;
-  gap: 0.12rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.16rem 0.12rem;
   list-style: none;
   margin: 0;
   padding: 0;

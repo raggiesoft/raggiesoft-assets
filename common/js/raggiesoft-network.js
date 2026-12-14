@@ -1442,11 +1442,11 @@
       '.rs-network-bar:hover, .rs-network-bar:focus-within, .rs-network-bar.is-open, .rs-network-bar:has(.rs-network-dropdown.is-open), [slot="banner"]:hover, [slot="banner"]:focus-within, [slot="banner"]:has(.rs-network-dropdown.is-open), .bs-banner-slot:hover, .bs-banner-slot:focus-within, .bs-banner-slot:has(.rs-network-dropdown.is-open) { z-index: 1038 !important; }',
       'html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-network-bar, html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-memoriam-bar, html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .rs-holiday-bar, html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) [slot="banner"], html:has([aria-modal="true"]:not([hidden]):not([aria-hidden="true"])) .bs-banner-slot, html:has(dialog[open]) .rs-network-bar, html:has(dialog[open]) .rs-memoriam-bar, html:has(dialog[open]) .rs-holiday-bar, html:has(dialog[open]) [slot="banner"], html:has(dialog[open]) .bs-banner-slot, html:has(wa-dialog[open]) .rs-network-bar, html:has(wa-dialog[open]) .rs-memoriam-bar, html:has(wa-dialog[open]) .rs-holiday-bar, html:has(wa-dialog[open]) [slot="banner"], html:has(wa-dialog[open]) .bs-banner-slot, html:has(wa-drawer[open]) .rs-network-bar, html:has(wa-drawer[open]) .rs-memoriam-bar, html:has(wa-drawer[open]) .rs-holiday-bar, html:has(wa-drawer[open]) [slot="banner"], html:has(wa-drawer[open]) .bs-banner-slot, html:has(.modal.show) .rs-network-bar, html:has(.modal.show) .rs-memoriam-bar, html:has(.modal.show) .rs-holiday-bar, html:has(.offcanvas.show) .rs-network-bar, html:has(.offcanvas.show) .rs-memoriam-bar, html:has(.offcanvas.show) .rs-holiday-bar, html:has(.reader-sidebar.open) .rs-network-bar, html:has(.reader-sidebar.open) .rs-memoriam-bar, html:has(.reader-sidebar.open) .rs-holiday-bar, html:has(.rs-sidebar.open) .rs-network-bar, html:has(.rs-sidebar.open) .rs-memoriam-bar, html:has(.rs-sidebar.open) .rs-holiday-bar { z-index: 0 !important; pointer-events: none !important; }',
       'html[data-bs-theme="light"] .rs-network-bar, html[data-theme="light"] .rs-network-bar, html[data-color-scheme="light"] .rs-network-bar { background-color: #0b1120 !important; color: #f8fafc !important; border-bottom: 1px solid #1e293b !important; }',
-      '.rs-network-bar-inner, .rs-network-bar > div { width: 100% !important; max-width: none !important; box-sizing: border-box !important; margin: 0 !important; min-height: 28px; padding: 0.15rem 0.9rem !important; display: flex; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 0.25rem 0.5rem; }',
+      '.rs-network-bar-inner, .rs-network-bar > div { width: 100% !important; max-width: none !important; box-sizing: border-box !important; margin: 0 !important; min-height: 28px; padding: 0.18rem 0.75rem !important; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.18rem 0.45rem; }',
       '.rs-network-bar-inner, .rs-network-links, .rs-network-bar > div, .rs-network-bar > div > ul { overflow: visible !important; }',
       '.rs-network-label, .rs-network-bar > div > span:first-child { color: #fbbf24 !important; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 700; font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; }',
-      '@media (min-width: 768px) and (max-width: 1180px) { .rs-network-label, .rs-network-bar > div > span:first-child { display: none !important; } .rs-network-bar-inner, .rs-network-bar > div { justify-content: center; } }',
-      '.rs-network-links, .rs-network-bar > div > ul:not(.rs-network-dropdown-menu) { display: flex; align-items: center; flex-wrap: nowrap; gap: 0.12rem; list-style: none; margin: 0; padding: 0; }',
+      '@media (min-width: 768px) and (max-width: 1460px) { .rs-network-label, .rs-network-bar > div > span:first-child { display: none !important; } .rs-network-bar-inner, .rs-network-bar > div { justify-content: center; } }',
+      '.rs-network-links, .rs-network-bar > div > ul:not(.rs-network-dropdown-menu) { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.16rem 0.12rem; list-style: none; margin: 0; padding: 0; }',
       '.rs-network-links > li > a, .rs-network-bar > div > ul > li > a { display: inline-flex; align-items: center; gap: 0.22rem; padding: 0.12rem 0.42rem; border-radius: 0.3rem; background-color: transparent !important; color: #f1f5f9 !important; text-decoration: none !important; font-weight: 600; font-size: 0.72rem; line-height: 1.2; border: 1px solid transparent !important; white-space: nowrap; }',
       '.rs-network-links > li > a:hover, .rs-network-links > li > a:focus-visible, .rs-network-bar > div > ul > li > a:hover, .rs-network-bar > div > ul > li > a:focus-visible { background-color: #1e293b !important; color: #38bdf8 !important; border-color: rgba(56, 189, 248, 0.55) !important; }',
       '.rs-network-links > li > a[aria-current="page"], .rs-network-links > li > a.is-active, .rs-network-bar > div > ul > li > a[aria-current="page"], .rs-network-bar > div > ul > li > a.is-active { background-color: rgba(56, 189, 248, 0.2) !important; color: #38bdf8 !important; border-color: rgba(56, 189, 248, 0.65) !important; font-weight: 700; }',
@@ -2016,10 +2016,15 @@
     var isUpdatesActive = currentHost === 'updates.raggiesoft.com';
     var isGreatBeyondActive = currentHost === 'greatbeyond.raggiesoft.com';
 
+    var isStoreActive = currentHost === 'store.raggiesoft.com';
+
     var links = [
       '<li><a href="https://raggiesoft.com"' +
         (isHubActive ? ' aria-current="page" class="is-active"' : '') +
         ' data-no-spa="true">🌐 ' + netUiText('hub') + '</a></li>',
+      isStoreActive
+        ? '<li><a href="https://store.raggiesoft.com" aria-current="page" class="is-active" data-no-spa="true">🛍️ Store</a></li>'
+        : '',
       '<li><a href="https://updates.raggiesoft.com"' +
         (isUpdatesActive ? ' aria-current="page" class="is-active"' : '') +
         ' data-no-spa="true">📰 ' + netUiText('updates') + '</a></li>',
