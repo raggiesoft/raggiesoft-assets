@@ -320,6 +320,232 @@
     return dict[key] || NETWORK_BAR_I18N['en-us'][key] || '';
   }
 
+  /**
+   * 9-Language Phrase Table for Dropdown Sub-Items & Mobile Grid Labels in `.rs-network-bar`
+   * (Proper brand titles like `Ocean View Archives`, `Engine Room Records`, `Republica de Valdaura`,
+   * and band names stay in their canonical titles while descriptive UI labels localize cleanly).
+   */
+  var NETWORK_SUBMENU_PHRASES = {
+    'x-valdauran': {
+      'Ocean View Archives Hub': 'Portàl Ocean View Archives',
+      'Backstage &amp; Bonus Features': 'Backstage e Contenguts Bonus',
+      '✦ Flagship Literary Universes': '✦ Univèrs Literaris',
+      'Contemporary Fiction (Library)': 'Romans Contemporanèus (Bibliotèca)',
+      'RaggieSoft Lore Encyclopedia': 'Enciclopèdia Lore RaggieSoft',
+      'Engine Room Records Hub': 'Portàl Engine Room Records',
+      'All Artists Directory (7)': 'Totes los Artistas (7)',
+      '✦ Band Roster (A–Z)': '✦ Gropes e Artistas (A–Z)',
+      'Engineering Portfolio (Michael P. Ragsdale)': 'Portafòli d’Engenhariá (Michael P. Ragsdale)',
+      'Open-Source &amp; AI Hub (raggiesoft.dev)': 'Còde Dubèrt e IA (raggiesoft.dev)',
+      'Download Resume (PDF)': 'Telecargar lo CV (PDF)',
+      'Resume (PDF)': 'CV (PDF)',
+      'CI/CD &amp; Build Suite Overview': 'Aisinas de Compilacion',
+      '✦ Build &amp; Deployment Scripts': '✦ Scripts d’Automatizacion',
+      'Everyday Reading, Music &amp; Games': 'Lectura, Musica e Jòcs de Cada Jorn',
+      'Developer, Compliance &amp; Creator Suite': 'Aisinas per Desvolopaires e Creators',
+      '✦ RaggieSoft Governance': '✦ Governànza RaggieSoft',
+      '✦ Licensing &amp; Trust': '✦ Licéncias e Fisança',
+      'Privacy Policy': 'Politica de Vida Privada',
+      'Terms of Service': 'Condicions d’Utilizacion',
+      'AI & Creative Process': 'IA e Procèssus Creatiu',
+      'AI & Process': 'IA e Creacion',
+      'Master & Commercial Licensing': 'Licéncias e Dreches Comercials',
+      'Careers & Scam Alert': 'Carrièras e Alèrta Anti-Frauda',
+      'Contact RaggieSoft': 'Contactar RaggieSoft',
+      'Contact': 'Contacte',
+      'RaggieSoft Hub': 'Portàl RaggieSoft',
+      'RaggieSoft Settings': 'Preferèncias RaggieSoft',
+      'RaggieSoft Store': 'Botiga RaggieSoft',
+      'Store': 'Botiga',
+      'Desktop Launcher': 'Lançador d’Aplicacions',
+      'Global Directory': 'Directòri Global',
+      'Studio Updates': 'Novèlas de Vaeloria'
+    },
+    'fr-ca': {
+      'Ocean View Archives Hub': 'Accueil Ocean View Archives',
+      'Backstage &amp; Bonus Features': 'Backstage et suppléments',
+      '✦ Flagship Literary Universes': '✦ Univers littéraires phares',
+      'Contemporary Fiction (Library)': 'Romans contemporains (Bibliothèque)',
+      'RaggieSoft Lore Encyclopedia': 'Encyclopédie narrative RaggieSoft',
+      'Engine Room Records Hub': 'Accueil Engine Room Records',
+      'All Artists Directory (7)': 'Répertoire des artistes (7)',
+      '✦ Band Roster (A–Z)': '✦ Groupes et artistes (A–Z)',
+      'Engineering Portfolio (Michael P. Ragsdale)': 'Portfolio d’ingénierie (Michael P. Ragsdale)',
+      'Open-Source &amp; AI Hub (raggiesoft.dev)': 'Code libre et IA (raggiesoft.dev)',
+      'Download Resume (PDF)': 'Télécharger le CV (PDF)',
+      'Resume (PDF)': 'CV (PDF)',
+      'CI/CD &amp; Build Suite Overview': 'Aperçu des outils de déploiement',
+      '✦ Build &amp; Deployment Scripts': '✦ Scripts de compilation',
+      'Everyday Reading, Music &amp; Games': 'Lecture, musique et jeux au quotidien',
+      'Developer, Compliance &amp; Creator Suite': 'Suite pour développeurs et créateurs',
+      '✦ RaggieSoft Governance': '✦ Gouvernance RaggieSoft',
+      '✦ Licensing &amp; Trust': '✦ Licences et confiance',
+      'Privacy Policy': 'Politique de confidentialité',
+      'Terms of Service': 'Conditions d’utilisation',
+      'AI & Creative Process': 'IA et démarche créative',
+      'AI & Process': 'IA et création',
+      'Master & Commercial Licensing': 'Licences et droits commerciaux',
+      'Careers & Scam Alert': 'Carrières et alerte aux fraudes',
+      'Contact RaggieSoft': 'Contacter RaggieSoft',
+      'Contact': 'Contact',
+      'RaggieSoft Hub': 'Accueil RaggieSoft',
+      'RaggieSoft Settings': 'Paramètres RaggieSoft',
+      'RaggieSoft Store': 'Boutique RaggieSoft',
+      'Store': 'Boutique',
+      'Desktop Launcher': 'Lanceur d’applications',
+      'Global Directory': 'Répertoire global',
+      'Studio Updates': 'Nouvelles du studio'
+    },
+    'fr': {
+      'Ocean View Archives Hub': 'Accueil Ocean View Archives',
+      'Backstage &amp; Bonus Features': 'Backstage et bonus',
+      '✦ Flagship Literary Universes': '✦ Univers littéraires phares',
+      'Contemporary Fiction (Library)': 'Romans contemporains (Bibliothèque)',
+      'RaggieSoft Lore Encyclopedia': 'Encyclopédie narrative RaggieSoft',
+      'Engine Room Records Hub': 'Accueil Engine Room Records',
+      'All Artists Directory (7)': 'Annuaire des artistes (7)',
+      '✦ Band Roster (A–Z)': '✦ Groupes et artistes (A–Z)',
+      'Engineering Portfolio (Michael P. Ragsdale)': 'Portfolio d’ingénierie (Michael P. Ragsdale)',
+      'Open-Source &amp; AI Hub (raggiesoft.dev)': 'Open source et IA (raggiesoft.dev)',
+      'Download Resume (PDF)': 'Télécharger le CV (PDF)',
+      'Resume (PDF)': 'CV (PDF)',
+      'CI/CD &amp; Build Suite Overview': 'Suite d’intégration et déploiement',
+      '✦ Build &amp; Deployment Scripts': '✦ Scripts de déploiement',
+      'Everyday Reading, Music &amp; Games': 'Lecture, musique et jeux au quotidien',
+      'Developer, Compliance &amp; Creator Suite': 'Suite pour développeurs et créateurs',
+      '✦ RaggieSoft Governance': '✦ Gouvernance RaggieSoft',
+      '✦ Licensing &amp; Trust': '✦ Licences et confiance',
+      'Privacy Policy': 'Politique de confidentialité',
+      'Terms of Service': 'Conditions d’utilisation',
+      'AI & Creative Process': 'IA et démarche créative',
+      'AI & Process': 'IA et création',
+      'Master & Commercial Licensing': 'Licences et droits commerciaux',
+      'Careers & Scam Alert': 'Carrières et alerte anti-fraude',
+      'Contact RaggieSoft': 'Contacter RaggieSoft',
+      'Contact': 'Contact',
+      'RaggieSoft Hub': 'Accueil RaggieSoft',
+      'RaggieSoft Settings': 'Paramètres RaggieSoft',
+      'RaggieSoft Store': 'Boutique RaggieSoft',
+      'Store': 'Boutique',
+      'Desktop Launcher': 'Lanceur d’applications',
+      'Global Directory': 'Annuaire global',
+      'Studio Updates': 'Actualités du studio'
+    },
+    'de': {
+      'Ocean View Archives Hub': 'Ocean View Archives Übersicht',
+      'Backstage &amp; Bonus Features': 'Backstage & Bonusmaterial',
+      '✦ Flagship Literary Universes': '✦ Literarische Welten',
+      'Contemporary Fiction (Library)': 'Zeitgenössische Romane (Bibliothek)',
+      'RaggieSoft Lore Encyclopedia': 'RaggieSoft Lore-Enzyklopädie',
+      'Engine Room Records Hub': 'Engine Room Records Übersicht',
+      'All Artists Directory (7)': 'Alle Künstlerinnen & Künstler (7)',
+      '✦ Band Roster (A–Z)': '✦ Bands & Projekte (A–Z)',
+      'Engineering Portfolio (Michael P. Ragsdale)': 'Engineering-Portfolio (Michael P. Ragsdale)',
+      'Open-Source &amp; AI Hub (raggiesoft.dev)': 'Open Source & KI (raggiesoft.dev)',
+      'Download Resume (PDF)': 'Lebenslauf herunterladen (PDF)',
+      'Resume (PDF)': 'Lebenslauf (PDF)',
+      'CI/CD &amp; Build Suite Overview': 'Build- & Deployment-Übersicht',
+      '✦ Build &amp; Deployment Scripts': '✦ Build- & Deployment-Skripte',
+      'Everyday Reading, Music &amp; Games': 'Lesen, Musik & Spiele für jeden Tag',
+      'Developer, Compliance &amp; Creator Suite': 'Entwickler-, Compliance- & Creator-Suite',
+      '✦ RaggieSoft Governance': '✦ RaggieSoft Richtlinien',
+      '✦ Licensing &amp; Trust': '✦ Lizenzen & Vertrauen',
+      'Privacy Policy': 'Datenschutzerklärung',
+      'Terms of Service': 'Nutzungsbedingungen',
+      'AI & Creative Process': 'KI & kreativer Prozess',
+      'AI & Process': 'KI & Prozess',
+      'Master & Commercial Licensing': 'Lizenzierung & kommerzielle Rechte',
+      'Careers & Scam Alert': 'Karriere & Betrugswarnung',
+      'Contact RaggieSoft': 'Kontakt zu RaggieSoft',
+      'Contact': 'Kontakt',
+      'RaggieSoft Hub': 'RaggieSoft Portal',
+      'RaggieSoft Settings': 'RaggieSoft Einstellungen',
+      'RaggieSoft Store': 'RaggieSoft Shop',
+      'Store': 'Shop',
+      'Desktop Launcher': 'Desktop-Starter',
+      'Global Directory': 'Gesamtverzeichnis',
+      'Studio Updates': 'Studio-Neuigkeiten'
+    },
+    'cs': {
+      'Ocean View Archives Hub': 'Přehled Ocean View Archives',
+      'Backstage &amp; Bonus Features': 'Backstage a bonusové materiály',
+      '✦ Flagship Literary Universes': '✦ Hlavní literární světy',
+      'Contemporary Fiction (Library)': 'Současná próza (Knihovna)',
+      'RaggieSoft Lore Encyclopedia': 'Encyklopedie světa RaggieSoft',
+      'Engine Room Records Hub': 'Přehled Engine Room Records',
+      'All Artists Directory (7)': 'Přehled všech interpretů (7)',
+      '✦ Band Roster (A–Z)': '✦ Kapely a projekty (A–Z)',
+      'Engineering Portfolio (Michael P. Ragsdale)': 'Inženýrské portfolio (Michael P. Ragsdale)',
+      'Open-Source &amp; AI Hub (raggiesoft.dev)': 'Open-source a AI (raggiesoft.dev)',
+      'Download Resume (PDF)': 'Stáhnout životopis (PDF)',
+      'Resume (PDF)': 'Životopis (PDF)',
+      'CI/CD &amp; Build Suite Overview': 'Přehled sestavení a nasazení',
+      '✦ Build &amp; Deployment Scripts': '✦ Skripty sestavení a nasazení',
+      'Everyday Reading, Music &amp; Games': 'Čtení, hudba a hry pro každý den',
+      'Developer, Compliance &amp; Creator Suite': 'Sada pro vývojáře a tvůrce',
+      '✦ RaggieSoft Governance': '✦ Zásady RaggieSoft',
+      '✦ Licensing &amp; Trust': '✦ Licence a důvěra',
+      'Privacy Policy': 'Ochrana soukromí',
+      'Terms of Service': 'Podmínky užití',
+      'AI & Creative Process': 'AI a tvůrčí proces',
+      'AI & Process': 'AI a tvorba',
+      'Master & Commercial Licensing': 'Licence a komerční práva',
+      'Careers & Scam Alert': 'Kariéra a varování před podvody',
+      'Contact RaggieSoft': 'Kontaktovat RaggieSoft',
+      'Contact': 'Kontakt',
+      'RaggieSoft Hub': 'Portál RaggieSoft',
+      'RaggieSoft Settings': 'Nastavení RaggieSoft',
+      'RaggieSoft Store': 'Obchod RaggieSoft',
+      'Store': 'Obchod',
+      'Desktop Launcher': 'Spouštěč aplikací',
+      'Global Directory': 'Celkový rozcestník',
+      'Studio Updates': 'Novinky ze studia'
+    },
+    'la': {
+      'Ocean View Archives Hub': 'Sedes Ocean View Archives',
+      'Backstage &amp; Bonus Features': 'Backstage et Additamenta',
+      '✦ Flagship Literary Universes': '✦ Orbes Litterarii Primarii',
+      'Contemporary Fiction (Library)': 'Fabulae Nostrae Aetatis (Bibliotheca)',
+      'RaggieSoft Lore Encyclopedia': 'Encyclopaedia Fabularum RaggieSoft',
+      'Engine Room Records Hub': 'Sedes Engine Room Records',
+      'All Artists Directory (7)': 'Index Omnium Artificum (7)',
+      '✦ Band Roster (A–Z)': '✦ Greges Musici (A–Z)',
+      'Engineering Portfolio (Michael P. Ragsdale)': 'Tabularium Artis (Michael P. Ragsdale)',
+      'Open-Source &amp; AI Hub (raggiesoft.dev)': 'Fons Apertus et Ars (raggiesoft.dev)',
+      'Download Resume (PDF)': 'Sume Curriculum Vitae (PDF)',
+      'Resume (PDF)': 'Curriculum (PDF)',
+      'CI/CD &amp; Build Suite Overview': 'Conspectus Instrumentorum',
+      '✦ Build &amp; Deployment Scripts': '✦ Scripta Fabricationis',
+      'Everyday Reading, Music &amp; Games': 'Lectio, Musica et Ludi Cotidiani',
+      'Developer, Compliance &amp; Creator Suite': 'Instrumenta Auctorum et Artificum',
+      '✦ RaggieSoft Governance': '✦ Leges RaggieSoft',
+      '✦ Licensing &amp; Trust': '✦ Licentiae et Fides',
+      'Privacy Policy': 'Lex Secreti',
+      'Terms of Service': 'Leges Usus',
+      'AI & Creative Process': 'Ars Machinalis et Ratio Fingendi',
+      'AI & Process': 'Ratio Fingendi',
+      'Master & Commercial Licensing': 'Licentiae et Iura',
+      'Careers & Scam Alert': 'Munera et Monitum',
+      'Contact RaggieSoft': 'Alloquere RaggieSoft',
+      'Contact': 'Alloquium',
+      'RaggieSoft Hub': 'Vestibulum RaggieSoft',
+      'RaggieSoft Settings': 'Temperamenta RaggieSoft',
+      'RaggieSoft Store': 'Taberna RaggieSoft',
+      'Store': 'Taberna',
+      'Desktop Launcher': 'ductor Instrumentorum',
+      'Global Directory': 'Index Universalis',
+      'Studio Updates': 'Nuntii ex Vaeloria'
+    }
+  };
+
+  function netPhrase(englishStr) {
+    var host = getCurrentHost();
+    if (isEnUsOnlyHost(host)) return englishStr;
+    var code = getEffectiveNetworkLocale();
+    var map = NETWORK_SUBMENU_PHRASES[code];
+    return (map && map[englishStr]) ? map[englishStr] : englishStr;
+  }
+
   function purgeLegacySubdomainHostCookie() {
     try {
       var host = getCurrentHost();
@@ -551,32 +777,48 @@
         } catch (eCustom) {}
 
         var host = getCurrentHost();
-        var isMultilingualHost =
+        var needsHardServerNavigation =
           host === 'raggiesoft.com' ||
-          host === 'settings.raggiesoft.com' ||
           host === 'valdaura.raggiesoft.com' ||
-          host === 'pieralta.raggiesoft.com';
+          host === 'pieralta.raggiesoft.com' ||
+          host === 'store.raggiesoft.com';
 
-        if (!isMultilingualHost) {
-          /* On non-multilingual properties (e.g., Books, Music, Updates, Waystation),
-           * save the preference in-place without forcing an unwanted redirect, refresh
-           * the Network Bar flag pill immediately, and rewrite all cross-site links! */
+        if (!needsHardServerNavigation) {
+          /* On client-reactive properties (including `settings.raggiesoft.com`, `books.`,
+           * `music.`, `backstage.`, `launcher.`, etc.), update in-place immediately with
+           * zero hash jump and zero unwanted redirect! */
           ev.preventDefault();
-          var linksLists = document.querySelectorAll('.rs-network-links[data-rs-state]');
-          for (var i = 0; i < linksLists.length; i++) {
-            linksLists[i].removeAttribute('data-rs-state');
+          if (window.RaggieSoftI18n && typeof window.RaggieSoftI18n.applyHtmlLang === 'function') {
+            window.RaggieSoftI18n.applyHtmlLang(chosen);
           }
-          var mobSects = document.querySelectorAll('.rs-mobile-network-section');
-          for (var m = 0; m < mobSects.length; m++) {
-            if (mobSects[m].parentNode) mobSects[m].parentNode.removeChild(mobSects[m]);
-          }
-          initRaggieSoftNetworkMenu();
+          forceRefreshNetworkChrome();
         }
       }
     }
 
     document.addEventListener('click', handleSetLocaleClick, true);
     document.addEventListener('auxclick', handleSetLocaleClick, true);
+
+    function forceRefreshNetworkChrome() {
+      var linksLists = document.querySelectorAll('.rs-network-links[data-rs-state]');
+      for (var i = 0; i < linksLists.length; i++) {
+        linksLists[i].removeAttribute('data-rs-state');
+      }
+      var mobSects = document.querySelectorAll('.rs-mobile-network-section');
+      for (var m = 0; m < mobSects.length; m++) {
+        if (mobSects[m].parentNode) mobSects[m].parentNode.removeChild(mobSects[m]);
+      }
+      initRaggieSoftNetworkMenu();
+    }
+
+    window.addEventListener('rs:locale-change', function (ev) {
+      var code = ev && ev.detail && ev.detail.locale ? String(ev.detail.locale).toLowerCase() : getEffectiveNetworkLocale();
+      lastBroadcastLocale = code;
+      if (window.RaggieSoftI18n && typeof window.RaggieSoftI18n.applyHtmlLang === 'function') {
+        window.RaggieSoftI18n.applyHtmlLang(code);
+      }
+      forceRefreshNetworkChrome();
+    });
 
     /* Refresh the Network Bar language badge, cross-portal links, and live SPA listeners on swaps or tab focus */
     var lastBroadcastLocale = getEffectiveNetworkLocale();
@@ -1599,7 +1841,7 @@
         (active ? ' class="is-active" aria-current="page"' : '') +
         ' data-no-spa="true">' +
         '<span aria-hidden="true">' + item.icon + '</span>' +
-        '<span>' + item.name + '</span>' +
+        '<span>' + netPhrase(item.name) + '</span>' +
         '</a>' +
         '</li>'
       );
@@ -1620,7 +1862,7 @@
       (isImprintHomeActive ? ' class="is-active" aria-current="page"' : '') +
       ' data-no-spa="true">' +
       '<span aria-hidden="true">📚</span>' +
-      '<span>Ocean View Archives Hub</span>' +
+      '<span>' + netPhrase('Ocean View Archives Hub') + '</span>' +
       '</a>' +
       '</li>' +
       '<li>' +
@@ -1628,11 +1870,11 @@
       (isBackstageActive ? ' class="is-active" aria-current="page"' : '') +
       ' data-no-spa="true">' +
       '<span aria-hidden="true">🎬</span>' +
-      '<span>Backstage &amp; Bonus Features</span>' +
+      '<span>' + netPhrase('Backstage &amp; Bonus Features') + '</span>' +
       '</a>' +
       '</li>' +
       '<li class="rs-network-dropdown-divider" aria-hidden="true"></li>' +
-      '<li class="rs-network-dropdown-header" aria-hidden="true">✦ Flagship Literary Universes</li>' +
+      '<li class="rs-network-dropdown-header" aria-hidden="true">' + netPhrase('✦ Flagship Literary Universes') + '</li>' +
       universesHtml +
       '</ul>' +
       '</li>'
@@ -1683,7 +1925,7 @@
       (isImprintHomeActive ? ' class="is-active" aria-current="page"' : '') +
       ' data-no-spa="true">' +
       '<span aria-hidden="true">⚙️</span>' +
-      '<span>Engine Room Records Hub</span>' +
+      '<span>' + netPhrase('Engine Room Records Hub') + '</span>' +
       '</a>' +
       '</li>' +
       '<li>' +
@@ -1699,11 +1941,11 @@
       (isArtistsDirActive ? ' class="is-active" aria-current="page"' : '') +
       ' data-no-spa="true">' +
       '<span aria-hidden="true">🎸</span>' +
-      '<span>All Artists Directory (7)</span>' +
+      '<span>' + netPhrase('All Artists Directory (7)') + '</span>' +
       '</a>' +
       '</li>' +
       '<li class="rs-network-dropdown-divider" aria-hidden="true"></li>' +
-      '<li class="rs-network-dropdown-header" aria-hidden="true">✦ Band Roster (A–Z)</li>' +
+      '<li class="rs-network-dropdown-header" aria-hidden="true">' + netPhrase('✦ Band Roster (A–Z)') + '</li>' +
       bandsHtml +
       '</ul>' +
       '</li>'
@@ -1752,7 +1994,7 @@
       (isDossierHomeActive ? ' class="is-active" aria-current="page"' : '') +
       ' data-no-spa="true">' +
       '<span aria-hidden="true">👔</span>' +
-      '<span>Engineering Portfolio (Michael P. Ragsdale)</span>' +
+      '<span>' + netPhrase('Engineering Portfolio (Michael P. Ragsdale)') + '</span>' +
       '</a>' +
       '</li>' +
       '<li>' +
@@ -1760,13 +2002,13 @@
       (isDevHubActive ? ' class="is-active" aria-current="page"' : '') +
       ' data-no-spa="true">' +
       '<span aria-hidden="true">💻</span>' +
-      '<span>Open-Source &amp; AI Hub (raggiesoft.dev)</span>' +
+      '<span>' + netPhrase('Open-Source &amp; AI Hub (raggiesoft.dev)') + '</span>' +
       '</a>' +
       '</li>' +
       '<li>' +
       '<a href="https://assets.raggiesoft.com/portfolio/documents/resume/mragsdale-resume.pdf" target="_blank" rel="noopener" data-no-spa="true">' +
       '<span aria-hidden="true">📄</span>' +
-      '<span>Download Resume (PDF)</span>' +
+      '<span>' + netPhrase('Download Resume (PDF)') + '</span>' +
       '</a>' +
       '</li>' +
       '<li>' +
@@ -1774,11 +2016,11 @@
       (isBuildTeamOverviewActive ? ' class="is-active" aria-current="page"' : '') +
       ' data-no-spa="true">' +
       '<span aria-hidden="true">⚙️</span>' +
-      '<span>CI/CD &amp; Build Suite Overview</span>' +
+      '<span>' + netPhrase('CI/CD &amp; Build Suite Overview') + '</span>' +
       '</a>' +
       '</li>' +
       '<li class="rs-network-dropdown-divider" aria-hidden="true"></li>' +
-      '<li class="rs-network-dropdown-header" aria-hidden="true">✦ Build &amp; Deployment Scripts</li>' +
+      '<li class="rs-network-dropdown-header" aria-hidden="true">' + netPhrase('✦ Build &amp; Deployment Scripts') + '</li>' +
       membersHtml +
       '</ul>' +
       '</li>'
@@ -1864,7 +2106,7 @@
       '<a href="https://launcher.raggiesoft.com" class="rs-network-dropdown-brand-link" data-no-spa="true">' +
       '<span>🏠 RaggieSoft Home</span><span aria-hidden="true">&rarr;</span>' +
       '</a>' +
-      '<div class="rs-network-dropdown-sub">Everyday Reading, Music &amp; Games</div>' +
+      '<div class="rs-network-dropdown-sub">' + netPhrase('Everyday Reading, Music &amp; Games') + '</div>' +
       '<ul class="rs-network-dropdown-list" aria-label="RaggieSoft Home Products">' +
       renderProductLiList(RAGGIESOFT_HOME_ITEMS) +
       '</ul>' +
@@ -1877,7 +2119,7 @@
       ' data-no-spa="true">' +
       '<span>🛠️ RaggieSoft Studio</span><span aria-hidden="true">&rarr;</span>' +
       '</a>' +
-      '<div class="rs-network-dropdown-sub">Developer, Compliance &amp; Creator Suite</div>' +
+      '<div class="rs-network-dropdown-sub">' + netPhrase('Developer, Compliance &amp; Creator Suite') + '</div>' +
       '<ul class="rs-network-dropdown-list" aria-label="RaggieSoft Studio Products">' +
       renderProductLiList(RAGGIESOFT_STUDIO_ITEMS) +
       '</ul>' +
@@ -1920,7 +2162,7 @@
             item.icon +
             '</span>' +
             '<span>' +
-            item.name +
+            netPhrase(item.name) +
             '</span>' +
             '</a>' +
             '</li>'
@@ -1939,10 +2181,10 @@
       '<span class="rs-network-caret" aria-hidden="true">▾</span>' +
       '</button>' +
       '<ul id="rs-dropdown-governance" class="rs-network-dropdown-menu" aria-label="RaggieSoft Governance, Privacy, Terms &amp; AI Transparency">' +
-      '<li class="rs-network-dropdown-header" aria-hidden="true">✦ RaggieSoft Governance</li>' +
+      '<li class="rs-network-dropdown-header" aria-hidden="true">' + netPhrase('✦ RaggieSoft Governance') + '</li>' +
       renderGovListHtml(primaryPolicyItems) +
       '<li class="rs-network-dropdown-divider" aria-hidden="true"></li>' +
-      '<li class="rs-network-dropdown-header" aria-hidden="true">✦ Licensing &amp; Trust</li>' +
+      '<li class="rs-network-dropdown-header" aria-hidden="true">' + netPhrase('✦ Licensing &amp; Trust') + '</li>' +
       renderGovListHtml(secondaryGovItems) +
       '</ul>' +
       '</li>'
@@ -2002,9 +2244,9 @@
       '<div class="rs-network-dropdown-divider" aria-hidden="true"></div>' +
       '<div class="rs-network-dropdown-header" aria-hidden="true">' + netUiText('portalsHeader') + '</div>' +
       '<ul style="list-style:none;margin:0;padding:0;">' +
-      '<li><a href="' + hubDest + '" data-no-spa="true"><span aria-hidden="true">🌐</span><span>RaggieSoft Hub</span></a></li>' +
-      '<li><a href="https://settings.raggiesoft.com/" data-rs-open-settings="true" data-no-spa="true"><span aria-hidden="true">🎛️</span><span>RaggieSoft Settings</span></a></li>' +
-      '<li><a href="https://store.raggiesoft.com/" data-no-spa="true"><span aria-hidden="true">🛍️</span><span>RaggieSoft Store</span></a></li>' +
+      '<li><a href="' + hubDest + '" data-no-spa="true"><span aria-hidden="true">🌐</span><span>' + netPhrase('RaggieSoft Hub') + '</span></a></li>' +
+      '<li><a href="https://settings.raggiesoft.com/" data-rs-open-settings="true" data-no-spa="true"><span aria-hidden="true">🎛️</span><span>' + netPhrase('RaggieSoft Settings') + '</span></a></li>' +
+      '<li><a href="https://store.raggiesoft.com/" data-no-spa="true"><span aria-hidden="true">🛍️</span><span>' + netPhrase('RaggieSoft Store') + '</span></a></li>' +
       '<li><a href="' + valdauraDest + '" data-no-spa="true"><span aria-hidden="true">🏔️</span><span lang="x-valdauran" translate="no">Republica de Valdaura</span></a></li>' +
       '<li><a href="' + pieraltaDest + '" data-no-spa="true"><span aria-hidden="true">🏰</span><span lang="x-valdauran" translate="no">Castèld de Pieralta</span></a></li>' +
       '</ul>' +
@@ -2045,7 +2287,7 @@
         (isHubActive ? ' aria-current="page" class="is-active"' : '') +
         ' data-no-spa="true">🌐 ' + netUiText('hub') + '</a></li>',
       isStoreActive
-        ? '<li><a href="https://store.raggiesoft.com" aria-current="page" class="is-active" data-no-spa="true">🛍️ Store</a></li>'
+        ? '<li><a href="https://store.raggiesoft.com" aria-current="page" class="is-active" data-no-spa="true">🛍️ ' + netPhrase('Store') + '</a></li>'
         : '',
       '<li><a href="https://updates.raggiesoft.com"' +
         (isUpdatesActive ? ' aria-current="page" class="is-active"' : '') +
@@ -2398,7 +2640,7 @@
         (isActive ? ' aria-current="page"' : '') +
         ' data-no-spa="true">' +
         '<span class="rs-mobile-network-icon" aria-hidden="true">' + site.icon + '</span>' +
-        '<span class="rs-mobile-network-text">' + site.label + '</span>' +
+        '<span class="rs-mobile-network-text">' + netPhrase(site.label) + '</span>' +
         '</a>' +
         '</li>'
       );
@@ -2521,7 +2763,7 @@
         (active ? ' aria-current="page"' : '') +
         ' data-no-spa="true">' +
         '<span class="rs-mobile-network-icon" aria-hidden="true">' + gov.icon + '</span>' +
-        '<span class="rs-mobile-network-text">' + gov.mobileLabel + '</span>' +
+        '<span class="rs-mobile-network-text">' + netPhrase(gov.mobileLabel) + '</span>' +
         '</a>' +
         '</li>'
       );
@@ -3213,14 +3455,36 @@
       flags: NETWORK_FLAG_SVGS,
       isEnUsOnlyHost: function () { return isEnUsOnlyHost(getCurrentHost()); },
       getLocale: getEffectiveNetworkLocale,
-      setLocale: function (code) {
+      setLocale: function (code, options) {
+        var opts = options || {};
+        var curHost = getCurrentHost();
         var normalized = String(code || '').toLowerCase();
-        if (!SYNCED_VALDAURA_LOCALES[normalized] || isEnUsOnlyHost(getCurrentHost())) return;
+        if (!SYNCED_VALDAURA_LOCALES[normalized] || isEnUsOnlyHost(curHost)) return;
         persistNetworkLocalePreference(normalized);
+        this.applyHtmlLang(normalized);
+
+        var linksLists = document.querySelectorAll('.rs-network-links[data-rs-state]');
+        for (var i = 0; i < linksLists.length; i++) {
+          linksLists[i].removeAttribute('data-rs-state');
+        }
+        var mobSects = document.querySelectorAll('.rs-mobile-network-section');
+        for (var m = 0; m < mobSects.length; m++) {
+          if (mobSects[m].parentNode) mobSects[m].parentNode.removeChild(mobSects[m]);
+        }
+
         try {
           window.dispatchEvent(new CustomEvent('rs:locale-change', { detail: { locale: normalized } }));
         } catch (e) {}
         initRaggieSoftNetworkMenu();
+
+        if (opts.reloadIfSupported &&
+            (curHost === 'raggiesoft.com' ||
+             curHost === 'valdaura.raggiesoft.com' ||
+             curHost === 'pieralta.raggiesoft.com' ||
+             curHost === 'store.raggiesoft.com')) {
+          var cleanBase = stripKnownLocalePrefix(getCurrentPathname()) || '/';
+          window.location.href = cleanBase + '?lang=' + encodeURIComponent(normalized);
+        }
       },
       applyHtmlLang: function (code) {
         if (isEnUsOnlyHost(getCurrentHost())) return;

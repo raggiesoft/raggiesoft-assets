@@ -55,7 +55,7 @@
   var LOCALE_COOKIE_KEY = 'rs_valdaura_locale';
   var UI_SHELL_COOKIE_KEY = 'rs_ui_shell_prefs';
   var UI_SHELL_STORAGE_KEY = 'rs_ui_shell_prefs_v1';
-  var SETTINGS_CSS_URL = 'https://assets.raggiesoft.com/common/css/raggiesoft-settings.css?v=20261213b';
+  var SETTINGS_CSS_URL = 'https://assets.raggiesoft.com/common/css/raggiesoft-settings.css?v=20261214a';
 
   var VALID_LOCALES = ['en-us', 'x-valdauran', 'fr-ca', 'en-gb', 'en-ca', 'de', 'fr', 'cs', 'la'];
   var VALID_GENERAL_COLORS = ['auto', 'light', 'dark', 'sepia'];
@@ -548,11 +548,13 @@
   I18N['en-ca'] = Object.assign({}, I18N['en-gb']);
   I18N['fr'] = Object.assign({}, I18N['fr-ca']);
 
-  I18N['de'] = Object.assign({}, I18N['en-us'], {
+  I18N['de'] = {
     modalTitle: 'RaggieSoft Einstellungen',
     closeBtn: 'Fertig',
     savedToast: 'Automatisch für ganz RaggieSoft auf diesem Gerät gespeichert.',
     syncedFromLinkToast: 'Einstellungen über Ihren Synchronisations-Link übernommen.',
+    resetConfirm: 'Alle RaggieSoft-Einstellungen auf die ursprünglichen Standardwerte zurücksetzen?',
+    resetDone: 'Alle Einstellungen wurden auf die Standardwerte zurückgesetzt.',
     activeBadge: 'Aktiv',
     tabs: {
       general: 'Sprache & Allgemein',
@@ -562,32 +564,104 @@
       backstage: 'Backstage & Welten',
       sync: 'Geräte & Sicherung'
     },
-    general: Object.assign({}, I18N['en-us'].general, {
+    general: {
       eyebrow: 'Netzwerkweite Sprache',
       title: 'Sprache auswählen',
       desc: 'Ihre Auswahl wird automatisch auf RaggieSoft Hub, Republica de Valdaura, Castèld de Pieralta, Store und Einstellungen gespeichert — ganz ohne Konto.',
       motionTitle: 'Bewegung & Animationen',
+      motionDesc: 'Wählen Sie sanfte Übergänge ohne Bewegung, wenn Bildschirmanimationen unangenehm wirken.',
+      motionAuto: 'Geräteeinstellung folgen (Standard)',
+      motionReduce: 'Ruhige Übergänge ohne Bewegung bevorzugen',
       applyAllColorsBtn: 'Helligkeitsmodus auf Bücher, Musik & Backstage übertragen'
-    }),
-    appearance: Object.assign({}, I18N['en-us'].appearance, {
+    },
+    appearance: {
+      eyebrow: 'Helligkeit & obere Leiste',
       colorTitle: 'Helligkeit & Kontrast',
-      layoutTitle: 'Stil der oberen Anwendungsleiste'
-    }),
-    sync: Object.assign({}, I18N['en-us'].sync, {
+      colorDesc: 'Steuert die Tageslicht-, Abend- oder warme Leselampen-Darstellung auf den RaggieSoft-Websites.',
+      colorAuto: 'Gerät folgen (Auto)',
+      colorAutoSub: 'Folgt dem Tag-/Nachtrhythmus Ihres Geräts.',
+      colorLight: 'Tageslicht',
+      colorLightSub: 'Klare helle Oberflächen für das Lesen am Tag.',
+      colorDark: 'Abenddunkel',
+      colorDarkSub: 'Blendfreies dunkles Schiefergrau für ruhige Räume.',
+      colorSepia: 'Warme Leselampe',
+      colorSepiaSub: 'Sanfter Papierton zur Entlastung müder Augen.',
+      layoutTitle: 'Stil der oberen Anwendungsleiste',
+      layoutDesc: 'Wählen Sie, wie Menüs und Schaltflächen oben in Book Reader, The Listening Room, Backstage und Launcher erscheinen.',
+      modeClassic: 'Klassische Symbolleiste',
+      modeClassicSub: 'Vertraute Menüs oben mit einer klaren Symbolreihe.',
+      modeCompact: 'Kompakte Leiste',
+      modeCompactSub: 'Spart Platz für Geschichten und Liedtexte mit Schnellsuche.',
+      modeTabs: 'Kategorie-Registerkarten',
+      modeTabsSub: 'Ordnet Lese-, Audio- und Ansichtswerkzeuge unter klaren Registern.',
+      ribbonExpanded: 'Große beschriftete Schaltflächen in den Registerkarten zeigen',
+      ribbonMenu: 'Klassische Menüleiste über den Registerkarten sichtbar halten'
+    },
+    books: {
+      eyebrow: 'Ocean View Archives & Story Crossroads',
+      title: 'RaggieSoft Book Reader',
+      desc: 'Passen Sie Romanschrift, Umblättern und Abendkomfort im Book Reader an.',
+      previewLabel: 'Live-Lesevorschau',
+      previewSample: 'Warmes Nachmittagslicht fiel durch die Kalksteinbögen von Bennett Hall und zeichnete ruhige Schatten über den Innenhof.',
+      fontSize: 'Textgröße',
+      theme: 'Seitenfarbton',
+      fontFamily: 'Schriftart',
+      lineHeight: 'Zeilenabstand',
+      readingFlow: 'Blättermodus',
+      pageSpread: 'Doppelseite auf breiten Bildschirmen',
+      lineFocus: 'Lesefokus-Streifen',
+      footerStatus: 'Fortschrittsanzeige unten',
+      width: 'Seitenrandbreite',
+      translation: 'Mehrsprachige Romanpassagen',
+      launch: 'Beim Öffnen des Book Readers',
+      audioToggle: 'Kapitel-Hintergrundmusik aktivieren',
+      narrativeToggle: 'Kapitelspezifische Stimmungsfarben erlauben',
+      windDownToggle: 'Abendruhe (Warmes Nachtlicht von 19:30 bis 06:30 Uhr)',
+      offlineCtaToggle: 'Hinweis „Geschichte offline speichern“ anzeigen'
+    },
+    music: {
+      eyebrow: 'Engine Room Records',
+      title: 'The Listening Room',
+      desc: 'Wählen Sie Ihren bevorzugten Musikdienst, das Klangprofil, die Audioqualität und die Farbpalette.',
+      dspTitle: 'Bevorzugter Musikdienst',
+      qualityTitle: 'Audio-Streaming-Qualität',
+      presetTitle: 'Klangprofil',
+      fadeTitle: 'Liedübergänge in Wiedergabelisten (Rockopern bleiben lückenlos)',
+      paletteTitle: 'Farbpalette für The Listening Room',
+      colorModeTitle: 'Helligkeit in The Listening Room',
+      autoplayToggle: 'Direkt geteilte Lied-Links automatisch abspielen'
+    },
+    backstage: {
+      eyebrow: 'Dossiers & Bonusarchive',
+      title: 'RaggieSoft Backstage',
+      desc: 'Passen Sie Beleuchtung, Stil und Farbpalette für Hintergrunddossiers und Handlungsbögen an.',
+      schemeTitle: 'Backstage-Beleuchtung',
+      styleTitle: 'Redaktioneller Stil',
+      paletteTitle: 'Farbpalette'
+    },
+    sync: {
+      eyebrow: 'Automatisch & privat',
       autoTitle: 'Automatische Synchronisation (Ohne Konto)',
+      autoDesc: 'In diesem Browser wird jede Änderung automatisch über alle RaggieSoft-Websites und Web-Apps gespeichert — ganz ohne Dateikopie.',
       desktopBtn: 'Auf installierte Apps auf diesem Computer anwenden',
+      desktopHint: 'Überträgt Ihre aktuellen Einstellungen mit einem Klick an installierte Mac- oder PC-Apps.',
       copyLinkBtn: 'Sync-Link für ein weiteres Gerät kopieren',
+      copyLinkDone: 'Sync-Link kopiert! Öffnen Sie ihn auf Ihrem anderen Smartphone, Tablet oder Computer.',
+      backupTitle: 'Optionale Offline-Sicherungsdatei',
+      backupDesc: 'Für einen neuen Offline-Computer können Sie bei Bedarf eine kleine persönliche Sicherungsdatei speichern und jederzeit laden.',
       exportBtn: 'Sicherungsdatei speichern',
       importBtn: 'Sicherungsdatei laden',
       resetBtn: 'Alle Einstellungen zurücksetzen'
-    })
-  });
+    }
+  };
 
-  I18N['cs'] = Object.assign({}, I18N['en-us'], {
+  I18N['cs'] = {
     modalTitle: 'Nastavení RaggieSoft',
     closeBtn: 'Hotovo',
     savedToast: 'Automaticky uloženo napříč sítí RaggieSoft na tomto zařízení.',
     syncedFromLinkToast: 'Nastavení byla použita z vašeho odkazu.',
+    resetConfirm: 'Obnovit všechna nastavení RaggieSoft na původní výchozí hodnoty?',
+    resetDone: 'Všechna nastavení byla obnovena na výchozí hodnoty.',
     activeBadge: 'Aktivní',
     tabs: {
       general: 'Jazyk a obecné',
@@ -597,27 +671,105 @@
       backstage: 'Backstage a světy',
       sync: 'Zařízení a záloha'
     },
-    general: Object.assign({}, I18N['en-us'].general, {
+    general: {
       eyebrow: 'Jazyk celé sítě',
       title: 'Vyberte si jazyk',
-      desc: 'Vaše volba se automaticky zapamatuje napříč portály RaggieSoft Hub, Republica de Valdaura, Castèld de Pieralta, Obchod a Nastavení — bez nutnosti účtu.'
-    }),
-    sync: Object.assign({}, I18N['en-us'].sync, {
+      desc: 'Vaše volba se automaticky zapamatuje napříč portály RaggieSoft Hub, Republica de Valdaura, Castèld de Pieralta, Obchod a Nastavení — bez nutnosti účtu.',
+      motionTitle: 'Pohyb a animace',
+      motionDesc: 'Zvolte klidné přechody bez pohybu, pokud vám posuvné animace nejsou příjemné.',
+      motionAuto: 'Podle nastavení zařízení (Výchozí)',
+      motionReduce: 'Upřednostnit klidné přechody bez pohybu',
+      applyAllColorsBtn: 'Sjednotit tento jas pro knihy, hudbu i Backstage'
+    },
+    appearance: {
+      eyebrow: 'Jas a horní lišta',
+      colorTitle: 'Celkový jas a kontrast',
+      colorDesc: 'Nastavuje denní, večerní tmavý nebo teplý papírový vzhled na webech RaggieSoft.',
+      colorAuto: 'Podle zařízení (Auto)',
+      colorAutoSub: 'Sleduje denní a noční režim telefonu či počítače.',
+      colorLight: 'Denní světlo',
+      colorLightSub: 'Jasné a čitelné plochy pro denní čtení.',
+      colorDark: 'Večerní tmavý',
+      colorDarkSub: 'Klidný tmavý odstín bez oslnění.',
+      colorSepia: 'Teplá čtecí lampa',
+      colorSepiaSub: 'Jemný tón archivního papíru šetrný k očím.',
+      layoutTitle: 'Styl horní lišty aplikací',
+      layoutDesc: 'Zvolte, jak se budou v horní části aplikací zobrazovat nabídky a tlačítka.',
+      modeClassic: 'Klasická lišta',
+      modeClassicSub: 'Přehledné horní nabídky s řadou ikon.',
+      modeCompact: 'Kompaktní lišta',
+      modeCompactSub: 'Šetří místo pro příběhy a texty s rychlým hledáním.',
+      modeTabs: 'Karty kategorií',
+      modeTabsSub: 'Seskupuje nástroje čtení, zvuku a vzhledu do karet.',
+      ribbonExpanded: 'Zobrazovat velká popsaná tlačítka na kartách kategorií',
+      ribbonMenu: 'Ponechat klasickou lištu nabídek nad kartami kategorií'
+    },
+    books: {
+      eyebrow: 'Ocean View Archives a Story Crossroads',
+      title: 'RaggieSoft Book Reader',
+      desc: 'Přizpůsobte si písmo románů, otáčení stránek a večerní pohodlí ve čtečce knih.',
+      previewLabel: 'Živý náhled čtení',
+      previewSample: 'Teplé odpolední světlo pronikalo vápencovými oblouky Bennett Hall a vrhalo tiché stíny na nádvoří.',
+      fontSize: 'Velikost písma',
+      theme: 'Odstín stránky',
+      fontFamily: 'Rodina písma',
+      lineHeight: 'Řádkování',
+      readingFlow: 'Styl otáčení stránek',
+      pageSpread: 'Dvojstrana na širokých obrazovkách',
+      lineFocus: 'Vodicí pás pro soustředěné čtení',
+      footerStatus: 'Spodní ukazatel postupu',
+      width: 'Šířka okrajů stránky',
+      translation: 'Vícejazyčné věty v příběhu',
+      launch: 'Při otevření čtečky knih',
+      audioToggle: 'Povolit hudební podkres kapitol',
+      narrativeToggle: 'Povolit atmosférické motivy jednotlivých kapitol',
+      windDownToggle: 'Večerní zklidnění (Teplá noc od 19:30 do 6:30)',
+      offlineCtaToggle: 'Zobrazovat výzvu ke stažení příběhu offline'
+    },
+    music: {
+      eyebrow: 'Engine Room Records',
+      title: 'The Listening Room',
+      desc: 'Vyberte si oblíbenou hudební službu, zvukový profil, kvalitu poslechu a barevnou paletu.',
+      dspTitle: 'Oblíbená streamovací služba',
+      qualityTitle: 'Kvalita streamovaného zvuku',
+      presetTitle: 'Zvukový profil',
+      fadeTitle: 'Přechody mezi skladbami (rockové opery zůstávají bez mezer)',
+      paletteTitle: 'Barevná paleta Poslechové místnosti',
+      colorModeTitle: 'Jas Poslechové místnosti',
+      autoplayToggle: 'Automaticky přehrát při otevření přímého odkazu na skladbu'
+    },
+    backstage: {
+      eyebrow: 'Spisy a bonusové archivy',
+      title: 'RaggieSoft Backstage',
+      desc: 'Upravte osvětlení, redakční styl a barvy zákulisních spisů a příběhových oblouků.',
+      schemeTitle: 'Osvětlení Backstage',
+      styleTitle: 'Redakční vizuální styl',
+      paletteTitle: 'Barevná paleta'
+    },
+    sync: {
+      eyebrow: 'Automaticky a soukromě',
       autoTitle: 'Automatická synchronizace (bez účtu)',
+      autoDesc: 'V tomto prohlížeči se každá změna ukládá automaticky napříč weby a aplikacemi RaggieSoft — nemusíte kopírovat žádný soubor.',
       desktopBtn: 'Použít v nainstalovaných aplikacích na tomto počítači',
+      desktopHint: 'Jedním kliknutím odešle nastavení do aplikací RaggieSoft na tomto Macu nebo PC.',
       copyLinkBtn: 'Zkopírovat odkaz pro jiné zařízení',
+      copyLinkDone: 'Odkaz zkopírován! Otevřete jej na svém druhém telefonu, tabletu nebo počítači.',
+      backupTitle: 'Volitelný záložní soubor offline',
+      backupDesc: 'Pro přenos na nový offline počítač si můžete volitelně uložit malý záložní soubor a kdykoli jej obnovit.',
       exportBtn: 'Uložit záložní soubor',
       importBtn: 'Obnovit ze zálohy',
       resetBtn: 'Obnovit výchozí nastavení'
-    })
-  });
+    }
+  };
 
-  I18N['la'] = Object.assign({}, I18N['en-us'], {
+  I18N['la'] = {
     modalTitle: 'Temperamenta RaggieSoft',
     closeBtn: 'Factum',
     savedToast: 'Sponte servatum per omnia RaggieSoft in hoc instrumento.',
     syncedFromLinkToast: 'Temperamenta ex nexu tuo recepta sunt.',
-    activeBadge: 'electum',
+    resetConfirm: 'Omnia temperamenta RaggieSoft ad formam pristinam revocare vis?',
+    resetDone: 'Omnia temperamenta ad formam pristinam restituta sunt.',
+    activeBadge: 'Electum',
     tabs: {
       general: 'Lingua & Communia',
       appearance: 'Species & Regula',
@@ -626,19 +778,239 @@
       backstage: 'Tabularium & Mundi',
       sync: 'Instrumenta & Tutela'
     },
-    general: Object.assign({}, I18N['en-us'].general, {
+    general: {
       eyebrow: 'Lingua Totius Retis',
       title: 'Elige Linguam Tuam',
-      desc: 'Electio tua sponte memoria tenetur per RaggieSoft Hub, Republicam Valdaurae, Castellum Petra Alta, Tabernam et Temperamenta.'
-    }),
-    sync: Object.assign({}, I18N['en-us'].sync, {
+      desc: 'Electio tua sponte memoria tenetur per RaggieSoft Hub, Republicam Valdaurae, Castellum Petra Alta, Tabernam et Temperamenta — sine ratione.',
+      motionTitle: 'Quietus Motus Oculorum',
+      motionDesc: 'Elige transitus placidos sine motu si imagines mobiles oculos fatigant.',
+      motionAuto: 'Sequere Modum Instrumenti (Solitum)',
+      motionReduce: 'Praefer Transitus Quiete Stantes',
+      applyAllColorsBtn: 'Adhibe Hanc Lucem ad Libros, Musicam & Backstage'
+    },
+    appearance: {
+      eyebrow: 'Lumen & Regula Superior',
+      colorTitle: 'Lumen & Contentio Colorum',
+      colorDesc: 'Temperat speciem diurnam, nocturnam aut lucernae calidae per sedes RaggieSoft.',
+      colorAuto: 'Sequere Instrumentum (Sponte)',
+      colorAutoSub: 'Sequitur horas diei ac noctis.',
+      colorLight: 'Lux Diurna',
+      colorLightSub: 'Tabulae clarae ad legendum interdiu.',
+      colorDark: 'Nox Placida',
+      colorDarkSub: 'Color obscurus oculis lenis.',
+      colorSepia: 'Lucerna Lectionis',
+      colorSepiaSub: 'Color chartae antiquae oculis gratus.',
+      layoutTitle: 'Genus Regulae Superioris',
+      layoutDesc: 'Elige quomodo indices et tesserae in summo appareant.',
+      modeClassic: 'Regula Classica',
+      modeClassicSub: 'Indices consueti cum ordine signorum.',
+      modeCompact: 'Regula Brevis',
+      modeCompactSub: 'Spatium fabulis servat cum inquisitione celeri.',
+      modeTabs: 'Ordines Generum',
+      modeTabsSub: 'Instrumenta sub ordinibus dilucidis colligit.',
+      ribbonExpanded: 'Ostende tesseras maiores inscriptas intra ordines',
+      ribbonMenu: 'Serva indicem classicum supra ordines'
+    },
+    books: {
+      eyebrow: 'Ocean View Archives & Story Crossroads',
+      title: 'RaggieSoft Book Reader',
+      desc: 'Constitue litteras, modum vertendi paginas et quietem vespertinam.',
+      previewLabel: 'Specimen Lectionis Vivum',
+      previewSample: 'Lux pomeridiana tepida per arcus lapideos aulae Bennett manabat, umbras quietas in atrium mittens.',
+      fontSize: 'Magnitudo Litterarum',
+      theme: 'Color Paginae',
+      fontFamily: 'Forma Litterarum',
+      lineHeight: 'Intervallum Versuum',
+      readingFlow: 'Modus Vertendi Paginas',
+      pageSpread: 'Pagina Duplex in Amplo Albo',
+      lineFocus: 'Fascia Lectionis Ductae',
+      footerStatus: 'Index Progressus Inferior',
+      width: 'Latitudo Marginum',
+      translation: 'Sententiae Multilingues in Fabula',
+      launch: 'Cum Lector Aperitur',
+      audioToggle: 'Sine Concentu Musico Capitum',
+      narrativeToggle: 'Sine Coloribus Propriis Singulorum Librorum',
+      windDownToggle: 'Quies Vespertina (Nox Calida ab 19:30 ad 06:30)',
+      offlineCtaToggle: 'Ostende Monitum Servandi Sine Nexu'
+    },
+    music: {
+      eyebrow: 'Engine Room Records',
+      title: 'The Listening Room',
+      desc: 'Elige ministerium musicum dilectum, habitum soni, gradum auditionis et colores.',
+      dspTitle: 'Ministerium Musicum Dilectum',
+      qualityTitle: 'Gradus Soni Fluentis',
+      presetTitle: 'Habitus Soni',
+      fadeTitle: 'Transitus Inter Carmina',
+      paletteTitle: 'Colores Conclavis Auditionis',
+      colorModeTitle: 'Lumen Conclavis Auditionis',
+      autoplayToggle: 'Sponte Canere Cum Vinculum Directum Aperitur'
+    },
+    backstage: {
+      eyebrow: 'Commentarii & Tabularia',
+      title: 'RaggieSoft Backstage',
+      desc: 'Tempera lumen, genus editionis et colores tabularum.',
+      schemeTitle: 'Lumen Backstage',
+      styleTitle: 'Genus Editionis',
+      paletteTitle: 'Ratio Colorum'
+    },
+    sync: {
+      eyebrow: 'Sponte & Secreto',
+      autoTitle: 'Concordia Spontanea (Sine Ratione)',
+      autoDesc: 'In hoc navigatro omnis mutatio sponte per omnes sedes RaggieSoft servatur — nullus fasciculus manu transferendus est.',
       desktopBtn: 'Adhibe ad Programmata Huius Computatri',
+      desktopHint: 'Uno ictu temperamenta ad programmata Mac vel Windows transmittit.',
       copyLinkBtn: 'Exscribe Nexum ad Aliud Instrumentum',
+      copyLinkDone: 'Nexus exscriptus! Aperi eum in altero telephono vel computatro.',
+      backupTitle: 'Fasciculus Tutelae Sine Nexu (Voluntarius)',
+      backupDesc: 'Si vis, parvum fasciculum tutelae servare et quovis tempore restituere potes.',
       exportBtn: 'Serva Fasciculum Tutelae',
       importBtn: 'Restitue Fasciculum Tutelae',
       resetBtn: 'Revoca Omnia ad Pristinum'
-    })
-  });
+    }
+  };
+
+  /**
+   * 9-Language Lookup Table for `<select>` `<option>` labels, country subtitles,
+   * palette names, and accessible button labels inside `<rs-settings-panel>`.
+   */
+  var OPTION_PHRASES_I18N = {
+    'x-valdauran': {
+      'United States': 'Estats Units', 'United Kingdom': 'Reialme Unit', 'Europe': 'Euròpa',
+      'Decrease text size': 'Reduire la talha del tèxte', 'Increase text size': 'Aumentar la talha del tèxte', 'Sync Link': 'Ligam de sincronizacion',
+      'Auto (Match Device)': 'Auto (Seguir l’aparelh)', 'Adaptive Warm Sepia': 'Sèpia caud adaptatiu',
+      'Crisp Light': 'Clar net', 'Classic Sepia': 'Sèpia classic', 'True Dark': 'Escur prigond', 'Warm Night': 'Nuèit cauda',
+      'Default Clean Sans': 'Sans neta predefinida', 'Georgia (Book Serif)': 'Georgia (Serif de libre)',
+      'Lora (Classic Literary)': 'Lora (Literari classic)', 'Inter (Modern Sans)': 'Inter (Sans modèrna)',
+      'Compact (1.4)': 'Compacte (1.4)', 'Normal (1.6)': 'Normal (1.6)', 'Relaxed (1.8)': 'Aerat (1.8)', 'Spacious (2.0)': 'Espaciós (2.0)',
+      'Book Pages (Arrow Keys, Swipe, or Tap)': 'Paginas de libre (fletchas o glissar)',
+      'Continuous Vertical Scroll': 'Desfilament vertical continú',
+      'Two Pages Side by Side on Wide Screens': 'Doas paginas còsta a còsta sus grand ecran',
+      'Single Centered Page': 'Una sola pagina centrada',
+      'Off (Default)': 'Desactivat (Predefinit)', 'Focused Band (1–2 Lines)': 'Banda fina (1–2 linhas)', 'Paragraph Band (3–5 Lines)': 'Banda larga (3–5 linhas)',
+      'Page Numbers & Percent': 'Numèros de pagina e percentatge', 'Estimated Time Left in Chapter & Book': 'Temps restant estimat', 'Minimal Quiet Percent': 'Percentatge discret',
+      'Standard Book Margin': 'Marge de libre classic', 'Wide Reading Margin': 'Marge larg', 'Full Window Width': 'Largor completa',
+      'Original Phrase (Tap to Translate)': 'Frasa originala (tocar per traduire)', 'Translated Phrase (Tap for Original)': 'Frasa traducha (tocar per l’original)',
+      'Open Library Shelf': 'Dobrir l’estancièr', 'Resume Last Read Chapter': 'Reprendre lo darrièr capítol legit',
+      'Match Device (Auto)': 'Seguir l’aparelh (Auto)', 'Always Light Mode': 'Totjorn mòde clar', 'Always Dark Mode': 'Totjorn mòde escur',
+      'Auto Smart Quality (High Quality on Wi-Fi)': 'Qualitat intelligenta (nauta en Wi-Fi)', 'Always High Quality (320 kbps)': 'Totjorn nauta qualitat (320 kbps)', 'Data Saver (128 kbps)': 'Economia de donadas (128 kbps)',
+      'Studio Original': 'Estúdio original', 'Warm Vinyl': 'Vinil caud', 'Clear Vocals': 'Voses claras', 'Late-Night Soft': 'Doçor de nuèit',
+      'Off (Pure Gapless)': 'Desactivat (sens pausa)', 'Gentle (2 Seconds)': 'Doç (2 segondas)', 'Smooth (4 Seconds)': 'Fluid (4 segondas)', 'Radio Blend (6 Seconds)': 'Fondu ràdio (6 segondas)',
+      'Light': 'Clar', 'Dark': 'Escur',
+      'Default — Crisp Archival': 'Predefinit — Archiu net', 'Expressive Playbill': 'Programa de scèna', 'Screening Room': 'Sala de projeccion', 'Warm Reading Lamp': 'Lampa cauda', 'Editorial Press': 'Edicion de premsa',
+      'Slate & Crimson': 'Ardoisa e cremesin', 'Ivory & Charcoal': 'Evòri e carbon', 'Botanical Stone': 'Pèira botanica', 'Theatrical Noir': 'Negre de teatre'
+    },
+    'fr-ca': {
+      'United States': 'États-Unis', 'United Kingdom': 'Royaume-Uni', 'Europe': 'Europe',
+      'Decrease text size': 'Réduire la taille du texte', 'Increase text size': 'Augmenter la taille du texte', 'Sync Link': 'Lien de synchronisation',
+      'Auto (Match Device)': 'Auto (suivre l’appareil)', 'Adaptive Warm Sepia': 'Sépia chaud adaptatif',
+      'Crisp Light': 'Clair net', 'Classic Sepia': 'Sépia classique', 'True Dark': 'Sombre profond', 'Warm Night': 'Nuit chaude',
+      'Default Clean Sans': 'Sans-empattement nette (défaut)', 'Georgia (Book Serif)': 'Georgia (sérif de livre)',
+      'Lora (Classic Literary)': 'Lora (littéraire classique)', 'Inter (Modern Sans)': 'Inter (sans moderne)',
+      'Compact (1.4)': 'Compact (1,4)', 'Normal (1.6)': 'Normal (1,6)', 'Relaxed (1.8)': 'Aéré (1,8)', 'Spacious (2.0)': 'Spacieux (2,0)',
+      'Book Pages (Arrow Keys, Swipe, or Tap)': 'Pages de livre (flèches, glisser ou toucher)',
+      'Continuous Vertical Scroll': 'Défilement vertical continu',
+      'Two Pages Side by Side on Wide Screens': 'Deux pages côte à côte sur grand écran',
+      'Single Centered Page': 'Une seule page centrée',
+      'Off (Default)': 'Désactivé (défaut)', 'Focused Band (1–2 Lines)': 'Bande étroite (1–2 lignes)', 'Paragraph Band (3–5 Lines)': 'Bande paragraphe (3–5 lignes)',
+      'Page Numbers & Percent': 'Numéros de page et pourcentage', 'Estimated Time Left in Chapter & Book': 'Temps de lecture restant estimé', 'Minimal Quiet Percent': 'Pourcentage discret',
+      'Standard Book Margin': 'Marge de livre standard', 'Wide Reading Margin': 'Marge large', 'Full Window Width': 'Pleine largeur',
+      'Original Phrase (Tap to Translate)': 'Phrase originale (toucher pour traduire)', 'Translated Phrase (Tap for Original)': 'Phrase traduite (toucher pour l’original)',
+      'Open Library Shelf': 'Ouvrir les rayons de la bibliothèque', 'Resume Last Read Chapter': 'Reprendre le dernier chapitre lu',
+      'Match Device (Auto)': 'Suivre l’appareil (Auto)', 'Always Light Mode': 'Toujours clair', 'Always Dark Mode': 'Toujours sombre',
+      'Auto Smart Quality (High Quality on Wi-Fi)': 'Qualité intelligente (haute sur Wi-Fi)', 'Always High Quality (320 kbps)': 'Toujours haute qualité (320 kb/s)', 'Data Saver (128 kbps)': 'Économie de données (128 kb/s)',
+      'Studio Original': 'Studio original', 'Warm Vinyl': 'Vinyle chaleureux', 'Clear Vocals': 'Voix claires', 'Late-Night Soft': 'Douceur nocturne',
+      'Off (Pure Gapless)': 'Désactivé (sans coupure)', 'Gentle (2 Seconds)': 'Doux (2 secondes)', 'Smooth (4 Seconds)': 'Fluide (4 secondes)', 'Radio Blend (6 Seconds)': 'Fondu radio (6 secondes)',
+      'Light': 'Clair', 'Dark': 'Sombre',
+      'Default — Crisp Archival': 'Défaut — Archive nette', 'Expressive Playbill': 'Programme de scène', 'Screening Room': 'Salle de projection', 'Warm Reading Lamp': 'Lampe de lecture', 'Editorial Press': 'Presse éditoriale',
+      'Slate & Crimson': 'Ardoise et cramoisi', 'Ivory & Charcoal': 'Ivoire et fusain', 'Botanical Stone': 'Pierre botanique', 'Theatrical Noir': 'Noir théâtral'
+    },
+    'de': {
+      'United States': 'Vereinigte Staaten', 'United Kingdom': 'Vereinigtes Königreich', 'Canada': 'Kanada', 'Europe': 'Europa',
+      'Decrease text size': 'Text verkleinern', 'Increase text size': 'Text vergrößern', 'Sync Link': 'Synchronisations-Link',
+      'Auto (Match Device)': 'Auto (Gerät folgen)', 'Adaptive Warm Sepia': 'Adaptives warmes Sepia',
+      'Crisp Light': 'Klares Hell', 'Classic Sepia': 'Klassisches Sepia', 'True Dark': 'Tiefes Dunkel', 'Warm Night': 'Warme Nacht',
+      'Default Clean Sans': 'Klare Standard-Sans', 'Georgia (Book Serif)': 'Georgia (Buch-Serife)',
+      'Lora (Classic Literary)': 'Lora (Literarisch klassisch)', 'Inter (Modern Sans)': 'Inter (Moderne Sans)',
+      'Compact (1.4)': 'Kompakt (1,4)', 'Normal (1.6)': 'Normal (1,6)', 'Relaxed (1.8)': 'Entspannt (1,8)', 'Spacious (2.0)': 'Großzügig (2,0)',
+      'Book Pages (Arrow Keys, Swipe, or Tap)': 'Buchseiten (Pfeiltasten, Wischen oder Tippen)',
+      'Continuous Vertical Scroll': 'Fortlaufender vertikaler Bildlauf',
+      'Two Pages Side by Side on Wide Screens': 'Zwei Seiten nebeneinander auf breiten Bildschirmen',
+      'Single Centered Page': 'Einzelne zentrierte Seite',
+      'Off (Default)': 'Aus (Standard)', 'Focused Band (1–2 Lines)': 'Schmales Band (1–2 Zeilen)', 'Paragraph Band (3–5 Lines)': 'Absatzband (3–5 Zeilen)',
+      'Page Numbers & Percent': 'Seitenzahlen & Prozent', 'Estimated Time Left in Chapter & Book': 'Geschätzte verbleibende Lesezeit', 'Minimal Quiet Percent': 'Ruhige Prozentanzeige',
+      'Standard Book Margin': 'Klassischer Buchrand', 'Wide Reading Margin': 'Breiter Leserand', 'Full Window Width': 'Volle Fensterbreite',
+      'Original Phrase (Tap to Translate)': 'Originalsprache (Tippen zum Übersetzen)', 'Translated Phrase (Tap for Original)': 'Übersetzung (Tippen für Original)',
+      'Open Library Shelf': 'Bibliotheksregal öffnen', 'Resume Last Read Chapter': 'Zuletzt gelesenes Kapitel fortsetzen',
+      'Match Device (Auto)': 'Gerät folgen (Auto)', 'Always Light Mode': 'Immer heller Modus', 'Always Dark Mode': 'Immer dunkler Modus',
+      'Auto Smart Quality (High Quality on Wi-Fi)': 'Automatisch (Hohe Qualität im WLAN)', 'Always High Quality (320 kbps)': 'Immer hohe Qualität (320 kbit/s)', 'Data Saver (128 kbps)': 'Datensparmodus (128 kbit/s)',
+      'Studio Original': 'Studio-Original', 'Warm Vinyl': 'Warmes Vinyl', 'Clear Vocals': 'Klare Stimmen', 'Late-Night Soft': 'Sanfter Nachtklang',
+      'Off (Pure Gapless)': 'Aus (lückenlos)', 'Gentle (2 Seconds)': 'Sanft (2 Sekunden)', 'Smooth (4 Seconds)': 'Weich (4 Sekunden)', 'Radio Blend (6 Seconds)': 'Radio-Überblendung (6 Sekunden)',
+      'Light': 'Hell', 'Dark': 'Dunkel',
+      'Default — Crisp Archival': 'Standard — Klares Archiv', 'Expressive Playbill': 'Theaterprogramm', 'Screening Room': 'Vorführraum', 'Warm Reading Lamp': 'Warme Leselampe', 'Editorial Press': 'Redaktionsdruck',
+      'Slate & Crimson': 'Schiefer & Karminrot', 'Ivory & Charcoal': 'Elfenbein & Anthrazit', 'Botanical Stone': 'Naturstein', 'Theatrical Noir': 'Bühnen-Noir'
+    },
+    'cs': {
+      'United States': 'Spojené státy', 'United Kingdom': 'Spojené království', 'Canada': 'Kanada', 'Europe': 'Evropa',
+      'Decrease text size': 'Zmenšit písmo', 'Increase text size': 'Zvětšit písmo', 'Sync Link': 'Synchronizační odkaz',
+      'Auto (Match Device)': 'Auto (podle zařízení)', 'Adaptive Warm Sepia': 'Adaptivní teplá sépie',
+      'Crisp Light': 'Jasný světlý', 'Classic Sepia': 'Klasická sépie', 'True Dark': 'Čistý tmavý', 'Warm Night': 'Teplá noc',
+      'Default Clean Sans': 'Výchozí čisté bezpatkové', 'Georgia (Book Serif)': 'Georgia (knižní patkové)',
+      'Lora (Classic Literary)': 'Lora (klasické literární)', 'Inter (Modern Sans)': 'Inter (moderní bezpatkové)',
+      'Compact (1.4)': 'Kompaktní (1,4)', 'Normal (1.6)': 'Normální (1,6)', 'Relaxed (1.8)': 'Volnější (1,8)', 'Spacious (2.0)': 'Vzdušné (2,0)',
+      'Book Pages (Arrow Keys, Swipe, or Tap)': 'Stránky knihy (šipky, přejetí nebo klepnutí)',
+      'Continuous Vertical Scroll': 'Plynulý svislý posun',
+      'Two Pages Side by Side on Wide Screens': 'Dvě stránky vedle sebe na široké obrazovce',
+      'Single Centered Page': 'Jedna vycentrovaná stránka',
+      'Off (Default)': 'Vypnuto (výchozí)', 'Focused Band (1–2 Lines)': 'Úzký pás (1–2 řádky)', 'Paragraph Band (3–5 Lines)': 'Odstavcový pás (3–5 řádků)',
+      'Page Numbers & Percent': 'Čísla stránek a procenta', 'Estimated Time Left in Chapter & Book': 'Odhadovaný zbývající čas čtení', 'Minimal Quiet Percent': 'Tichá procenta',
+      'Standard Book Margin': 'Klasický knižní okraj', 'Wide Reading Margin': 'Široký čtecí okraj', 'Full Window Width': 'Plná šířka okna',
+      'Original Phrase (Tap to Translate)': 'Původní znění (klepnutím přeložit)', 'Translated Phrase (Tap for Original)': 'Překlad (klepnutím původní znění)',
+      'Open Library Shelf': 'Otevřít knihovnu', 'Resume Last Read Chapter': 'Pokračovat v naposledy čtené kapitole',
+      'Match Device (Auto)': 'Podle zařízení (Auto)', 'Always Light Mode': 'Vždy světlý režim', 'Always Dark Mode': 'Vždy tmavý režim',
+      'Auto Smart Quality (High Quality on Wi-Fi)': 'Chytrá kvalita (vysoká na Wi-Fi)', 'Always High Quality (320 kbps)': 'Vždy vysoká kvalita (320 kb/s)', 'Data Saver (128 kbps)': 'Úspora dat (128 kb/s)',
+      'Studio Original': 'Studiový originál', 'Warm Vinyl': 'Hřejivý vinyl', 'Clear Vocals': 'Čisté vokály', 'Late-Night Soft': 'Jemný noční poslech',
+      'Off (Pure Gapless)': 'Vypnuto (bez mezer)', 'Gentle (2 Seconds)': 'Jemný (2 sekundy)', 'Smooth (4 Seconds)': 'Plynulý (4 sekundy)', 'Radio Blend (6 Seconds)': 'Rádiové prolínání (6 sekund)',
+      'Light': 'Světlé', 'Dark': 'Tmavé',
+      'Default — Crisp Archival': 'Výchozí — Čistý archiv', 'Expressive Playbill': 'Divadelní program', 'Screening Room': 'Promítací sál', 'Warm Reading Lamp': 'Teplá čtecí lampa', 'Editorial Press': 'Redakční tisk',
+      'Slate & Crimson': 'Břidlice a karmín', 'Ivory & Charcoal': 'Slonovina a uhel', 'Botanical Stone': 'Přírodní kámen', 'Theatrical Noir': 'Divadelní noir'
+    },
+    'la': {
+      'United States': 'Civitates Foederatae', 'United Kingdom': 'Regnum Unitum', 'Canada': 'Canada', 'Europe': 'Europa',
+      'Decrease text size': 'Minue litteras', 'Increase text size': 'Auge litteras', 'Sync Link': 'Nexus concordiae',
+      'Auto (Match Device)': 'Sponte (secundum instrumentum)', 'Adaptive Warm Sepia': 'Sepia tepida aptabilis',
+      'Crisp Light': 'Lux candida', 'Classic Sepia': 'Sepia classica', 'True Dark': 'Obscurum sincerum', 'Warm Night': 'Nox tepida',
+      'Default Clean Sans': 'Litterae simplices', 'Georgia (Book Serif)': 'Georgia (litterae librariae)',
+      'Lora (Classic Literary)': 'Lora (litterae classicae)', 'Inter (Modern Sans)': 'Inter (novae simplices)',
+      'Compact (1.4)': 'Arctum (1.4)', 'Normal (1.6)': 'Medium (1.6)', 'Relaxed (1.8)': 'Laxum (1.8)', 'Spacious (2.0)': 'Amplissimum (2.0)',
+      'Book Pages (Arrow Keys, Swipe, or Tap)': 'Paginae libri (sagittis aut tactu)',
+      'Continuous Vertical Scroll': 'Volumen continuum',
+      'Two Pages Side by Side on Wide Screens': 'Duae paginae iuxta positae',
+      'Single Centered Page': 'Una pagina media',
+      'Off (Default)': 'Remotum (solitum)', 'Focused Band (1–2 Lines)': 'Fascia angusta (1–2 versus)', 'Paragraph Band (3–5 Lines)': 'Fascia latior (3–5 versus)',
+      'Page Numbers & Percent': 'Numeri paginarum et partes', 'Estimated Time Left in Chapter & Book': 'Tempus legendi reliquum', 'Minimal Quiet Percent': 'Partes tacitae',
+      'Standard Book Margin': 'Margo consuetus', 'Wide Reading Margin': 'Margo latior', 'Full Window Width': 'Tota latitudo fenestrae',
+      'Original Phrase (Tap to Translate)': 'Verba nativa (tange ut vertas)', 'Translated Phrase (Tap for Original)': 'Verba versa (tange ad nativum)',
+      'Open Library Shelf': 'Aperi pluteum librorum', 'Resume Last Read Chapter': 'Perge a capite nuper lecto',
+      'Match Device (Auto)': 'Sequere instrumentum (Sponte)', 'Always Light Mode': 'Semper lucidum', 'Always Dark Mode': 'Semper obscurum',
+      'Auto Smart Quality (High Quality on Wi-Fi)': 'Gradus prudens (summus in Wi-Fi)', 'Always High Quality (320 kbps)': 'Semper summus gradus (320 kbps)', 'Data Saver (128 kbps)': 'Modus parcus (128 kbps)',
+      'Studio Original': 'Sonus archetypus', 'Warm Vinyl': 'Orbis tepidus', 'Clear Vocals': 'Voces clarae', 'Late-Night Soft': 'Lenitas nocturna',
+      'Off (Pure Gapless)': 'Nullus (sine intervallo)', 'Gentle (2 Seconds)': 'Lenis (2 sec.)', 'Smooth (4 Seconds)': 'Aequabilis (4 sec.)', 'Radio Blend (6 Seconds)': 'Coniunctio (6 sec.)',
+      'Light': 'Lucidum', 'Dark': 'Obscurum',
+      'Default — Crisp Archival': 'Solitum — Tabularium nitidum', 'Expressive Playbill': 'Libellus scaenicus', 'Screening Room': 'Aedes spectaculorum', 'Warm Reading Lamp': 'Lucerna tepida', 'Editorial Press': 'Typographia classica',
+      'Slate & Crimson': 'Ardesia & purpura', 'Ivory & Charcoal': 'Ebur & carbo', 'Botanical Stone': 'Lapis virens', 'Theatrical Noir': 'Umbra scaenica'
+    }
+  };
+  OPTION_PHRASES_I18N['fr'] = OPTION_PHRASES_I18N['fr-ca'];
+  OPTION_PHRASES_I18N['en-gb'] = {
+    'Single Centered Page': 'Single Centred Page'
+  };
+  OPTION_PHRASES_I18N['en-ca'] = OPTION_PHRASES_I18N['en-gb'];
+
+  function trOpt(localeCode, rawLabel) {
+    var code = String(localeCode || currentPrefs.general.locale || 'en-us').toLowerCase();
+    var map = OPTION_PHRASES_I18N[code];
+    return (map && map[rawLabel]) ? map[rawLabel] : rawLabel;
+  }
 
   /* ------------------------------------------------------------------------
    * SECTION 4: NORMALIZATION & COMPACT BASE64URL `.raggiesoft.com` COOKIE CODEC
@@ -1312,6 +1684,18 @@
     } catch (_e) {}
   }
 
+  /* Also listen for external `rs:locale-change` events (e.g. when the visitor picks a language from `.rs-network-bar`) */
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+    window.addEventListener('rs:locale-change', function (ev) {
+      var nextLoc = ev && ev.detail && ev.detail.locale ? String(ev.detail.locale).toLowerCase() : '';
+      if (nextLoc && VALID_LOCALES.indexOf(nextLoc) !== -1 && currentPrefs.general.locale !== nextLoc) {
+        var next = normalizePreferences(currentPrefs);
+        next.general.locale = nextLoc;
+        savePreferences(next, { handleLocaleSwitch: false });
+      }
+    });
+  }
+
   /* Apply saved preferences immediately on load so every host stays synchronized */
   mirrorPreferencesToOriginAndDom(currentPrefs, { dispatchEvents: false });
 
@@ -1359,12 +1743,12 @@
     return 'general';
   }
 
-  function renderSelectOptions(options, selectedVal) {
+  function renderSelectOptions(options, selectedVal, localeCode) {
     var html = '';
     for (var i = 0; i < options.length; i++) {
       var opt = options[i];
       var sel = String(opt.value) === String(selectedVal) ? ' selected' : '';
-      html += '<option value="' + escapeHtml(opt.value) + '"' + sel + '>' + escapeHtml(opt.label) + '</option>';
+      html += '<option value="' + escapeHtml(opt.value) + '"' + sel + '>' + escapeHtml(trOpt(localeCode, opt.label)) + '</option>';
     }
     return html;
   }
@@ -1477,7 +1861,7 @@
             '</span>' +
             (isLangActive ? '<span class="rss-badge" style="flex-shrink:0;">' + escapeHtml(t.activeBadge) + '</span>' : '') +
             '</div>' +
-            '<span class="rss-choice-sub">' + escapeHtml(lm.sub) + '</span>' +
+            '<span class="rss-choice-sub">' + escapeHtml(trOpt(p.general.locale, lm.sub)) + '</span>' +
             '</button>';
         }
 
@@ -1673,9 +2057,9 @@
                       '<div class="rss-field">' +
                         '<span class="rss-label">' + escapeHtml(t.books.fontSize) + '</span>' +
                         '<div class="rss-stepper">' +
-                          '<button type="button" class="rss-btn" style="flex:1;" data-rss-font-step="-0.1" aria-label="Decrease text size">A-</button>' +
+                          '<button type="button" class="rss-btn" style="flex:1;" data-rss-font-step="-0.1" aria-label="' + escapeHtml(trOpt(p.general.locale, 'Decrease text size')) + '">A-</button>' +
                           '<button type="button" class="rss-btn" style="min-width:5.5rem;" data-rss-font-reset="true">' + fontPct + '</button>' +
-                          '<button type="button" class="rss-btn" style="flex:1;" data-rss-font-step="0.1" aria-label="Increase text size">A+</button>' +
+                          '<button type="button" class="rss-btn" style="flex:1;" data-rss-font-step="0.1" aria-label="' + escapeHtml(trOpt(p.general.locale, 'Increase text size')) + '">A+</button>' +
                         '</div>' +
                       '</div>' +
                       '<div class="rss-field">' +
@@ -1924,7 +2308,7 @@
                     '</div>' +
                     '<p class="rss-hint" style="margin:0.65rem 0 0;">' + escapeHtml(t.sync.desktopHint) + '</p>' +
                     '<div class="rss-sync-box" data-rss-sync-link-box hidden>' +
-                      '<input type="text" class="rss-input" data-rss-sync-link-input readonly aria-label="Sync Link" />' +
+                      '<input type="text" class="rss-input" data-rss-sync-link-input readonly aria-label="' + escapeHtml(trOpt(p.general.locale, 'Sync Link')) + '" />' +
                     '</div>' +
                   '</div>' +
                   '<div class="rss-card">' +

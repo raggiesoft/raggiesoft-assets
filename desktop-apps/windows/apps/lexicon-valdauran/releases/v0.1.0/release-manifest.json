@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raggiesoftstudio.com/schemas/v1/release-manifest.schema.json",
+  "schemaVersion": "1.0",
+  "generator": "RaggieSoft Delivery Studio (rsdeliver.exe 0.1.0)",
+  "productName": "Lexicòn Valdauràn",
+  "version": "0.1.0",
+  "fileVersion": "0.1.0",
+  "publisher": "RaggieSoft Media",
+  "upgradeCode": "{8D4A71C0-2003-4E59-9B14-56414C444155}",
+  "stage2X64Url": "https://assets.raggiesoft.com/desktop-apps/windows/apps/lexicon-valdauran/releases/v0.1.0/raggiesoft-lexicon-valdauran-v0.1.0-x64-setup.exe",
+  "stage2X64Sha256": "57edf73a3746ad4305b82233518f050079f6c1cc08aa533c39d355ef77643095",
+  "stage2Arm64Url": "https://assets.raggiesoft.com/desktop-apps/windows/apps/lexicon-valdauran/releases/v0.1.0/raggiesoft-lexicon-valdauran-v0.1.0-arm64-setup.exe",
+  "stage2Arm64Sha256": "b90283ee32a23c4b8972c92466e57f64895d2ca6ceedb22dcf55989305390156",
+  "stage2SetupUrl": "https://assets.raggiesoft.com/desktop-apps/windows/apps/lexicon-valdauran/releases/v0.1.0/raggiesoft-lexicon-valdauran-v0.1.0-x64-setup.exe",
+  "stage2SetupSha256": "57edf73a3746ad4305b82233518f050079f6c1cc08aa533c39d355ef77643095",
+  "stage2AssetsZipUrl": "",
+  "stage2AssetsZipSha256": "",
+  "downloadAssets": [],
+  "updateFeedUrl": "https://assets.raggiesoft.com/desktop-apps/windows/apps/lexicon-valdauran/releases/v0.1.0/release-manifest.json",
+  "news": []
+}
