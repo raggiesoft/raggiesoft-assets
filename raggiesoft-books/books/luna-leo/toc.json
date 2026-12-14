@@ -21,7 +21,7 @@
         "pdf_bytes": 50550611,
         "text_epub_bytes": 1070566,
         "text_pdf_bytes": 2991264,
-        "package_7z_bytes": 639234
+        "package_7z_bytes": 639276
     },
     "illustration_count": 30,
     "word_stats": {
@@ -3438,7 +3438,7 @@
             "kicker": "Story Crossroads \u2022 Saturday, June 14, 2003 \u2014 Graduation Evening, Stella's House, Virginia Beach",
             "title": "The Unsealed NPU Envelope & The Four-Ticket Rail Map: Tear Up Seattle or Make the Trip a Farewell?",
             "prompt": "Hours after crossing the Northwood High commencement stage beneath Principal Bernard's applauding hands, Stella spreads out Grandpa Arthur and Grandma Eleanor's four-person Great North American Rail Excursion map while the unsealed Northwest Pacific University enrollment packet sits beside Olivia's elbow. Seeing how peacefully Leo breathes with all four of them around one table, does Olivia refuse NPU right now and turn the two-month rail excursion into an unclouded four-person round trip home to CCHR, or mail the Seattle housing confirmation?",
-            "required_choices": [],
+            "required_choices": {},
             "options": [
                 {
                     "id": "olivia-refuses-npu-round-trip-2003",
@@ -3734,7 +3734,7 @@
             "kicker": "Story Crossroads \u2022 Saturday, October 11, 2003, 8:15 AM \u2014 The Grey Kitchen, Stella's House, Virginia Beach",
             "title": "Round Two in the Saturday Kitchen: Summon Grandpa Arthur & Evict Clarissa Before 9:00 AM, or Hold Back Again?",
             "prompt": "After watching Clarissa steal Leo's accessible front car seat, insult their home, block Leo from his MagnaByte Opus, and displace their sibling sanctuary under their own roof, Luna confronts Stella in the eight-fifteen grey kitchen trembling with incandescent hatred\u2014reminding Stella that Leo is inside their house right now and their joint-and-several plenary Guardianship and Conservatorship gives her every right to kick Clarissa out before nine o'clock. Does Stella listen to Luna and call Grandpa Arthur over right now, or disagree a second time?",
-            "required_choices": [],
+            "required_choices": {},
             "options": [
                 {
                     "id": "stella-kicks-clarissa-out-saturday-morning-2003",
@@ -3775,7 +3775,7 @@
             "kicker": "Story Crossroads \u2022 Saturday, October 11, 2003, 5:10 PM \u2014 Charlestowne Lakes South, Virginia Beach",
             "title": "Clarissa Grabs Leo's Forearms: Let Luna's Twice-Bottled Rage Explode ('GET OUT!'), or Freeze Until Tuesday?",
             "prompt": "After twice having her warnings overruled while Clarissa vetoed their waterfront walk, stalked Leo's call with Olivia, mocked their MagnaBytes, shrieked at their dot-matrix printer, demanded Stella's legal guardianship, and insulted Luna's Kaleidoscope Sun flute melody, Clarissa clamps both hands around Leo's forearms to yank him onto her lap. Does Luna's twice-bottled hatred detonate across the living room right now, or do both sisters freeze in dread of closed-door retaliation?",
-            "required_choices": [],
+            "required_choices": {},
             "options": [
                 {
                     "id": "luna-erupts-get-out-2003",
@@ -3926,7 +3926,7 @@
             "kicker": "Story Crossroads \u2022 Friday, November 21, 2003, 4:30 PM \u2014 Downtown Pathfinder Terminal, Nashville, TN",
             "title": "Ten Unguarded Minutes Beside the ADA TTY Payphone: Dial Zero for Stella or Stay Put by the Gate?",
             "prompt": "Thirty-two aching hours out of Norfolk, watching local Nashville commuters head home to lives that make sense crystallizes the truth in Leo's chest: this cross-country bus ride is completely wrong. When Clarissa disappears around the brick pillar toward the concourse food counter and leaves Leo twelve feet from a wheelchair-height public TTY keyboard payphone beside the glass dispatcher booth, does Leo use Stella's zero-collect drill right now, or stay frozen in his chair?",
-            "required_choices": [],
+            "required_choices": {},
             "options": [
                 {
                     "id": "nashville-tty-extraction-2003",
@@ -3967,7 +3967,7 @@
             "kicker": "Story Crossroads \u2022 Saturday, November 22, 2003, 1:45 PM \u2014 Interstate 70 Travel Plaza, Colby, KS",
             "title": "The Relief Driver's Quiet Question: Hand Over Stella's Guardianship Card or Stay Silent Into the Rockies?",
             "prompt": "While Clarissa stands thirty feet out in the dusty Kansas wind glaring back east in bitter resentment, the veteran westbound relief driver pauses beside Leo's wheelchair bay, sees his pale exhaustion, and offers twelve quiet minutes to step into the plaza office and place a phone call before closing the door for Denver. With Stella's laminated guardianship card in his jacket pocket, does Leo tap out a plea to go home right now, or stay silent?",
-            "required_choices": [],
+            "required_choices": {},
             "options": [
                 {
                     "id": "colby-plaza-rescue-2003",
@@ -4012,7 +4012,7 @@
             "entry_part": "e001/c001/p001.md",
             "entry_url": "/luna-leo/early-years/birthday-morning-and-the-grandparents-arrival/birthday-morning-and-the-grandparents-arrival-birthday-cake-and-sweet-memories-on-ludlow-road",
             "next_crossroads_id": "graduation-npu-decision-2003",
-            "required_choices": [],
+            "required_choices": {},
             "part_count": 52,
             "word_count": 92438,
             "reading_minutes": 370,
@@ -36699,5 +36699,5 @@
             ]
         }
     },
-    "content_revision": "cebbab35da05"
+    "content_revision": "dd470d7e9b74"
 }
