@@ -123,6 +123,63 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "autumn-winterization-craft-2000",
+            "trigger_part": "e002/c002/p001.md",
+            "kicker": "Story Crossroads • Sunday, October 8, 2000, 7:40 PM",
+            "title": "Three Weeks Before First Snow: How Do Luke, Tessa, and Sadie Winterize Cedar Run?",
+            "prompt": "One hundred and ten days past the back boundary wire—with their front wall packed six inches thick with dry golden tamarack needles, Pebble nested warm beside their indoor river-stone chimney, and all four hundred and twelve dollars still untouched—the white snowline has touched the high Kettle Crest and Cedar Run's pools have chilled to thirty-eight degrees. Which major late-October winterization craft do all six hands build before snow reaches the valley floor?",
+            "options": [
+                {
+                    "id": "hot-stone-cedar-bathhouse",
+                    "label": "The Hot-Stone Cedar Steam Alcove",
+                    "subtitle": "Frame and moss-chink a snug five-by-five split-cedar wash-and-steam room beside the water, carrying red-hot granite cobbles from the fire pit into a sunken stone cradle and ladling mint-and-cedar water for billowing eighty-eight-degree mountain steam.",
+                    "image": "/raggiesoft-books/images/scenes/cedar-run/paths/oct_2000_craft1_hot_stone_cedar_steam_alcove_exterior.jpg",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/hot-stone-cedar-bathhouse",
+                    "entry_part": "paths/hot-stone-cedar-bathhouse/e002/c003/p001.md",
+                    "rejoin_part": "e002/c004/p001.md",
+                    "forbidden_terms": [
+                        "indoor camp moccasins",
+                        "mattress case",
+                        "mountain drone dulcimer",
+                        "tamarack needles into the warm reddish-gold top"
+                    ]
+                },
+                {
+                    "id": "cedar-bark-winter-gear-and-loft",
+                    "label": "Beaten Cedar-Bark Thermal Gear, Pitch-Waxed Boots & Cattail-Down Loft",
+                    "subtitle": "Pound and card fibrous inner red-cedar bark into soft wool-warm vest liners, boot insoles, and camp moccasins, waterproof every leather boot seam with warmed pine resin and trout oil, and stuff a six-inch mattress tick with white cattail down.",
+                    "image": "/raggiesoft-books/images/scenes/cedar-run/paths/oct_2000_craft2_beaten_cedar_bark_wool_pitch_boots_cattail.jpg",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/cedar-bark-winter-gear-and-loft",
+                    "entry_part": "paths/cedar-bark-winter-gear-and-loft/e002/c003/p001.md",
+                    "rejoin_part": "e002/c004/p001.md",
+                    "forbidden_terms": [
+                        "steam washhouse",
+                        "sunken stone basin",
+                        "mountain drone dulcimer",
+                        "tamarack needles into the warm reddish-gold top"
+                    ]
+                },
+                {
+                    "id": "frost-harvest-and-cedar-dulcimer",
+                    "label": "The Frost-Sweetened Winter Larder & Carved Cedar Drone Dulcimer",
+                    "subtitle": "Put up twenty ruby rosehip-and-hazelnut winter cakes and cured October brook trout while shaving seasoned red-cedar heartwood and Grandpa Owen's spare bronze strings into a shimmering three-string mountain drone dulcimer tuned open D-A-D.",
+                    "image": "/raggiesoft-books/images/scenes/cedar-run/paths/oct_2000_craft3_frost_rosehip_larder_carved_cedar_dulcimer.jpg",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/frost-harvest-and-cedar-dulcimer",
+                    "entry_part": "paths/frost-harvest-and-cedar-dulcimer/e002/c003/p001.md",
+                    "rejoin_part": "e002/c004/p001.md",
+                    "forbidden_terms": [
+                        "steam washhouse",
+                        "sunken stone basin",
+                        "indoor camp moccasins",
+                        "mattress case"
+                    ]
+                }
+            ]
         }
     ]
 }
