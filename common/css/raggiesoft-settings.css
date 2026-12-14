@@ -169,6 +169,7 @@ rs-settings-panel *,
   width: 100%;
   max-width: 1080px;
   margin: 0 auto;
+  scroll-margin-top: 84px;
 }
 
 .rss-status-banner {
@@ -322,6 +323,50 @@ rs-settings-panel *,
 
 .rss-choice-grid-compact {
   grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+}
+
+/* Balanced 3x3 grid for the 9 RaggieSoft languages (zero orphan bottom row!) */
+.rss-lang-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (max-width: 780px) {
+  .rss-lang-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .rss-lang-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.rss-lang-label-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+.rss-flag-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 16px;
+  border-radius: 3px;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 1px rgba(148, 163, 184, 0.45);
+}
+
+.rss-flag-badge svg {
+  width: 24px;
+  height: 16px;
+  display: block;
 }
 
 .rss-choice-card {

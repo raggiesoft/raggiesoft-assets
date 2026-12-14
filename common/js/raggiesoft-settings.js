@@ -55,7 +55,7 @@
   var LOCALE_COOKIE_KEY = 'rs_valdaura_locale';
   var UI_SHELL_COOKIE_KEY = 'rs_ui_shell_prefs';
   var UI_SHELL_STORAGE_KEY = 'rs_ui_shell_prefs_v1';
-  var SETTINGS_CSS_URL = 'https://assets.raggiesoft.com/common/css/raggiesoft-settings.css?v=20261213a';
+  var SETTINGS_CSS_URL = 'https://assets.raggiesoft.com/common/css/raggiesoft-settings.css?v=20261213b';
 
   var VALID_LOCALES = ['en-us', 'x-valdauran', 'fr-ca', 'en-gb', 'en-ca', 'de', 'fr', 'cs', 'la'];
   var VALID_GENERAL_COLORS = ['auto', 'light', 'dark', 'sepia'];
@@ -187,6 +187,18 @@
   /* ------------------------------------------------------------------------
    * SECTION 3: 9-LANGUAGE CONSUMER DICTIONARY (ZERO JARGON!)
    * ------------------------------------------------------------------------ */
+  var FLAG_SVGS = {
+    'en-us': '<svg viewBox="0 0 36 24" width="24" height="16" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.8"/><circle cx="7.6" cy="2.6" r="0.8"/><circle cx="12.2" cy="2.6" r="0.8"/><circle cx="5.3" cy="6.4" r="0.8"/><circle cx="9.9" cy="6.4" r="0.8"/><circle cx="3" cy="10.2" r="0.8"/><circle cx="7.6" cy="10.2" r="0.8"/><circle cx="12.2" cy="10.2" r="0.8"/></g></svg>',
+    'x-valdauran': '<svg viewBox="0 0 36 24" width="24" height="16" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/></svg>',
+    'fr-ca': '<svg viewBox="0 0 36 24" width="24" height="16" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#003399"/><rect width="36" height="4" y="10" fill="#ffffff"/><rect width="4" height="24" x="16" fill="#ffffff"/><g fill="#ffffff"><circle cx="8" cy="5.5" r="1.8"/><circle cx="28" cy="5.5" r="1.8"/><circle cx="8" cy="18.5" r="1.8"/><circle cx="28" cy="18.5" r="1.8"/></g></svg>',
+    'en-gb': '<svg viewBox="0 0 36 24" width="24" height="16" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#012169"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#ffffff" stroke-width="4.5"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#c8102e" stroke-width="2.2"/><path d="M18,0 V24 M0,12 H36" stroke="#ffffff" stroke-width="7.5"/><path d="M18,0 V24 M0,12 H36" stroke="#c8102e" stroke-width="4.5"/></svg>',
+    'en-ca': '<svg viewBox="0 0 36 24" width="24" height="16" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><polygon points="18,5 20,10 23.5,10 20.8,13 22,17.5 18,15.2 14,17.5 15.2,13 12.5,10 16,10" fill="#d80621"/></svg>',
+    'de': '<svg viewBox="0 0 36 24" width="24" height="16" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#111111"/><rect width="36" height="8" y="8" fill="#dd0000"/><rect width="36" height="8" y="16" fill="#ffce00"/></svg>',
+    'fr': '<svg viewBox="0 0 36 24" width="24" height="16" aria-hidden="true" focusable="false"><rect width="12" height="24" x="0" fill="#002395"/><rect width="12" height="24" x="12" fill="#ffffff"/><rect width="12" height="24" x="24" fill="#ed2939"/></svg>',
+    'cs': '<svg viewBox="0 0 36 24" width="24" height="16" aria-hidden="true" focusable="false"><rect width="36" height="12" y="0" fill="#ffffff"/><rect width="36" height="12" y="12" fill="#d7141a"/><polygon points="0,0 18,12 0,24" fill="#11457e"/></svg>',
+    'la': '<svg viewBox="0 0 36 24" width="24" height="16" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#8b1a20"/><rect x="1.5" y="1.5" width="33" height="21" rx="1" fill="none" stroke="#e5b53a" stroke-width="1.4"/><text x="18" y="15.2" text-anchor="middle" fill="#f7d56e" font-family="Georgia,serif" font-size="8.4" font-weight="700">SPQR</text></svg>'
+  };
+
   var LOCALE_META = [
     { code: 'en-us', label: 'English (US)', sub: 'United States' },
     { code: 'x-valdauran', label: 'Valdauràn', sub: 'Republica de Valdaura' },
@@ -1448,18 +1460,22 @@
             '</button>';
         }
 
-        /* 2. Language Cards */
+        /* 2. Language Cards (3x3 balanced grid with decorative inline SVG flags) */
         var langCardsHtml = '';
         for (var li = 0; li < LOCALE_META.length; li++) {
           var lm = LOCALE_META[li];
           var isLangActive = p.general.locale === lm.code;
           var cardNoTrans = lm.code === 'x-valdauran' ? ' lang="x-valdauran" translate="no"' : '';
+          var flagHtml = FLAG_SVGS[lm.code] ? '<span class="rss-flag-badge" aria-hidden="true">' + FLAG_SVGS[lm.code] + '</span>' : '';
           langCardsHtml +=
             '<button type="button" class="rss-choice-card" data-rss-set-locale="' + lm.code + '" ' +
             'aria-pressed="' + (isLangActive ? 'true' : 'false') + '"' + cardNoTrans + '>' +
             '<div class="rss-choice-top">' +
-            '<span class="rss-choice-title">' + escapeHtml(lm.label) + '</span>' +
-            (isLangActive ? '<span class="rss-badge">' + escapeHtml(t.activeBadge) + '</span>' : '') +
+            '<span class="rss-lang-label-row">' +
+              flagHtml +
+              '<span class="rss-choice-title">' + escapeHtml(lm.label) + '</span>' +
+            '</span>' +
+            (isLangActive ? '<span class="rss-badge" style="flex-shrink:0;">' + escapeHtml(t.activeBadge) + '</span>' : '') +
             '</div>' +
             '<span class="rss-choice-sub">' + escapeHtml(lm.sub) + '</span>' +
             '</button>';
@@ -1584,7 +1600,7 @@
                       '<h2 class="rss-card-title">' + escapeHtml(t.general.title) + '</h2>' +
                       '<p class="rss-card-desc">' + escapeHtml(t.general.desc) + '</p>' +
                     '</div>' +
-                    '<div class="rss-choice-grid rss-choice-grid-compact">' + langCardsHtml + '</div>' +
+                    '<div class="rss-lang-grid">' + langCardsHtml + '</div>' +
                   '</div>' +
                   '<div class="rss-card">' +
                     '<div class="rss-card-header">' +

@@ -520,7 +520,7 @@
           window.RaggieSoftSettings.openModal();
         } else {
           var sEl = document.createElement('script');
-          sEl.src = 'https://assets.raggiesoft.com/common/js/raggiesoft-settings.js?v=20261213a';
+          sEl.src = 'https://assets.raggiesoft.com/common/js/raggiesoft-settings.js?v=20261213b';
           sEl.onload = function () {
             if (window.RaggieSoftSettings && typeof window.RaggieSoftSettings.openModal === 'function') {
               window.RaggieSoftSettings.openModal();
