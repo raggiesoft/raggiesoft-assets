@@ -594,6 +594,7 @@
 
     if (
       host === 'raggiesoft.com' ||
+      host === 'music.raggiesoft.com' ||
       host === 'settings.raggiesoft.com' ||
       host === 'valdaura.raggiesoft.com' ||
       host === 'pieralta.raggiesoft.com' ||
@@ -2246,8 +2247,12 @@
       '</ul>' +
       '<div class="rs-network-dropdown-divider" aria-hidden="true"></div>' +
       '<div class="rs-network-dropdown-header" aria-hidden="true">' + netUiText('portalsHeader') + '</div>' +
+      /* Quick-jump roster of 9-language portals synchronized via `rs_valdaura_locale`
+       * across `.raggiesoft.com` (including The Listening Room at `music.raggiesoft.com`,
+       * which switches UI chrome live across all 9 languages without interrupting audio). */
       '<ul style="list-style:none;margin:0;padding:0;">' +
       '<li><a href="' + hubDest + '" data-no-spa="true"><span aria-hidden="true">🌐</span><span>' + netPhrase('RaggieSoft Hub') + '</span></a></li>' +
+      '<li><a href="https://music.raggiesoft.com/" data-no-spa="true"><span aria-hidden="true">🎧</span><span>' + netPhrase('The Listening Room') + '</span></a></li>' +
       '<li><a href="https://settings.raggiesoft.com/" data-rs-open-settings="true" data-no-spa="true"><span aria-hidden="true">🎛️</span><span>' + netPhrase('RaggieSoft Settings') + '</span></a></li>' +
       '<li><a href="https://store.raggiesoft.com/" data-no-spa="true"><span aria-hidden="true">🛍️</span><span>' + netPhrase('RaggieSoft Store') + '</span></a></li>' +
       '<li><a href="' + valdauraDest + '" data-no-spa="true"><span aria-hidden="true">🏔️</span><span lang="x-valdauran" translate="no">Republica de Valdaura</span></a></li>' +
