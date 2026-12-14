@@ -343,9 +343,20 @@ async function navigateTo(url, pushState = true) {
                 }
             });
 
-            /* Update the browser tab's title and URL address bar (`history.pushState`). */
+            /* Update the browser tab's title and URL address bar (`history.pushState`).
+             * Use `response.url` (in case the server issued a locale redirect) and strip
+             * temporary `?lang=` / `?locale=` switch parameters so canonical URLs stay clean! */
             if (newTitle) document.title = newTitle;
-            if (pushState) window.history.pushState({ url: url }, newTitle, url);
+            let cleanHistoryUrl = response.url || url;
+            try {
+                const parsedFinal = new URL(cleanHistoryUrl, window.location.origin);
+                if (parsedFinal.searchParams.has('lang') || parsedFinal.searchParams.has('locale')) {
+                    parsedFinal.searchParams.delete('lang');
+                    parsedFinal.searchParams.delete('locale');
+                    cleanHistoryUrl = parsedFinal.pathname + parsedFinal.search + parsedFinal.hash;
+                }
+            } catch (eUrl) {}
+            if (pushState) window.history.pushState({ url: cleanHistoryUrl }, newTitle, cleanHistoryUrl);
 
             /* ================================================================
              * PHASE 4: SYNCHRONOUS REFLOW, ACCESSIBLE FOCUS & `elara:loaded`

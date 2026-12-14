@@ -141,9 +141,20 @@
     'la': { code: 'la', shortCode: 'LA', nativeName: 'Latina (Romana)', hubPrefix: '/la', portalPrefix: '/la', portalSynced: true }
   };
 
+  function purgeLegacySubdomainHostCookie() {
+    try {
+      var host = getCurrentHost();
+      if (/\.raggiesoft\.com$/.test(host)) {
+        document.cookie = VALDAURA_LOCALE_COOKIE_KEY + '=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
+        document.cookie = VALDAURA_LOCALE_COOKIE_KEY + '=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure';
+      }
+    } catch (e0) {}
+  }
+
   function persistNetworkLocalePreference(code) {
     var normalized = String(code || '').toLowerCase();
     if (!SYNCED_VALDAURA_LOCALES[normalized]) return;
+    purgeLegacySubdomainHostCookie();
     try { localStorage.setItem(VALDAURA_LOCALE_COOKIE_KEY, normalized); } catch (e) {}
     try {
       var host = getCurrentHost();
@@ -158,13 +169,21 @@
   /**
    * Reads, normalizes, and mirrors the visitor's active Valdaura-ecosystem language
    * across `document.cookie` (`Domain=.raggiesoft.com`) and `window.localStorage`.
+   *
+   * Priority Order (prevents stale `/<locale>` URL slugs from overwriting a newer
+   * network-wide `.raggiesoft.com` language choice):
+   *   1. Explicit `?lang=<code>` / `?locale=<code>` query parameter (intentional switch)
+   *   2. Shared `.raggiesoft.com` cookie (`rs_valdaura_locale`)
+   *   3. URL path prefix or `<html data-site-locale>` (first-time visitor initialization)
+   *   4. Per-origin `localStorage` fallback
    */
   function resolveAndMirrorSyncedLocale() {
+    purgeLegacySubdomainHostCookie();
     var host = getCurrentHost();
     var pathname = getCurrentPathname();
-    var detected = '';
+    var queryDetected = '';
+    var pathDetected = '';
 
-    /* 1. If currently on Hub, Valdaura, or Pieralta with an explicit `/<locale>` URL segment or `?lang=`, treat it as authoritative */
     if (
       host === 'raggiesoft.com' ||
       host === 'valdaura.raggiesoft.com' ||
@@ -174,35 +193,45 @@
         var qp = new URLSearchParams(window.location.search || '');
         var qLang = (qp.get('lang') || qp.get('locale') || '').toLowerCase();
         if (qLang && SYNCED_VALDAURA_LOCALES[qLang]) {
-          detected = qLang;
+          queryDetected = qLang;
         }
       } catch (e0) {}
-      if (!detected) {
-        var segMatch = pathname.match(/^\/([a-z]{2}(?:-[a-z]{2})?|x-valdauran)(?:\/|$)/i);
-        if (segMatch && SYNCED_VALDAURA_LOCALES[segMatch[1].toLowerCase()]) {
-          detected = segMatch[1].toLowerCase();
+
+      var segMatch = pathname.match(/^\/([a-z]{2}(?:-[a-z]{2})?|x-valdauran)(?:\/|$)/i);
+      if (segMatch && SYNCED_VALDAURA_LOCALES[segMatch[1].toLowerCase()]) {
+        pathDetected = segMatch[1].toLowerCase();
+      } else if (host === 'raggiesoft.com') {
+        var domSiteLoc = (document.documentElement.getAttribute('data-site-locale') || '').toLowerCase();
+        if (domSiteLoc && SYNCED_VALDAURA_LOCALES[domSiteLoc]) {
+          pathDetected = domSiteLoc;
         }
       }
     }
 
-    /* 2. Check shared `.raggiesoft.com` cookie (`rs_valdaura_locale`) */
+    /* Check shared `.raggiesoft.com` cookie (`rs_valdaura_locale`) */
     var cookieVal = '';
     try {
-      var cm = (document.cookie || '').match(/(?:^|;\s*)rs_valdaura_locale=([^;]+)/);
-      if (cm) {
-        var candidate = decodeURIComponent(cm[1]).toLowerCase();
-        if (SYNCED_VALDAURA_LOCALES[candidate]) cookieVal = candidate;
+      var parts = (document.cookie || '').split(';');
+      for (var i = 0; i < parts.length; i++) {
+        var kv = parts[i].trim();
+        if (kv.indexOf(VALDAURA_LOCALE_COOKIE_KEY + '=') === 0) {
+          var candidate = decodeURIComponent(kv.slice(VALDAURA_LOCALE_COOKIE_KEY.length + 1)).toLowerCase();
+          if (SYNCED_VALDAURA_LOCALES[candidate]) {
+            cookieVal = candidate;
+            break;
+          }
+        }
       }
     } catch (e) {}
 
-    /* 3. Check `localStorage['rs_valdaura_locale']` on the current origin */
+    /* Check `localStorage['rs_valdaura_locale']` on the current origin */
     var storageVal = '';
     try {
       var rawStored = (localStorage.getItem(VALDAURA_LOCALE_COOKIE_KEY) || '').toLowerCase();
       if (SYNCED_VALDAURA_LOCALES[rawStored]) storageVal = rawStored;
     } catch (e2) {}
 
-    var active = detected || cookieVal || storageVal;
+    var active = queryDetected || cookieVal || pathDetected || storageVal;
     if (!active || !SYNCED_VALDAURA_LOCALES[active]) return '';
 
     /* Mirror into both `localStorage` and `Domain=.raggiesoft.com` cookie if either side was missing/stale */
@@ -253,7 +282,7 @@
           return rawHref;
         }
         var hSub = stripKnownLocalePrefix(hp);
-        u.pathname = (spec.hubPrefix || '') + (hSub || '/');
+        u.pathname = spec.hubPrefix ? (spec.hubPrefix + hSub) : (hSub || '/');
         return u.toString();
       }
     } catch (e) {}
@@ -297,16 +326,14 @@
     var spec = SYNCED_VALDAURA_LOCALES[targetCode] || SYNCED_VALDAURA_LOCALES['en-us'];
     var baseSub = stripKnownLocalePrefix(currentPath);
     if (currentHost === 'raggiesoft.com') {
-      if (targetCode === 'en-us') {
-        return (baseSub || '/') + '?lang=en-us';
-      }
-      return spec.hubPrefix + baseSub;
+      var hubDest = spec.hubPrefix ? (spec.hubPrefix + baseSub) : (baseSub || '/');
+      return hubDest + '?lang=' + encodeURIComponent(targetCode);
     }
     if (currentHost === 'valdaura.raggiesoft.com' || currentHost === 'pieralta.raggiesoft.com') {
       if (!spec.portalSynced) {
-        return 'https://valdaura.raggiesoft.com/learn/lexicon';
+        return 'https://valdaura.raggiesoft.com/learn/lexicon?lang=' + encodeURIComponent(targetCode);
       }
-      return spec.portalPrefix + baseSub;
+      return (spec.portalPrefix + baseSub) + '?lang=' + encodeURIComponent(targetCode);
     }
     return '#rs-lang-' + targetCode;
   }
@@ -360,6 +387,16 @@
 
     document.addEventListener('click', handleSetLocaleClick, true);
     document.addEventListener('auxclick', handleSetLocaleClick, true);
+
+    /* Refresh the Network Bar language badge & cross-portal links on SPA swaps or tab focus */
+    document.addEventListener('elara:loaded', function () {
+      initRaggieSoftNetworkMenu();
+    });
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible') {
+        initRaggieSoftNetworkMenu();
+      }
+    });
 
     /* 2. Dynamic SPA hover link safeguard (`pointerover`) */
     document.addEventListener('pointerover', function (ev) {
