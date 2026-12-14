@@ -6,7 +6,7 @@
 * **ID3 / Vorbis Tagged Title:** Neon on the Huckleberry Trail (Live at the Crucible)
 * **Primary Artist:** The Stardust Engine
 * **Genre:** Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock
-* **Real-World DSP Release Date:** 2026-10-29
+* **Real-World DSP Release Date:** 2026-10-28
 * **Already got an ISRC code? (US ISRC Prefix QTAHP):** QTAHP2600057
 
 **DistroKid Store Selection Policy (EXCLUDE ANTI-AI STORES):**

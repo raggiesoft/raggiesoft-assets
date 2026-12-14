@@ -6,7 +6,7 @@
 * **ID3 / Vorbis Tagged Title:** Mayday: The Intercept (Live at the Crucible)
 * **Primary Artist:** The Stardust Engine
 * **Genre:** Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock
-* **Real-World DSP Release Date:** 2026-10-29
+* **Real-World DSP Release Date:** 2026-10-28
 * **Already got an ISRC code? (US ISRC Prefix QTAHP):** 
 
 **DistroKid Store Selection Policy (EXCLUDE ANTI-AI STORES):**

@@ -186,7 +186,7 @@ WIN! CPI!
 ***
 
 **LORE NOTE:**
-While standard Stardust Engine concerts open directly with **"The Stardust Engine"**, here at their alma mater it serves as the culminating third movement of the opening sequence—performed with all 300 members of the **CPI Marching Forgers** still on the stage! Harmonizing 300 collegiate brass instruments and sousaphones with Cassidy's iconic 1986 **"Stardust"** analog synthesizer leitmotif and locking the Kevlar snare battery to Ryan's **"Engine"** guitar and Tyler's gated drums, the performance brings the stadium to a fever pitch before the Marching Forgers march off through the field tunnel—convincing everyone in the building that their guest appearance for the night is over.
+While standard Stardust Engine concerts open directly with **"The Stardust Engine"**, here at their alma mater it serves as the culminating third movement of the opening sequence—performed with all 300 members of the **CPI Marching Forgers** still on the stage! Ever since December 12, 1985 in the Progress Street NE basement, the heart of the song has been Cassidy's chorus vocal call answered immediately by her synthesizer's staccato brass leitmotif response (*Ba-da-DA-da-DAAA!*). Every student in the **CPI Marching Forgers** knows what that leitmotif means to Cassidy—they know it is her pride and joy, and they know how it broke her heart when Apex Records muted her synthesizer response out of the chorus on 1990's *Live in Chicago*. Here inside **The Crucible** (`01:44–01:47`, `02:02–02:06`, `02:42–02:45`, `04:00–04:03`), when Cassidy belts *"We're burning on the fuel of a brand new light!"* and *"Turning our future on, shining so bright!"* and sends up her soaring vocal call, **the entire CPI Marching Forgers trumpet and horn section blasts that leitmotif response in thunderous unison with Cassidy's Vektron Z-1 synthesizer**—CPI promising Cassidy that they have her back for this song, and that her vocal call will never go unanswered again.
 
 **LYRICS:**
 
@@ -923,9 +923,7 @@ To open **Act III: *Cosmic Tidal Lock*** in astrophysical launch order (achievin
 
 [Live Stadium Crowd Hush]
 [Ambient Synth Drone & Haunting Woodwind Intro]
-[Operatic Female Vocalise]
-Ahhhh-ahhh-ahhhhhh...
-Oooooh-ahhhhh-ahhhhhh...
+[Cassidy Vocalizing]
 
 [16th-Note Synth Arpeggiator, Double-Kick Drums & Shred Guitar Duel]
 
@@ -988,29 +986,6 @@ The pressure builds, I'm pinned to the seat!
 My heart is pounding with the beat!
 The G-force pulling a heavy stone!
 The last chain breaks, I'm not alone!
-
-[Chorus]
-I'm climbing! Climbing!
-Past the point of no return!
-I'm flying! Flying!
-With the fire I let burn!
-Just a signal, a distant light!
-Burning through the endless night!
-Ad astra! (To the stars!)
-Ad astra!
-
-[Extended Guitar & Synth Arpeggio Duel]
-
-[Verse 2]
-The sky is tearing at the seams!
-Awake now from their broken dreams!
-The Stardust is just a trail of dust!
-The Stardust is the thing I trust!
-
-The clouds are falling far below!
-A place of pain I used to know!
-The blue gives way to endless black!
-There is no thought of turning back!
 
 [Chorus]
 I'm climbing! Climbing!

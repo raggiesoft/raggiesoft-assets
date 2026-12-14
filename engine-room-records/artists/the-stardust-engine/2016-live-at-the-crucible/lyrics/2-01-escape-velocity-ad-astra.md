@@ -7,9 +7,7 @@ To open **Act III: *Cosmic Tidal Lock*** in astrophysical launch order (achievin
 
 [Live Stadium Crowd Hush]
 [Ambient Synth Drone & Haunting Woodwind Intro]
-[Operatic Female Vocalise]
-Ahhhh-ahhh-ahhhhhh...
-Oooooh-ahhhhh-ahhhhhh...
+[Cassidy Vocalizing]
 
 [16th-Note Synth Arpeggiator, Double-Kick Drums & Shred Guitar Duel]
 
@@ -72,29 +70,6 @@ The pressure builds, I'm pinned to the seat!
 My heart is pounding with the beat!
 The G-force pulling a heavy stone!
 The last chain breaks, I'm not alone!
-
-[Chorus]
-I'm climbing! Climbing!
-Past the point of no return!
-I'm flying! Flying!
-With the fire I let burn!
-Just a signal, a distant light!
-Burning through the endless night!
-Ad astra! (To the stars!)
-Ad astra!
-
-[Extended Guitar & Synth Arpeggio Duel]
-
-[Verse 2]
-The sky is tearing at the seams!
-Awake now from their broken dreams!
-The Stardust is just a trail of dust!
-The Stardust is the thing I trust!
-
-The clouds are falling far below!
-A place of pain I used to know!
-The blue gives way to endless black!
-There is no thought of turning back!
 
 [Chorus]
 I'm climbing! Climbing!

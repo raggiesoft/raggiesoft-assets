@@ -1,10 +1,10 @@
 
 # Crimson Node - Master Discography & Lore
-Compiled on: 12-12-2026 10:09:06 PM
+Compiled on: 12-14-2026 02:20:30 PM
 
 # Crimson Node (2002)
 * **Narrative Era:** 2002
-* **Real-World DSP Release:** 2026-12-12
+* **Real-World DSP Release:** 2026-12-14
 
 ## The Flight Path
 ### Lore
