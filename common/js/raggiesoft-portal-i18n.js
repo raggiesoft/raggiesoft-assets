@@ -38,21 +38,26 @@
 (function () {
   'use strict';
 
-  // Enforce the Three-Tier Domain Charter: never run on en-US developer or B2B domains.
+  // Option 2 Network Language Policy:
+  // Every RaggieSoft property except the two *Keys to Pieralta* worldbuilding portals
+  // (`valdaura.raggiesoft.com` and `pieralta.raggiesoft.com`) operates strictly in `en-US`.
+  // Enforce `<html lang="en-US">`, clear any stale `notranslate` protection left over from
+  // earlier cookies, and exit immediately with zero DOM mutation overhead!
   var host = '';
   try {
-    host = String((window.location && window.location.hostname) || '').toLowerCase();
+    host = String((window.location && window.location.hostname) || '').toLowerCase().replace(/^www\./, '');
   } catch (e) {}
-  if (
-    host === 'raggiesoft.dev' ||
-    /\.raggiesoft\.dev$/.test(host) ||
-    host === 'michaelpragsdale.com' ||
-    /\.michaelpragsdale\.com$/.test(host) ||
-    host === 'raggiesoftstudio.com' ||
-    /\.raggiesoftstudio\.com$/.test(host)
-  ) {
+  if (host !== 'valdaura.raggiesoft.com' && host !== 'pieralta.raggiesoft.com') {
+    try {
+      if (document && document.documentElement) {
+        document.documentElement.setAttribute('lang', 'en-US');
+        document.documentElement.removeAttribute('translate');
+        document.documentElement.classList.remove('notranslate');
+      }
+    } catch (_e0) {}
     return;
   }
+  return;
 
   var SUPPORTED = {
     'en-us': 'en-US',

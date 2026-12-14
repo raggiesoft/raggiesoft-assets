@@ -301,17 +301,10 @@
   }
 
   function isEnglishOnlyHost() {
-    try {
-      if (typeof location === 'undefined' || !location.hostname) return false;
-      var h = String(location.hostname).toLowerCase();
-      return (
-        h === 'raggiesoft.dev' || h.slice(-15) === '.raggiesoft.dev' ||
-        h === 'michaelpragsdale.com' || h.slice(-21) === '.michaelpragsdale.com' ||
-        h === 'raggiesoftstudio.com' || h.slice(-21) === '.raggiesoftstudio.com'
-      );
-    } catch (_e) {
-      return false;
-    }
+    /* Option 2 Network Language Policy: all `<rs-ui-shell>` consumer and studio properties
+     * operate strictly in `en-US` (only `valdaura.` and `pieralta.` offer an opt-in in-universe
+     * `Valdauràn` toggle inside their own worldbuilding headers). */
+    return true;
   }
 
   function normalizeConsumerLocale(raw) {

@@ -57,7 +57,7 @@
   var UI_SHELL_STORAGE_KEY = 'rs_ui_shell_prefs_v1';
   var SETTINGS_CSS_URL = 'https://assets.raggiesoft.com/common/css/raggiesoft-settings.css?v=20261214a';
 
-  var VALID_LOCALES = ['en-us', 'x-valdauran', 'fr-ca', 'en-gb', 'en-ca', 'de', 'fr', 'cs', 'la'];
+  var VALID_LOCALES = ['en-us'];
   var VALID_GENERAL_COLORS = ['auto', 'light', 'dark', 'sepia'];
   var VALID_MOTION = ['auto', 'reduce'];
   var VALID_UI_MODES = ['workstation_classic', 'fluent_compact', 'tabbed_ribbon'];
@@ -223,7 +223,7 @@
       resetDone: 'All preferences have been restored to their defaults.',
       activeBadge: 'Active',
       tabs: {
-        general: 'Language & General',
+        general: 'General & Language',
         appearance: 'Appearance & Layout',
         books: 'Book Reader',
         music: 'The Listening Room',
@@ -231,9 +231,9 @@
         sync: 'Devices & Backup'
       },
       general: {
-        eyebrow: 'Network-Wide Language',
-        title: 'Choose Your Language',
-        desc: 'Your choice is remembered automatically across RaggieSoft Hub, Republica de Valdaura, Castèld de Pieralta, Store, and Settings — no account required.',
+        eyebrow: 'Language & Correspondence',
+        title: 'English (US) Across RaggieSoft',
+        desc: 'All RaggieSoft websites, desktop apps, and direct email correspondence operate in English (US). Readers exploring The Keys to Pieralta can toggle the constructed Valdauràn language directly on Republica de Valdaura and Castèld de Pieralta.',
         motionTitle: 'Animation & Motion Comfort',
         motionDesc: 'Choose gentle instant transitions if screen motion or sliding effects feel uncomfortable.',
         motionAuto: 'Follow Device Motion Setting (Default)',
@@ -1274,14 +1274,8 @@
   function harvestLegacyOriginKeys(base) {
     var p = normalizePreferences(base);
 
-    /* 1. Shared language cookie (`rs_valdaura_locale`) */
-    var locCookie = readCookieRaw(LOCALE_COOKIE_KEY).toLowerCase();
-    if (VALID_LOCALES.indexOf(locCookie) !== -1) {
-      p.general.locale = locCookie;
-    } else {
-      var locStored = (safeGetLocal(LOCALE_COOKIE_KEY) || '').toLowerCase();
-      if (VALID_LOCALES.indexOf(locStored) !== -1) p.general.locale = locStored;
-    }
+    /* 1. Retire any legacy shared `rs_valdaura_locale` cookie and lock UI chrome to `en-us` */
+    p.general.locale = 'en-us';
 
     /* 2. Switchable UI Shell (`rs_ui_shell_prefs`) */
     try {
@@ -1385,11 +1379,8 @@
       chosen = fromLocal;
     }
 
-    /* Always let `rs_valdaura_locale` cookie win for `general.locale` so the Network Bar flag stays 1:1 */
-    var activeLocCookie = readCookieRaw(LOCALE_COOKIE_KEY).toLowerCase();
-    if (VALID_LOCALES.indexOf(activeLocCookie) !== -1) {
-      chosen.general.locale = activeLocCookie;
-    }
+    /* Always enforce `en-us` for shared UI chrome across RaggieSoft properties */
+    chosen.general.locale = 'en-us';
 
     return normalizePreferences(chosen);
   }
@@ -1403,9 +1394,16 @@
     var p = normalizePreferences(prefs);
     var host = (typeof location !== 'undefined' && location.hostname) ? location.hostname.toLowerCase() : '';
 
-    /* 1. Language cookie */
-    writeParentDomainCookie(LOCALE_COOKIE_KEY, encodeURIComponent(p.general.locale));
-    safeSetLocal(LOCALE_COOKIE_KEY, p.general.locale);
+    /* 1. Expire any legacy `.raggiesoft.com` `rs_valdaura_locale` cookie so Valdauràn stays host-quarantined */
+    try {
+      if (typeof document !== 'undefined') {
+        document.cookie = LOCALE_COOKIE_KEY + '=; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
+        if (host === 'raggiesoft.com' || /\.raggiesoft\.com$/.test(host)) {
+          document.cookie = LOCALE_COOKIE_KEY + '=; Domain=.raggiesoft.com; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure';
+        }
+      }
+      if (typeof localStorage !== 'undefined') localStorage.removeItem(LOCALE_COOKIE_KEY);
+    } catch (_eLoc) {}
 
     /* 2. Switchable UI Shell */
     var existingShell = { schemaVersion: 2, suiteDefaultUiMode: 'workstation_classic', perToolOverrides: {} };
@@ -1846,26 +1844,36 @@
             '</button>';
         }
 
-        /* 2. Language Cards (3x3 balanced grid with decorative inline SVG flags) */
-        var langCardsHtml = '';
-        for (var li = 0; li < LOCALE_META.length; li++) {
-          var lm = LOCALE_META[li];
-          var isLangActive = p.general.locale === lm.code;
-          var cardNoTrans = lm.code === 'x-valdauran' ? ' lang="x-valdauran" translate="no"' : '';
-          var flagHtml = FLAG_SVGS[lm.code] ? '<span class="rss-flag-badge" aria-hidden="true">' + FLAG_SVGS[lm.code] + '</span>' : '';
-          langCardsHtml +=
-            '<button type="button" class="rss-choice-card" data-rss-set-locale="' + lm.code + '" ' +
-            'aria-pressed="' + (isLangActive ? 'true' : 'false') + '"' + cardNoTrans + '>' +
+        /* 2. English (US) Standard Card + Worldbuilding Valdauràn Lore Links */
+        var langCardsHtml =
+          '<div class="rss-choice-card" style="cursor:default;">' +
             '<div class="rss-choice-top">' +
-            '<span class="rss-lang-label-row">' +
-              flagHtml +
-              '<span class="rss-choice-title">' + escapeHtml(lm.label) + '</span>' +
-            '</span>' +
-            (isLangActive ? '<span class="rss-badge" style="flex-shrink:0;">' + escapeHtml(t.activeBadge) + '</span>' : '') +
+              '<span class="rss-lang-label-row">' +
+                '<span class="rss-flag-badge" aria-hidden="true">' + FLAG_SVGS['en-us'] + '</span>' +
+                '<span class="rss-choice-title">English (US)</span>' +
+              '</span>' +
+              '<span class="rss-badge" style="flex-shrink:0;">Active</span>' +
             '</div>' +
-            '<span class="rss-choice-sub">' + escapeHtml(trOpt(p.general.locale, lm.sub)) + '</span>' +
-            '</button>';
-        }
+            '<span class="rss-choice-sub">Standard interface language &amp; email support language across all RaggieSoft properties.</span>' +
+          '</div>' +
+          '<a href="https://valdaura.raggiesoft.com/" class="rss-choice-card" style="text-decoration:none;color:inherit;">' +
+            '<div class="rss-choice-top">' +
+              '<span class="rss-lang-label-row">' +
+                '<span class="rss-flag-badge" aria-hidden="true">' + FLAG_SVGS['x-valdauran'] + '</span>' +
+                '<span class="rss-choice-title" lang="x-valdauran" translate="no">Republica de Valdaura</span>' +
+              '</span>' +
+            '</div>' +
+            '<span class="rss-choice-sub">Explore the constructed Valdaur&agrave;n worldbuilding toggle &amp; lexicon.</span>' +
+          '</a>' +
+          '<a href="https://pieralta.raggiesoft.com/" class="rss-choice-card" style="text-decoration:none;color:inherit;">' +
+            '<div class="rss-choice-top">' +
+              '<span class="rss-lang-label-row">' +
+                '<span class="rss-flag-badge" aria-hidden="true">' + FLAG_SVGS['x-valdauran'] + '</span>' +
+                '<span class="rss-choice-title" lang="x-valdauran" translate="no">Cast&egrave;ld de Pieralta</span>' +
+              '</span>' +
+            '</div>' +
+            '<span class="rss-choice-sub">Visit the alpine sanctuary guide with optional Valdaur&agrave;n toggle.</span>' +
+          '</a>';
 
         /* 3. Overall Brightness Cards */
         var colorDefs = [
