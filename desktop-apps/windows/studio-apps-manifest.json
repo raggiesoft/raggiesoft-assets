@@ -1,5 +1,35 @@
 [
     {
+        "id":  "delivery-studio",
+        "innoAppId":  "{D9C0EF36-990C-519C-A9C7-D7E19FDD5627}",
+        "upgradeCode":  "{D9C0EF36-990C-519C-A9C7-D7E19FDD5627}",
+        "title":  "RaggieSoft Delivery Studio",
+        "imprint":  "RaggieSoft Studio",
+        "category":  "Apps",
+        "description":  "Unified Windows x64 \u0026 ARM64 MSI/MSM/MST/MSP packaging, ~450 KB .ico-only Stage 1 web bootstrappers, air-gapped OfflineDistribution=embedded bundles, 9-language .rslang setups, DVD launchpads, kiosks, and static-CDN app shelves.",
+        "latestVersion":  "0.1.0",
+        "exeName":  "DeliveryStudio.exe",
+        "defaultSubFolder":  "RaggieSoft\\RaggieSoft Studio\\Delivery Studio",
+        "installerFileName":  "raggiesoft-delivery-studio-v0.1.0-offline-setup.exe",
+        "installerDownloadUrl":  "https://assets.raggiesoft.com/desktop-apps/windows/apps/delivery-studio/releases/v0.1.0/raggiesoft-delivery-studio-v0.1.0-offline-setup.exe",
+        "sha256":  "c6a5cc70f6a0b486a9ba83dcd27e4d5d50126a16d934eb36b0abda9f4daf61ca",
+        "sizeBytes":  30593408,
+        "webBootstrapFileName":  "raggiesoft-delivery-studio-v0.1.0-web-setup.exe",
+        "webBootstrapUrl":  "https://assets.raggiesoft.com/desktop-apps/windows/apps/delivery-studio/releases/v0.1.0/raggiesoft-delivery-studio-v0.1.0-web-setup.exe",
+        "webBootstrapSha256":  "6df1084d0c0717a4be76e2ba57ff0e47472b33fb7be995b42531a52aea4c8304",
+        "webBootstrapSizeBytes":  460672,
+        "x64InstallerUrl":  "https://assets.raggiesoft.com/desktop-apps/windows/apps/delivery-studio/releases/v0.1.0/raggiesoft-delivery-studio-v0.1.0-x64-setup.exe",
+        "x64Sha256":  "33e423eade70dec883530d8bd93fb45aea5647a268a3fb5c79531b7871324831",
+        "x64SizeBytes":  15661952,
+        "arm64InstallerUrl":  "https://assets.raggiesoft.com/desktop-apps/windows/apps/delivery-studio/releases/v0.1.0/raggiesoft-delivery-studio-v0.1.0-arm64-setup.exe",
+        "arm64Sha256":  "bd6de3e1be0ba96b8409738adc995b3b4d1d1f18e678d5adfff01b17c29e1562",
+        "arm64SizeBytes":  15699840,
+        "webUrl":  "https://raggiesoftstudio.com/delivery-studio",
+        "patches":  [
+
+                    ]
+    },
+    {
         "id":  "msi-prism",
         "innoAppId":  "{3E94B7C2-84A1-4F6D-9B28-524147505249}",
         "upgradeCode":  "{3E94B7C2-84A1-4F6D-9B28-524147505249}",

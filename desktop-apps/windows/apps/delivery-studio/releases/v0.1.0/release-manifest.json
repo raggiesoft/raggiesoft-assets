@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raggiesoftstudio.com/schemas/v1/release-manifest.schema.json",
+  "schemaVersion": "1.0",
+  "generator": "RaggieSoft Delivery Studio (rsdeliver.exe 0.1.0)",
+  "productName": "RaggieSoft Delivery Studio",
+  "version": "0.1.0",
+  "fileVersion": "0.1.0",
+  "publisher": "RaggieSoft Studio",
+  "upgradeCode": "{D9C0EF36-990C-519C-A9C7-D7E19FDD5627}",
+  "stage2X64Url": "https://assets.raggiesoft.com/desktop-apps/windows/apps/delivery-studio/releases/v0.1.0/raggiesoft-delivery-studio-v0.1.0-x64-setup.exe",
+  "stage2X64Sha256": "33e423eade70dec883530d8bd93fb45aea5647a268a3fb5c79531b7871324831",
+  "stage2Arm64Url": "https://assets.raggiesoft.com/desktop-apps/windows/apps/delivery-studio/releases/v0.1.0/raggiesoft-delivery-studio-v0.1.0-arm64-setup.exe",
+  "stage2Arm64Sha256": "bd6de3e1be0ba96b8409738adc995b3b4d1d1f18e678d5adfff01b17c29e1562",
+  "stage2SetupUrl": "https://assets.raggiesoft.com/desktop-apps/windows/apps/delivery-studio/releases/v0.1.0/raggiesoft-delivery-studio-v0.1.0-x64-setup.exe",
+  "stage2SetupSha256": "33e423eade70dec883530d8bd93fb45aea5647a268a3fb5c79531b7871324831",
+  "stage2AssetsZipUrl": "",
+  "stage2AssetsZipSha256": "",
+  "downloadAssets": [],
+  "updateFeedUrl": "https://assets.raggiesoft.com/desktop-apps/windows/studio-apps-manifest.json",
+  "news": []
+}
