@@ -187,7 +187,8 @@
     if (
       host === 'raggiesoft.com' ||
       host === 'valdaura.raggiesoft.com' ||
-      host === 'pieralta.raggiesoft.com'
+      host === 'pieralta.raggiesoft.com' ||
+      host === 'store.raggiesoft.com'
     ) {
       try {
         var qp = new URLSearchParams(window.location.search || '');
@@ -342,6 +343,11 @@
         var chosen = (netBtn.getAttribute('data-rs-net-lang') || '').toLowerCase();
         if (!SYNCED_VALDAURA_LOCALES[chosen]) return;
         persistNetworkLocalePreference(chosen);
+        try {
+          window.dispatchEvent(
+            new CustomEvent('rs:locale-change', { detail: { locale: chosen } })
+          );
+        } catch (eCustom) {}
 
         var host = getCurrentHost();
         var isMultilingualHost =
@@ -1782,10 +1788,11 @@
       '<div class="rs-network-dropdown-header" aria-hidden="true">✦ Multilingual Portals</div>' +
       '<ul style="list-style:none;margin:0;padding:0;">' +
       '<li><a href="' + hubDest + '" data-no-spa="true"><span aria-hidden="true">🌐</span><span>RaggieSoft Hub (9 Languages)</span></a></li>' +
+      '<li><a href="https://store.raggiesoft.com?lang=' + encodeURIComponent(activeLocale) + '" data-no-spa="true"><span aria-hidden="true">🛍️</span><span>RaggieSoft Store (9 Languages)</span></a></li>' +
       '<li><a href="' + valdauraDest + '" data-no-spa="true"><span aria-hidden="true">🏔️</span><span lang="x-valdauran" translate="no">Republica de Valdaura</span></a></li>' +
       '<li><a href="' + pieraltaDest + '" data-no-spa="true"><span aria-hidden="true">🏰</span><span lang="x-valdauran" translate="no">Castèld de Pieralta</span></a></li>' +
       '</ul>' +
-      '<div class="rs-network-lang-note">Saved automatically across RaggieSoft Hub, Valdaura, and Castèld de Pieralta.</div>' +
+      '<div class="rs-network-lang-note">Saved automatically across RaggieSoft Hub, Store, Valdaura, and Castèld de Pieralta.</div>' +
       '</div>' +
       '</li>'
     );
