@@ -19,44 +19,59 @@
         {
           "start": "0:00",
           "kind": "image",
-          "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c009-p001-mother-grove-amphitheater.jpg",
-          "kicker": "Stardate 49603.5 / July 12, 2011 • The Mother-Grove Amphitheater",
-          "caption": "\"A single voice across the universe / We found the soul in the machine\" — Across twenty-two hours of Vespera Ring-Night, hundred-foot bio-silica fronds echo the band's 1986 theme back in Cosmic Tidal Lock resonance.",
-          "alt": "Natural tiered black-basalt Mother-Grove Amphitheater on Caelum-IV glowing under Vespera's planetary rings",
-          "bookSlug": "ad-astra",
-          "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-9-the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions-stardate-49603-5/the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions",
-          "ogHero": true,
-          "ogFocusY": 0.22
-        },
-        {
-          "start": "1:14",
-          "kind": "image",
-          "src": "/raggiesoft-books/images/scenes/ad-astra/e001-c003-p002-onboard-studio-jam.jpg",
-          "kicker": "Telemetry Locked • Re-Tracking the 1986 Anthem Free and Clear",
-          "caption": "\"The telemetry is locked in alignment tonight / In zero-G we're taking flight!\" — Recording inside The Fortress in Blacksburg with 100% family-owned masters, the band reclaims their debut anthem at 75% Cosmic Tidal Lock fidelity.",
-          "alt": "Ryan, Cassidy, Evan, and Tyler tracking together in warm cosmic studio light while Holly monitors the console",
-          "bookSlug": "ad-astra",
-          "bookUrl": "https://books.raggiesoft.com/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars/movement-iii-the-cosmos-zero-g-hugs-the-nebula-stream/part-2-days-2-3-in-the-continuum-pilot-shift-swaps-onboard-studio-jam-calibrating-to-0-88g"
-        },
-        {
-          "start": "2:34",
-          "kind": "image",
-          "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c004-p001-umbral-hush-ring-night.jpg",
-          "kicker": "Velvet Ring-Night • Zero Friction Overhead",
-          "caption": "\"Gliding through the velvet night!\" — Under golden-violet ringlight, the rushed tempos of commercial 1980s label pressure yield to breathable cosmic groove.",
-          "alt": "The five family members beneath Vespera's glowing planetary rings during Ring-Night on Caelum-IV",
-          "bookSlug": "ad-astra",
-          "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-4-the-48-hour-orbit-stardate-49601-5/the-48-hour-orbit-sun-cycle-ring-night-the-umbral-hush"
-        },
-        {
-          "start": "3:36",
-          "kind": "image",
-          "src": "/stardust-engine/images/band-members/family-portraits/artist-header.jpg",
-          "kicker": "Five Hearts, One Vault • The Engine Runs Forever",
-          "caption": "\"We are the cosmos, we are the fire / In the tidal lock tonight...\" — Ryan, Cassidy, and Holly rest together at the analog reels that now belong solely to their family.",
-          "alt": "Ryan, Cassidy, and Holly embracing warmly in maroon CPI Alumni tees beside open-reel analog tape decks inside Stardust Studios",
+          "motion": "pull-out",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-x2-draft2/x2-01-testbay-refined-hull.jpg",
+          "kicker": "Draft 2 Prototype X-2 Stardust • Fairing Over the Rivets",
+          "caption": "\"We were looking for a signal / A beacon in the endless black\" — Inside their Appalachian ridge test bay, raw riveted aluminum gives way to sleek two-tone titanium-and-slate panels and X-2's glowing cyan Mark I Harmonic Continuum nosecone ring.",
+          "alt": "Inside a subterranean Appalachian rock-and-steel aerospace test bay lit by cyan floor strips, youthful standing Ryan inspects a diagnostic cable connected to the glowing cyan nosecone ring of the sleek two-tone swept-wing X-2 Stardust prototype while Cassidy tunes a rolling rack of 1980s CRT frequency analyzers and modular synths, Holly checks her clipboard, and twins Evan and Tyler inspect orbital pressure gauges",
           "bookSlug": "stardust-engine",
-          "bookUrl": "https://books.raggiesoft.com/stardust-engine/book-7-the-nine-figure-refusal-the-jessica-miller-center-2018-2019/chapter-3-the-summit-the-retrofit-the-sting-operation-september-14-25-2018/the-summit-the-retrofit-the-sting-the-arts-sleeper-problem-september-14-27-2018"
+          "bookUrl": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-3-ignition-the-1-00-cross-license-the-apex-years-1986-1989/ignition-the-1-00-cross-license-the-apex-years-1986-1989"
+        },
+        {
+          "start": "1:02",
+          "kind": "image",
+          "motion": "climb",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-x2-draft2/x2-02-telemetry-alignment-bridge.jpg",
+          "kicker": "340 km Orbital Injection • \"The Telemetry Is Locked in Alignment Tonight\"",
+          "caption": "\"Calibrating a dream out of nothing ... Leaving terrestrial gravity for the infinite light!\" — Ryan advances the twin orbital throttles from X-2's center seat while Cassidy locks phase-aligned synthesizer waveforms at 340 km above Earth.",
+          "alt": "Three-quarter starboard-aft view inside the slate-gray X-2 Stardust flight bridge showing Ryan seated in the bolted center commander seat pushing the twin throttles forward, Cassidy patching synthesizer cables into a cyan sine-wave CRT console beside him, Holly checking her clipboard in the right foreground, and twins Tyler and Evan piloting ahead at 340.0 KM as cyan aurora ripples shimmer outside over Earth's blue horizon",
+          "bookSlug": "stardust-engine",
+          "bookUrl": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-3-ignition-the-1-00-cross-license-the-apex-years-1986-1989/ignition-the-1-00-cross-license-the-apex-years-1986-1989"
+        },
+        {
+          "start": "1:46",
+          "kind": "image",
+          "motion": "float",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-x2-draft2/x2-03-first-zero-g-cabin-test.jpg",
+          "kicker": "First 0.00G Weightless Cabin Test • \"In Zero-G We're Taking Flight!\"",
+          "caption": "\"We are The Stardust Engine! In zero-G we're taking flight! / Up in the sanctuary where the nebulae glow!\" — Unbuckling in true Earth orbit for the very first time, all five cousins float weightlessly across X-2's mid-deck cabin.",
+          "alt": "Inside the brushed-aluminum and slate orbital mid-deck cabin of X-2 Stardust in 0.00G weightlessness with Earth's blue crescent glowing outside the starboard viewport, Ryan and Cassidy float mid-air holding hands and beaming beside a drifting brass pencil and patch cable while Holly holds an overhead grab rail and twins Evan and Tyler float on the left with a drifting stainless-steel mug",
+          "bookSlug": "stardust-engine",
+          "bookUrl": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-3-ignition-the-1-00-cross-license-the-apex-years-1986-1989/ignition-the-1-00-cross-license-the-apex-years-1986-1989"
+        },
+        {
+          "start": "3:03",
+          "kind": "image",
+          "motion": "drift-up-right",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-x2-draft2/x2-04-cislunar-tidal-lock-orbit.jpg",
+          "ogHero": true,
+          "ogFocusY": 0.25,
+          "kicker": "Cislunar Tidal-Lock Equilibrium • \"Locked in the Tidal Rhythm of the Stars!\"",
+          "caption": "\"We are the cosmos, we are the fire / Taking this orbit higher and higher\" — Suspended in weightless equilibrium between the Moon and distant crescent Earth, X-2's cyan Harmonic Continuum ring pulses in phase with guitar and analog synth.",
+          "alt": "Sweeping widescreen deep-space photograph of the sleek two-tone titanium-and-charcoal swept-wing X-2 Stardust gliding in cislunar orbit with warm amber cockpit windows and concentric cyan Harmonic Continuum light ripples radiating from its nosecone between the cratered silver Moon, distant sapphire crescent Earth, and the Milky Way",
+          "bookSlug": "ad-astra",
+          "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-9-the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions-stardate-49603-5/the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions"
+        },
+        {
+          "start": "3:59",
+          "kind": "image",
+          "motion": "push-in",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-x2-draft2/x2-05-caelum-beacon-silo-handoff.jpg",
+          "kicker": "Distant Vespera Signal & Launch Silo Alpha • Ready for the Final Cruiser",
+          "caption": "\"In the tidal lock tonight... We are The Stardust Engine...\" — Back inside newly carved Subterranean Launch Silo Alpha beneath the Virginia stars, a deep-space beacon from Caelum-IV locks in—inspiring the final production U.S.S. Ad Astra.",
+          "alt": "Deep inside Subterranean Launch Silo Alpha beneath cracked-open overhead quarry blast doors and starry night sky, the freshly landed X-2 Stardust rests on hydraulic struts behind standing Ryan, Cassidy, Holly with her clipboard, and twins Evan and Tyler gathered around a rolling 1980s CRT telemetry cart angled toward Ryan and Cassidy's eyes alongside rolled blue final cruiser schematics",
+          "bookSlug": "ad-astra",
+          "bookUrl": "https://books.raggiesoft.com/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars/movement-i-the-cage-industrial-park-road-subterranean-silo-alpha/industrial-park-road-subterranean-silo-alpha"
         }
       ]
     },

@@ -1,6 +1,12 @@
 {
   "playlists": [
     {
+      "slug": "ad-astra-evolution",
+      "title": "From Blueprints to the Stars: The U.S.S. Ad Astra Story Cinema",
+      "manifest": "playlists/ad-astra-evolution/playlist.json",
+      "listeningRoomUrl": "https://music.raggiesoft.com/playlists/ad-astra-evolution"
+    },
+    {
       "slug": "john-and-erin",
       "title": "Before the Distance: The Story of John & Erin",
       "manifest": "playlists/john-and-erin/playlist.json",
@@ -14,4 +20,3 @@
     }
   ]
 }
-
