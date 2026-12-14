@@ -200,7 +200,7 @@
       var segMatch = pathname.match(/^\/([a-z]{2}(?:-[a-z]{2})?|x-valdauran)(?:\/|$)/i);
       if (segMatch && SYNCED_VALDAURA_LOCALES[segMatch[1].toLowerCase()]) {
         pathDetected = segMatch[1].toLowerCase();
-      } else if (host === 'raggiesoft.com') {
+      } else if (document.documentElement.getAttribute('data-is-root-default') !== 'true') {
         var domSiteLoc = (document.documentElement.getAttribute('data-site-locale') || '').toLowerCase();
         if (domSiteLoc && SYNCED_VALDAURA_LOCALES[domSiteLoc]) {
           pathDetected = domSiteLoc;
@@ -260,29 +260,18 @@
     return clean === '/' ? '' : clean;
   }
 
-  function rewriteMultilingualHref(rawHref, activeLocale) {
-    if (!rawHref || !activeLocale || !SYNCED_VALDAURA_LOCALES[activeLocale]) return rawHref;
-    var spec = SYNCED_VALDAURA_LOCALES[activeLocale];
+  function rewriteMultilingualHref(rawHref) {
+    if (!rawHref) return rawHref;
     try {
       var u = new URL(rawHref, window.location.origin);
       var h = u.hostname.toLowerCase().replace(/^www\./, '');
-      if (h === 'valdaura.raggiesoft.com' || h === 'pieralta.raggiesoft.com') {
-        if (!spec.portalSynced) return rawHref;
+      if (h === 'raggiesoft.com' || h === 'valdaura.raggiesoft.com' || h === 'pieralta.raggiesoft.com') {
         var p = u.pathname || '/';
-        if (p.indexOf('/api/') === 0 || p.indexOf('/assets/') === 0 || p === '/sw.js' || p === '/404.html') {
+        if (p.indexOf('/api/') === 0 || p.indexOf('/assets/') === 0 || p === '/sw.js' || p === '/404.html' || p === '/sitemap.xml' || p === '/robots.txt') {
           return rawHref;
         }
-        var sub = stripKnownLocalePrefix(p);
-        u.pathname = spec.portalPrefix + sub;
-        return u.toString();
-      }
-      if (h === 'raggiesoft.com') {
-        var hp = u.pathname || '/';
-        if (hp.indexOf('/assets/') === 0 || hp === '/sitemap.xml' || hp === '/robots.txt') {
-          return rawHref;
-        }
-        var hSub = stripKnownLocalePrefix(hp);
-        u.pathname = spec.hubPrefix ? (spec.hubPrefix + hSub) : (hSub || '/');
+        var cleanSub = stripKnownLocalePrefix(p);
+        u.pathname = cleanSub || '/';
         return u.toString();
       }
     } catch (e) {}
@@ -290,18 +279,12 @@
   }
 
   /**
-   * Rewrites cross-domain links to `raggiesoft.com`, `valdaura.raggiesoft.com`,
-   * and `pieralta.raggiesoft.com` across the ENTIRE document so hopping across
-   * ANY property in the RaggieSoft Network remembers your chosen language!
+   * Keeps all cross-domain links to `raggiesoft.com`, `valdaura.raggiesoft.com`,
+   * and `pieralta.raggiesoft.com` clean and slug-free (since PHP and Nginx resolve
+   * the active language directly from the shared `.raggiesoft.com` cookie!).
    */
   function syncValdauraCrossPortalLinks() {
-    var active = resolveAndMirrorSyncedLocale();
-    var host = getCurrentHost();
-    if (!active && (host === 'valdaura.raggiesoft.com' || host === 'pieralta.raggiesoft.com')) {
-      active = 'x-valdauran';
-    }
-    if (!active || !SYNCED_VALDAURA_LOCALES[active]) return;
-
+    resolveAndMirrorSyncedLocale();
     var links = document.querySelectorAll(
       'a[href^="https://raggiesoft.com"], a[href^="https://valdaura.raggiesoft.com"], a[href^="https://pieralta.raggiesoft.com"]'
     );
@@ -315,7 +298,7 @@
         continue;
       }
       var rawHref = a.getAttribute('href') || '';
-      var nextHref = rewriteMultilingualHref(rawHref, active);
+      var nextHref = rewriteMultilingualHref(rawHref);
       if (nextHref && nextHref !== rawHref) {
         a.setAttribute('href', nextHref);
       }
@@ -324,16 +307,15 @@
 
   function buildNetworkLocaleTargetHref(targetCode, currentHost, currentPath) {
     var spec = SYNCED_VALDAURA_LOCALES[targetCode] || SYNCED_VALDAURA_LOCALES['en-us'];
-    var baseSub = stripKnownLocalePrefix(currentPath);
+    var cleanBase = stripKnownLocalePrefix(currentPath) || '/';
     if (currentHost === 'raggiesoft.com') {
-      var hubDest = spec.hubPrefix ? (spec.hubPrefix + baseSub) : (baseSub || '/');
-      return hubDest + '?lang=' + encodeURIComponent(targetCode);
+      return cleanBase + '?lang=' + encodeURIComponent(targetCode);
     }
     if (currentHost === 'valdaura.raggiesoft.com' || currentHost === 'pieralta.raggiesoft.com') {
       if (!spec.portalSynced) {
         return 'https://valdaura.raggiesoft.com/learn/lexicon?lang=' + encodeURIComponent(targetCode);
       }
-      return (spec.portalPrefix + baseSub) + '?lang=' + encodeURIComponent(targetCode);
+      return cleanBase + '?lang=' + encodeURIComponent(targetCode);
     }
     return '#rs-lang-' + targetCode;
   }
