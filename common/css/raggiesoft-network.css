@@ -49,6 +49,83 @@
  */
 
 /* ==========================================================================
+   0A. Universal Keyboard Skip-Link Safety Net (WCAG 2.1 AA 2.4.1 / Section 508)
+   ==========================================================================
+   100-Level Accessibility Concept:
+     A "Skip to main content" link must be invisible during normal mouse/touch
+     browsing, yet pop immediately to the top-left corner of the viewport the
+     instant a keyboard or screen-reader user presses `Tab` as their first key.
+     Crucially, its `z-index` (`10000`) MUST sit higher than sticky site headers
+     (`1020`), `.rs-memoriam-bar` (`1054`), `.rs-network-bar` (`1055`), and full-page
+     loading overlays so keyboard focus is NEVER visually obscured (WCAG 2.4.11).
+   ========================================================================== */
+.rs-skip-link:not(:focus):not(:focus-visible) {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.rs-skip-link:focus,
+.rs-skip-link:focus-visible,
+a.visually-hidden-focusable:focus,
+a.visually-hidden-focusable:focus-visible {
+  position: fixed !important;
+  top: max(0.65rem, env(safe-area-inset-top, 0px)) !important;
+  left: max(0.65rem, env(safe-area-inset-left, 0px)) !important;
+  z-index: 10000 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 44px !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0.65rem 1.15rem !important;
+  overflow: visible !important;
+  clip: auto !important;
+  clip-path: none !important;
+  white-space: nowrap !important;
+  border-radius: 0.55rem !important;
+  background-color: #1e3a8a !important;
+  color: #ffffff !important;
+  border: 2px solid #bfdbfe !important;
+  outline: 3px solid #38bdf8 !important;
+  outline-offset: 2px !important;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-size: 0.92rem !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  box-shadow: 0 12px 30px rgba(2, 6, 23, 0.55) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rs-skip-link,
+  a.visually-hidden-focusable {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .rs-skip-link:focus,
+  .rs-skip-link:focus-visible,
+  a.visually-hidden-focusable:focus,
+  a.visually-hidden-focusable:focus-visible {
+    background-color: Canvas !important;
+    color: CanvasText !important;
+    border: 2px solid Highlight !important;
+    outline: 3px solid Highlight !important;
+  }
+}
+
+/* ==========================================================================
    0. "Second Star to the Right" Tribute Ribbon (`.rs-memoriam-bar`)
       Honoring Sir Patrick Stewart (July 13, 1940 – October 28, 2026)
       Active through 2026-11-28, returning for 24 hours on Oct 28, 2027
