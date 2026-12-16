@@ -77,8 +77,8 @@
       "stageShows": [
         {
           "id": "starfield-calibration",
-          "label": "2011 Starfield Calibration (Continuous Album Story)",
-          "shortLabel": "Starfield Calibration (5 Pages)",
+          "label": "2011 Starfield Calibration Edition",
+          "shortLabel": "Starfield Calibration",
           "description": "Part 1 of Starfield Calibration’s continuous deep-space voyage aboard U.S.S. Ad Astra (ERR-1996)—reclaiming the 1987 Apex video with Ryan in his wheelchair, prescription glasses back on, and Holly in command, flowing seamlessly into Track 2.",
           "media": [
             {
@@ -142,8 +142,8 @@
         },
         {
           "id": "ad-astra-draft-2",
-          "label": "U.S.S. Ad Astra: Draft 2 (X-2 Stardust)",
-          "shortLabel": "Draft 2: X-2 Stardust (9 Pages)",
+          "label": "U.S.S. Ad Astra: X-2 Orbital Prototype",
+          "shortLabel": "X-2 Orbital Prototype",
           "description": "Pre-1990 orbital and 0.00G calibration of two-tone swept-wing prototype X-2 Stardust (Chapter 3 of the U.S.S. Ad Astra Story Cinema Movie).",
           "media": [
             {
@@ -324,7 +324,8 @@
           "bookSlug": "ad-astra",
           "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-9-the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions-stardate-49603-5/the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions"
         }
-      ]
+      ],
+      "ogBadge": "STARFIELD CALIBRATION"
     },
     {
       "fileName": "1-03-plastic-sky",
