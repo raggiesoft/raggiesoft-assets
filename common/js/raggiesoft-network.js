@@ -111,48 +111,25 @@
   var VALDAURA_LOCALE_COOKIE_KEY = 'rs_valdaura_locale';
 
   /**
-   * Supported languages synchronized across the entire `.raggiesoft.com` network
-   * (`raggiesoft.com` Hub, `valdaura.raggiesoft.com`, `pieralta.raggiesoft.com`,
-   * and remembered across every RaggieSoft Network property via `rs_valdaura_locale`).
+   * RaggieSoft Network `en-US` Language Standard + Quarantined `Valdauràn` Lore (`GEMINI.md`):
+   *   - Every property across `raggiesoft.com`, `*.raggiesoft.com`, `raggiesoftstudio.com`,
+   *     `raggiesoft.dev`, and `michaelpragsdale.com` operates strictly in `en-US`.
+   *   - Only the two *Keys to Pieralta* worldbuilding portals (`valdaura.raggiesoft.com` and
+   *     `pieralta.raggiesoft.com`) expose an opt-in, host-scoped 2-way `English (US)` <-> `Valdauràn`
+   *     toggle (`rs_lore_valdauran`).
    */
   var NETWORK_FLAG_SVGS = {
     'en-us': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#ffffff"/><g fill="#b22234"><rect width="36" height="1.85" y="0"/><rect width="36" height="1.85" y="3.7"/><rect width="36" height="1.85" y="7.4"/><rect width="36" height="1.85" y="11.1"/><rect width="36" height="1.85" y="14.8"/><rect width="36" height="1.85" y="18.5"/><rect width="36" height="1.85" y="22.15"/></g><rect width="15.5" height="12.95" fill="#3c3b6e"/><g fill="#ffffff"><circle cx="3" cy="2.6" r="0.8"/><circle cx="7.6" cy="2.6" r="0.8"/><circle cx="12.2" cy="2.6" r="0.8"/><circle cx="5.3" cy="6.4" r="0.8"/><circle cx="9.9" cy="6.4" r="0.8"/><circle cx="3" cy="10.2" r="0.8"/><circle cx="7.6" cy="10.2" r="0.8"/><circle cx="12.2" cy="10.2" r="0.8"/></g></svg>',
-    'x-valdauran': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/></svg>',
-    /* Both `fr-ca` (Français (CA)) and `en-ca` (English (CA)) use the national Canadian Maple Leaf
-     * per ISO 3166-1 / BCP-47 (`-CA` = Canada), paired with visible `FR-CA` / `EN-CA` text labels
-     * so Francophones across Québec, Acadia (NB), Ontario, and all of Canada are represented cleanly. */
-    'fr-ca': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg>',
-    'en-gb': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#012169"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#ffffff" stroke-width="4.5"/><path d="M0,0 L36,24 M36,0 L0,24" stroke="#c8102e" stroke-width="2.2"/><path d="M18,0 V24 M0,12 H36" stroke="#ffffff" stroke-width="7.5"/><path d="M18,0 V24 M0,12 H36" stroke="#c8102e" stroke-width="4.5"/></svg>',
-    'en-ca': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="9" height="24" x="0" fill="#d80621"/><rect width="18" height="24" x="9" fill="#ffffff"/><rect width="9" height="24" x="27" fill="#d80621"/><path d="M18,4.5 L19.4,8.2 L21.4,7.5 L20.5,10.6 L23.5,10.2 L22.6,12 L24.2,13.2 L20.4,14.5 L21,16.2 L18.5,15.8 L18.5,19.5 H17.5 V15.8 L15,16.2 L15.6,14.5 L11.8,13.2 L13.4,12 L12.5,10.2 L15.5,10.6 L14.6,7.5 L16.6,8.2 Z" fill="#d80621"/></svg>',
-    'de': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#111111"/><rect width="36" height="8" y="8" fill="#dd0000"/><rect width="36" height="8" y="16" fill="#ffce00"/></svg>',
-    'fr': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="12" height="24" x="0" fill="#002395"/><rect width="12" height="24" x="12" fill="#ffffff"/><rect width="12" height="24" x="24" fill="#ed2939"/></svg>',
-    'cs': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="12" y="0" fill="#ffffff"/><rect width="36" height="12" y="12" fill="#d7141a"/><polygon points="0,0 18,12 0,24" fill="#11457e"/></svg>',
-    'la': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="24" fill="#8b1a20"/><rect x="1.5" y="1.5" width="33" height="21" rx="1" fill="none" stroke="#e5b53a" stroke-width="1.4"/><text x="18" y="15.2" text-anchor="middle" fill="#f7d56e" font-family="Georgia,serif" font-size="8.4" font-weight="700">SPQR</text></svg>'
+    'x-valdauran': '<svg class="rs-net-flag-svg" viewBox="0 0 36 24" width="18" height="12" aria-hidden="true" focusable="false"><rect width="36" height="8" y="0" fill="#1d4f91"/><rect width="36" height="8" y="8" fill="#f0b429"/><rect width="36" height="8" y="16" fill="#b81d2a"/><path d="M14,8.5 H22 V13 C22,15.5 18,17.2 18,17.2 C18,17.2 14,15.5 14,13 Z" fill="#163c70" stroke="#ffffff" stroke-width="0.9"/><polygon points="15,13.2 16.8,10 18,12 19.3,9.8 21,13.2" fill="#ffffff"/></svg>'
   };
 
-  var NETWORK_LOCALE_ORDER = ['en-us', 'x-valdauran', 'fr-ca', 'en-gb', 'en-ca', 'de', 'fr', 'cs', 'la'];
+  var NETWORK_LOCALE_ORDER = ['en-us', 'x-valdauran'];
 
   var SYNCED_VALDAURA_LOCALES = {
     'en-us': { code: 'en-us', shortCode: 'EN-US', nativeName: 'English (US)', htmlLang: 'en-US', hubPrefix: '', portalPrefix: '/en-us', portalSynced: true },
-    'x-valdauran': { code: 'x-valdauran', shortCode: 'VA', nativeName: 'Valdauràn', htmlLang: 'x-valdauran', hubPrefix: '/x-valdauran', portalPrefix: '/x-valdauran', portalSynced: true, suppressTranslate: true },
-    'fr-ca': { code: 'fr-ca', shortCode: 'FR-CA', nativeName: 'Français (CA)', htmlLang: 'fr-CA', hubPrefix: '/fr-ca', portalPrefix: '/fr-ca', portalSynced: true },
-    'en-gb': { code: 'en-gb', shortCode: 'EN-GB', nativeName: 'English (UK)', htmlLang: 'en-GB', hubPrefix: '/en-gb', portalPrefix: '/en-gb', portalSynced: true },
-    'en-ca': { code: 'en-ca', shortCode: 'EN-CA', nativeName: 'English (CA)', htmlLang: 'en-CA', hubPrefix: '/en-ca', portalPrefix: '/en-ca', portalSynced: true },
-    'de': { code: 'de', shortCode: 'DE', nativeName: 'Deutsch', htmlLang: 'de-DE', hubPrefix: '/de', portalPrefix: '/de', portalSynced: true },
-    'fr': { code: 'fr', shortCode: 'FR', nativeName: 'Français', htmlLang: 'fr-FR', hubPrefix: '/fr', portalPrefix: '/fr', portalSynced: true },
-    'cs': { code: 'cs', shortCode: 'CS', nativeName: 'Čeština', htmlLang: 'cs-CZ', hubPrefix: '/cs', portalPrefix: '', portalSynced: false },
-    'la': { code: 'la', shortCode: 'LA', nativeName: 'Latina (Romana)', htmlLang: 'la', hubPrefix: '/la', portalPrefix: '/la', portalSynced: true }
+    'x-valdauran': { code: 'x-valdauran', shortCode: 'VA', nativeName: 'Valdauràn', htmlLang: 'x-valdauran', hubPrefix: '/x-valdauran', portalPrefix: '/x-valdauran', portalSynced: true, suppressTranslate: true }
   };
 
-  /**
-   * Domain-Scope Guardrail (Option 2 — English (US) Network Standard + Quarantined Valdauràn Lore):
-   *   - Every property across `raggiesoft.com`, `*.raggiesoft.com`, `raggiesoftstudio.com`,
-   *     `raggiesoft.dev`, and `michaelpragsdale.com` renders its shared network bar, UI chrome,
-   *     and customer correspondence strictly in `en-US` (zero global 9-flag language picker).
-   *   - Only the two *Keys to Pieralta* worldbuilding portals (`valdaura.raggiesoft.com` and
-   *     `pieralta.raggiesoft.com`) expose an opt-in, host-scoped 2-way `English (US)` <-> `Valdauràn`
-   *     lore toggle inside their own site headers (`rs_lore_valdauran`, never on `.raggiesoft.com`).
-   */
   function isValdauraLorePortalHost(host) {
     var h = String(host || '').toLowerCase().replace(/^www\./, '');
     return h === 'valdaura.raggiesoft.com' || h === 'pieralta.raggiesoft.com';
@@ -163,8 +140,8 @@
   }
 
   /**
-   * 9-Language Dictionary for the Shared `.rs-network-bar`, Mobile Ecosystem Drawer,
-   * Seasonal Holiday Ribbon, and Sir Patrick Stewart Remembrance Ribbon across `*.raggiesoft.com`.
+   * `en-US` + Quarantined `x-valdauran` Dictionary for the Shared `.rs-network-bar`,
+   * Mobile Ecosystem Drawer, Seasonal Holiday Ribbon, and Remembrance Ribbon.
    */
   var NETWORK_BAR_I18N = {
     'en-us': {
@@ -172,11 +149,7 @@
       hub: 'Hub', updates: 'Updates', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
       oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Corporate', products: 'Products',
       directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', settings: 'Settings', tribute: 'Tribute',
-      langHeader: '✦ Network Language (Remembered Everywhere)',
-      portalsHeader: '✦ Multilingual Portals',
-      langNote: 'Saved automatically across RaggieSoft.com and *.raggiesoft.com.',
       mobSwitchTitle: '✦ Switch RaggieSoft Property',
-      mobLangPrefix: 'Network Language',
       holidayTitle: 'Happy Holidays from RaggieSoft',
       holidayMsg: 'Wishing you and your family a warm, peaceful holiday season and a wonderful New Year.',
       holidayStoreMsg: 'Wishing you a warm holiday season — Quantum OS 98 Holiday Desktop Edition is active below.',
@@ -189,136 +162,13 @@
       hub: 'Portàl', updates: 'Novèlas', beyond: 'Grànd Al-Delà', jessica: 'Jessica', nebulae: 'Nebulae',
       oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Ostàl', products: 'Prodùits',
       directory: 'Directòri', portfolio: 'Portafòli', governance: 'Governànza', settings: 'Preferèncias', tribute: 'Omenàtge',
-      langHeader: '✦ Lèngua de la Rèt (Memorizada Partòt)',
-      portalsHeader: '✦ Portàls Multilèngues',
-      langNote: 'Gardàt automaticamènt sus RaggieSoft.com e *.raggiesoft.com.',
       mobSwitchTitle: '✦ Cambiàr de Portàl RaggieSoft',
-      mobLangPrefix: 'Lèngua de la Rèt',
       holidayTitle: 'Bònas Fèstas de RaggieSoft',
       holidayMsg: 'Vos desiram a vos e a vòstra familha una sasòn de fèstas doza e pacifica e un bèl Àn Nòu.',
       holidayStoreMsg: 'Vos desiram de bònas fèstas — l’ediziòn d’ivèrn Quantum OS 98 es activa çai-jos.',
       memRemember: 'En Memòria de Sir Patrick Stewart (1940–2026)',
       memInitial: 'In Memoriam: Sir Patrick Stewart (1940–2026)',
       memCta: 'Legìr l’Omenàtge', memReading: 'Omenàtge del Creatòr'
-    },
-    'fr-ca': {
-      netLabel: '+ RÉSEAU RAGGIESOFT :',
-      hub: 'Accueil', updates: 'Nouvelles', beyond: 'Grand Au-Delà', jessica: 'Jessica', nebulae: 'Nebulae',
-      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Maison', products: 'Produits',
-      directory: 'Répertoire', portfolio: 'Portfolio', governance: 'Gouvernance', settings: 'Paramètres', tribute: 'Hommage',
-      langHeader: '✦ Langue du réseau (mémorisée partout)',
-      portalsHeader: '✦ Portails multilingues',
-      langNote: 'Mémorisée automatiquement sur RaggieSoft.com et *.raggiesoft.com.',
-      mobSwitchTitle: '✦ Changer d’espace RaggieSoft',
-      mobLangPrefix: 'Langue du réseau',
-      holidayTitle: 'Joyeuses Fêtes de la part de RaggieSoft',
-      holidayMsg: 'Nous vous souhaitons, à vous et à votre famille, un temps des Fêtes chaleureux et paisible ainsi qu’une merveilleuse nouvelle année.',
-      holidayStoreMsg: 'Joyeux temps des Fêtes — l’édition hivernale Quantum OS 98 est active ci-dessous.',
-      memRemember: 'À la mémoire de Sir Patrick Stewart (1940–2026)',
-      memInitial: 'In Memoriam : Sir Patrick Stewart (1940–2026)',
-      memCta: 'Lire l’hommage', memReading: 'Lecture de l’hommage'
-    },
-    'en-gb': {
-      netLabel: '+ RAGGIESOFT NETWORK:',
-      hub: 'Hub', updates: 'Updates', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
-      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Corporate', products: 'Products',
-      directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', settings: 'Settings', tribute: 'Tribute',
-      langHeader: '✦ Network Language (Remembered Everywhere)',
-      portalsHeader: '✦ Multilingual Portals',
-      langNote: 'Saved automatically across RaggieSoft.com and *.raggiesoft.com.',
-      mobSwitchTitle: '✦ Switch RaggieSoft Property',
-      mobLangPrefix: 'Network Language',
-      holidayTitle: 'Happy Holidays from RaggieSoft',
-      holidayMsg: 'Wishing you and your family a warm, peaceful festive season and a wonderful New Year.',
-      holidayStoreMsg: 'Wishing you a warm festive season — Quantum OS 98 Holiday Desktop Edition is active below.',
-      memRemember: 'Remembering Sir Patrick Stewart (1940–2026)',
-      memInitial: 'In Memoriam: Sir Patrick Stewart (1940–2026)',
-      memCta: 'Read Creator’s Tribute', memReading: 'Reading Creator’s Tribute'
-    },
-    'en-ca': {
-      netLabel: '+ RAGGIESOFT NETWORK:',
-      hub: 'Hub', updates: 'Updates', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
-      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Corporate', products: 'Products',
-      directory: 'Directory', portfolio: 'Portfolio', governance: 'Governance', settings: 'Settings', tribute: 'Tribute',
-      langHeader: '✦ Network Language (Remembered Everywhere)',
-      portalsHeader: '✦ Multilingual Portals',
-      langNote: 'Saved automatically across RaggieSoft.com and *.raggiesoft.com.',
-      mobSwitchTitle: '✦ Switch RaggieSoft Property',
-      mobLangPrefix: 'Network Language',
-      holidayTitle: 'Happy Holidays from RaggieSoft',
-      holidayMsg: 'Wishing you and your family a warm, peaceful holiday season and a wonderful New Year.',
-      holidayStoreMsg: 'Wishing you a warm holiday season — Quantum OS 98 Holiday Desktop Edition is active below.',
-      memRemember: 'Remembering Sir Patrick Stewart (1940–2026)',
-      memInitial: 'In Memoriam: Sir Patrick Stewart (1940–2026)',
-      memCta: 'Read Creator’s Tribute', memReading: 'Reading Creator’s Tribute'
-    },
-    'de': {
-      netLabel: '+ RAGGIESOFT-NETZWERK:',
-      hub: 'Portal', updates: 'Neuigkeiten', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
-      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Unternehmen', products: 'Produkte',
-      directory: 'Verzeichnis', portfolio: 'Portfolio', governance: 'Richtlinien', settings: 'Einstellungen', tribute: 'Würdigung',
-      langHeader: '✦ Netzwerksprache (überall gespeichert)',
-      portalsHeader: '✦ Mehrsprachige Portale',
-      langNote: 'Automatisch auf RaggieSoft.com und *.raggiesoft.com gespeichert.',
-      mobSwitchTitle: '✦ RaggieSoft-Bereich wechseln',
-      mobLangPrefix: 'Netzwerksprache',
-      holidayTitle: 'Frohe Feiertage von RaggieSoft',
-      holidayMsg: 'Wir wünschen Ihnen und Ihrer Familie eine warme, friedliche Weihnachtszeit und ein wunderbares neues Jahr.',
-      holidayStoreMsg: 'Frohe Feiertage — die Quantum OS 98 Winter-Edition ist unten aktiv.',
-      memRemember: 'In Erinnerung an Sir Patrick Stewart (1940–2026)',
-      memInitial: 'In Memoriam: Sir Patrick Stewart (1940–2026)',
-      memCta: 'Würdigung lesen', memReading: 'Würdigung wird gelesen'
-    },
-    'fr': {
-      netLabel: '+ RÉSEAU RAGGIESOFT :',
-      hub: 'Accueil', updates: 'Actualités', beyond: 'Grand Au-Delà', jessica: 'Jessica', nebulae: 'Nebulae',
-      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Maison', products: 'Produits',
-      directory: 'Annuaire', portfolio: 'Portfolio', governance: 'Gouvernance', settings: 'Paramètres', tribute: 'Hommage',
-      langHeader: '✦ Langue du réseau (mémorisée partout)',
-      portalsHeader: '✦ Portails multilingues',
-      langNote: 'Mémorisée automatiquement sur RaggieSoft.com et *.raggiesoft.com.',
-      mobSwitchTitle: '✦ Changer d’espace RaggieSoft',
-      mobLangPrefix: 'Langue du réseau',
-      holidayTitle: 'Joyeuses Fêtes de la part de RaggieSoft',
-      holidayMsg: 'Nous vous souhaitons, à vous et à vos proches, de chaleureuses et paisibles fêtes de fin d’année ainsi qu’une belle nouvelle année.',
-      holidayStoreMsg: 'Belles fêtes de fin d’année — l’édition hivernale Quantum OS 98 est active ci-dessous.',
-      memRemember: 'En mémoire de Sir Patrick Stewart (1940–2026)',
-      memInitial: 'In Memoriam : Sir Patrick Stewart (1940–2026)',
-      memCta: 'Lire l’hommage', memReading: 'Lecture de l’hommage'
-    },
-    'cs': {
-      netLabel: '+ SÍŤ RAGGIESOFT:',
-      hub: 'Portál', updates: 'Novinky', beyond: 'Great Beyond', jessica: 'Jessica', nebulae: 'Nebulae',
-      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Společnost', products: 'Produkty',
-      directory: 'Rozcestník', portfolio: 'Portfolio', governance: 'Zásady', settings: 'Nastavení', tribute: 'Pocta',
-      langHeader: '✦ Jazyk sítě (zapamatován všude)',
-      portalsHeader: '✦ Vícejazyčné portály',
-      langNote: 'Automaticky uloženo napříč RaggieSoft.com a *.raggiesoft.com.',
-      mobSwitchTitle: '✦ Přepnout web RaggieSoft',
-      mobLangPrefix: 'Jazyk sítě',
-      holidayTitle: 'Krásné svátky přeje RaggieSoft',
-      holidayMsg: 'Přejeme vám i vaší rodině klidné, hřejivé sváteční dny a šťastný nový rok.',
-      holidayStoreMsg: 'Krásné svátky — zimní edice Quantum OS 98 je aktivní níže.',
-      memRemember: 'Vzpomínka na Sira Patricka Stewarta (1940–2026)',
-      memInitial: 'In Memoriam: Sir Patrick Stewart (1940–2026)',
-      memCta: 'Číst poctu autora', memReading: 'Čtení pocty autora'
-    },
-    'la': {
-      netLabel: '+ RETE RAGGIESOFT:',
-      hub: 'Vestibulum', updates: 'Nuntii', beyond: 'Ultra Magnum', jessica: 'Jessica', nebulae: 'Nebulae',
-      oceanView: 'Ocean View', engineRoom: 'Engine Room', corporate: 'Domus', products: 'Opera',
-      directory: 'Index', portfolio: 'Tabularium', governance: 'Leges', settings: 'Temperamenta', tribute: 'Memoria',
-      langHeader: '✦ Lingua Retis (Ubique Servata)',
-      portalsHeader: '✦ Portae Multilingues',
-      langNote: 'Sponte servatur per RaggieSoft.com et *.raggiesoft.com.',
-      mobSwitchTitle: '✦ Muta Sedem RaggieSoft',
-      mobLangPrefix: 'Lingua Retis',
-      holidayTitle: 'Fausta Festa ex RaggieSoft',
-      holidayMsg: 'Tibi familiaeque tuae placidum ac felix tempus festum novumque annum faustum optamus.',
-      holidayStoreMsg: 'Fausta festa — editio hiemalis Quantum OS 98 infra viget.',
-      memRemember: 'In Memoriam Equitis Patricii Stewart (1940–2026)',
-      memInitial: 'In Memoriam: Eques Patricius Stewart (1940–2026)',
-      memCta: 'Lege Laudationem', memReading: 'Laudatio Auctoris'
     }
   };
 
@@ -330,9 +180,8 @@
   }
 
   /**
-   * 9-Language Phrase Table for Dropdown Sub-Items & Mobile Grid Labels in `.rs-network-bar`
-   * (Proper brand titles like `Ocean View Archives`, `Engine Room Records`, `Republica de Valdaura`,
-   * and band names stay in their canonical titles while descriptive UI labels localize cleanly).
+   * Quarantined `x-valdauran` Phrase Table for `.rs-network-bar` when rendered on
+   * `valdaura.raggiesoft.com` or `pieralta.raggiesoft.com` in Valdauràn mode.
    */
   var NETWORK_SUBMENU_PHRASES = {
     'x-valdauran': {
@@ -369,181 +218,6 @@
       'Desktop Launcher': 'Lançador d’Aplicacions',
       'Global Directory': 'Directòri Global',
       'Studio Updates': 'Novèlas de Vaeloria'
-    },
-    'fr-ca': {
-      'Ocean View Archives Hub': 'Accueil Ocean View Archives',
-      'Backstage &amp; Bonus Features': 'Backstage et suppléments',
-      '✦ Flagship Literary Universes': '✦ Univers littéraires phares',
-      'Contemporary Fiction (Library)': 'Romans contemporains (Bibliothèque)',
-      'RaggieSoft Lore Encyclopedia': 'Encyclopédie narrative RaggieSoft',
-      'Engine Room Records Hub': 'Accueil Engine Room Records',
-      'All Artists Directory (7)': 'Répertoire des artistes (7)',
-      '✦ Band Roster (A–Z)': '✦ Groupes et artistes (A–Z)',
-      'Engineering Portfolio (Michael P. Ragsdale)': 'Portfolio d’ingénierie (Michael P. Ragsdale)',
-      'Open-Source &amp; AI Hub (raggiesoft.dev)': 'Code libre et IA (raggiesoft.dev)',
-      'Download Resume (PDF)': 'Télécharger le CV (PDF)',
-      'Resume (PDF)': 'CV (PDF)',
-      'CI/CD &amp; Build Suite Overview': 'Aperçu des outils de déploiement',
-      '✦ Build &amp; Deployment Scripts': '✦ Scripts de compilation',
-      'Everyday Reading, Music &amp; Games': 'Lecture, musique et jeux au quotidien',
-      'Developer, Compliance &amp; Creator Suite': 'Suite pour développeurs et créateurs',
-      '✦ RaggieSoft Governance': '✦ Gouvernance RaggieSoft',
-      '✦ Licensing &amp; Trust': '✦ Licences et confiance',
-      'Privacy Policy': 'Politique de confidentialité',
-      'Terms of Service': 'Conditions d’utilisation',
-      'AI & Creative Process': 'IA et démarche créative',
-      'AI & Process': 'IA et création',
-      'Master & Commercial Licensing': 'Licences et droits commerciaux',
-      'Careers & Scam Alert': 'Carrières et alerte aux fraudes',
-      'Contact RaggieSoft': 'Contacter RaggieSoft',
-      'Contact': 'Contact',
-      'RaggieSoft Hub': 'Accueil RaggieSoft',
-      'RaggieSoft Settings': 'Paramètres RaggieSoft',
-      'RaggieSoft Store': 'Boutique RaggieSoft',
-      'Store': 'Boutique',
-      'Desktop Launcher': 'Lanceur d’applications',
-      'Global Directory': 'Répertoire global',
-      'Studio Updates': 'Nouvelles du studio'
-    },
-    'fr': {
-      'Ocean View Archives Hub': 'Accueil Ocean View Archives',
-      'Backstage &amp; Bonus Features': 'Backstage et bonus',
-      '✦ Flagship Literary Universes': '✦ Univers littéraires phares',
-      'Contemporary Fiction (Library)': 'Romans contemporains (Bibliothèque)',
-      'RaggieSoft Lore Encyclopedia': 'Encyclopédie narrative RaggieSoft',
-      'Engine Room Records Hub': 'Accueil Engine Room Records',
-      'All Artists Directory (7)': 'Annuaire des artistes (7)',
-      '✦ Band Roster (A–Z)': '✦ Groupes et artistes (A–Z)',
-      'Engineering Portfolio (Michael P. Ragsdale)': 'Portfolio d’ingénierie (Michael P. Ragsdale)',
-      'Open-Source &amp; AI Hub (raggiesoft.dev)': 'Open source et IA (raggiesoft.dev)',
-      'Download Resume (PDF)': 'Télécharger le CV (PDF)',
-      'Resume (PDF)': 'CV (PDF)',
-      'CI/CD &amp; Build Suite Overview': 'Suite d’intégration et déploiement',
-      '✦ Build &amp; Deployment Scripts': '✦ Scripts de déploiement',
-      'Everyday Reading, Music &amp; Games': 'Lecture, musique et jeux au quotidien',
-      'Developer, Compliance &amp; Creator Suite': 'Suite pour développeurs et créateurs',
-      '✦ RaggieSoft Governance': '✦ Gouvernance RaggieSoft',
-      '✦ Licensing &amp; Trust': '✦ Licences et confiance',
-      'Privacy Policy': 'Politique de confidentialité',
-      'Terms of Service': 'Conditions d’utilisation',
-      'AI & Creative Process': 'IA et démarche créative',
-      'AI & Process': 'IA et création',
-      'Master & Commercial Licensing': 'Licences et droits commerciaux',
-      'Careers & Scam Alert': 'Carrières et alerte anti-fraude',
-      'Contact RaggieSoft': 'Contacter RaggieSoft',
-      'Contact': 'Contact',
-      'RaggieSoft Hub': 'Accueil RaggieSoft',
-      'RaggieSoft Settings': 'Paramètres RaggieSoft',
-      'RaggieSoft Store': 'Boutique RaggieSoft',
-      'Store': 'Boutique',
-      'Desktop Launcher': 'Lanceur d’applications',
-      'Global Directory': 'Annuaire global',
-      'Studio Updates': 'Actualités du studio'
-    },
-    'de': {
-      'Ocean View Archives Hub': 'Ocean View Archives Übersicht',
-      'Backstage &amp; Bonus Features': 'Backstage & Bonusmaterial',
-      '✦ Flagship Literary Universes': '✦ Literarische Welten',
-      'Contemporary Fiction (Library)': 'Zeitgenössische Romane (Bibliothek)',
-      'RaggieSoft Lore Encyclopedia': 'RaggieSoft Lore-Enzyklopädie',
-      'Engine Room Records Hub': 'Engine Room Records Übersicht',
-      'All Artists Directory (7)': 'Alle Künstlerinnen & Künstler (7)',
-      '✦ Band Roster (A–Z)': '✦ Bands & Projekte (A–Z)',
-      'Engineering Portfolio (Michael P. Ragsdale)': 'Engineering-Portfolio (Michael P. Ragsdale)',
-      'Open-Source &amp; AI Hub (raggiesoft.dev)': 'Open Source & KI (raggiesoft.dev)',
-      'Download Resume (PDF)': 'Lebenslauf herunterladen (PDF)',
-      'Resume (PDF)': 'Lebenslauf (PDF)',
-      'CI/CD &amp; Build Suite Overview': 'Build- & Deployment-Übersicht',
-      '✦ Build &amp; Deployment Scripts': '✦ Build- & Deployment-Skripte',
-      'Everyday Reading, Music &amp; Games': 'Lesen, Musik & Spiele für jeden Tag',
-      'Developer, Compliance &amp; Creator Suite': 'Entwickler-, Compliance- & Creator-Suite',
-      '✦ RaggieSoft Governance': '✦ RaggieSoft Richtlinien',
-      '✦ Licensing &amp; Trust': '✦ Lizenzen & Vertrauen',
-      'Privacy Policy': 'Datenschutzerklärung',
-      'Terms of Service': 'Nutzungsbedingungen',
-      'AI & Creative Process': 'KI & kreativer Prozess',
-      'AI & Process': 'KI & Prozess',
-      'Master & Commercial Licensing': 'Lizenzierung & kommerzielle Rechte',
-      'Careers & Scam Alert': 'Karriere & Betrugswarnung',
-      'Contact RaggieSoft': 'Kontakt zu RaggieSoft',
-      'Contact': 'Kontakt',
-      'RaggieSoft Hub': 'RaggieSoft Portal',
-      'RaggieSoft Settings': 'RaggieSoft Einstellungen',
-      'RaggieSoft Store': 'RaggieSoft Shop',
-      'Store': 'Shop',
-      'Desktop Launcher': 'Desktop-Starter',
-      'Global Directory': 'Gesamtverzeichnis',
-      'Studio Updates': 'Studio-Neuigkeiten'
-    },
-    'cs': {
-      'Ocean View Archives Hub': 'Přehled Ocean View Archives',
-      'Backstage &amp; Bonus Features': 'Backstage a bonusové materiály',
-      '✦ Flagship Literary Universes': '✦ Hlavní literární světy',
-      'Contemporary Fiction (Library)': 'Současná próza (Knihovna)',
-      'RaggieSoft Lore Encyclopedia': 'Encyklopedie světa RaggieSoft',
-      'Engine Room Records Hub': 'Přehled Engine Room Records',
-      'All Artists Directory (7)': 'Přehled všech interpretů (7)',
-      '✦ Band Roster (A–Z)': '✦ Kapely a projekty (A–Z)',
-      'Engineering Portfolio (Michael P. Ragsdale)': 'Inženýrské portfolio (Michael P. Ragsdale)',
-      'Open-Source &amp; AI Hub (raggiesoft.dev)': 'Open-source a AI (raggiesoft.dev)',
-      'Download Resume (PDF)': 'Stáhnout životopis (PDF)',
-      'Resume (PDF)': 'Životopis (PDF)',
-      'CI/CD &amp; Build Suite Overview': 'Přehled sestavení a nasazení',
-      '✦ Build &amp; Deployment Scripts': '✦ Skripty sestavení a nasazení',
-      'Everyday Reading, Music &amp; Games': 'Čtení, hudba a hry pro každý den',
-      'Developer, Compliance &amp; Creator Suite': 'Sada pro vývojáře a tvůrce',
-      '✦ RaggieSoft Governance': '✦ Zásady RaggieSoft',
-      '✦ Licensing &amp; Trust': '✦ Licence a důvěra',
-      'Privacy Policy': 'Ochrana soukromí',
-      'Terms of Service': 'Podmínky užití',
-      'AI & Creative Process': 'AI a tvůrčí proces',
-      'AI & Process': 'AI a tvorba',
-      'Master & Commercial Licensing': 'Licence a komerční práva',
-      'Careers & Scam Alert': 'Kariéra a varování před podvody',
-      'Contact RaggieSoft': 'Kontaktovat RaggieSoft',
-      'Contact': 'Kontakt',
-      'RaggieSoft Hub': 'Portál RaggieSoft',
-      'RaggieSoft Settings': 'Nastavení RaggieSoft',
-      'RaggieSoft Store': 'Obchod RaggieSoft',
-      'Store': 'Obchod',
-      'Desktop Launcher': 'Spouštěč aplikací',
-      'Global Directory': 'Celkový rozcestník',
-      'Studio Updates': 'Novinky ze studia'
-    },
-    'la': {
-      'Ocean View Archives Hub': 'Sedes Ocean View Archives',
-      'Backstage &amp; Bonus Features': 'Backstage et Additamenta',
-      '✦ Flagship Literary Universes': '✦ Orbes Litterarii Primarii',
-      'Contemporary Fiction (Library)': 'Fabulae Nostrae Aetatis (Bibliotheca)',
-      'RaggieSoft Lore Encyclopedia': 'Encyclopaedia Fabularum RaggieSoft',
-      'Engine Room Records Hub': 'Sedes Engine Room Records',
-      'All Artists Directory (7)': 'Index Omnium Artificum (7)',
-      '✦ Band Roster (A–Z)': '✦ Greges Musici (A–Z)',
-      'Engineering Portfolio (Michael P. Ragsdale)': 'Tabularium Artis (Michael P. Ragsdale)',
-      'Open-Source &amp; AI Hub (raggiesoft.dev)': 'Fons Apertus et Ars (raggiesoft.dev)',
-      'Download Resume (PDF)': 'Sume Curriculum Vitae (PDF)',
-      'Resume (PDF)': 'Curriculum (PDF)',
-      'CI/CD &amp; Build Suite Overview': 'Conspectus Instrumentorum',
-      '✦ Build &amp; Deployment Scripts': '✦ Scripta Fabricationis',
-      'Everyday Reading, Music &amp; Games': 'Lectio, Musica et Ludi Cotidiani',
-      'Developer, Compliance &amp; Creator Suite': 'Instrumenta Auctorum et Artificum',
-      '✦ RaggieSoft Governance': '✦ Leges RaggieSoft',
-      '✦ Licensing &amp; Trust': '✦ Licentiae et Fides',
-      'Privacy Policy': 'Lex Secreti',
-      'Terms of Service': 'Leges Usus',
-      'AI & Creative Process': 'Ars Machinalis et Ratio Fingendi',
-      'AI & Process': 'Ratio Fingendi',
-      'Master & Commercial Licensing': 'Licentiae et Iura',
-      'Careers & Scam Alert': 'Munera et Monitum',
-      'Contact RaggieSoft': 'Alloquere RaggieSoft',
-      'Contact': 'Alloquium',
-      'RaggieSoft Hub': 'Vestibulum RaggieSoft',
-      'RaggieSoft Settings': 'Temperamenta RaggieSoft',
-      'RaggieSoft Store': 'Taberna RaggieSoft',
-      'Store': 'Taberna',
-      'Desktop Launcher': 'ductor Instrumentorum',
-      'Global Directory': 'Index Universalis',
-      'Studio Updates': 'Nuntii ex Vaeloria'
     }
   };
 
@@ -556,9 +230,10 @@
   }
 
   /**
-   * Purges any legacy network-wide `rs_valdaura_locale` cookie (`Domain=.raggiesoft.com`
-   * and host-scoped) plus `localStorage['rs_valdaura_locale']` so no returning visitor is
-   * ever stranded in a retired foreign locale on any `.raggiesoft.com` property.
+   * Enforces `<html lang="en-US">` on all non-Valdaura/Pieralta properties and purges any
+   * legacy `rs_valdaura_locale` cookie (`Domain=.raggiesoft.com` + host-scoped) and
+   * `localStorage['rs_valdaura_locale']` directly inside `raggiesoft-network.js`—eliminating
+   * the need for separate `raggiesoft-portal-i18n.js` or `books-ui-i18n.js` script requests.
    */
   function purgeLegacySubdomainHostCookie() {
     try {
@@ -568,6 +243,12 @@
       if (host === 'raggiesoft.com' || /\.raggiesoft\.com$/.test(host)) {
         document.cookie = VALDAURA_LOCALE_COOKIE_KEY + '=; Domain=.raggiesoft.com; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
         document.cookie = VALDAURA_LOCALE_COOKIE_KEY + '=; Domain=.raggiesoft.com; Path=/; Max-Age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure';
+      }
+      if (isEnUsOnlyHost(host) && document.documentElement) {
+        document.documentElement.setAttribute('lang', 'en-US');
+        document.documentElement.setAttribute('data-site-locale', 'en-us');
+        document.documentElement.removeAttribute('translate');
+        document.documentElement.classList.remove('notranslate');
       }
     } catch (e0) {}
     try { localStorage.removeItem(VALDAURA_LOCALE_COOKIE_KEY); } catch (e1) {}
@@ -605,8 +286,8 @@
 
   function stripKnownLocalePrefix(pathStr) {
     var clean = pathStr || '';
-    var m = clean.match(/^\/([a-z]{2}(?:-[a-z]{2})?|x-valdauran)(\/.*)?$/i);
-    if (m && SYNCED_VALDAURA_LOCALES[m[1].toLowerCase()]) {
+    var m = clean.match(/^\/(en-us|x-valdauran|fr-ca|en-gb|en-ca|de|fr|cs|la)(\/.*)?$/i);
+    if (m) {
       return m[2] || '';
     }
     return clean === '/' ? '' : clean;
