@@ -12,18 +12,18 @@
     "next_series_url": "/raggiesoft-books/books/stardust-engine",
     "next_series_text": "Return to Earth: The Stardust Engine (1978\u20132018)",
     "ebook_sizes": {
-        "epub": "3.8 MB",
-        "pdf": "2.1 MB",
+        "epub": "9.8 MB",
+        "pdf": "12.7 MB",
         "text_epub": "103 KB",
         "text_pdf": "306 KB",
-        "package_7z": "79 KB",
-        "epub_bytes": 3971419,
-        "pdf_bytes": 2210220,
-        "text_epub_bytes": 105239,
+        "package_7z": "80 KB",
+        "epub_bytes": 10291718,
+        "pdf_bytes": 13325526,
+        "text_epub_bytes": 105238,
         "text_pdf_bytes": 313434,
-        "package_7z_bytes": 81388
+        "package_7z_bytes": 82022
     },
-    "illustration_count": 13,
+    "illustration_count": 18,
     "word_stats": {
         "story_word_count": 34896,
         "lore_word_count": 3488,
@@ -39,7 +39,7 @@
         "era_count": 5,
         "chapter_count": 18,
         "part_count": 19,
-        "illustration_count": 13,
+        "illustration_count": 18,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -48,14 +48,14 @@
             "era_num": 0,
             "era_title": "Origins: The Progress Street Barn Prototypes (1987\u20131988)",
             "era_url": "/raggiesoft-books/books/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988",
-            "illustration_count": 0,
+            "illustration_count": 5,
             "word_count": 2836,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "102.4 Kilometers: The Rigid Barn & The X-1 Stardust",
                     "chap_url": "/raggiesoft-books/books/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/102-4-kilometers-the-rigid-barn-the-x-1-stardust",
-                    "illustration_count": 0,
+                    "illustration_count": 2,
                     "word_count": 1517,
                     "parts": [
                         {
@@ -68,7 +68,20 @@
                             "date": "1987-04-18",
                             "start_time": "20:15",
                             "location": "Aunt Martha Wright's Timber Barn, Progress Street NE, Blacksburg, VA",
-                            "excerpt": "White carpenter's chalk still outlined the exact delta wingspan across the swept concrete slab of Aunt Martha Wright's timber barn behind the farmhouse on Progress Street NE. Twenty-three-year-old Ryan O'Connell\u2026"
+                            "excerpt": "White carpenter's chalk still outlined the exact delta wingspan across the swept concrete slab of Aunt Martha Wright's timber barn behind the farmhouse on Progress Street NE. Twenty-three-year-old Ryan O'Connell\u2026",
+                            "image": "/raggiesoft-books/images/scenes/ad-astra/e000/c001/x1-rigid-barn-rollout-1987.jpg",
+                            "image_alt": "Inside Aunt Martha Wright's weathered timber barn on Progress Street NE at twilight in April 1987: twins Evan and Tyler Wright stand beside a glowing green-trace CRT oscilloscope cart alongside Ryan and Cassidy O'Connell holding hands and Holly O'Connell checking her clipboard before the hand-riveted brushed-aluminum X-1 Stardust sub-orbital spaceplane on steel landing skids.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/ad-astra/e000/c001/x1-rigid-barn-rollout-1987.jpg",
+                                    "alt": "Inside Aunt Martha Wright's weathered timber barn on Progress Street NE at twilight in April 1987: twins Evan and Tyler Wright stand beside a glowing green-trace CRT oscilloscope cart alongside Ryan and Cassidy O'Connell holding hands and Holly O'Connell checking her clipboard before the hand-riveted brushed-aluminum X-1 Stardust sub-orbital spaceplane on steel landing skids."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/ad-astra/e000/c001/x1-backyard-barn-liftoff-1987.jpg",
+                                    "alt": "Climbing steeply above the mist-shrouded pine ridges of Montgomery County at night in April 1987: the hand-riveted unpainted brushed-aluminum X-1 Stardust spaceplane with warm amber cabin windows, hinged exterior boarding hatch, external copper conduits, and steel landing skids roars toward the Milky Way on twin blue-white and golden-amber plasma plumes."
+                                }
+                            ],
+                            "image_count": 2
                         }
                     ]
                 },
@@ -76,7 +89,7 @@
                     "chap_num": 2,
                     "chap_title": "340 Kilometers: The X-2 Stardust & The Cyan Bow Ring",
                     "chap_url": "/raggiesoft-books/books/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/340-kilometers-the-x-2-stardust-the-cyan-bow-ring",
-                    "illustration_count": 0,
+                    "illustration_count": 3,
                     "word_count": 1319,
                     "parts": [
                         {
@@ -89,7 +102,24 @@
                             "date": "1988-10-22",
                             "start_time": "22:30",
                             "location": "Progress Street NE Timber Barn & Low Earth Orbit (340.0 KM)",
-                            "excerpt": "\"Hold the left dolly caster, Ev\u2014watch the timber post!\" Tyler called softly under the warm amber work lantern hanging from the front beam of Aunt Martha's barn. Standing beside the heavy sliding wooden barn door\u2026"
+                            "excerpt": "\"Hold the left dolly caster, Ev\u2014watch the timber post!\" Tyler called softly under the warm amber work lantern hanging from the front beam of Aunt Martha's barn. Standing beside the heavy sliding wooden barn door\u2026",
+                            "image": "/raggiesoft-books/images/scenes/ad-astra/e000/c002/x2-rigid-barn-bow-ring-1988.jpg",
+                            "image_alt": "Inside Aunt Martha Wright's rigid timber barn on Progress Street NE in October 1988: Ryan and Cassidy O'Connell inspect a green-trace CRT analyzer cart wired into the glowing electric-cyan Mark I Harmonic Bow Deflector ring of the two-tone swept-wing X-2 Stardust orbital shuttle prototype on wheeled landing gear while Holly logs telemetry and Evan and Tyler watch.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/ad-astra/e000/c002/x2-rigid-barn-bow-ring-1988.jpg",
+                                    "alt": "Inside Aunt Martha Wright's rigid timber barn on Progress Street NE in October 1988: Ryan and Cassidy O'Connell inspect a green-trace CRT analyzer cart wired into the glowing electric-cyan Mark I Harmonic Bow Deflector ring of the two-tone swept-wing X-2 Stardust orbital shuttle prototype on wheeled landing gear while Holly logs telemetry and Evan and Tyler watch."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/ad-astra/e000/c002/x2-barn-apron-milky-way-1988.jpg",
+                                    "alt": "Out on the wet crushed-gravel farmyard apron outside the open double sliding wooden doors of Aunt Martha's rigid timber barn behind the white Progress Street NE farmhouse under a blazing Milky Way sky in October 1988: the sleek two-tone swept-wing X-2 Stardust spins up its electric-cyan Mark I bow ring and twin blue-amber pilot flames."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/ad-astra/e000/c002/x2-postflight-caelum-echo-1988.jpg",
+                                    "alt": "Post-flight touchdown on the wet gravel apron outside Aunt Martha's open rigid timber barn behind the white Progress Street NE farmhouse under the Milky Way in October 1988: beside the freshly landed X-2 Stardust with its open port airlock step-ladder and softly idling cyan bow ring, Ryan and Cassidy hold hands watching the repeating Caelum-IV harmonic echo on the angled CRT cart while Holly logs coordinates and Evan and Tyler look up at the stars."
+                                }
+                            ],
+                            "image_count": 3
                         }
                     ]
                 }
@@ -607,5 +637,5 @@
             ]
         }
     ],
-    "content_revision": "8015ee8514a1"
+    "content_revision": "9587dd9013a2"
 }

@@ -12,18 +12,18 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "17.7 MB",
-        "pdf": "19 MB",
+        "epub": "18.5 MB",
+        "pdf": "19.4 MB",
         "text_epub": "204 KB",
         "text_pdf": "585 KB",
-        "package_7z": "157 KB",
-        "epub_bytes": 18508849,
-        "pdf_bytes": 19959209,
-        "text_epub_bytes": 208735,
-        "text_pdf_bytes": 599449,
-        "package_7z_bytes": 161009
+        "package_7z": "158 KB",
+        "epub_bytes": 19437716,
+        "pdf_bytes": 20361560,
+        "text_epub_bytes": 208734,
+        "text_pdf_bytes": 599446,
+        "package_7z_bytes": 161375
     },
-    "illustration_count": 27,
+    "illustration_count": 30,
     "word_stats": {
         "story_word_count": 74370,
         "lore_word_count": 26223,
@@ -39,7 +39,7 @@
         "era_count": 7,
         "chapter_count": 17,
         "part_count": 29,
-        "illustration_count": 27,
+        "illustration_count": 30,
         "story_arc_count": 2
     },
     "story_arcs": [
@@ -638,7 +638,7 @@
             "era_num": 2,
             "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
             "era_url": "/raggiesoft-books/books/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
-            "illustration_count": 5,
+            "illustration_count": 8,
             "word_count": 12649,
             "chapters": [
                 {
@@ -678,7 +678,7 @@
                     "chap_num": 2,
                     "chap_title": "Chapter 2: Mile Marker 98 & Protocol T-10 (December 10, 1990)",
                     "chap_url": "/raggiesoft-books/books/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990",
-                    "illustration_count": 5,
+                    "illustration_count": 8,
                     "word_count": 5897,
                     "parts": [
                         {
@@ -731,9 +731,21 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p002/living-room-protocol-t10-1991.jpg",
                                     "alt": "Inside the sunlit first-floor living room of Aunt Martha's Progress Street NE farmhouse in March 1991: Ryan O'Connell performs his thirty-second fifteen-minute wheelchair pressure-relief lift beside Aunt Martha's walnut family upright piano and the wide honey-oak kitchen doorway while Cassidy taps two fingers on his left shoulder as Spotter and Holly updates their Protocol T-10 schedule at the oak table beside steaming mugs of hot chocolate."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p002/upright-piano-unbolted-armrest-1991.jpg",
+                                    "alt": "Inside Aunt Martha's sunlit first-floor living room studio on Progress Street NE in March 1991: with the unbolted right padded wheelchair armrest, chrome socket wrench, and mounting bolts resting on the low oak table in the foreground, Ryan O'Connell strums his acoustic guitar strapped high above the T10 line in his manual wheelchair face-to-face across the Persian rug from Cassidy O'Connell at Aunt Martha's walnut upright piano."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p002/porch-ramp-push-handle-walker-1991.jpg",
+                                    "alt": "Outside Aunt Martha's white clapboard farmhouse on Progress Street NE at dusk in March 1991: Ryan O'Connell drives his manual wheelchair push-rims off the bottom planks of the pressure-treated wooden 1:12 wheelchair ramp onto the continuous crushed-gravel walkway while Cassidy O'Connell steadies her cerebral palsy gait on his rear push-handles behind him and Holly, Evan, and Tyler watch warmly from the lantern-lit porch above the unobstructed, dual-railed front steps."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p002/downstairs-corner-wall-bed-1991.jpg",
+                                    "alt": "Inside the converted first-floor bedroom on Progress Street NE at night in March 1991: under Aunt Martha's patchwork quilt on the wooden headboard bed pushed flush into the solid left bedroom corner, Ryan O'Connell sleeps safely in the inside wall slot while Cassidy O'Connell sleeps along the open outer right edge in her maroon CPI sweatshirt as his human guardrail, beside two folded pairs of wire-frame glasses and a four-hour alarm clock on the lamp-lit oak nightstand and Ryan's compact manual wheelchair."
                                 }
                             ],
-                            "image_count": 2
+                            "image_count": 5
                         }
                     ]
                 }
@@ -1284,5 +1296,5 @@
             ]
         }
     ],
-    "content_revision": "68f7d73c8463"
+    "content_revision": "892f6c2b00b5"
 }
