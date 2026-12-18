@@ -240,42 +240,11 @@
             ]
         },
         {
-            "id": "golden-goal-bet-2010",
-            "trigger_part": "e012/c001/p001.md",
-            "kicker": "Story Crossroads • Sunday, February 28, 2010, 5:15 PM EST — La Taverne des Voyageurs, Montréal",
-            "title": "Sudden-Death Overtime With the Whole Tavern Watching: Who Scores the Golden Goal?",
-            "prompt": "With the championship tied 2–2 after a frantic final-minute American goal, Chloé, Alex, and Megan have just shaken on a public contract in front of a hundred roaring Montréalais: whoever loses overtime wears the winner's colors head-to-toe for the rest of the trip—through Stanstead, the Canadian bank, and U.S. Customs Preclearance at Montréal-Trudeau Airport.",
-            "options": [
-                {
-                    "id": "canada-golden-goal-mainline",
-                    "label": "Canada Nets the Overtime Winner — Dress the Two Bostonians in Maple Leaves",
-                    "subtitle": "Send La Taverne des Voyageurs into pandemonium as Team Canada roofs the golden goal—marching Alex and Megan through Stanstead and U.S. Preclearance in bright red-and-white Canadian fleece and 'enemy beanies.'",
-                    "source_type": "inline_continuation",
-                    "entry_part": "e012/c001/p002.md",
-                    "forbidden_terms": [
-                        "Welcome home, patriot"
-                    ]
-                },
-                {
-                    "id": "usa-overtime-upset-2010",
-                    "label": "Team USA Pulls the Sudden-Death Upset — Dress Chloé in Stars and Stripes",
-                    "subtitle": "Stun downtown Montréal into pin-drop silence with an American overtime winner—holding proud Québécoise Chloé to Uncle David's code of honor in an oversized USA jersey and patriotic fleece all the way through Stanstead and YUL Preclearance.",
-                    "source_type": "paths_dir",
-                    "source_dir": "paths/usa-overtime-upset-2010",
-                    "entry_part": "paths/usa-overtime-upset-2010/e012/c001/p002.md",
-                    "rejoin_part": "e012/c002/p001.md",
-                    "forbidden_terms": [
-                        "Two rolling tributes to the Canadian hockey federation"
-                    ]
-                }
-            ]
-        },
-        {
             "id": "pinnacle-licensing-2028",
             "trigger_part": "e017/c006/p002.md",
             "kicker": "Story Crossroads • Wednesday, July 19, 2028, 9:30 AM PDT — Echo Bridge Founders' Office, Lynnwood",
             "title": "Answering Pinnacle Health Assurance: Slam the Door Forever or Demand a Public DME Reform Charter?",
-            "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance—the very insurer that once called Alex's standing wheelchair 'not medically necessary'—wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the three founders wield their hard-won leverage?",
+            "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance—the very insurer that once called Alex's standing wheelchair 'not medically necessary'—wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the four founders wield their hard-won leverage?",
             "options": [
                 {
                     "id": "pinnacle-reform-mandate",
@@ -306,7 +275,7 @@
             "trigger_part": "e018/c001/p001.md",
             "kicker": "Story Crossroads • Late Summer 2030 — Leclerc Farmhouse Back Porch, Stanstead, Québec",
             "title": "After Alex's Québécois Declaration: Settle Full-Time on Lake Memphremagog or Bridge Both Coasts?",
-            "prompt": "Forty-five-year-old Alex has just stunned Chloé and Megan by switching Echo Bridge Axon into effortless, lifelong Québécois French and asking to build their next chapter in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the three musketeers shape their sanctuary?",
+            "prompt": "Forty-five-year-old Alex has just stunned Chloé, Megan, and Sarah by switching Echo Bridge Axon into effortless, lifelong Québécois French and asking to build their next chapter together in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the four of them shape their sanctuary?",
             "options": [
                 {
                     "id": "memphremagog-homestead-mainline",

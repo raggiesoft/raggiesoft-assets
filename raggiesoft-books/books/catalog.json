@@ -12,7 +12,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "9587dd9013a2",
+        "content_revision": "d891a8b36b4c",
         "ebook_sizes": {
             "epub": "9.8 MB",
             "pdf": "12.7 MB",
@@ -23,7 +23,7 @@
             "pdf_bytes": 13325526,
             "text_epub_bytes": 105238,
             "text_pdf_bytes": 313434,
-            "package_7z_bytes": 82022
+            "package_7z_bytes": 82037
         },
         "illustration_count": 18,
         "story_arc_count": 0,
@@ -60,7 +60,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "9aa2404d4701",
+        "content_revision": "345383c59579",
         "ebook_sizes": {
             "epub": "295 KB",
             "pdf": "837 KB",
@@ -71,7 +71,7 @@
             "pdf_bytes": 857574,
             "text_epub_bytes": 301927,
             "text_pdf_bytes": 857574,
-            "package_7z_bytes": 229112
+            "package_7z_bytes": 229115
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -98,8 +98,8 @@
     {
         "slug": "alex-chloe",
         "title": "Beyond Words",
-        "short_description": "A lifelong Story Crossroads journey tracing the unbreakable bond between Alex, his cousin Megan, and Chlo\u00e9.",
-        "description": "A lifelong coming-of-age Story Crossroads interactive novel of resilience, connection, and found family\u2014tracing childhood best friends Alex Miller and Chlo\u00e9 Mason whose bond grows across six decades alongside his fiercely loyal cousin Megan Carter, with seven Crossroads signposts letting you shape their road from Virginia Beach to Puget Sound and the Eastern Townships of Qu\u00e9bec.",
+        "short_description": "A lifelong Story Crossroads journey tracing the unbreakable bond of Alex, Chlo\u00e9, Megan, and Sarah.",
+        "description": "A lifelong coming-of-age Story Crossroads interactive novel of resilience, connection, and found family\u2014tracing childhood best friends Alex Miller and Chlo\u00e9 Mason across six decades alongside his fiercely loyal cousin Megan Carter and her Coquitlam-born best friend Sarah Jenkins, with eight Crossroads signposts letting you shape their road from Virginia Beach to Puget Sound and the Eastern Townships of Qu\u00e9bec.",
         "image": "/raggiesoft-books/images/covers/2x3/alex-chloe.jpg",
         "first_route": "/raggiesoft-books/books/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
         "folder": "alex-chloe",
@@ -110,24 +110,24 @@
             {
                 "slug": "orchard-light",
                 "title": "Orchard Light",
-                "relationship": "Continue Alex, Chlo\u00e9 & Megan's Journey in The Orchard District"
+                "relationship": "Continue Alex, Chlo\u00e9, Megan & Sarah's Journey in The Orchard District"
             }
         ],
         "hide": false,
-        "content_revision": "fc5338c35e33",
+        "content_revision": "80f0053326ec",
         "ebook_sizes": {
             "epub": "46 MB",
             "pdf": "53.2 MB",
             "text_epub": "904 KB",
             "text_pdf": "2.2 MB",
-            "package_7z": "599 KB",
+            "package_7z": "596 KB",
             "epub_bytes": 48190995,
             "pdf_bytes": 55743680,
             "text_epub_bytes": 925448,
             "text_pdf_bytes": 2348514,
-            "package_7z_bytes": 613454
+            "package_7z_bytes": 610200
         },
-        "illustration_count": 102,
+        "illustration_count": 101,
         "story_arc_count": 3,
         "story_arcs": [
             {
@@ -136,16 +136,16 @@
                 "series_title": "Beyond Words",
                 "backstage_playlist_slug": "alex-chloe-alex-megan-chloe-foundations-and-sanctuary",
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-alex-megan-chloe-foundations-and-sanctuary/",
-                "title": "The Three Musketeers: Childhood, Summer of 1999 & Surviving the Storm",
-                "subtitle": "1990\u20132005 \u2022 'He's My Cuz,' Lisa Court, Northwood High, Story Crossroads & Coming Home",
-                "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree, late-shift sleepovers at Aunt Karen's house, and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, senior-year 4-Way college Crossroads, and Fall 2003 turning points across Virginia and Puget Sound.",
+                "title": "The Four Companions: Childhood, Summer of 1999 & Surviving the Storm",
+                "subtitle": "1990\u20132005 \u2022 'He's My Cuz,' Twin Barrows, Lisa Court, Northwood High, Story Crossroads & Coming Home",
+                "description": "Follow the foundational years of Alex Miller, older cousin Megan Carter, lifelong best friend Sarah Jenkins, and next-door neighbor Chlo\u00e9 Mason\u2014from kindergarten recess under the oak tree, late-shift sleepovers at Aunt Karen's house, Twin Barrows gravity racing, and their 1999 Summer of Discovery in Virginia Beach to Mrs. DeMarco's multilingual cafeteria justice, senior-year 4-Way college Crossroads, and Fall 2003 turning points across Virginia and Puget Sound.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/1999_lisa_court_backyard_ramp_welcome.jpg",
                 "start_url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting?arc=alex-megan-chloe-foundations-and-sanctuary",
                 "part_count": 28,
                 "backstage_count": 1,
                 "stop_count": 29,
-                "word_count": 69762,
-                "reading_minutes": 280,
+                "word_count": 70971,
+                "reading_minutes": 284,
                 "reading_hours": 4.7
             },
             {
@@ -154,17 +154,17 @@
                 "series_title": "Beyond Words",
                 "backstage_playlist_slug": "alex-chloe-two-beanies-and-a-toque-cross-border-saga",
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-two-beanies-and-a-toque-cross-border-saga/",
-                "title": "Two Beanies and a Toque: Rue Canusa, Stanstead & Sixty Years of Rivalry",
-                "subtitle": "2000\u20132057 \u2022 Split-Nation Library, Golden Goal 2010, Stanstead Wedding, Brawlers Payback & Lake Memphremagog",
-                "description": "Experience every cross-border milestone uniting New England and the Eastern Townships of Qu\u00e9bec: straddling the 45th Parallel on Rue Canusa, smuggling Koko-Kapsels stories, the 2010 overtime hockey bet Crossroads at Montr\u00e9al-Trudeau Preclearance, rising eye-to-eye for their lakeside vows and first dance at Le Manoir Massawippi, dressing Chlo\u00e9 in black-and-gold for Boston's 2011 victory parade, and honoring sixty years of 'two beanies and a toque' on the shores of Lake Memphremagog.",
+                "title": "Two Beanies and Two Toques: Rue Canusa, Stanstead & Sixty Years of Rivalry",
+                "subtitle": "2000\u20132057 \u2022 Split-Nation Library, Golden Goal 2010, Stanstead Wedding, Brawlers vs. Voyageurs vs. Cascades & Lake Memphremagog",
+                "description": "Experience every cross-border milestone uniting New England, British Columbia, and the Eastern Townships of Qu\u00e9bec: straddling the 45th Parallel on Rue Canusa, smuggling Koko-Kapsels stories, Canada's unforgettable 2010 Vancouver Golden Goal and the two-on-two overtime bet at Montr\u00e9al-Trudeau Preclearance, rising eye-to-eye for their lakeside vows and first dance at Le Manoir Massawippi, Boston's 2011 victory parade while Coquitlam-born Sarah champions her Vancouver Cascades over both Boston and Montr\u00e9al, and honoring sixty years of 'two beanies and two toques' on the shores of Lake Memphremagog.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                 "start_url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries?arc=two-beanies-and-a-toque-cross-border-saga",
                 "part_count": 21,
                 "backstage_count": 1,
                 "stop_count": 22,
-                "word_count": 53995,
-                "reading_minutes": 216,
-                "reading_hours": 3.6
+                "word_count": 53115,
+                "reading_minutes": 213,
+                "reading_hours": 3.5
             },
             {
                 "slug": "standing-tall-and-echo-bridge-axon",
@@ -174,33 +174,33 @@
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-standing-tall-and-echo-bridge-axon/",
                 "title": "Standing Tall & Echo Bridge Axon: Engineering Accessibility Without Compromise",
                 "subtitle": "1998\u20132032 \u2022 Delivery Day, Custom KeyScript Vows, The Lynnwood Sanctuary & Answering Pinnacle",
-                "description": "Trace Alex Miller's journey from teenaged level-editor tinkerer to CEO of Echo Bridge, LLC\u2014sharing the very first standing hug of his life in his five-point supported Quantum Glide standing power chair, rolling down the lakeside wedding aisle pushed symbolically by Best Woman Megan before rising to stand for his bilingual vows, building the Lynnwood Discovery and Care Center with Chlo\u00e9 and Megan, and choosing at the 2028 Story Crossroads how Echo Bridge answers the insurer that once denied his voice.",
+                "description": "Trace Alex Miller's journey from teenaged level-editor tinkerer to CEO of Echo Bridge, LLC\u2014sharing the very first standing hug of his life in his five-point supported Quantum Glide standing power chair, rolling down the lakeside wedding aisle pushed symbolically by Best Woman Megan with Maid of Honor Sarah beside her before rising to stand for his bilingual vows, building the Lynnwood Discovery and Care Center with Chlo\u00e9, Megan, and Sarah, and choosing at the 2028 Story Crossroads how the four founders answer the insurer that once denied his voice.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                 "start_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=standing-tall-and-echo-bridge-axon",
                 "part_count": 20,
                 "backstage_count": 1,
                 "stop_count": 21,
-                "word_count": 42182,
-                "reading_minutes": 169,
-                "reading_hours": 2.8
+                "word_count": 36332,
+                "reading_minutes": 146,
+                "reading_hours": 2.4
             }
         ],
         "word_stats": {
-            "story_word_count": 335084,
-            "lore_word_count": 8200,
-            "combined_word_count": 343284,
-            "story_page_count": 1218,
-            "combined_page_count": 1248,
-            "reading_hours": 22.3,
-            "reading_minutes": 1340,
-            "novel_equivalent": 3.7,
+            "story_word_count": 326740,
+            "lore_word_count": 8417,
+            "combined_word_count": 335157,
+            "story_page_count": 1188,
+            "combined_page_count": 1219,
+            "reading_hours": 21.8,
+            "reading_minutes": 1307,
+            "novel_equivalent": 3.6,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "3.7\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
+            "benchmark_note": "3.6\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
             "era_count": 19,
-            "chapter_count": 100,
-            "part_count": 167,
-            "illustration_count": 102,
+            "chapter_count": 99,
+            "part_count": 165,
+            "illustration_count": 101,
             "story_arc_count": 3
         }
     },
@@ -217,7 +217,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "f710bb4be558",
+        "content_revision": "b8bb3460d7ba",
         "ebook_sizes": {
             "epub": "590 KB",
             "pdf": "1.7 MB",
@@ -228,7 +228,7 @@
             "pdf_bytes": 1746485,
             "text_epub_bytes": 603690,
             "text_pdf_bytes": 1746485,
-            "package_7z_bytes": 422624
+            "package_7z_bytes": 422674
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -265,7 +265,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "11779f9024b4",
+        "content_revision": "fd7cbc33bcd0",
         "ebook_sizes": {
             "epub": "82 KB",
             "pdf": "235 KB",
@@ -276,7 +276,7 @@
             "pdf_bytes": 240591,
             "text_epub_bytes": 83735,
             "text_pdf_bytes": 240591,
-            "package_7z_bytes": 68224
+            "package_7z_bytes": 68227
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -313,18 +313,18 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "b8402904a6fd",
+        "content_revision": "08b279cf09d8",
         "ebook_sizes": {
             "epub": "66 MB",
             "pdf": "54.7 MB",
             "text_epub": "982 KB",
             "text_pdf": "4.9 MB",
-            "package_7z": "709 KB",
+            "package_7z": "710 KB",
             "epub_bytes": 69222060,
             "pdf_bytes": 57382270,
             "text_epub_bytes": 1005466,
             "text_pdf_bytes": 5143930,
-            "package_7z_bytes": 726501
+            "package_7z_bytes": 726591
         },
         "illustration_count": 72,
         "story_arc_count": 2,
@@ -398,7 +398,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": true,
-        "content_revision": "1de3e5547315",
+        "content_revision": "aaecc9e13194",
         "ebook_sizes": {
             "epub": "5.3 KB",
             "pdf": "3.5 KB",
@@ -409,7 +409,7 @@
             "pdf_bytes": 3540,
             "text_epub_bytes": 5403,
             "text_pdf_bytes": 3540,
-            "package_7z_bytes": 1254
+            "package_7z_bytes": 1253
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -446,7 +446,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "bb78fb3ace2e",
+        "content_revision": "6dbd7ad732d6",
         "ebook_sizes": {
             "epub": "84 KB",
             "pdf": "229 KB",
@@ -457,7 +457,7 @@
             "pdf_bytes": 234787,
             "text_epub_bytes": 85521,
             "text_pdf_bytes": 234787,
-            "package_7z_bytes": 63750
+            "package_7z_bytes": 63748
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -494,7 +494,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "aee2b70cf23d",
+        "content_revision": "c0b91bf95dbb",
         "ebook_sizes": {
             "epub": "11.8 MB",
             "pdf": "5.5 MB",
@@ -505,7 +505,7 @@
             "pdf_bytes": 5735068,
             "text_epub_bytes": 114594,
             "text_pdf_bytes": 258599,
-            "package_7z_bytes": 74440
+            "package_7z_bytes": 74448
         },
         "illustration_count": 31,
         "story_arc_count": 0,
@@ -542,7 +542,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "41c887f3bdee",
+        "content_revision": "b371f066f5b5",
         "ebook_sizes": {
             "epub": "32.8 MB",
             "pdf": "28.5 MB",
@@ -553,7 +553,7 @@
             "pdf_bytes": 29850735,
             "text_epub_bytes": 255601,
             "text_pdf_bytes": 699308,
-            "package_7z_bytes": 203639
+            "package_7z_bytes": 203739
         },
         "illustration_count": 58,
         "story_arc_count": 0,
@@ -590,7 +590,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "cc58bee6ac35",
+        "content_revision": "1d3f5b27d066",
         "ebook_sizes": {
             "epub": "72 KB",
             "pdf": "201 KB",
@@ -601,7 +601,7 @@
             "pdf_bytes": 206087,
             "text_epub_bytes": 74044,
             "text_pdf_bytes": 206087,
-            "package_7z_bytes": 57860
+            "package_7z_bytes": 57862
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -664,7 +664,7 @@
         ],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "75631b1947e9",
+        "content_revision": "45dc6874696e",
         "ebook_sizes": {
             "epub": "728 KB",
             "pdf": "333 KB",
@@ -675,7 +675,7 @@
             "pdf_bytes": 340948,
             "text_epub_bytes": 8011,
             "text_pdf_bytes": 19167,
-            "package_7z_bytes": 4424
+            "package_7z_bytes": 4425
         },
         "illustration_count": 2,
         "story_arc_count": 0,
@@ -712,7 +712,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "aa5dad289637",
+        "content_revision": "defb5138d5ba",
         "ebook_sizes": {
             "epub": "20 KB",
             "pdf": "72 KB",
@@ -723,7 +723,7 @@
             "pdf_bytes": 73850,
             "text_epub_bytes": 20271,
             "text_pdf_bytes": 73850,
-            "package_7z_bytes": 15313
+            "package_7z_bytes": 15310
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -760,7 +760,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "39b7e5ec821a",
+        "content_revision": "29eb7be20cda",
         "ebook_sizes": {
             "epub": "5.3 KB",
             "pdf": "3.7 KB",
@@ -771,7 +771,7 @@
             "pdf_bytes": 3759,
             "text_epub_bytes": 5425,
             "text_pdf_bytes": 3759,
-            "package_7z_bytes": 2069
+            "package_7z_bytes": 2066
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -814,7 +814,7 @@
         ],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "38f26f5fc58b",
+        "content_revision": "d45904751a73",
         "ebook_sizes": {
             "epub": "672 KB",
             "pdf": "494 KB",
@@ -825,7 +825,7 @@
             "pdf_bytes": 506275,
             "text_epub_bytes": 8331,
             "text_pdf_bytes": 23473,
-            "package_7z_bytes": 4667
+            "package_7z_bytes": 4666
         },
         "illustration_count": 2,
         "story_arc_count": 0,
@@ -862,7 +862,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "f0493888344f",
+        "content_revision": "2718fe4ab1f9",
         "ebook_sizes": {
             "epub": "717 KB",
             "pdf": "767 KB",
@@ -873,7 +873,7 @@
             "pdf_bytes": 785826,
             "text_epub_bytes": 15393,
             "text_pdf_bytes": 47154,
-            "package_7z_bytes": 13933
+            "package_7z_bytes": 13935
         },
         "illustration_count": 2,
         "story_arc_count": 1,
@@ -929,7 +929,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "870bd854dcbc",
+        "content_revision": "f23c532136e1",
         "ebook_sizes": {
             "epub": "185 KB",
             "pdf": "3.2 MB",
@@ -940,7 +940,7 @@
             "pdf_bytes": 3364960,
             "text_epub_bytes": 189423,
             "text_pdf_bytes": 3364958,
-            "package_7z_bytes": 144854
+            "package_7z_bytes": 144853
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -977,7 +977,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "893ceba6e59e",
+        "content_revision": "c3e6c2870530",
         "ebook_sizes": {
             "epub": "165 KB",
             "pdf": "470 KB",
@@ -988,7 +988,7 @@
             "pdf_bytes": 480994,
             "text_epub_bytes": 168755,
             "text_pdf_bytes": 480994,
-            "package_7z_bytes": 125754
+            "package_7z_bytes": 125777
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1025,7 +1025,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "8446cfca315b",
+        "content_revision": "910230c82ebc",
         "ebook_sizes": {
             "epub": "61.2 MB",
             "pdf": "59.1 MB",
@@ -1036,7 +1036,7 @@
             "pdf_bytes": 61991228,
             "text_epub_bytes": 749593,
             "text_pdf_bytes": 2037661,
-            "package_7z_bytes": 566041
+            "package_7z_bytes": 566413
         },
         "illustration_count": 135,
         "story_arc_count": 4,
@@ -1146,18 +1146,18 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "7de392c5b014",
+        "content_revision": "8cf2016495c6",
         "ebook_sizes": {
             "epub": "44.2 MB",
             "pdf": "47.6 MB",
             "text_epub": "779 KB",
             "text_pdf": "2.2 MB",
-            "package_7z": "560 KB",
+            "package_7z": "561 KB",
             "epub_bytes": 46397699,
             "pdf_bytes": 49906871,
             "text_epub_bytes": 797872,
             "text_pdf_bytes": 2349786,
-            "package_7z_bytes": 573921
+            "package_7z_bytes": 574057
         },
         "illustration_count": 27,
         "story_arc_count": 0,
@@ -1242,7 +1242,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "1009baa96d07",
+        "content_revision": "92db156a983b",
         "ebook_sizes": {
             "epub": "40 KB",
             "pdf": "119 KB",
@@ -1253,7 +1253,7 @@
             "pdf_bytes": 121729,
             "text_epub_bytes": 41112,
             "text_pdf_bytes": 121729,
-            "package_7z_bytes": 32556
+            "package_7z_bytes": 32552
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1290,7 +1290,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "9137aa1c2aaf",
+        "content_revision": "f2436c185eba",
         "ebook_sizes": {
             "epub": "69 KB",
             "pdf": "199 KB",
@@ -1301,7 +1301,7 @@
             "pdf_bytes": 203530,
             "text_epub_bytes": 71031,
             "text_pdf_bytes": 203530,
-            "package_7z_bytes": 54049
+            "package_7z_bytes": 54043
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1344,7 +1344,7 @@
             }
         ],
         "hide": false,
-        "content_revision": "1507d56580ae",
+        "content_revision": "b2e13da56894",
         "ebook_sizes": {
             "epub": "15.5 MB",
             "pdf": "21.5 MB",
@@ -1355,7 +1355,7 @@
             "pdf_bytes": 22569553,
             "text_epub_bytes": 532183,
             "text_pdf_bytes": 1417850,
-            "package_7z_bytes": 377107
+            "package_7z_bytes": 377263
         },
         "illustration_count": 44,
         "story_arc_count": 0,
@@ -1382,8 +1382,8 @@
     {
         "slug": "orchard-light",
         "title": "Orchard Light",
-        "short_description": "Arriving at Grand Concourse Zero, Alex, Chlo\u00e9, and Megan reunite at twenty-five and step into forever.",
-        "description": "Beginning the afternoon after Lake Memphremagog as a kneeling midnight-teal coach and a brass-and-mahogany sleeper train glide into Grand Concourse Zero, Orchard Light welcomes Alex Miller, Chlo\u00e9 Mason, and Megan Carter into The Great Beyond. After checking in with The Timekeeper beneath the stained-glass vaults of the Cathedral of Transit\u2014setting their clocks to twenty-five and twenty-eight, returning Alex to strong legs and his real spoken voice, and opening an unmarked U.S. ('Beanie') versus Canadian ('Toque') border-shelf edition\u2014the three musketeers share stovetop hot chocolate on the Departures Promenade and ride the open-air streetcar home to Blossom Crescent, where the cedar-and-brick twin of their beloved first Lynnwood apartment awaits.",
+        "short_description": "Arriving at Grand Concourse Zero, Alex, Chlo\u00e9, Megan, and Sarah reunite at twenty-five and twenty-eight to step into forever.",
+        "description": "Beginning the afternoon after Lake Memphremagog as a kneeling midnight-teal coach and a brass-and-mahogany sleeper train glide into Grand Concourse Zero, Orchard Light welcomes Alex Miller, Chlo\u00e9 Mason, Megan Carter, and Sarah Jenkins into The Great Beyond. After checking in with The Timekeeper beneath the stained-glass vaults of the Cathedral of Transit\u2014setting their clocks to twenty-five and twenty-eight, returning Alex to strong legs and his real spoken voice, and opening an unmarked U.S. ('Beanie') versus Canadian ('Toque') border-shelf edition\u2014the four lifelong companions share stovetop hot chocolate on the Departures Promenade and ride the open-air streetcar home to Blossom Crescent, where the cedar-and-brick twin of their beloved Lynnwood home awaits.",
         "image": "/raggiesoft-books/images/covers/2x3/orchard-light.jpg",
         "first_route": "/raggiesoft-books/books/orchard-light/episode-1-grand-concourse-zero-blossom-crescent/the-timekeeper-s-ledger/part-1-checking-in-with-the-timekeeper",
         "folder": "orchard-light",
@@ -1393,36 +1393,36 @@
             {
                 "slug": "alex-chloe",
                 "title": "Beyond Words",
-                "relationship": "Where Alex Miller, Chlo\u00e9 Mason & Megan Carter Lived in Life"
+                "relationship": "Where Alex Miller, Chlo\u00e9 Mason, Megan Carter & Sarah Jenkins Lived in Life"
             }
         ],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "12751f70bdac",
+        "content_revision": "d68b8bd0a8f9",
         "ebook_sizes": {
             "epub": "4.1 MB",
             "pdf": "1.7 MB",
             "text_epub": "20 KB",
             "text_pdf": "49 KB",
-            "package_7z": "12 KB",
+            "package_7z": "13 KB",
             "epub_bytes": 4303024,
             "pdf_bytes": 1761421,
             "text_epub_bytes": 20034,
             "text_pdf_bytes": 50272,
-            "package_7z_bytes": 12202
+            "package_7z_bytes": 12863
         },
         "illustration_count": 16,
         "story_arc_count": 0,
         "story_arcs": [],
         "word_stats": {
-            "story_word_count": 2950,
-            "lore_word_count": 245,
-            "combined_word_count": 3195,
-            "story_page_count": 11,
+            "story_word_count": 3176,
+            "lore_word_count": 253,
+            "combined_word_count": 3429,
+            "story_page_count": 12,
             "combined_page_count": 12,
             "reading_hours": 0.2,
-            "reading_minutes": 12,
-            "novel_equivalent": 0.03,
+            "reading_minutes": 13,
+            "novel_equivalent": 0.04,
             "scale_category": "Short Fiction & Novelette",
             "scale_badge": "Short Fiction",
             "benchmark_note": "Short story / novelette companion (< 17,500 words)",
@@ -1446,7 +1446,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "1eec0a5c71cd",
+        "content_revision": "714bf03319c9",
         "ebook_sizes": {
             "epub": "495 KB",
             "pdf": "1.4 MB",
@@ -1457,7 +1457,7 @@
             "pdf_bytes": 1444031,
             "text_epub_bytes": 507291,
             "text_pdf_bytes": 1444031,
-            "package_7z_bytes": 370560
+            "package_7z_bytes": 370691
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1494,7 +1494,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "2722baf2be6e",
+        "content_revision": "2eccd143ee69",
         "ebook_sizes": {
             "epub": "137 KB",
             "pdf": "386 KB",
@@ -1505,7 +1505,7 @@
             "pdf_bytes": 395013,
             "text_epub_bytes": 140538,
             "text_pdf_bytes": 395013,
-            "package_7z_bytes": 111954
+            "package_7z_bytes": 112013
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1542,7 +1542,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "59c5a427e440",
+        "content_revision": "ae7e3c704a15",
         "ebook_sizes": {
             "epub": "13.7 MB",
             "pdf": "6.3 MB",
@@ -1553,7 +1553,7 @@
             "pdf_bytes": 6568563,
             "text_epub_bytes": 151807,
             "text_pdf_bytes": 420423,
-            "package_7z_bytes": 123939
+            "package_7z_bytes": 124004
         },
         "illustration_count": 42,
         "story_arc_count": 2,
@@ -1627,7 +1627,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "9e03961a2801",
+        "content_revision": "2e7ae69f076e",
         "ebook_sizes": {
             "epub": "85 KB",
             "pdf": "250 KB",
@@ -1638,7 +1638,7 @@
             "pdf_bytes": 256359,
             "text_epub_bytes": 87031,
             "text_pdf_bytes": 256359,
-            "package_7z_bytes": 70763
+            "package_7z_bytes": 70788
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1675,7 +1675,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "547b0b9673bf",
+        "content_revision": "6c62d95f52d5",
         "ebook_sizes": {
             "epub": "77 KB",
             "pdf": "5.3 MB",
@@ -1686,7 +1686,7 @@
             "pdf_bytes": 5510845,
             "text_epub_bytes": 79016,
             "text_pdf_bytes": 5510845,
-            "package_7z_bytes": 61372
+            "package_7z_bytes": 61371
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1723,7 +1723,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "2e7156ba3853",
+        "content_revision": "caa306c756a6",
         "ebook_sizes": {
             "epub": "5.1 MB",
             "pdf": "4.8 MB",
@@ -1734,7 +1734,7 @@
             "pdf_bytes": 5056900,
             "text_epub_bytes": 407482,
             "text_pdf_bytes": 1261855,
-            "package_7z_bytes": 304964
+            "package_7z_bytes": 305013
         },
         "illustration_count": 10,
         "story_arc_count": 2,
@@ -1808,7 +1808,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "0a54bdca3590",
+        "content_revision": "c319b603d3ab",
         "ebook_sizes": {
             "epub": "79.3 MB",
             "pdf": "83.4 MB",
@@ -1819,7 +1819,7 @@
             "pdf_bytes": 87431837,
             "text_epub_bytes": 1182325,
             "text_pdf_bytes": 3293171,
-            "package_7z_bytes": 824017
+            "package_7z_bytes": 824104
         },
         "illustration_count": 138,
         "story_arc_count": 2,
@@ -1893,7 +1893,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "cdfd30db4b50",
+        "content_revision": "f3e3d0af2612",
         "ebook_sizes": {
             "epub": "232 KB",
             "pdf": "648 KB",
@@ -1904,7 +1904,7 @@
             "pdf_bytes": 663654,
             "text_epub_bytes": 237662,
             "text_pdf_bytes": 663654,
-            "package_7z_bytes": 172183
+            "package_7z_bytes": 172418
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1941,7 +1941,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "1577ace43aa0",
+        "content_revision": "655543121a6c",
         "ebook_sizes": {
             "epub": "14 KB",
             "pdf": "41 KB",
@@ -1952,7 +1952,7 @@
             "pdf_bytes": 41824,
             "text_epub_bytes": 14621,
             "text_pdf_bytes": 41824,
-            "package_7z_bytes": 46348
+            "package_7z_bytes": 46351
         },
         "illustration_count": 10,
         "story_arc_count": 0,
@@ -1989,18 +1989,18 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "13431500234c",
+        "content_revision": "1177dea81115",
         "ebook_sizes": {
             "epub": "6.7 MB",
             "pdf": "3.3 MB",
             "text_epub": "120 KB",
             "text_pdf": "338 KB",
-            "package_7z": "99 KB",
+            "package_7z": "100 KB",
             "epub_bytes": 7046002,
             "pdf_bytes": 3418694,
             "text_epub_bytes": 123336,
             "text_pdf_bytes": 345917,
-            "package_7z_bytes": 101875
+            "package_7z_bytes": 101914
         },
         "illustration_count": 27,
         "story_arc_count": 1,
@@ -2056,7 +2056,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "892f6c2b00b5",
+        "content_revision": "ff904bae508c",
         "ebook_sizes": {
             "epub": "18.5 MB",
             "pdf": "19.4 MB",
@@ -2067,7 +2067,7 @@
             "pdf_bytes": 20361560,
             "text_epub_bytes": 208734,
             "text_pdf_bytes": 599446,
-            "package_7z_bytes": 161375
+            "package_7z_bytes": 161374
         },
         "illustration_count": 30,
         "story_arc_count": 2,
@@ -2189,7 +2189,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "70d2fc0ee7e8",
+        "content_revision": "b77c757515bb",
         "ebook_sizes": {
             "epub": "24 MB",
             "pdf": "22.4 MB",
@@ -2200,7 +2200,7 @@
             "pdf_bytes": 23443745,
             "text_epub_bytes": 535941,
             "text_pdf_bytes": 1272944,
-            "package_7z_bytes": 288938
+            "package_7z_bytes": 289030
         },
         "illustration_count": 84,
         "story_arc_count": 0,
