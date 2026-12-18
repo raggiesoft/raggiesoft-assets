@@ -6,7 +6,7 @@
     "earthly_books": [],
     "great_beyond_books": [],
     "series_short_description": "The Stardust Engine's cosmic expedition aboard the U.S.S. Ad Astra to the purple-ocean sanctuary moon Caelum-IV.",
-    "series_description": "The cosmic visual storybook and planetary expedition chronicles of The Stardust Engine aboard the U.S.S. Ad Astra. Beginning inside the subterranean launch cavern beneath 'The Fortress' on Industrial Park Road in Blacksburg, Virginia (Movements I\u2013III), Ryan, Cassidy, and Holly O'Connell\u2014alongside twin pilots Tyler and Evan Wright\u2014leave the fluorescent Cage of Earth behind, cross 1,200 light-years at FTL Harmonic Continuum speed, and step onto Caelum-IV (Movement IV, Stardate 49601): a 48-hour tidally locked, 0.88G purple-ocean moon orbiting the ringed super-Jovian Vespera (Kepler-442c) whose living biosphere pulses at 120.0 BPM.",
+    "series_description": "The complete cosmic chronicle of The Stardust Engine inside their literal deep-space universe\u2014bringing all four vessels to life in chronological order. From rolling the hand-riveted X-1 Stardust (102.4 km) and cyan-ringed X-2 Stardust (340.0 km) out of Aunt Martha's rigid Progress Street NE barn, to launching the barrier-free survey cruiser U.S.S. Ad Astra (ERR-1996) from the subterranean quarry hangar beneath The Fortress on Industrial Park Road to 0.88G purple-ocean Caelum-IV, weathering the Twin Moons Roche-limit rescue at Star City: Orbital Ward, and returning with 65,000 fans aboard the geodesic stadium flagship U.S.S. Aethelgard (ERR-2016).",
     "series_description_long": "",
     "series_image": "/raggiesoft-books/images/covers/2x3/ad-astra.jpg",
     "next_series_url": "/raggiesoft-books/books/stardust-engine",
@@ -14,56 +14,107 @@
     "ebook_sizes": {
         "epub": "3.8 MB",
         "pdf": "2.1 MB",
-        "text_epub": "81 KB",
-        "text_pdf": "256 KB",
-        "package_7z": "66 KB",
-        "epub_bytes": 3949584,
-        "pdf_bytes": 2159311,
-        "text_epub_bytes": 83407,
-        "text_pdf_bytes": 262051,
-        "package_7z_bytes": 67698
+        "text_epub": "103 KB",
+        "text_pdf": "306 KB",
+        "package_7z": "79 KB",
+        "epub_bytes": 3971419,
+        "pdf_bytes": 2210220,
+        "text_epub_bytes": 105239,
+        "text_pdf_bytes": 313434,
+        "package_7z_bytes": 81388
     },
     "illustration_count": 13,
     "word_stats": {
-        "story_word_count": 28900,
-        "lore_word_count": 3481,
-        "combined_word_count": 32381,
-        "story_page_count": 105,
-        "combined_page_count": 118,
-        "reading_hours": 1.9,
-        "reading_minutes": 116,
-        "novel_equivalent": 0.3,
+        "story_word_count": 34896,
+        "lore_word_count": 3488,
+        "combined_word_count": 38384,
+        "story_page_count": 127,
+        "combined_page_count": 140,
+        "reading_hours": 2.3,
+        "reading_minutes": 140,
+        "novel_equivalent": 0.4,
         "scale_category": "Novella",
         "scale_badge": "Novella",
         "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
-        "era_count": 2,
-        "chapter_count": 13,
-        "part_count": 14,
+        "era_count": 5,
+        "chapter_count": 18,
+        "part_count": 19,
         "illustration_count": 13,
         "story_arc_count": 0
     },
     "story_arcs": [],
     "eras": [
         {
+            "era_num": 0,
+            "era_title": "Origins: The Progress Street Barn Prototypes (1987\u20131988)",
+            "era_url": "/raggiesoft-books/books/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988",
+            "illustration_count": 0,
+            "word_count": 2836,
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "102.4 Kilometers: The Rigid Barn & The X-1 Stardust",
+                    "chap_url": "/raggiesoft-books/books/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/102-4-kilometers-the-rigid-barn-the-x-1-stardust",
+                    "illustration_count": 0,
+                    "word_count": 1517,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "102.4 Kilometers: The Rigid Barn & The X-1 Stardust",
+                            "file_path": "e000/c001/p001.md",
+                            "url": "/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/102-4-kilometers-the-rigid-barn-the-x-1-stardust/102-4-kilometers-the-rigid-barn-the-x-1-stardust",
+                            "word_count": 1517,
+                            "reading_minutes": 7,
+                            "date": "1987-04-18",
+                            "start_time": "20:15",
+                            "location": "Aunt Martha Wright's Timber Barn, Progress Street NE, Blacksburg, VA",
+                            "excerpt": "White carpenter's chalk still outlined the exact delta wingspan across the swept concrete slab of Aunt Martha Wright's timber barn behind the farmhouse on Progress Street NE. Twenty-three-year-old Ryan O'Connell\u2026"
+                        }
+                    ]
+                },
+                {
+                    "chap_num": 2,
+                    "chap_title": "340 Kilometers: The X-2 Stardust & The Cyan Bow Ring",
+                    "chap_url": "/raggiesoft-books/books/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/340-kilometers-the-x-2-stardust-the-cyan-bow-ring",
+                    "illustration_count": 0,
+                    "word_count": 1319,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "340 Kilometers: The X-2 Stardust & The Cyan Bow Ring",
+                            "file_path": "e000/c002/p001.md",
+                            "url": "/ad-astra/origins-the-progress-street-barn-prototypes-1987-1988/340-kilometers-the-x-2-stardust-the-cyan-bow-ring/340-kilometers-the-x-2-stardust-the-cyan-bow-ring",
+                            "word_count": 1319,
+                            "reading_minutes": 6,
+                            "date": "1988-10-22",
+                            "start_time": "22:30",
+                            "location": "Progress Street NE Timber Barn & Low Earth Orbit (340.0 KM)",
+                            "excerpt": "\"Hold the left dolly caster, Ev\u2014watch the timber post!\" Tyler called softly under the warm amber work lantern hanging from the front beam of Aunt Martha's barn. Standing beside the heavy sliding wooden barn door\u2026"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             "era_num": 1,
             "era_title": "Prologue: Escape Velocity (Movements I\u2013III \u2014 Earth to the Stars)",
             "era_url": "/raggiesoft-books/books/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars",
             "illustration_count": 4,
-            "word_count": 6684,
+            "word_count": 6731,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Movement I: The Cage (Industrial Park Road & Subterranean Silo Alpha)",
                     "chap_url": "/raggiesoft-books/books/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars/movement-i-the-cage-industrial-park-road-subterranean-silo-alpha",
                     "illustration_count": 1,
-                    "word_count": 2344,
+                    "word_count": 2391,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Industrial Park Road & Subterranean Silo Alpha",
                             "file_path": "e001/c001/p001.md",
                             "url": "/ad-astra/prologue-escape-velocity-movements-i-iii-earth-to-the-stars/movement-i-the-cage-industrial-park-road-subterranean-silo-alpha/industrial-park-road-subterranean-silo-alpha",
-                            "word_count": 2344,
+                            "word_count": 2391,
                             "reading_minutes": 10,
                             "date": "1996-07-16",
                             "start_time": "21:30",
@@ -473,7 +524,88 @@
                     ]
                 }
             ]
+        },
+        {
+            "era_num": 3,
+            "era_title": "Book 2: Twin Moons \u2014 Sanctuary Zero-G & Star City Orbital Ward",
+            "era_url": "/raggiesoft-books/books/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward",
+            "illustration_count": 0,
+            "word_count": 1814,
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit",
+                    "chap_url": "/raggiesoft-books/books/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-1-the-penumbra-cassidy-s-tidal-lock-orbit",
+                    "illustration_count": 0,
+                    "word_count": 842,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Moon 1 & The Penumbra: Cassidy's Tidal-Lock Orbit",
+                            "file_path": "e003/c001/p001.md",
+                            "url": "/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-1-the-penumbra-cassidy-s-tidal-lock-orbit/moon-1-the-penumbra-cassidy-s-tidal-lock-orbit",
+                            "word_count": 842,
+                            "reading_minutes": 4,
+                            "realm_time": "Stardate 51204.2 \u2014 Moon 1 Synchronous Orbit (Vespera System)",
+                            "start_time": "18:00",
+                            "location": "U.S.S. Ad Astra (ERR-1996) Zero-G Observation Lounge, Caelum-IV Synchronous Orbit",
+                            "excerpt": "Golden ring-shine slid off the ten beveled overhead skylights of the U.S.S. Ad Astra's midship observation lounge like tidewater retreating down wet glass. Floating unstrapped two feet above the warm Burmese\u2026"
+                        }
+                    ]
+                },
+                {
+                    "chap_num": 2,
+                    "chap_title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+                    "chap_url": "/raggiesoft-books/books/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma",
+                    "illustration_count": 0,
+                    "word_count": 972,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+                            "file_path": "e003/c002/p001.md",
+                            "url": "/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma/moon-2-star-city-orbital-ward-reentry-plasma",
+                            "word_count": 972,
+                            "reading_minutes": 4,
+                            "realm_time": "Stardate 51204.4 \u2014 Roche Limit Debris Ring & Star City Orbital Ward",
+                            "start_time": "19:15",
+                            "location": "Moon 2 Roche Limit, Star City: Orbital Ward & Atmospheric Reentry",
+                            "excerpt": "Outside the frosted forward viewport of Survey Pod Two, silent shards of black water-ice and shattered basalt tumbled across Vespera's inner Roche-limit boundary like a midnight highway whiteout frozen in\u2026"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "era_num": 4,
+            "era_title": "Book 3: Flagship U.S.S. Aethelgard \u2014 65,000 Voices Over Caelum-IV",
+            "era_url": "/raggiesoft-books/books/ad-astra/book-3-flagship-u-s-s-aethelgard-65-000-voices-over-caelum-iv",
+            "illustration_count": 0,
+            "word_count": 1299,
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "Silo Beta, Front-Row Section 104 Row A & The Planetary Nature Preserve",
+                    "chap_url": "/raggiesoft-books/books/ad-astra/book-3-flagship-u-s-s-aethelgard-65-000-voices-over-caelum-iv/silo-beta-front-row-section-104-row-a-the-planetary-nature-preserve",
+                    "illustration_count": 0,
+                    "word_count": 1299,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Silo Beta, Front-Row Section 104 Row A & The Planetary Nature Preserve",
+                            "file_path": "e004/c001/p001.md",
+                            "url": "/ad-astra/book-3-flagship-u-s-s-aethelgard-65-000-voices-over-caelum-iv/silo-beta-front-row-section-104-row-a-the-planetary-nature-preserve/silo-beta-front-row-section-104-row-a-the-planetary-nature-preserve",
+                            "word_count": 1299,
+                            "reading_minutes": 6,
+                            "date": "2016-05-21",
+                            "start_time": "20:45",
+                            "location": "Subterranean Quarry Hangar (Industrial Park Road) & Flagship U.S.S. Aethelgard (ERR-2016)",
+                            "excerpt": "Two hundred feet beneath the brick-and-steel warehouse of The Fortress on Industrial Park Road, the hollowed karst dolomite cavern had grown into a subterranean starport big enough to swallow an entire college\u2026"
+                        }
+                    ]
+                }
+            ]
         }
     ],
-    "content_revision": "57b507e91d36"
+    "content_revision": "8015ee8514a1"
 }

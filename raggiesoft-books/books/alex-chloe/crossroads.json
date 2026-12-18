@@ -131,6 +131,85 @@
             ]
         },
         {
+            "id": "vdu-second-opinion-sarah-2003",
+            "trigger_part": "e008/c004/p003.md",
+            "kicker": "Story Crossroads • Saturday, October 25, 2003, 8:20 PM — Dominion Village Apartment (VDU), Norfolk",
+            "title": "A Trusted Second Opinion in the Dorm: Call Sarah Up From Virginia Beach, or Keep Tonight Just the Two Cousins?",
+            "prompt": "Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now—and VDU allows only one registered overnight guest. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before visitor curfew and return Sunday morning as a trusted CCHR second opinion.",
+            "options": [
+                {
+                    "id": "invite-sarah-vdu-second-opinion",
+                    "label": "Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew)",
+                    "subtitle": "Bring Megan's lifelong best friend up I-264 with cold chocolate milk before VDU's 11:30 PM visitor curfew and back with Sunday bagels—bringing Vera's Friday accusation and an unspoken three-way blessing out into plain English.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/invite-sarah-vdu-second-opinion",
+                    "entry_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
+                    "forbidden_terms": []
+                },
+                {
+                    "id": "keep-weekend-cousins-only-mainline",
+                    "label": "Keep the Dorm Sanctuary Quiet — Handle Tomorrow's Talk One-on-One",
+                    "subtitle": "Leave the flip phone on the counter so Alex enjoys an unhurried Saturday evening of Starship Sentinels with his cousin before Megan lays out her post-graduation escape plan over Sunday breakfast.",
+                    "source_type": "inline_continuation",
+                    "entry_part": "e008/c004/p004.md",
+                    "forbidden_terms": []
+                }
+            ]
+        },
+        {
+            "id": "vdu-sunday-lifeline-decision-2003",
+            "trigger_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
+            "kicker": "Story Crossroads • Sunday, October 26, 2003, 11:15 AM — Dominion Village Kitchen Table (VDU), Norfolk (3-Way Crossroads)",
+            "title": "Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan's Plan & Sarah's Safe-Harbor Offer?",
+            "prompt": "Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan's plan to stand beside him at CCHR tomorrow and welcome him into her off-campus apartment after December graduation, and the standing permission he never knew he had from Chloé, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chloé is at NPU.",
+            "options": [
+                {
+                    "id": "vdu-escape-sarah-safe-harbor",
+                    "label": "Accept Both Lifelines — Leave Vera & Embrace Sarah's Platonic Sexual Safe Harbor",
+                    "subtitle": "End things with Vera cleanly Monday morning flanked by Megan and Sarah, and spend quiet autumn afternoons healing his confidence in a gentle, Chloé-blessed platonic sexual relationship with Sarah while awaiting December graduation.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/vdu-escape-sarah-safe-harbor",
+                    "entry_part": "paths/vdu-escape-sarah-safe-harbor/e008/c005/p001.md",
+                    "rejoin_part": "e010/c001/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder",
+                        "Maple Avenue",
+                        "Aunt Carol",
+                        "Kent, Washington",
+                        "boardwalk fries"
+                    ]
+                },
+                {
+                    "id": "vdu-escape-platonic-anchor",
+                    "label": "Accept Megan's Escape Plan — Leave Vera & Keep Sarah's Bond Purely Non-Sexual",
+                    "subtitle": "Let the revelation that Sarah genuinely wants him and Chloé blesses it shatter Vera's hold—ending things Monday morning flanked by Megan and Sarah while taking a peaceful, non-sexual breather to heal through December.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/vdu-escape-platonic-anchor",
+                    "entry_part": "paths/vdu-escape-platonic-anchor/e008/c005/p001.md",
+                    "rejoin_part": "e010/c001/p001.md",
+                    "forbidden_terms": [
+                        "Pathfinder",
+                        "Maple Avenue",
+                        "Aunt Carol",
+                        "Kent, Washington",
+                        "boardwalk fries"
+                    ]
+                },
+                {
+                    "id": "vdu-freeze-return-to-vera",
+                    "label": "Freeze Before Monday's Mountain — Decline to Pull the Trigger & Return Alone",
+                    "subtitle": "Thank Megan and Sarah through quiet tears, yet let fear of eight long weeks on campus before Megan's December graduation paralyze his resolve once he returns to an empty night on Lisa Court.",
+                    "source_type": "paths_dir",
+                    "source_dir": "paths/vdu-freeze-return-to-vera",
+                    "entry_part": "paths/vdu-freeze-return-to-vera/e008/c004/p005.md",
+                    "rejoin_part": "e008/c005/p001.md",
+                    "forbidden_terms": [
+                        "boardwalk fries"
+                    ]
+                }
+            ]
+        },
+        {
             "id": "thanksgiving-lynnwood-2003",
             "trigger_part": "e008/c007/p001.md",
             "kicker": "Story Crossroads • Wednesday, November 26, 2003, 4:30 PM PST — 196th Street SW, Lynnwood, Washington",

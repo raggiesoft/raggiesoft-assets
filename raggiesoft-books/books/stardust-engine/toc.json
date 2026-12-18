@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "17.1 MB",
-        "pdf": "18.7 MB",
-        "text_epub": "180 KB",
-        "text_pdf": "521 KB",
-        "package_7z": "139 KB",
-        "epub_bytes": 17917993,
-        "pdf_bytes": 19649811,
-        "text_epub_bytes": 184761,
-        "text_pdf_bytes": 533865,
-        "package_7z_bytes": 142618
+        "epub": "17.7 MB",
+        "pdf": "19 MB",
+        "text_epub": "204 KB",
+        "text_pdf": "585 KB",
+        "package_7z": "157 KB",
+        "epub_bytes": 18508849,
+        "pdf_bytes": 19959209,
+        "text_epub_bytes": 208735,
+        "text_pdf_bytes": 599449,
+        "package_7z_bytes": 161009
     },
-    "illustration_count": 25,
+    "illustration_count": 27,
     "word_stats": {
-        "story_word_count": 65232,
+        "story_word_count": 74370,
         "lore_word_count": 26223,
-        "combined_word_count": 91455,
-        "story_page_count": 237,
-        "combined_page_count": 333,
-        "reading_hours": 4.3,
-        "reading_minutes": 261,
-        "novel_equivalent": 0.7,
-        "scale_category": "Compact Novel",
-        "scale_badge": "Compact Novel",
-        "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
+        "combined_word_count": 100593,
+        "story_page_count": 270,
+        "combined_page_count": 366,
+        "reading_hours": 5,
+        "reading_minutes": 297,
+        "novel_equivalent": 0.8,
+        "scale_category": "Full-Length Contemporary Novel",
+        "scale_badge": "Full-Length Novel",
+        "benchmark_note": "0.8\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
         "era_count": 7,
-        "chapter_count": 16,
-        "part_count": 25,
-        "illustration_count": 25,
+        "chapter_count": 17,
+        "part_count": 29,
+        "illustration_count": 27,
         "story_arc_count": 2
     },
     "story_arcs": [
@@ -54,12 +54,12 @@
             "description": "Follow the O'Connell siblings and Wright twins from their 1986 breakout through the black-ice crash at Mile Marker 98, seizing Exhibit A in Los Angeles, founding Engine Room Records, and building Ad Astra on their own terms.",
             "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
             "start_url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-3-ignition-the-1-00-cross-license-the-apex-years-1986-1989/ignition-the-1-00-cross-license-the-apex-years-1986-1989?arc=apex-records-to-engine-room-independence",
-            "part_count": 7,
+            "part_count": 11,
             "backstage_count": 1,
-            "stop_count": 8,
-            "word_count": 20354,
-            "reading_minutes": 82,
-            "reading_hours": 1.4,
+            "stop_count": 12,
+            "word_count": 29492,
+            "reading_minutes": 118,
+            "reading_hours": 2,
             "stops": [
                 {
                     "stop_num": 1,
@@ -85,8 +85,27 @@
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
+                    "file_path": "e001/c004/p001.md",
+                    "title": "Neon Hearts, The Glasses Concession & The Soundstage Doorway",
+                    "subtitle": "Neon Hearts, The Glasses Concession & The Soundstage Doorway (1989) \u2022 Book 1: Analog Heart & Teenager in the Valley (1978\u20131989)",
+                    "era_title": "Book 1: Analog Heart & Teenager in the Valley (1978\u20131989)",
+                    "chap_title": "Neon Hearts, The Glasses Concession & The Soundstage Doorway (1989)",
+                    "date": "1989-07-18",
+                    "location": "Majestic Lot Soundstage 4, Burbank, CA",
+                    "excerpt": "Cold garden-hose water dripped off the galvanized sprinkler pipe bolted twenty feet above Soundstage 4, splattering onto painted black plywood that had been shellacked to look like a midnight city sidewalk. Ryan\u2026",
+                    "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
+                    "url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway",
+                    "arc_url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway?arc=apex-records-to-engine-room-independence",
+                    "word_count": 2350,
+                    "reading_minutes": 10
+                },
+                {
+                    "stop_num": 3,
+                    "kind": "part",
+                    "series_slug": "stardust-engine",
+                    "series_title": "The Stardust Engine",
                     "file_path": "e002/c001/p001.md",
-                    "title": "The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
+                    "title": "Part 1: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
                     "subtitle": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989) \u2022 Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
                     "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
                     "chap_title": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
@@ -94,18 +113,37 @@
                     "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
                     "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the cinderblock wall of Dressing Room 3, twenty-five-year-old\u2026",
                     "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
-                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
-                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/the-thirty-minute-box-the-onstage-anchor-the-backstage-vow?arc=apex-records-to-engine-room-independence",
+                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
+                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow?arc=apex-records-to-engine-room-independence",
                     "word_count": 4222,
                     "reading_minutes": 17
                 },
                 {
-                    "stop_num": 3,
+                    "stop_num": 4,
+                    "kind": "part",
+                    "series_slug": "stardust-engine",
+                    "series_title": "The Stardust Engine",
+                    "file_path": "e002/c001/p002.md",
+                    "title": "Part 2: The Headliner's Nuclear Option, Attorney David Gideon & The Route 4 Law Clerk",
+                    "subtitle": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989) \u2022 Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
+                    "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
+                    "chap_title": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
+                    "date": "1989-10-14",
+                    "location": "The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA",
+                    "excerpt": "Two hours and forty-five minutes after Mac Kowalski had chased Arthur Pembrook away from the steel door of Dressing Room 3, the final house-light roar of The Midwest Horizon Arena's second encore rolled down the\u2026",
+                    "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
+                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-the-route-4-law-clerk",
+                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-the-route-4-law-clerk?arc=apex-records-to-engine-room-independence",
+                    "word_count": 2530,
+                    "reading_minutes": 11
+                },
+                {
+                    "stop_num": 5,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
                     "file_path": "e002/c002/p001.md",
-                    "title": "Mile Marker 98 & Protocol T-10 (1990)",
+                    "title": "Part 1: Mile Marker 98 & Protocol T-10 (1990)",
                     "subtitle": "Chapter 2: Mile Marker 98 & Protocol T-10 (December 10, 1990) \u2022 Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
                     "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
                     "chap_title": "Chapter 2: Mile Marker 98 & Protocol T-10 (December 10, 1990)",
@@ -113,13 +151,32 @@
                     "location": "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
                     "excerpt": "Fourteen months after that night backstage at The Midwest Horizon Arena in Chicago\u2014having kept his vow to Cassidy through every remaining tour stop of 1989 and 1990 by flatly refusing to put \"If You Walked Away\"\u2026",
                     "image": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p001/dec-14-90-cassidy-overnight-anchor.jpg",
-                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/mile-marker-98-protocol-t-10-1990",
-                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/mile-marker-98-protocol-t-10-1990?arc=apex-records-to-engine-room-independence",
-                    "word_count": 3758,
-                    "reading_minutes": 16
+                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-1-mile-marker-98-protocol-t-10-1990",
+                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-1-mile-marker-98-protocol-t-10-1990?arc=apex-records-to-engine-room-independence",
+                    "word_count": 3740,
+                    "reading_minutes": 15
                 },
                 {
-                    "stop_num": 4,
+                    "stop_num": 6,
+                    "kind": "part",
+                    "series_slug": "stardust-engine",
+                    "series_title": "The Stardust Engine",
+                    "file_path": "e002/c002/p002.md",
+                    "title": "Part 2: Brother's Keeper: Up Through the Kitchen Stairs, The Upright Piano & The Wall Bed",
+                    "subtitle": "Chapter 2: Mile Marker 98 & Protocol T-10 (December 10, 1990) \u2022 Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
+                    "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
+                    "chap_title": "Chapter 2: Mile Marker 98 & Protocol T-10 (December 10, 1990)",
+                    "date": "1991-03-02",
+                    "location": "Aunt Martha Wright's Farmhouse, Progress Street NE, Blacksburg, VA",
+                    "excerpt": "\"Watch the upper manual against the doorjamb, Ev\u2014two inches left,\" Tyler grunted from four steps down inside the narrow stairwell, his knuckles white around the anodized aluminum end-cheeks of Cassidy's heavy\u2026",
+                    "image": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p002/kitchen-stairs-studio-move-1991.jpg",
+                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-2-brother-s-keeper-up-through-the-kitchen-stairs-the-upright-piano-the-wall-bed",
+                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-2-brother-s-keeper-up-through-the-kitchen-stairs-the-upright-piano-the-wall-bed?arc=apex-records-to-engine-room-independence",
+                    "word_count": 2157,
+                    "reading_minutes": 9
+                },
+                {
+                    "stop_num": 7,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -138,7 +195,7 @@
                     "reading_minutes": 10
                 },
                 {
-                    "stop_num": 5,
+                    "stop_num": 8,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -157,45 +214,64 @@
                     "reading_minutes": 9
                 },
                 {
-                    "stop_num": 6,
+                    "stop_num": 9,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
                     "file_path": "e004/c001/p001.md",
-                    "title": "Main Engine Cutoff & The Magnum Opus",
-                    "subtitle": "Chapter 1: Escape Velocity (Ad Astra) & Main Engine Cutoff (1995\u20131997) \u2022 Book 4: Ad Astra, Hard Reset & The Stadium Years (1995\u20132004)",
-                    "era_title": "Book 4: Ad Astra, Hard Reset & The Stadium Years (1995\u20132004)",
+                    "title": "Part 1: Main Engine Cutoff & The Magnum Opus",
+                    "subtitle": "Chapter 1: Escape Velocity (Ad Astra) & Main Engine Cutoff (1995\u20131997) \u2022 Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995\u20132004)",
+                    "era_title": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995\u20132004)",
                     "chap_title": "Chapter 1: Escape Velocity (Ad Astra) & Main Engine Cutoff (1995\u20131997)",
                     "date": "1995-11-14",
                     "location": "Engine Room Warehouse Studio, Blacksburg, VA",
                     "excerpt": "The kerosene space heater in the corner of the rented Blacksburg warehouse clicked and rattled against the November chill, barely keeping the concrete floor above fifty degrees, yet Ryan O'Connell had sweat\u2026",
                     "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
-                    "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/main-engine-cutoff-the-magnum-opus",
-                    "arc_url": "/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/main-engine-cutoff-the-magnum-opus?arc=apex-records-to-engine-room-independence",
+                    "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-1-main-engine-cutoff-the-magnum-opus",
+                    "arc_url": "/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-1-main-engine-cutoff-the-magnum-opus?arc=apex-records-to-engine-room-independence",
                     "word_count": 1254,
                     "reading_minutes": 6
                 },
                 {
-                    "stop_num": 7,
+                    "stop_num": 10,
+                    "kind": "part",
+                    "series_slug": "stardust-engine",
+                    "series_title": "The Stardust Engine",
+                    "file_path": "e004/c001/p002.md",
+                    "title": "Part 2: The Lump Sum, The Blacksburg Soundstage Models & The Twin Moons Planetarium",
+                    "subtitle": "Chapter 1: Escape Velocity (Ad Astra) & Main Engine Cutoff (1995\u20131997) \u2022 Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995\u20132004)",
+                    "era_title": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995\u20132004)",
+                    "chap_title": "Chapter 1: Escape Velocity (Ad Astra) & Main Engine Cutoff (1995\u20131997)",
+                    "date": "1996-05-18",
+                    "location": "Industrial Park Road & The Engine Room Records Planetarium, Blacksburg, VA",
+                    "excerpt": "\"Read line fourteen on the Richmond wire confirmation one more time, Hols,\" Evan said, leaning both elbows against the tailgate of the family station wagon parked on the gravel shoulder of Industrial Park Road\u2026",
+                    "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
+                    "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-2-the-lump-sum-the-blacksburg-soundstage-models-the-twin-moons-planetarium",
+                    "arc_url": "/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-2-the-lump-sum-the-blacksburg-soundstage-models-the-twin-moons-planetarium?arc=apex-records-to-engine-room-independence",
+                    "word_count": 2119,
+                    "reading_minutes": 9
+                },
+                {
+                    "stop_num": 11,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
                     "file_path": "e004/c002/p001.md",
                     "title": "Job Shadowing the Manager \u2014 A Day in the Life of Holly O'Connell",
-                    "subtitle": "Chapter 2: Job Shadowing the Manager \u2014 A Day in the Life of Holly O'Connell (October 15, 1999) \u2022 Book 4: Ad Astra, Hard Reset & The Stadium Years (1995\u20132004)",
-                    "era_title": "Book 4: Ad Astra, Hard Reset & The Stadium Years (1995\u20132004)",
+                    "subtitle": "Chapter 2: Job Shadowing the Manager \u2014 A Day in the Life of Holly O'Connell (October 15, 1999) \u2022 Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995\u20132004)",
+                    "era_title": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995\u20132004)",
                     "chap_title": "Chapter 2: Job Shadowing the Manager \u2014 A Day in the Life of Holly O'Connell (October 15, 1999)",
                     "date": "1999-10-15",
                     "location": "Progress Street NE & The Fortress (Industrial Park Road), Blacksburg, VA",
                     "excerpt": "There was an ironclad rule inside Aunt Martha Wright's farmhouse on Progress Street NE\u2014and across every branch of Engine Room Records, LLC\u2014that had stood unbroken since the day Ryan O'Connell was discharged from\u2026",
                     "image": "/raggiesoft-books/images/scenes/stardust-engine/e004/c002/p001/holly-band-manager-job-shadow.jpg",
-                    "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell",
-                    "arc_url": "/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell?arc=apex-records-to-engine-room-independence",
+                    "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell",
+                    "arc_url": "/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell?arc=apex-records-to-engine-room-independence",
                     "word_count": 4780,
                     "reading_minutes": 20
                 },
                 {
-                    "stop_num": 8,
+                    "stop_num": 12,
                     "kind": "backstage",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -209,7 +285,7 @@
                     "excerpt": "How Ryan, Cassidy, Evan, Tyler, and Holly formed The Stardust Engine at CPI in 1986\u2014and how their 1987 debut 'Electric Color' awoke Jordan in 2015.",
                     "image": "/raggiesoft-books/images/scenes/aubrie/e008/c004/p002/stardust-engine-300-marching-forgers.jpg",
                     "url": "https://backstage.raggiesoft.com/music/stardust-engine-origins/",
-                    "arc_url": "/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell?arc=apex-records-to-engine-room-independence",
+                    "arc_url": "/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell?arc=apex-records-to-engine-room-independence",
                     "word_count": 476,
                     "reading_minutes": 2
                 }
@@ -470,7 +546,7 @@
             "era_title": "Book 1: Analog Heart & Teenager in the Valley (1978\u20131989)",
             "era_url": "/raggiesoft-books/books/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989",
             "illustration_count": 0,
-            "word_count": 6489,
+            "word_count": 8839,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -534,6 +610,27 @@
                             "excerpt": "In the spring of 1986, when the Commonwealth Polytechnic Institute Student Union posted flyers across the Ironstone arches of Kincaid Hall for the annual campus Battle of the Bands, Ryan, Cassidy, Evan, and\u2026"
                         }
                     ]
+                },
+                {
+                    "chap_num": 4,
+                    "chap_title": "Neon Hearts, The Glasses Concession & The Soundstage Doorway (1989)",
+                    "chap_url": "/raggiesoft-books/books/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway-1989",
+                    "illustration_count": 0,
+                    "word_count": 2350,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Neon Hearts, The Glasses Concession & The Soundstage Doorway",
+                            "file_path": "e001/c004/p001.md",
+                            "url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway-1989/neon-hearts-the-glasses-concession-the-soundstage-doorway",
+                            "word_count": 2350,
+                            "reading_minutes": 10,
+                            "date": "1989-07-18",
+                            "start_time": "14:10",
+                            "location": "Majestic Lot Soundstage 4, Burbank, CA",
+                            "excerpt": "Cold garden-hose water dripped off the galvanized sprinkler pipe bolted twenty feet above Soundstage 4, splattering onto painted black plywood that had been shellacked to look like a midnight city sidewalk. Ryan\u2026"
+                        }
+                    ]
                 }
             ]
         },
@@ -541,27 +638,39 @@
             "era_num": 2,
             "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
             "era_url": "/raggiesoft-books/books/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
-            "illustration_count": 3,
-            "word_count": 7980,
+            "illustration_count": 5,
+            "word_count": 12649,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
                     "chap_url": "/raggiesoft-books/books/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989",
                     "illustration_count": 0,
-                    "word_count": 4222,
+                    "word_count": 6752,
                     "parts": [
                         {
                             "part_num": 1,
-                            "part_title": "The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
+                            "part_title": "Part 1: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
                             "file_path": "e002/c001/p001.md",
-                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
+                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
                             "word_count": 4222,
                             "reading_minutes": 17,
                             "date": "1989-10-14",
                             "start_time": "19:15",
                             "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
                             "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the cinderblock wall of Dressing Room 3, twenty-five-year-old\u2026"
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: The Headliner's Nuclear Option, Attorney David Gideon & The Route 4 Law Clerk",
+                            "file_path": "e002/c001/p002.md",
+                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-the-route-4-law-clerk",
+                            "word_count": 2530,
+                            "reading_minutes": 11,
+                            "date": "1989-10-14",
+                            "start_time": "22:45",
+                            "location": "The Midwest Horizon Arena, Chicago, IL & CPI Christiansburg Campus, VA",
+                            "excerpt": "Two hours and forty-five minutes after Mac Kowalski had chased Arthur Pembrook away from the steel door of Dressing Room 3, the final house-light roar of The Midwest Horizon Arena's second encore rolled down the\u2026"
                         }
                     ]
                 },
@@ -569,16 +678,16 @@
                     "chap_num": 2,
                     "chap_title": "Chapter 2: Mile Marker 98 & Protocol T-10 (December 10, 1990)",
                     "chap_url": "/raggiesoft-books/books/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990",
-                    "illustration_count": 3,
-                    "word_count": 3758,
+                    "illustration_count": 5,
+                    "word_count": 5897,
                     "parts": [
                         {
                             "part_num": 1,
-                            "part_title": "Mile Marker 98 & Protocol T-10 (1990)",
+                            "part_title": "Part 1: Mile Marker 98 & Protocol T-10 (1990)",
                             "file_path": "e002/c002/p001.md",
-                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/mile-marker-98-protocol-t-10-1990",
-                            "word_count": 3758,
-                            "reading_minutes": 16,
+                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-1-mile-marker-98-protocol-t-10-1990",
+                            "word_count": 3740,
+                            "reading_minutes": 15,
                             "date": "1990-12-10",
                             "start_time": "23:42",
                             "location": "Interstate 81 (Mile Marker 98) & Star City General Hospital, VA",
@@ -600,6 +709,31 @@
                                 }
                             ],
                             "image_count": 3
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: Brother's Keeper: Up Through the Kitchen Stairs, The Upright Piano & The Wall Bed",
+                            "file_path": "e002/c002/p002.md",
+                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-2-brother-s-keeper-up-through-the-kitchen-stairs-the-upright-piano-the-wall-bed",
+                            "word_count": 2157,
+                            "reading_minutes": 9,
+                            "date": "1991-03-02",
+                            "start_time": "10:30",
+                            "location": "Aunt Martha Wright's Farmhouse, Progress Street NE, Blacksburg, VA",
+                            "excerpt": "\"Watch the upper manual against the doorjamb, Ev\u2014two inches left,\" Tyler grunted from four steps down inside the narrow stairwell, his knuckles white around the anodized aluminum end-cheeks of Cassidy's heavy\u2026",
+                            "image": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p002/kitchen-stairs-studio-move-1991.jpg",
+                            "image_alt": "Inside Aunt Martha Wright's sunlit honey-oak kitchen on Progress Street NE in March 1991: identical twin cousins Evan and Tyler Wright carry Cassidy's heavy eight-voice analog synthesizer up out of the thirty-six-inch stone-walled wooden basement staircase doorway across the linoleum kitchen floor while Ryan O'Connell watches from his brushed-titanium manual wheelchair beside the oak table.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p002/kitchen-stairs-studio-move-1991.jpg",
+                                    "alt": "Inside Aunt Martha Wright's sunlit honey-oak kitchen on Progress Street NE in March 1991: identical twin cousins Evan and Tyler Wright carry Cassidy's heavy eight-voice analog synthesizer up out of the thirty-six-inch stone-walled wooden basement staircase doorway across the linoleum kitchen floor while Ryan O'Connell watches from his brushed-titanium manual wheelchair beside the oak table."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/e002/c002/p002/living-room-protocol-t10-1991.jpg",
+                                    "alt": "Inside the sunlit first-floor living room of Aunt Martha's Progress Street NE farmhouse in March 1991: Ryan O'Connell performs his thirty-second fifteen-minute wheelchair pressure-relief lift beside Aunt Martha's walnut family upright piano and the wide honey-oak kitchen doorway while Cassidy taps two fingers on his left shoulder as Spotter and Holly updates their Protocol T-10 schedule at the oak table beside steaming mugs of hot chocolate."
+                                }
+                            ],
+                            "image_count": 2
                         }
                     ]
                 }
@@ -658,36 +792,48 @@
         },
         {
             "era_num": 4,
-            "era_title": "Book 4: Ad Astra, Hard Reset & The Stadium Years (1995\u20132004)",
-            "era_url": "/raggiesoft-books/books/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004",
+            "era_title": "Book 4: Ad Astra, Hard Reset & The Twin Moons Planetarium (1995\u20132004)",
+            "era_url": "/raggiesoft-books/books/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004",
             "illustration_count": 1,
-            "word_count": 7822,
+            "word_count": 9941,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Escape Velocity (Ad Astra) & Main Engine Cutoff (1995\u20131997)",
-                    "chap_url": "/raggiesoft-books/books/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997",
+                    "chap_url": "/raggiesoft-books/books/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997",
                     "illustration_count": 0,
-                    "word_count": 1254,
+                    "word_count": 3373,
                     "parts": [
                         {
                             "part_num": 1,
-                            "part_title": "Main Engine Cutoff & The Magnum Opus",
+                            "part_title": "Part 1: Main Engine Cutoff & The Magnum Opus",
                             "file_path": "e004/c001/p001.md",
-                            "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/main-engine-cutoff-the-magnum-opus",
+                            "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-1-main-engine-cutoff-the-magnum-opus",
                             "word_count": 1254,
                             "reading_minutes": 6,
                             "date": "1995-11-14",
                             "start_time": "12:00",
                             "location": "Engine Room Warehouse Studio, Blacksburg, VA",
                             "excerpt": "The kerosene space heater in the corner of the rented Blacksburg warehouse clicked and rattled against the November chill, barely keeping the concrete floor above fifty degrees, yet Ryan O'Connell had sweat\u2026"
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: The Lump Sum, The Blacksburg Soundstage Models & The Twin Moons Planetarium",
+                            "file_path": "e004/c001/p002.md",
+                            "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-1-escape-velocity-ad-astra-main-engine-cutoff-1995-1997/part-2-the-lump-sum-the-blacksburg-soundstage-models-the-twin-moons-planetarium",
+                            "word_count": 2119,
+                            "reading_minutes": 9,
+                            "date": "1996-05-18",
+                            "start_time": "11:15",
+                            "location": "Industrial Park Road & The Engine Room Records Planetarium, Blacksburg, VA",
+                            "excerpt": "\"Read line fourteen on the Richmond wire confirmation one more time, Hols,\" Evan said, leaning both elbows against the tailgate of the family station wagon parked on the gravel shoulder of Industrial Park Road\u2026"
                         }
                     ]
                 },
                 {
                     "chap_num": 2,
                     "chap_title": "Chapter 2: Job Shadowing the Manager \u2014 A Day in the Life of Holly O'Connell (October 15, 1999)",
-                    "chap_url": "/raggiesoft-books/books/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999",
+                    "chap_url": "/raggiesoft-books/books/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999",
                     "illustration_count": 1,
                     "word_count": 4780,
                     "parts": [
@@ -695,7 +841,7 @@
                             "part_num": 1,
                             "part_title": "Job Shadowing the Manager \u2014 A Day in the Life of Holly O'Connell",
                             "file_path": "e004/c002/p001.md",
-                            "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell",
+                            "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-2-job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell-october-15-1999/job-shadowing-the-manager-a-day-in-the-life-of-holly-o-connell",
                             "word_count": 4780,
                             "reading_minutes": 20,
                             "date": "1999-10-15",
@@ -717,7 +863,7 @@
                 {
                     "chap_num": 3,
                     "chap_title": "Chapter 3: Writing Before the Distance on Progress Street (2004)",
-                    "chap_url": "/raggiesoft-books/books/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-3-writing-before-the-distance-on-progress-street-2004",
+                    "chap_url": "/raggiesoft-books/books/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-3-writing-before-the-distance-on-progress-street-2004",
                     "illustration_count": 0,
                     "word_count": 1788,
                     "parts": [
@@ -725,7 +871,7 @@
                             "part_num": 1,
                             "part_title": "Two Blocks from Commonwealth Mall",
                             "file_path": "e004/c003/p001.md",
-                            "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-stadium-years-1995-2004/chapter-3-writing-before-the-distance-on-progress-street-2004/two-blocks-from-commonwealth-mall",
+                            "url": "/stardust-engine/book-4-ad-astra-hard-reset-the-twin-moons-planetarium-1995-2004/chapter-3-writing-before-the-distance-on-progress-street-2004/two-blocks-from-commonwealth-mall",
                             "word_count": 1788,
                             "reading_minutes": 8,
                             "date": "2004-06-14",
@@ -1138,5 +1284,5 @@
             ]
         }
     ],
-    "content_revision": "efedf3f1ce37"
+    "content_revision": "68f7d73c8463"
 }
