@@ -20,32 +20,32 @@
     "ebook_sizes": {
         "epub": "37.6 MB",
         "pdf": "45.8 MB",
-        "text_epub": "832 KB",
+        "text_epub": "838 KB",
         "text_pdf": "2.1 MB",
-        "package_7z": "566 KB",
-        "epub_bytes": 39465158,
-        "pdf_bytes": 48024715,
-        "text_epub_bytes": 852146,
-        "text_pdf_bytes": 2186872,
-        "package_7z_bytes": 580003
+        "package_7z": "570 KB",
+        "epub_bytes": 39471096,
+        "pdf_bytes": 48041870,
+        "text_epub_bytes": 858002,
+        "text_pdf_bytes": 2202221,
+        "package_7z_bytes": 583594
     },
-    "illustration_count": 65,
+    "illustration_count": 66,
     "word_stats": {
-        "story_word_count": 314700,
-        "lore_word_count": 8005,
-        "combined_word_count": 322705,
-        "story_page_count": 1144,
-        "combined_page_count": 1173,
-        "reading_hours": 21,
-        "reading_minutes": 1259,
+        "story_word_count": 316802,
+        "lore_word_count": 8200,
+        "combined_word_count": 325002,
+        "story_page_count": 1152,
+        "combined_page_count": 1182,
+        "reading_hours": 21.1,
+        "reading_minutes": 1267,
         "novel_equivalent": 3.5,
         "scale_category": "Multi-Volume Epic Omnibus",
         "scale_badge": "Multi-Volume Omnibus",
-        "benchmark_note": "3.5\u00d7 a standard 90,000-word contemporary novel (~3-volume print series)",
+        "benchmark_note": "3.5\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
         "era_count": 19,
         "chapter_count": 92,
-        "part_count": 153,
-        "illustration_count": 65,
+        "part_count": 155,
+        "illustration_count": 66,
         "story_arc_count": 3
     },
     "story_arcs": [
@@ -4231,16 +4231,16 @@
                     "id": "accept-sarah-cchr-anchor",
                     "crossroads_id": "sarah-library-lifeline-2003",
                     "label": "Accept Sarah's Promise \u2014 Stay in the Carrel & Spend CCHR Days With Sarah",
-                    "subtitle": "Trust the friend who has known 'Team Megan' since age five\u2014confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship until Chlo\u00e9 unveils her joyful Christmas surprise.",
+                    "subtitle": "Trust the friend who has known 'Team Megan' since age five\u2014confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship and VDU weekends with Megan.",
                     "entry_part": "paths/accept-sarah-cchr-anchor/e008/c001/p003.md",
                     "entry_url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/a-community-college-beginning/part-3-staying-in-the-carrel-choosing-his-own-ground",
                     "required_choices": {
                         "senior-college-fork-2002": "two-coast-plan-mainline",
                         "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                     },
-                    "part_count": 5,
-                    "word_count": 5656,
-                    "reading_minutes": 23,
+                    "part_count": 6,
+                    "word_count": 6848,
+                    "reading_minutes": 28,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                 },
                 {
@@ -4277,7 +4277,7 @@
                     "id": "megan-intercepts-vera",
                     "crossroads_id": "portsmouth-overnight-2003",
                     "label": "Sarah Texts Megan \u2014 Boardwalk Fries & Two Cars on Lisa Court",
-                    "subtitle": "Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court\u2014exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and preserving Chlo\u00e9's joyful Christmas surprise.",
+                    "subtitle": "Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court\u2014exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and reclaiming a peaceful Tidewater autumn alongside Megan and Sarah.",
                     "entry_part": "paths/megan-intercepts-vera/e008/c002/p001.md",
                     "entry_url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/boardwalk-fries-on-lisa-court/two-cars-in-the-driveway-monday-outside-the-library",
                     "required_choices": {
@@ -4285,9 +4285,9 @@
                         "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                         "portsmouth-overnight-2003": "megan-intercepts-vera"
                     },
-                    "part_count": 4,
-                    "word_count": 4666,
-                    "reading_minutes": 19,
+                    "part_count": 5,
+                    "word_count": 5576,
+                    "reading_minutes": 23,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                 },
                 {
@@ -6686,7 +6686,7 @@
             "id": "accept-sarah-cchr-anchor",
             "crossroads_id": "sarah-library-lifeline-2003",
             "label": "Accept Sarah's Promise \u2014 Stay in the Carrel & Spend CCHR Days With Sarah",
-            "subtitle": "Trust the friend who has known 'Team Megan' since age five\u2014confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship until Chlo\u00e9 unveils her joyful Christmas surprise.",
+            "subtitle": "Trust the friend who has known 'Team Megan' since age five\u2014confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship and VDU weekends with Megan.",
             "entry_part": "paths/accept-sarah-cchr-anchor/e008/c001/p003.md",
             "entry_url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/a-community-college-beginning/part-3-staying-in-the-carrel-choosing-his-own-ground",
             "next_crossroads_id": "golden-goal-bet-2010",
@@ -6694,9 +6694,9 @@
                 "senior-college-fork-2002": "two-coast-plan-mainline",
                 "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
             },
-            "part_count": 5,
-            "word_count": 5656,
-            "reading_minutes": 23,
+            "part_count": 6,
+            "word_count": 6848,
+            "reading_minutes": 28,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg",
             "eras": [
                 {
@@ -6704,7 +6704,7 @@
                     "era_title": "Separate Coasts, Trusted Harbor",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor",
                     "illustration_count": 5,
-                    "word_count": 4058,
+                    "word_count": 5250,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -6748,17 +6748,17 @@
                         },
                         {
                             "chap_num": 4,
-                            "chap_title": "Campus Days With Sarah & Christmas Eve on Lisa Court",
-                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court",
+                            "chap_title": "Autumn Days & Holidays on Lisa Court",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court",
                             "illustration_count": 4,
-                            "word_count": 2500,
+                            "word_count": 3692,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Part 1: Calm at the Podium, Monarch Commons & Thanksgiving Across Three Time Zones",
+                                    "part_title": "Part 1: Monarch Commons, Thanksgiving Speakerphone & Finals Week",
                                     "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p001.md",
-                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-1-calm-at-the-podium-monarch-commons-thanksgiving-across-three-time-zones",
-                                    "word_count": 1395,
+                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-1-monarch-commons-thanksgiving-speakerphone-finals-week",
+                                    "word_count": 1412,
                                     "reading_minutes": 6,
                                     "path_id": "accept-sarah-cchr-anchor",
                                     "date": "2003-10-17",
@@ -6781,16 +6781,33 @@
                                 },
                                 {
                                     "part_num": 2,
-                                    "part_title": "Part 2: Chlo\u00e9's Christmas Eve Surprise & Le R\u00e9veillon on Lisa Court",
+                                    "part_title": "Part 2: Christmas Eve Afternoon on Lisa Court",
                                     "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p002.md",
-                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-2-chlo-s-christmas-eve-surprise-le-r-veillon-on-lisa-court",
-                                    "word_count": 734,
+                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-2-christmas-eve-afternoon-on-lisa-court",
+                                    "word_count": 1197,
+                                    "reading_minutes": 5,
+                                    "path_id": "accept-sarah-cchr-anchor",
+                                    "date": "2003-12-24",
+                                    "start_time": "14:00",
+                                    "location": "Miller Residence, Lisa Court, Virginia Beach, Virginia",
+                                    "excerpt": "\"Alright, no mercy just because it's Christmas Eve, Miller,\" newly minted VDU graduate Megan Carter declared at two-thirty on Wednesday afternoon, dropping a thick blue box of trivia cards onto the Millers'\u2026",
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
+                                    }
+                                },
+                                {
+                                    "part_num": 3,
+                                    "part_title": "Part 3: The Red-Twine Envelope & Le R\u00e9veillon",
+                                    "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p003.md",
+                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-3-the-red-twine-envelope-le-r-veillon",
+                                    "word_count": 712,
                                     "reading_minutes": 3,
                                     "path_id": "accept-sarah-cchr-anchor",
                                     "date": "2003-12-24",
-                                    "start_time": "17:15",
+                                    "start_time": "17:00",
                                     "location": "Miller & Mason Residences, Lisa Court, Virginia Beach, Virginia",
-                                    "excerpt": "Pine garlands, baking spices, and bilingual laughter spilled across both neighboring yards on Lisa Court by late afternoon on Christmas Eve, December 24, 2003. Next door in the Mason kitchen, M\u00e9m\u00e8re Madeleine\u2026",
+                                    "excerpt": "A hushed, expectant grin settled over all eleven onlookers packed between the Millers' living-room sofa and the front foyer as Alex stared down at the white envelope resting on his lap tray, slipped off the red\u2026",
                                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
                                     "image_alt": "Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourti\u00e8re and holiday cookies, eighteen-year-old Chlo\u00e9 Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.",
                                     "images": [
@@ -6809,10 +6826,10 @@
                                     }
                                 },
                                 {
-                                    "part_num": 3,
-                                    "part_title": "Part 3: A Practical Promise & Courthouse Sunshine",
-                                    "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p003.md",
-                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine",
+                                    "part_num": 4,
+                                    "part_title": "Part 4: A Practical Promise & Courthouse Sunshine",
+                                    "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p004.md",
+                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-4-a-practical-promise-courthouse-sunshine",
                                     "word_count": 371,
                                     "reading_minutes": 2,
                                     "path_id": "accept-sarah-cchr-anchor",
@@ -7258,7 +7275,7 @@
             "id": "megan-intercepts-vera",
             "crossroads_id": "portsmouth-overnight-2003",
             "label": "Sarah Texts Megan \u2014 Boardwalk Fries & Two Cars on Lisa Court",
-            "subtitle": "Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court\u2014exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and preserving Chlo\u00e9's joyful Christmas surprise.",
+            "subtitle": "Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court\u2014exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and reclaiming a peaceful Tidewater autumn alongside Megan and Sarah.",
             "entry_part": "paths/megan-intercepts-vera/e008/c002/p001.md",
             "entry_url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/boardwalk-fries-on-lisa-court/two-cars-in-the-driveway-monday-outside-the-library",
             "next_crossroads_id": "golden-goal-bet-2010",
@@ -7267,17 +7284,17 @@
                 "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                 "portsmouth-overnight-2003": "megan-intercepts-vera"
             },
-            "part_count": 4,
-            "word_count": 4666,
-            "reading_minutes": 19,
+            "part_count": 5,
+            "word_count": 5576,
+            "reading_minutes": 23,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg",
             "eras": [
                 {
                     "era_num": 8,
                     "era_title": "Separate Coasts, Unbroken Shield",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield",
-                    "illustration_count": 4,
-                    "word_count": 3215,
+                    "illustration_count": 5,
+                    "word_count": 4125,
                     "chapters": [
                         {
                             "chap_num": 2,
@@ -7323,23 +7340,50 @@
                         },
                         {
                             "chap_num": 10,
-                            "chap_title": "The True Christmas Surprise",
-                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise",
-                            "illustration_count": 3,
-                            "word_count": 1470,
+                            "chap_title": "Autumn Peace & Holidays on Lisa Court",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court",
+                            "illustration_count": 4,
+                            "word_count": 2380,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Part 1: Chlo\u00e9's Christmas Eve Secret & Le R\u00e9veillon on Lisa Court",
+                                    "part_title": "Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon",
                                     "file_path": "paths/megan-intercepts-vera/e008/c010/p001.md",
-                                    "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-1-chlo-s-christmas-eve-secret-le-r-veillon-on-lisa-court",
-                                    "word_count": 921,
-                                    "reading_minutes": 4,
+                                    "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon",
+                                    "word_count": 1222,
+                                    "reading_minutes": 5,
+                                    "path_id": "megan-intercepts-vera",
+                                    "date": "2003-11-27",
+                                    "start_time": "17:30",
+                                    "location": "Miller Residence, Lisa Court, Virginia Beach, Virginia",
+                                    "excerpt": "Ever since Megan Carter's Friday-night fry delivery and Monday morning outside the CCHR library had booted Vera Kowalski cleanly out of eighteen-year-old Alex Miller's life, autumn in Tidewater had settled into\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg",
+                                    "image_alt": "Beneath golden autumn foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his spoked manual wheelchair.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg",
+                                            "alt": "Beneath golden autumn foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his spoked manual wheelchair."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "megan-intercepts-vera"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: The Red-Twine Envelope & Le R\u00e9veillon",
+                                    "file_path": "paths/megan-intercepts-vera/e008/c010/p002.md",
+                                    "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-2-the-red-twine-envelope-le-r-veillon",
+                                    "word_count": 609,
+                                    "reading_minutes": 3,
                                     "path_id": "megan-intercepts-vera",
                                     "date": "2003-12-24",
-                                    "start_time": "17:30",
-                                    "location": "Lisa Court, Virginia Beach, Virginia",
-                                    "excerpt": "\"No peeking until the page finishes opening!\" Chlo\u00e9 laughed, holding one palm playfully in front of the glowing display of her MagnaByte laptop on Alex's bedroom desk while raindrops tapped lightly against the\u2026",
+                                    "start_time": "17:00",
+                                    "location": "Miller & Mason Residences, Lisa Court, Virginia Beach, Virginia",
+                                    "excerpt": "All eleven co-conspirators crowded between the foyer archway and the living-room sofa fell into expectant hush as Alex slipped the red baker's twine off the envelope on his lap tray and unfolded three crisp\u2026",
                                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
                                     "image_alt": "Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourti\u00e8re and holiday cookies, eighteen-year-old Chlo\u00e9 Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.",
                                     "images": [
@@ -7359,10 +7403,10 @@
                                     }
                                 },
                                 {
-                                    "part_num": 2,
-                                    "part_title": "Part 2: A Practical Promise & Courthouse Sunshine",
-                                    "file_path": "paths/megan-intercepts-vera/e008/c010/p002.md",
-                                    "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-2-a-practical-promise-courthouse-sunshine",
+                                    "part_num": 3,
+                                    "part_title": "Part 3: A Practical Promise & Courthouse Sunshine",
+                                    "file_path": "paths/megan-intercepts-vera/e008/c010/p003.md",
+                                    "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine",
                                     "word_count": 549,
                                     "reading_minutes": 3,
                                     "path_id": "megan-intercepts-vera",
@@ -13297,7 +13341,7 @@
             "id": "accept-sarah-cchr-anchor",
             "crossroads_id": "sarah-library-lifeline-2003",
             "label": "Accept Sarah's Promise \u2014 Stay in the Carrel & Spend CCHR Days With Sarah",
-            "subtitle": "Trust the friend who has known 'Team Megan' since age five\u2014confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship until Chlo\u00e9 unveils her joyful Christmas surprise.",
+            "subtitle": "Trust the friend who has known 'Team Megan' since age five\u2014confiding the whole truth about Vera right now, ending the two-week relationship cleanly in the sunlit courtyard with Sarah beside him, and spending Fall 2003 anchored by Sarah's zero-drama friendship and VDU weekends with Megan.",
             "entry_part": "paths/accept-sarah-cchr-anchor/e008/c001/p003.md",
             "entry_url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/a-community-college-beginning/part-3-staying-in-the-carrel-choosing-his-own-ground",
             "next_crossroads_id": "golden-goal-bet-2010",
@@ -13305,9 +13349,9 @@
                 "senior-college-fork-2002": "two-coast-plan-mainline",
                 "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
             },
-            "part_count": 5,
-            "word_count": 5656,
-            "reading_minutes": 23,
+            "part_count": 6,
+            "word_count": 6848,
+            "reading_minutes": 28,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg",
             "eras": [
                 {
@@ -13315,7 +13359,7 @@
                     "era_title": "Separate Coasts, Trusted Harbor",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor",
                     "illustration_count": 5,
-                    "word_count": 4058,
+                    "word_count": 5250,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -13359,17 +13403,17 @@
                         },
                         {
                             "chap_num": 4,
-                            "chap_title": "Campus Days With Sarah & Christmas Eve on Lisa Court",
-                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court",
+                            "chap_title": "Autumn Days & Holidays on Lisa Court",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court",
                             "illustration_count": 4,
-                            "word_count": 2500,
+                            "word_count": 3692,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Part 1: Calm at the Podium, Monarch Commons & Thanksgiving Across Three Time Zones",
+                                    "part_title": "Part 1: Monarch Commons, Thanksgiving Speakerphone & Finals Week",
                                     "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p001.md",
-                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-1-calm-at-the-podium-monarch-commons-thanksgiving-across-three-time-zones",
-                                    "word_count": 1395,
+                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-1-monarch-commons-thanksgiving-speakerphone-finals-week",
+                                    "word_count": 1412,
                                     "reading_minutes": 6,
                                     "path_id": "accept-sarah-cchr-anchor",
                                     "date": "2003-10-17",
@@ -13392,16 +13436,33 @@
                                 },
                                 {
                                     "part_num": 2,
-                                    "part_title": "Part 2: Chlo\u00e9's Christmas Eve Surprise & Le R\u00e9veillon on Lisa Court",
+                                    "part_title": "Part 2: Christmas Eve Afternoon on Lisa Court",
                                     "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p002.md",
-                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-2-chlo-s-christmas-eve-surprise-le-r-veillon-on-lisa-court",
-                                    "word_count": 734,
+                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-2-christmas-eve-afternoon-on-lisa-court",
+                                    "word_count": 1197,
+                                    "reading_minutes": 5,
+                                    "path_id": "accept-sarah-cchr-anchor",
+                                    "date": "2003-12-24",
+                                    "start_time": "14:00",
+                                    "location": "Miller Residence, Lisa Court, Virginia Beach, Virginia",
+                                    "excerpt": "\"Alright, no mercy just because it's Christmas Eve, Miller,\" newly minted VDU graduate Megan Carter declared at two-thirty on Wednesday afternoon, dropping a thick blue box of trivia cards onto the Millers'\u2026",
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
+                                    }
+                                },
+                                {
+                                    "part_num": 3,
+                                    "part_title": "Part 3: The Red-Twine Envelope & Le R\u00e9veillon",
+                                    "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p003.md",
+                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-3-the-red-twine-envelope-le-r-veillon",
+                                    "word_count": 712,
                                     "reading_minutes": 3,
                                     "path_id": "accept-sarah-cchr-anchor",
                                     "date": "2003-12-24",
-                                    "start_time": "17:15",
+                                    "start_time": "17:00",
                                     "location": "Miller & Mason Residences, Lisa Court, Virginia Beach, Virginia",
-                                    "excerpt": "Pine garlands, baking spices, and bilingual laughter spilled across both neighboring yards on Lisa Court by late afternoon on Christmas Eve, December 24, 2003. Next door in the Mason kitchen, M\u00e9m\u00e8re Madeleine\u2026",
+                                    "excerpt": "A hushed, expectant grin settled over all eleven onlookers packed between the Millers' living-room sofa and the front foyer as Alex stared down at the white envelope resting on his lap tray, slipped off the red\u2026",
                                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
                                     "image_alt": "Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourti\u00e8re and holiday cookies, eighteen-year-old Chlo\u00e9 Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.",
                                     "images": [
@@ -13420,10 +13481,10 @@
                                     }
                                 },
                                 {
-                                    "part_num": 3,
-                                    "part_title": "Part 3: A Practical Promise & Courthouse Sunshine",
-                                    "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p003.md",
-                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/campus-days-with-sarah-christmas-eve-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine",
+                                    "part_num": 4,
+                                    "part_title": "Part 4: A Practical Promise & Courthouse Sunshine",
+                                    "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p004.md",
+                                    "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-4-a-practical-promise-courthouse-sunshine",
                                     "word_count": 371,
                                     "reading_minutes": 2,
                                     "path_id": "accept-sarah-cchr-anchor",
@@ -13869,7 +13930,7 @@
             "id": "megan-intercepts-vera",
             "crossroads_id": "portsmouth-overnight-2003",
             "label": "Sarah Texts Megan \u2014 Boardwalk Fries & Two Cars on Lisa Court",
-            "subtitle": "Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court\u2014exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and preserving Chlo\u00e9's joyful Christmas surprise.",
+            "subtitle": "Send VDU senior Megan Carter down I-264 with hot boardwalk fries twenty minutes before Vera pulls up to Lisa Court\u2014exposing Vera's possessive control on the front walk, ending the relationship outside the CCHR library Monday morning, and reclaiming a peaceful Tidewater autumn alongside Megan and Sarah.",
             "entry_part": "paths/megan-intercepts-vera/e008/c002/p001.md",
             "entry_url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/boardwalk-fries-on-lisa-court/two-cars-in-the-driveway-monday-outside-the-library",
             "next_crossroads_id": "golden-goal-bet-2010",
@@ -13878,17 +13939,17 @@
                 "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                 "portsmouth-overnight-2003": "megan-intercepts-vera"
             },
-            "part_count": 4,
-            "word_count": 4666,
-            "reading_minutes": 19,
+            "part_count": 5,
+            "word_count": 5576,
+            "reading_minutes": 23,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg",
             "eras": [
                 {
                     "era_num": 8,
                     "era_title": "Separate Coasts, Unbroken Shield",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield",
-                    "illustration_count": 4,
-                    "word_count": 3215,
+                    "illustration_count": 5,
+                    "word_count": 4125,
                     "chapters": [
                         {
                             "chap_num": 2,
@@ -13934,23 +13995,50 @@
                         },
                         {
                             "chap_num": 10,
-                            "chap_title": "The True Christmas Surprise",
-                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise",
-                            "illustration_count": 3,
-                            "word_count": 1470,
+                            "chap_title": "Autumn Peace & Holidays on Lisa Court",
+                            "chap_url": "/raggiesoft-books/books/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court",
+                            "illustration_count": 4,
+                            "word_count": 2380,
                             "parts": [
                                 {
                                     "part_num": 1,
-                                    "part_title": "Part 1: Chlo\u00e9's Christmas Eve Secret & Le R\u00e9veillon on Lisa Court",
+                                    "part_title": "Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon",
                                     "file_path": "paths/megan-intercepts-vera/e008/c010/p001.md",
-                                    "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-1-chlo-s-christmas-eve-secret-le-r-veillon-on-lisa-court",
-                                    "word_count": 921,
-                                    "reading_minutes": 4,
+                                    "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon",
+                                    "word_count": 1222,
+                                    "reading_minutes": 5,
+                                    "path_id": "megan-intercepts-vera",
+                                    "date": "2003-11-27",
+                                    "start_time": "17:30",
+                                    "location": "Miller Residence, Lisa Court, Virginia Beach, Virginia",
+                                    "excerpt": "Ever since Megan Carter's Friday-night fry delivery and Monday morning outside the CCHR library had booted Vera Kowalski cleanly out of eighteen-year-old Alex Miller's life, autumn in Tidewater had settled into\u2026",
+                                    "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg",
+                                    "image_alt": "Beneath golden autumn foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his spoked manual wheelchair.",
+                                    "images": [
+                                        {
+                                            "src": "/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg",
+                                            "alt": "Beneath golden autumn foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his spoked manual wheelchair."
+                                        }
+                                    ],
+                                    "image_count": 1,
+                                    "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "megan-intercepts-vera"
+                                    }
+                                },
+                                {
+                                    "part_num": 2,
+                                    "part_title": "Part 2: The Red-Twine Envelope & Le R\u00e9veillon",
+                                    "file_path": "paths/megan-intercepts-vera/e008/c010/p002.md",
+                                    "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-2-the-red-twine-envelope-le-r-veillon",
+                                    "word_count": 609,
+                                    "reading_minutes": 3,
                                     "path_id": "megan-intercepts-vera",
                                     "date": "2003-12-24",
-                                    "start_time": "17:30",
-                                    "location": "Lisa Court, Virginia Beach, Virginia",
-                                    "excerpt": "\"No peeking until the page finishes opening!\" Chlo\u00e9 laughed, holding one palm playfully in front of the glowing display of her MagnaByte laptop on Alex's bedroom desk while raindrops tapped lightly against the\u2026",
+                                    "start_time": "17:00",
+                                    "location": "Miller & Mason Residences, Lisa Court, Virginia Beach, Virginia",
+                                    "excerpt": "All eleven co-conspirators crowded between the foyer archway and the living-room sofa fell into expectant hush as Alex slipped the red baker's twine off the envelope on his lap tray and unfolded three crisp\u2026",
                                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
                                     "image_alt": "Inside the festive, warm Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourti\u00e8re and holiday cookies, eighteen-year-old Chlo\u00e9 Mason, cousin Megan Carter, and Alex Miller in his spoked manual wheelchair laugh together while Uncle David Leclerc and Thomas Mason debate hockey in the background.",
                                     "images": [
@@ -13970,10 +14058,10 @@
                                     }
                                 },
                                 {
-                                    "part_num": 2,
-                                    "part_title": "Part 2: A Practical Promise & Courthouse Sunshine",
-                                    "file_path": "paths/megan-intercepts-vera/e008/c010/p002.md",
-                                    "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/the-true-christmas-surprise/part-2-a-practical-promise-courthouse-sunshine",
+                                    "part_num": 3,
+                                    "part_title": "Part 3: A Practical Promise & Courthouse Sunshine",
+                                    "file_path": "paths/megan-intercepts-vera/e008/c010/p003.md",
+                                    "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-3-a-practical-promise-courthouse-sunshine",
                                     "word_count": 549,
                                     "reading_minutes": 3,
                                     "path_id": "megan-intercepts-vera",
@@ -17721,5 +17809,5 @@
             ]
         }
     },
-    "content_revision": "2292c0cff96a"
+    "content_revision": "2b773e4147c4"
 }
