@@ -21,7 +21,7 @@
         "pdf_bytes": 5735068,
         "text_epub_bytes": 114594,
         "text_pdf_bytes": 258599,
-        "package_7z_bytes": 74448
+        "package_7z_bytes": 74436
     },
     "illustration_count": 31,
     "word_stats": {
@@ -407,7 +407,7 @@
             "kicker": "Story Crossroads \u2022 Thursday, June 22, 2000, 6:40 PM",
             "title": "Three Footholds in Cedar Run Valley: Where Do Luke, Tessa, and Sadie Build?",
             "prompt": "Having ruled out the low sandy cove beside the water so they never sleep inside a narrow mountain flood chute, the triplets have scouted three high, wild footholds inside the Cedar Run basin\u2014each offering its own shelter engineering and wild food supply. All three routes forward are complete, coequal stories that reconverge when July's big mountain weather arrives.",
-            "required_choices": {},
+            "required_choices": [],
             "options": [
                 {
                     "id": "creek-bend-cedar-frame",
@@ -463,7 +463,7 @@
             "kicker": "Story Crossroads \u2022 Monday, July 24, 2000, 7:15 PM",
             "title": "Peak August in the Deep Timber: Which Homestead Craft Do Luke, Tessa, and Sadie Build?",
             "prompt": "Thirty-five days past the back boundary wire\u2014with their roof proven against forty hours of floodwater, their last pinch of store-bought salt spent, and all four hundred and twelve dollars still untouched\u2014August brings peak abundance across Cedar Run Valley. Which major homestead craft and preservation project do all three triplets pour their six hands into before September cools the high ridges?",
-            "required_choices": {},
+            "required_choices": [],
             "options": [
                 {
                     "id": "alder-smokehouse-and-weir",
@@ -519,7 +519,7 @@
             "kicker": "Story Crossroads \u2022 Sunday, October 8, 2000, 7:40 PM",
             "title": "Three Weeks Before First Snow: How Do Luke, Tessa, and Sadie Winterize Cedar Run?",
             "prompt": "One hundred and ten days past the back boundary wire\u2014with their front wall packed six inches thick with dry golden tamarack needles, Pebble nested warm beside their indoor river-stone chimney, and all four hundred and twelve dollars still untouched\u2014the white snowline has touched the high Kettle Crest and Cedar Run's pools have chilled to thirty-eight degrees. Which major late-October winterization craft do all six hands build before snow reaches the valley floor?",
-            "required_choices": {},
+            "required_choices": [],
             "options": [
                 {
                     "id": "hot-stone-cedar-bathhouse",
@@ -579,7 +579,7 @@
             "entry_part": "e001/c001/p001.md",
             "entry_url": "/cedar-run/episode-1-past-the-back-fence/chapter-1-first-night-without-shouting/part-1-five-miles-past-the-wire",
             "next_crossroads_id": "first-shelter-and-forage-2000",
-            "required_choices": {},
+            "required_choices": [],
             "part_count": 3,
             "word_count": 5163,
             "reading_minutes": 21,
@@ -1348,7 +1348,7 @@
             "entry_part": "",
             "entry_url": "",
             "next_crossroads_id": "autumn-winterization-craft-2000",
-            "required_choices": {},
+            "required_choices": [],
             "part_count": 0,
             "word_count": 0,
             "reading_minutes": 1,
@@ -3073,7 +3073,7 @@
             "entry_part": "",
             "entry_url": "",
             "next_crossroads_id": "autumn-winterization-craft-2000",
-            "required_choices": {},
+            "required_choices": [],
             "part_count": 0,
             "word_count": 0,
             "reading_minutes": 1,
@@ -4034,5 +4034,5 @@
             ]
         }
     },
-    "content_revision": "c0b91bf95dbb"
+    "content_revision": "70e69a9b93ab"
 }
