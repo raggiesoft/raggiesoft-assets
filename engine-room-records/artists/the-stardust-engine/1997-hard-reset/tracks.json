@@ -670,38 +670,124 @@
       "legacyTier": "Chart Smash",
       "loreNote": "This track is unabashedly Cassidy’s favorite song on the album. It is a brilliant execution of pure, driving 1980s synth-pop, but transposed entirely into the deep cosmos. Had Apex Records allowed them to write music this imaginative in 1987, this would have easily been the lead single on their debut. Lyrically, it uses the astrophysical concept of a \"tidal lock\"—where a moon is gravitationally bound to always show the exact same face to its planet—as a gorgeous metaphor for unwavering loyalty. It also features a clever lyrical callback to the \"anchor\" motif from Disc 1, proving that their terrestrial past and their cosmic future are completely aligned.",
       "duration": "5:29",
+      "storyCinemaApproved": true,
+      "storyCinemaWip": true,
+      "ogBadge": "WORK IN PROGRESS",
       "stageMedia": [
         {
           "start": "0:00",
           "kind": "image",
-          "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c004-p001-umbral-hush-ring-night.jpg",
-          "kicker": "1:1 Synchronous Orbit • Half in Shadow, Half in Light",
-          "caption": "\"Half in the shadow, half in the light / And I'm in a tidal lock with you!\" — Like Caelum-IV locked forever toward ringed Vespera, sibling loyalty keeps one constant face turned homeward.",
-          "alt": "Vespera's glowing planetary rings arching above Caelum-IV during the Umbral Hush",
-          "bookSlug": "ad-astra",
-          "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-4-the-48-hour-orbit-stardate-49601-5/the-48-hour-orbit-sun-cycle-ring-night-the-umbral-hush",
+          "motion": "push-in",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-01-industrial-park-planetarium-arrival-dusk.jpg",
+          "kicker": "Show 1: Sanctuary (Zero-G) • Evening Arrival at the Story Dome",
+          "caption": "Twilight settles over the copper dome in our fictional Blacksburg story setting as guests roll through the zero-step plaza into the theater.",
+          "alt": "Guests arriving at dusk outside the fictional copper-domed Engine Room Records Planetarium beneath an evening sky"
+        },
+        {
+          "start": "0:21",
+          "kind": "image",
+          "motion": "climb",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-02-dome-house-lights-dimming-moon1-rise.jpg",
+          "kicker": "House Lights Dimming • Moon 1 Rising Overhead",
+          "caption": "Warm cove lights fade down around the central Star Projector and front-row wheelchair bays as the sixty-foot dome opens onto deep space.",
+          "alt": "Inside the circular planetarium dome theater as warm cove house lights dim and ringed Vespera rises overhead",
           "ogHero": true,
-          "ogFocusY": 0.22
+          "ogFocusY": 0.24
         },
         {
-          "start": "2:01",
+          "start": "0:43.4",
           "kind": "image",
-          "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c005-p001-purple-ocean-swim-and-scan.jpg",
-          "kicker": "0.88G Telemetry • \"Trust Nothing, Test Everything\" From Dry Basalt Shore",
-          "caption": "\"You are the only anchor in my sky / We're charting the math that they couldn't see\" — Parked safely on dry hexagonal basalt above the waterline beside U.S.S. Ad Astra, Ryan dips a four-foot optical spectrometer probe into the amethyst tide-pool while Holly, Evan, and Tyler verify the waveform before anyone steps near the surf.",
-          "alt": "Photorealistic 65mm widescreen view on the dry hexagonal black-basalt coastal terrace of Caelum-IV beneath ringed super-Jovian Vespera with U.S.S. Ad Astra and its deployed wheelchair ramp parked on the upper shelf, showing all five crew members safely on dry rock as Ryan dips a four-foot stainless-steel laser spectrometer probe into a violet tide-pool, Cassidy spots behind his wheelchair, and Holly, Evan, and Tyler monitor the portable green-waveform field spectrometer",
+          "motion": "float",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-03-tidal-lock-bridge-constant-face.jpg",
+          "kicker": "1:1 Synchronous Orbit • One Constant Face Turned Homeward",
+          "caption": "\"Half in the shadow, half in the light / And I'm in a tidal lock with you!\" — Like Caelum-IV locked forever toward ringed Vespera, sibling loyalty keeps one constant face turned homeward.",
+          "alt": "View from the U.S.S. Ad Astra bridge held in 1:1 synchronous tidal lock facing Caelum-IV beneath ringed Vespera",
           "bookSlug": "ad-astra",
-          "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-5-0-88g-calibration-water-scans-the-purple-sea-stardate-49602-1/0-88g-calibration-water-scans-the-purple-sea"
+          "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-4-the-48-hour-orbit-stardate-49601-5/the-48-hour-orbit-sun-cycle-ring-night-the-umbral-hush"
+        }
+      ],
+      "stageShows": [
+        {
+          "id": "planetarium-2003",
+          "label": "2003 Planetarium Edition (Work in Progress)",
+          "shortLabel": "Planetarium (WIP)",
+          "description": "Opening chapter of Show 1 inside the fictional Engine Room Records Planetarium dome: dusk arrival, dimming cove house lights, and 1:1 synchronous tidal lock.",
+          "media": [
+            {
+              "start": "0:00",
+              "kind": "image",
+              "motion": "push-in",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-01-industrial-park-planetarium-arrival-dusk.jpg",
+              "kicker": "Show 1: Sanctuary (Zero-G) • Evening Arrival at the Story Dome",
+              "caption": "Twilight settles over the copper dome in our fictional Blacksburg story setting as guests roll through the zero-step plaza into the theater.",
+              "alt": "Guests arriving at dusk outside the fictional copper-domed Engine Room Records Planetarium beneath an evening sky"
+            },
+            {
+              "start": "0:21",
+              "kind": "image",
+              "motion": "climb",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-02-dome-house-lights-dimming-moon1-rise.jpg",
+              "kicker": "House Lights Dimming • Moon 1 Rising Overhead",
+              "caption": "Warm cove lights fade down around the central Star Projector and front-row wheelchair bays as the sixty-foot dome opens onto deep space.",
+              "alt": "Inside the circular planetarium dome theater as warm cove house lights dim and ringed Vespera rises overhead",
+              "ogHero": true,
+              "ogFocusY": 0.24
+            },
+            {
+              "start": "0:43.4",
+              "kind": "image",
+              "motion": "float",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-03-tidal-lock-bridge-constant-face.jpg",
+              "kicker": "1:1 Synchronous Orbit • One Constant Face Turned Homeward",
+              "caption": "\"Half in the shadow, half in the light / And I'm in a tidal lock with you!\" — Like Caelum-IV locked forever toward ringed Vespera, sibling loyalty keeps one constant face turned homeward.",
+              "alt": "View from the U.S.S. Ad Astra bridge held in 1:1 synchronous tidal lock facing Caelum-IV beneath ringed Vespera",
+              "bookSlug": "ad-astra",
+              "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-4-the-48-hour-orbit-stardate-49601-5/the-48-hour-orbit-sun-cycle-ring-night-the-umbral-hush"
+            }
+          ]
         },
         {
-          "start": "3:17",
-          "kind": "image",
-          "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c009-p001-mother-grove-amphitheater.jpg",
-          "kicker": "Origin of The Cosmic Tidal Lock Sound",
-          "caption": "\"No matter how I turn, no matter where I fly / Yeah, I'm in a tidal lock with you!\" — Natural harmonic reflections off Caelum-IV's basalt amphitheater give birth to the band's signature ambient shimmer.",
-          "alt": "Glowing bio-silica fronds surrounding the basalt Mother-Grove Amphitheater on Caelum-IV",
-          "bookSlug": "ad-astra",
-          "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-9-the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions-stardate-49603-5/the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions"
+          "id": "caelum-iv-sanctuary",
+          "label": "Caelum-IV Surface Edition (Work in Progress)",
+          "shortLabel": "Caelum-IV (WIP)",
+          "description": "Ring-night shoreline and Mother-Grove views on Caelum-IV beneath ringed super-Jovian Vespera.",
+          "media": [
+            {
+              "start": "0:00",
+              "kind": "image",
+              "motion": "drift-up-right",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c004-p001-umbral-hush-ring-night.jpg",
+              "kicker": "1:1 Synchronous Orbit • Half in Shadow, Half in Light",
+              "caption": "\"Half in the shadow, half in the light / And I'm in a tidal lock with you!\" — Like Caelum-IV locked forever toward ringed Vespera, sibling loyalty keeps one constant face turned homeward.",
+              "alt": "Vespera's glowing planetary rings arching above Caelum-IV during the Umbral Hush",
+              "bookSlug": "ad-astra",
+              "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-4-the-48-hour-orbit-stardate-49601-5/the-48-hour-orbit-sun-cycle-ring-night-the-umbral-hush",
+              "ogHero": true,
+              "ogFocusY": 0.22
+            },
+            {
+              "start": "2:01",
+              "kind": "image",
+              "motion": "float",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c005-p001-purple-ocean-swim-and-scan.jpg",
+              "kicker": "0.88G Telemetry • \"Trust Nothing, Test Everything\" From Dry Basalt Shore",
+              "caption": "\"You are the only anchor in my sky / We're charting the math that they couldn't see\" — Parked safely on dry hexagonal basalt above the waterline beside U.S.S. Ad Astra, Ryan dips a four-foot optical spectrometer probe into the amethyst tide-pool while Holly, Evan, and Tyler verify the waveform before anyone steps near the surf.",
+              "alt": "Photorealistic 65mm widescreen view on the dry hexagonal black-basalt coastal terrace of Caelum-IV beneath ringed super-Jovian Vespera with U.S.S. Ad Astra and its deployed wheelchair ramp parked on the upper shelf, showing all five crew members safely on dry rock as Ryan dips a four-foot stainless-steel laser spectrometer probe into a violet tide-pool, Cassidy spots behind his wheelchair, and Holly, Evan, and Tyler monitor the portable green-waveform field spectrometer",
+              "bookSlug": "ad-astra",
+              "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-5-0-88g-calibration-water-scans-the-purple-sea-stardate-49602-1/0-88g-calibration-water-scans-the-purple-sea"
+            },
+            {
+              "start": "3:17",
+              "kind": "image",
+              "motion": "climb",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c009-p001-mother-grove-amphitheater.jpg",
+              "kicker": "Origin of The Cosmic Tidal Lock Sound™",
+              "caption": "\"No matter how I turn, no matter where I fly / Yeah, I'm in a tidal lock with you!\" — Natural harmonic reflections off Caelum-IV's basalt amphitheater give birth to the band's signature ambient shimmer.",
+              "alt": "Glowing bio-silica fronds surrounding the basalt Mother-Grove Amphitheater on Caelum-IV",
+              "bookSlug": "ad-astra",
+              "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-9-the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions-stardate-49603-5/the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions"
+            }
+          ]
         }
       ]
     },
@@ -715,7 +801,23 @@
       "track": 5,
       "legacyTier": "Deep Cut",
       "loreNote": "Serving as the dark, aggressive counterpart to Cassidy's *Moon 1 (Tidal Lock)*, this track features Ryan’s only vocal performance on Disc 2. Where Cassidy’s track used the concept of a tidal lock to explore stable, unbreakable loyalty, Ryan uses the astrophysical \"Roche limit\"—the point at which a moon is literally torn apart by the gravity of the planet it orbits—to describe a toxic, fatal attraction. Sonically, it shatters the ethereal calm of the album's second half, introducing heavy, distorted electric guitars and a blistering rock tempo to the zero-gravity environment. The Twin Moons stand as a brilliant, contrasting thesis on the dual nature of gravity.",
-      "duration": "4:15"
+      "duration": "4:15",
+      "storyCinemaApproved": true,
+      "storyCinemaWip": true,
+      "ogBadge": "WORK IN PROGRESS",
+      "stageMedia": [
+        {
+          "start": "0:00",
+          "kind": "image",
+          "motion": "push-in",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-01-industrial-park-planetarium-arrival-dusk.jpg",
+          "kicker": "Show 2: Mile Marker 98 • Returning Under the Dome for Moon 2",
+          "caption": "The second half of the Twin Moons double feature begins inside our fictional dome theater as Ryan's orbit approaches the gravitational Roche limit.",
+          "alt": "Evening outside the fictional copper-domed Engine Room Records Planetarium as Show 2 begins",
+          "ogHero": true,
+          "ogFocusY": 0.25
+        }
+      ]
     },
     {
       "fileName": "2-06-escape-velocity-ad-astra",

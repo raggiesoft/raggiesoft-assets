@@ -11,38 +11,124 @@
       "legacyTier": "Chart Smash",
       "loreNote": "As the opening track of her 2003 solo orbit, *Sanctuary (Zero-G)*, \"Moon 1 (Tidal Lock)\" expands from a single standout deep-cut into the foundational thesis of Cassidy's entire musical architecture. This is the ultimate, undiluted presentation of **The Cosmic Tidal Lock Sound™**. By kicking off the album with this 1980s Cosmic Pop masterpiece, she establishes the zero-gravity environment for the rest of the record—a sanctuary built on unwavering loyalty, sweeping spatial reverb, and mathematically perfect analog synthesizers. It is the sound of the \"Anchor\" finding her perfect, peaceful center of gravity.",
       "duration": "5:29",
+      "storyCinemaApproved": true,
+      "storyCinemaWip": true,
+      "ogBadge": "WORK IN PROGRESS",
       "stageMedia": [
         {
           "start": "0:00",
           "kind": "image",
-          "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c004-p001-umbral-hush-ring-night.jpg",
-          "kicker": "1:1 Synchronous Orbit • Half in Shadow, Half in Light",
-          "caption": "\"Half in the shadow, half in the light / And I'm in a tidal lock with you!\" — Like Caelum-IV locked forever toward ringed Vespera, sibling loyalty keeps one constant face turned homeward.",
-          "alt": "Vespera's glowing planetary rings arching above Caelum-IV during the Umbral Hush",
-          "bookSlug": "ad-astra",
-          "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-4-the-48-hour-orbit-stardate-49601-5/the-48-hour-orbit-sun-cycle-ring-night-the-umbral-hush",
+          "motion": "push-in",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-01-industrial-park-planetarium-arrival-dusk.jpg",
+          "kicker": "Show 1: Sanctuary (Zero-G) • Evening Arrival at the Story Dome",
+          "caption": "Twilight settles over the copper dome in our fictional Blacksburg story setting as guests roll through the zero-step plaza into the theater.",
+          "alt": "Guests arriving at dusk outside the fictional copper-domed Engine Room Records Planetarium beneath an evening sky"
+        },
+        {
+          "start": "0:21",
+          "kind": "image",
+          "motion": "climb",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-02-dome-house-lights-dimming-moon1-rise.jpg",
+          "kicker": "House Lights Dimming • Moon 1 Rising Overhead",
+          "caption": "Warm cove lights fade down around the central Star Projector and front-row wheelchair bays as the sixty-foot dome opens onto deep space.",
+          "alt": "Inside the circular planetarium dome theater as warm cove house lights dim and ringed Vespera rises overhead",
           "ogHero": true,
-          "ogFocusY": 0.22
+          "ogFocusY": 0.24
         },
         {
-          "start": "2:01",
+          "start": "0:43.4",
           "kind": "image",
-          "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c005-p001-purple-ocean-swim-and-scan.jpg",
-          "kicker": "0.88G Telemetry • Charting the Math They Couldn't See",
-          "caption": "\"You are the only anchor in my sky / We're charting the math that they couldn't see\" — Scientific water scans clear the violet sea along Caelum-IV's 48-hour sun-and-ring cycle.",
-          "alt": "The family running water assays and wading along the calm purple sea of Caelum-IV under Vespera",
+          "motion": "float",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-03-tidal-lock-bridge-constant-face.jpg",
+          "kicker": "1:1 Synchronous Orbit • One Constant Face Turned Homeward",
+          "caption": "\"Half in the shadow, half in the light / And I'm in a tidal lock with you!\" — Like Caelum-IV locked forever toward ringed Vespera, sibling loyalty keeps one constant face turned homeward.",
+          "alt": "View from the U.S.S. Ad Astra bridge held in 1:1 synchronous tidal lock facing Caelum-IV beneath ringed Vespera",
           "bookSlug": "ad-astra",
-          "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-5-0-88g-calibration-water-scans-the-purple-sea-stardate-49602-1/0-88g-calibration-water-scans-the-purple-sea"
+          "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-4-the-48-hour-orbit-stardate-49601-5/the-48-hour-orbit-sun-cycle-ring-night-the-umbral-hush"
+        }
+      ],
+      "stageShows": [
+        {
+          "id": "planetarium-2003",
+          "label": "2003 Planetarium Edition (Work in Progress)",
+          "shortLabel": "Planetarium (WIP)",
+          "description": "Opening chapter of Show 1 inside the fictional Engine Room Records Planetarium dome: dusk arrival, dimming cove house lights, and 1:1 synchronous tidal lock.",
+          "media": [
+            {
+              "start": "0:00",
+              "kind": "image",
+              "motion": "push-in",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-01-industrial-park-planetarium-arrival-dusk.jpg",
+              "kicker": "Show 1: Sanctuary (Zero-G) • Evening Arrival at the Story Dome",
+              "caption": "Twilight settles over the copper dome in our fictional Blacksburg story setting as guests roll through the zero-step plaza into the theater.",
+              "alt": "Guests arriving at dusk outside the fictional copper-domed Engine Room Records Planetarium beneath an evening sky"
+            },
+            {
+              "start": "0:21",
+              "kind": "image",
+              "motion": "climb",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-02-dome-house-lights-dimming-moon1-rise.jpg",
+              "kicker": "House Lights Dimming • Moon 1 Rising Overhead",
+              "caption": "Warm cove lights fade down around the central Star Projector and front-row wheelchair bays as the sixty-foot dome opens onto deep space.",
+              "alt": "Inside the circular planetarium dome theater as warm cove house lights dim and ringed Vespera rises overhead",
+              "ogHero": true,
+              "ogFocusY": 0.24
+            },
+            {
+              "start": "0:43.4",
+              "kind": "image",
+              "motion": "float",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-03-tidal-lock-bridge-constant-face.jpg",
+              "kicker": "1:1 Synchronous Orbit • One Constant Face Turned Homeward",
+              "caption": "\"Half in the shadow, half in the light / And I'm in a tidal lock with you!\" — Like Caelum-IV locked forever toward ringed Vespera, sibling loyalty keeps one constant face turned homeward.",
+              "alt": "View from the U.S.S. Ad Astra bridge held in 1:1 synchronous tidal lock facing Caelum-IV beneath ringed Vespera",
+              "bookSlug": "ad-astra",
+              "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-4-the-48-hour-orbit-stardate-49601-5/the-48-hour-orbit-sun-cycle-ring-night-the-umbral-hush"
+            }
+          ]
         },
         {
-          "start": "3:17",
-          "kind": "image",
-          "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c009-p001-mother-grove-amphitheater.jpg",
-          "kicker": "Origin of The Cosmic Tidal Lock Sound",
-          "caption": "\"No matter how I turn, no matter where I fly / Yeah, I'm in a tidal lock with you!\" — Natural harmonic reflections off Caelum-IV's basalt amphitheater give birth to the band's signature ambient shimmer.",
-          "alt": "Glowing bio-silica fronds surrounding the basalt Mother-Grove Amphitheater on Caelum-IV",
-          "bookSlug": "ad-astra",
-          "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-9-the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions-stardate-49603-5/the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions"
+          "id": "caelum-iv-sanctuary",
+          "label": "Caelum-IV Surface Edition (Work in Progress)",
+          "shortLabel": "Caelum-IV (WIP)",
+          "description": "Ring-night shoreline and Mother-Grove views on Caelum-IV beneath ringed super-Jovian Vespera.",
+          "media": [
+            {
+              "start": "0:00",
+              "kind": "image",
+              "motion": "drift-up-right",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c004-p001-umbral-hush-ring-night.jpg",
+              "kicker": "1:1 Synchronous Orbit • Half in Shadow, Half in Light",
+              "caption": "\"Half in the shadow, half in the light / And I'm in a tidal lock with you!\" — Like Caelum-IV locked forever toward ringed Vespera, sibling loyalty keeps one constant face turned homeward.",
+              "alt": "Vespera's glowing planetary rings arching above Caelum-IV during the Umbral Hush",
+              "bookSlug": "ad-astra",
+              "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-4-the-48-hour-orbit-stardate-49601-5/the-48-hour-orbit-sun-cycle-ring-night-the-umbral-hush",
+              "ogHero": true,
+              "ogFocusY": 0.22
+            },
+            {
+              "start": "2:01",
+              "kind": "image",
+              "motion": "float",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c005-p001-purple-ocean-swim-and-scan.jpg",
+              "kicker": "0.88G Telemetry • \"Trust Nothing, Test Everything\" From Dry Basalt Shore",
+              "caption": "\"You are the only anchor in my sky / We're charting the math that they couldn't see\" — Parked safely on dry hexagonal basalt above the waterline beside U.S.S. Ad Astra, Ryan dips a four-foot optical spectrometer probe into the amethyst tide-pool while Holly, Evan, and Tyler verify the waveform before anyone steps near the surf.",
+              "alt": "Photorealistic 65mm widescreen view on the dry hexagonal black-basalt coastal terrace of Caelum-IV beneath ringed super-Jovian Vespera with U.S.S. Ad Astra and its deployed wheelchair ramp parked on the upper shelf, showing all five crew members safely on dry rock as Ryan dips a four-foot stainless-steel laser spectrometer probe into a violet tide-pool, Cassidy spots behind his wheelchair, and Holly, Evan, and Tyler monitor the portable green-waveform field spectrometer",
+              "bookSlug": "ad-astra",
+              "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-5-0-88g-calibration-water-scans-the-purple-sea-stardate-49602-1/0-88g-calibration-water-scans-the-purple-sea"
+            },
+            {
+              "start": "3:17",
+              "kind": "image",
+              "motion": "climb",
+              "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c009-p001-mother-grove-amphitheater.jpg",
+              "kicker": "Origin of The Cosmic Tidal Lock Sound™",
+              "caption": "\"No matter how I turn, no matter where I fly / Yeah, I'm in a tidal lock with you!\" — Natural harmonic reflections off Caelum-IV's basalt amphitheater give birth to the band's signature ambient shimmer.",
+              "alt": "Glowing bio-silica fronds surrounding the basalt Mother-Grove Amphitheater on Caelum-IV",
+              "bookSlug": "ad-astra",
+              "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-9-the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions-stardate-49603-5/the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions"
+            }
+          ]
         }
       ]
     },
@@ -55,8 +141,33 @@
       "discName": "Side A: The Sanctuary",
       "track": 2,
       "legacyTier": "Deep Cut",
-      "loreNote": "Following the mid-tempo, sweeping introduction of the title track, *Periapsis (Closest Approach)* immediately hits the accelerator. With *Moon 1 (Tidal Lock)* acting as the prologue, this track officially welcomes the listener to the *Sanctuary* exhibition with a 1990s planetarium documentary introduction. Engineered to showcase the kinetic side of **The Cosmic Tidal Lock Sound**, this track is driven by a relentless 16th-note analog synth sequencer and a crisp, tight drum machine. Lyrically, Cassidy uses the concept of an \"orbital slingshot\" to describe stealing momentum from a massive, dangerous gravitational body (like her terrestrial past) just to propel herself further into deep space. It is a brilliant, high-speed 80s synth-pop rush.",
-      "duration": "4:58"
+      "loreNote": "Following the mid-tempo, sweeping introduction of the title track, *Periapsis (Closest Approach)* immediately hits the accelerator. With *Moon 1 (Tidal Lock)* acting as the prologue, this track officially welcomes the listener to the *Sanctuary* exhibition with a 1990s planetarium documentary introduction. Engineered to showcase the kinetic side of **The Cosmic Tidal Lock Sound™**, this track is driven by a relentless 16th-note analog synth sequencer and a crisp, tight drum machine. Lyrically, Cassidy uses the concept of an \"orbital slingshot\" to describe stealing momentum from a massive, dangerous gravitational body (like her terrestrial past) just to propel herself further into deep space. It is a brilliant, high-speed 80s synth-pop rush.",
+      "duration": "4:58",
+      "storyCinemaApproved": true,
+      "storyCinemaWip": true,
+      "ogBadge": "WORK IN PROGRESS",
+      "stageMedia": [
+        {
+          "start": "0:00",
+          "kind": "image",
+          "motion": "pull-out",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-04-narrator-slingshot-diagram-dome.jpg",
+          "kicker": "Planetarium Narrator • Orbital Slingshot Briefing",
+          "caption": "The Star Projector traces a luminous periapsis slingshot arc across the dome ceiling as the narrator explains closest approach.",
+          "alt": "Glowing orbital slingshot trajectory diagram projected overhead across the darkened planetarium dome"
+        },
+        {
+          "start": "0:34.6",
+          "kind": "image",
+          "motion": "pan-right",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-05-periapsis-skimming-vespera-cloudtops.jpg",
+          "kicker": "Maximum Orbital Velocity • Skimming Vespera's Cloudtops",
+          "caption": "At the lowest point of the orbit, gravity accelerates the cruiser across Vespera's glowing upper cloud bands and slingshots us onward.",
+          "alt": "The U.S.S. Ad Astra banking across the amber, rose, and indigo cloud bands of ringed gas giant Vespera at periapsis",
+          "ogHero": true,
+          "ogFocusY": 0.28
+        }
+      ]
     },
     {
       "fileName": "1-03-the-anchors-weight",
@@ -68,7 +179,23 @@
       "track": 3,
       "legacyTier": "Deep Cut",
       "loreNote": "Following the high-speed slingshot of *Periapsis*, the album settles into its first true atmospheric ballad. *The Anchor's Weight* explores the psychological concept of \"phantom gravity.\" Even while floating in the absolute safety of her zero-g sanctuary, Cassidy still feels the residual, ghostly weight of the burdens she carried on Earth. \n\nLyrically, it explicitly reflects on the 1992 *Friction* trial, viewing the trauma from a million miles away. It isn't a song of anger; it is a melancholic but ultimately peaceful acceptance that while the heavy chains have been cut, the metal still remembers the weight. Musically, it is a flawless execution of the \"Studio Master\" prompt, leaning heavily into Cassidy's classical piano training layered beneath thick, shimmering analog synths.",
-      "duration": "5:29"
+      "duration": "5:29",
+      "storyCinemaApproved": true,
+      "storyCinemaWip": true,
+      "ogBadge": "WORK IN PROGRESS",
+      "stageMedia": [
+        {
+          "start": "0:00",
+          "kind": "image",
+          "motion": "float",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-06-anchors-weight-zero-g-skylight-piano.jpg",
+          "kicker": "0.00G Observation Lounge • Weightless Piano Sanctuary",
+          "caption": "Floating hand in hand beneath the dorsal skylights above Ryan's four-point deck-anchored chair, terrestrial gravity finally lets go.",
+          "alt": "Ryan and Cassidy floating hand in hand in 0.00G beside her shock-mounted piano console above his four-point deck-strapped manual chair",
+          "ogHero": true,
+          "ogFocusY": 0.22
+        }
+      ]
     },
     {
       "fileName": "1-04-silent-ocean-mare-tranquillitatis",
@@ -80,7 +207,23 @@
       "track": 4,
       "legacyTier": "Deep Cut",
       "loreNote": "After the emotional reflection of *The Anchor's Weight*, the album drastically pulls back the tempo and descends into the Sea of Tranquility. *Silent Ocean (Mare Tranquillitatis)* is the sound of absolute, crushing isolation. \n\nThe rhythm section is stripped down to nothing but sparse, echoing electronic percussion and a deep sub-bass that rattles the listener's chest. It is deeply melancholic and beautiful, capturing the overwhelming, terrifying scale of the universe when you are floating alone in the dark. It is a true \"Vacuum Ballad.\"",
-      "duration": "5:59"
+      "duration": "5:59",
+      "storyCinemaApproved": true,
+      "storyCinemaWip": true,
+      "ogBadge": "WORK IN PROGRESS",
+      "stageMedia": [
+        {
+          "start": "0:00",
+          "kind": "image",
+          "motion": "drift-up-right",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-07-mare-tranquillitatis-silver-dust-hover.jpg",
+          "kicker": "Mare Tranquillitatis • The Silent Ocean",
+          "caption": "Hovering motionless above an ancient plain of hardened lunar lava where no wind or sound has ever crossed.",
+          "alt": "Quiet hover above the silver basalt plain of Mare Tranquillitatis under a canopy of stars",
+          "ogHero": true,
+          "ogFocusY": 0.3
+        }
+      ]
     },
     {
       "fileName": "1-05-deep-pressure",
@@ -92,7 +235,23 @@
       "track": 5,
       "legacyTier": "Deep Cut",
       "loreNote": "If *Silent Ocean* was about the terrifying emptiness of space, *Deep Pressure* is about the overwhelming comfort of a manufactured atmosphere. Operating as a direct cosmic sequel to the B-Side *No Hidden Gravity*, this track internalizes the concept of the \"autistic safe person.\" \n\nMusically, it is the sonic equivalent of a weighted blanket. The mix is incredibly dense, pushing the bass and mid-tones to the front while dialing back the sharp, piercing highs. Cassidy's vocals are layered and harmonized to sound like they are wrapping around the listener. It transforms the concept of heavy gravity from a destructive force into a protective, sensory safe space.",
-      "duration": "5:29"
+      "duration": "5:29",
+      "storyCinemaApproved": true,
+      "storyCinemaWip": true,
+      "ogBadge": "WORK IN PROGRESS",
+      "stageMedia": [
+        {
+          "start": "0:00",
+          "kind": "image",
+          "motion": "push-in",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-08-deep-pressure-stateroom-sensory-sanctuary.jpg",
+          "kicker": "Deep Pressure • Sensory Safe Harbor in the Endless Black",
+          "caption": "Like a warm weighted blanket in deep orbit, the stateroom dims sharp edges and wraps the crew in steady, protective calm.",
+          "alt": "Warm wood-paneled U.S.S. Ad Astra stateroom wrapped in soft amber light as a calm sensory sanctuary",
+          "ogHero": true,
+          "ogFocusY": 0.24
+        }
+      ]
     },
     {
       "fileName": "1-06-synchronous",
@@ -103,8 +262,24 @@
       "discName": "Side A: The Sanctuary",
       "track": 6,
       "legacyTier": "Deep Cut",
-      "loreNote": "Positioned just past the halfway mark of the CD, *Synchronous* is Cassidy’s 7-minute progressive instrumental magnum opus. In astrophysics, a tidal lock is also known as \"synchronous rotation,\" representing perfect, mathematical alignment. \n\nLyrically sparse, the track relies entirely on Cassidy's virtuosic classical piano training layered over massive, sweeping analog synthesizers. It is an intricate, building instrumental suite that maps out the orbital mechanics of the band's independent empire. It pushes the physical limits of the CD format and the emotional limits of The Cosmic Tidal Lock Sound®.",
-      "duration": "5:58"
+      "loreNote": "Positioned just past the halfway mark of the CD, *Synchronous* is Cassidy’s 7-minute progressive instrumental magnum opus. In astrophysics, a tidal lock is also known as \"synchronous rotation,\" representing perfect, mathematical alignment. \n\nLyrically sparse, the track relies entirely on Cassidy's virtuosic classical piano training layered over massive, sweeping analog synthesizers. It is an intricate, building instrumental suite that maps out the orbital mechanics of the band's independent empire. It pushes the physical limits of the CD format and the emotional limits of The Cosmic Tidal Lock Sound™.",
+      "duration": "5:58",
+      "storyCinemaApproved": true,
+      "storyCinemaWip": true,
+      "ogBadge": "WORK IN PROGRESS",
+      "stageMedia": [
+        {
+          "start": "0:00",
+          "kind": "image",
+          "motion": "pan-left",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-09-synchronous-orbital-mathematics-console.jpg",
+          "kicker": "1:1 Lissajous Resonance • Orbital Mathematics in Motion",
+          "caption": "Twin circular scopes lock onto golden-and-cyan 1:1 resonance rings as Cassidy's classical piano training meets sweeping analog synthesis.",
+          "alt": "Cassidy playing rapid two-handed synthesizer arpeggios beneath interlocking golden and cyan 1:1 Lissajous resonance rings beside Holly and Ryan",
+          "ogHero": true,
+          "ogFocusY": 0.22
+        }
+      ]
     },
     {
       "fileName": "1-07-the-penumbra",
@@ -116,7 +291,32 @@
       "track": 7,
       "legacyTier": "Deep Cut",
       "loreNote": "Exiting the mathematical perfection of *Synchronous*, the orbit inevitably carries the satellite into the shadow of the parent planet. *The Penumbra* is undeniably the coldest, most brooding track on *Sanctuary (Zero-G)*. \n\nBringing back the 1990s planetarium narrator from *Silent Ocean*, the track opens with an educational but ominous warning about the nature of a celestial shadow. It then drops into a brooding, industrial-tinged piece of darkwave. Driven by an unrelenting, mechanical drum beat and icy, piercing analog leads, it explores the sudden fear of the unknown when the light source is cut off and the solar batteries begin to drain in the freezing vacuum of space.",
-      "duration": "6:00"
+      "duration": "6:00",
+      "storyCinemaApproved": true,
+      "storyCinemaWip": true,
+      "ogBadge": "WORK IN PROGRESS",
+      "stageMedia": [
+        {
+          "start": "0:00",
+          "kind": "image",
+          "motion": "pull-out",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-10-dome-entering-the-penumbra-eclipse.jpg",
+          "kicker": "Chapter Seven Symmetry • Entering the Penumbra",
+          "caption": "Overhead in the dome, the parent planet moves directly across its star, leaving only a thin golden corona around the dark horizon.",
+          "alt": "Planetarium audience watching overhead as a giant ringed planet slips across its star into the golden rim-lit Penumbra eclipse",
+          "ogHero": true,
+          "ogFocusY": 0.25
+        },
+        {
+          "start": "0:55.2",
+          "kind": "image",
+          "motion": "push-in",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-11-ship-frosting-in-penumbra-shadow.jpg",
+          "kicker": "Reserve Battery Power • Drifting Through the Eclipse Cone",
+          "caption": "Cut off from sunlight, delicate frost crystals trace the outer hull while warm ruby reserve lamps glow steadily behind the cabin glass.",
+          "alt": "Delicate rime frost tracing across the U.S.S. Ad Astra hull on dim ruby reserve power inside Vespera's eclipse shadow"
+        }
+      ]
     },
     {
       "fileName": "1-08-goldilocks-zone",
@@ -128,7 +328,10 @@
       "track": 8,
       "legacyTier": "Deep Cut",
       "loreNote": "Exiting the freezing shadow of *The Penumbra*, the satellite finally breaks back into the light. *Goldilocks Zone* is the triumphant return of the bright, shimmering pop energy that opened the album. \n\nIn astronomy, the Goldilocks Zone is the habitable area around a star where the temperature is just right for liquid water to exist. Lyrically, Cassidy uses this as a metaphor for finally finding the perfect, healthy distance from the trauma of her past—close enough to feel the warmth, but far enough away to avoid burning up. It is a joyous, upbeat 1980s synth-pop anthem of survival and stability.",
-      "duration": "5:02"
+      "duration": "5:02",
+      "storyCinemaWip": true,
+      "domeProjectionScene": "goldilocks",
+      "domeProjectionCaption": "The Goldilocks Zone is the band around a star that's not too hot and not too cold, where liquid water, and maybe life, can last."
     },
     {
       "fileName": "1-09-telemetry",
@@ -140,7 +343,10 @@
       "track": 9,
       "legacyTier": "Deep Cut",
       "loreNote": "Safely established in her habitable orbit, Cassidy finally turns her attention outward. *Telemetry* is a tight, kinetic, experimental 80s pop track that represents her communicating back to Ryan on his parallel, destructive orbit (*Mile Marker 98*). \n\nRelying heavily on rhythmic, pulsing analog synthesizers engineered to sound like radar pings and data transmissions, the track feels like a high-speed data stream shooting across the void. It serves as the narrative bridge between the two albums, acknowledging the \"Engine\" without letting his gravity pull her out of the \"Anchor's\" sanctuary.",
-      "duration": "5:01"
+      "duration": "5:01",
+      "storyCinemaWip": true,
+      "domeProjectionScene": "telemetry",
+      "domeProjectionCaption": "Telemetry is a spacecraft's heartbeat: a steady stream of readings sent home so someone always knows you're okay."
     },
     {
       "fileName": "1-10-sanctuary-zero-g",
@@ -151,12 +357,16 @@
       "discName": "Side A: The Sanctuary",
       "track": 10,
       "legacyTier": "Deep Cut",
-      "loreNote": "The epic 74-minute journey reaches its cinematic conclusion. *Sanctuary (Zero-G)* pushes the physical limitations of the CD format and the emotional boundaries of The Cosmic Tidal Lock Sound®. \n\nServing as the climax to Cassidy's solo orbit, this massive, symphonic track introduces a male vocal into the mix. Representing the intercepted transmission from Ryan's parallel *Mile Marker 98* orbit, the sibling voices blend and trade lines organically. To simulate the impact of the crash, Ryan's initial transmission is heavily distorted and unintelligible, breaking through the absolute silence of Cassidy's orbit. The album then beautifully closes with the 1990s planetarium narrator bringing the documentary exhibition to an end.",
+      "loreNote": "The epic 74-minute journey reaches its cinematic conclusion. *Sanctuary (Zero-G)* pushes the physical limitations of the CD format and the emotional boundaries of The Cosmic Tidal Lock Sound™. \n\nServing as the climax to Cassidy's solo orbit, this massive, symphonic track introduces a male vocal into the mix. Representing the intercepted transmission from Ryan's parallel *Mile Marker 98* orbit, the sibling voices blend and trade lines organically. To simulate the impact of the crash, Ryan's initial transmission is heavily distorted and unintelligible, breaking through the absolute silence of Cassidy's orbit. The album then beautifully closes with the 1990s planetarium narrator bringing the documentary exhibition to an end.",
       "duration": "5:59",
+      "storyCinemaApproved": true,
+      "storyCinemaWip": true,
+      "ogBadge": "WORK IN PROGRESS",
       "stageMedia": [
         {
           "start": "0:00",
           "kind": "image",
+          "motion": "float",
           "src": "/raggiesoft-books/images/scenes/ad-astra/e001-c003-p001-zero-g-family-hug.jpg",
           "kicker": "Zero Friction • Leaving Terrestrial Gravity Behind",
           "caption": "\"Welcome to the Sanctuary, welcome to the clear\" — Unbuckled in weightless space aboard the U.S.S. Ad Astra, every ache of terrestrial gravity falls away.",
@@ -169,6 +379,7 @@
         {
           "start": "2:04",
           "kind": "image",
+          "motion": "pan-right",
           "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c006-p001-singing-lava-tube-and-cove.jpg",
           "kicker": "Listening to the Planets Sing • Singing Lava Tube",
           "caption": "\"While I am in the silence listening to the planets sing\" — Wind and tide hum pure fifths through Caelum-IV's sheltered basaltic sea caves.",
@@ -179,9 +390,10 @@
         {
           "start": "3:47",
           "kind": "image",
+          "motion": "pull-out",
           "src": "/raggiesoft-books/images/scenes/ad-astra/e002-c007-p001-warm-rain-and-family-stateroom.jpg",
-          "kicker": "Planetarium Finale • Safe Inside the Family Stateroom",
-          "caption": "\"The zero-G is perfect and there is no friction here\" — As warm rain falls across Caelum-IV outside the viewport, all five rest safely under one roof.",
+          "kicker": "Planetarium Finale • Intercepting Ryan's Signal Across the Twin Moons",
+          "caption": "\"The zero-G is perfect and there is no friction here\" — As the choral gallery swells and a faint distress transmission arrives from Moon 2, Show 1 hands off directly to Mile Marker 98.",
           "alt": "Peaceful Family Stateroom aboard the U.S.S. Ad Astra during a warm planetary rainshower",
           "bookSlug": "ad-astra",
           "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-7-warm-ring-shadow-rain-sanctuary-hot-chocolate-the-family-stateroom-stardate-49602-6/warm-ring-shadow-rain-sanctuary-hot-chocolate-the-family-stateroom"

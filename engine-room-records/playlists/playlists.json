@@ -2,9 +2,21 @@
   "playlists": [
     {
       "slug": "ad-astra-evolution",
-      "title": "From Blueprints to the Stars: The U.S.S. Ad Astra Story Cinema",
+      "title": "From Blueprints to the Stars: The U.S.S. Ad Astra Story Cinema™",
       "manifest": "playlists/ad-astra-evolution/playlist.json",
       "listeningRoomUrl": "https://music.raggiesoft.com/playlists/ad-astra-evolution"
+    },
+    {
+      "slug": "planetarium-sanctuary-zero-g",
+      "title": "Sanctuary (Zero-G) — Engine Room Records Planetarium [Show 1]",
+      "manifest": "playlists/planetarium-sanctuary-zero-g/playlist.json",
+      "listeningRoomUrl": "https://music.raggiesoft.com/playlists/planetarium-sanctuary-zero-g"
+    },
+    {
+      "slug": "planetarium-mile-marker-98",
+      "title": "Mile Marker 98 — Engine Room Records Planetarium [Show 2]",
+      "manifest": "playlists/planetarium-mile-marker-98/playlist.json",
+      "listeningRoomUrl": "https://music.raggiesoft.com/playlists/planetarium-mile-marker-98"
     },
     {
       "slug": "john-and-erin",

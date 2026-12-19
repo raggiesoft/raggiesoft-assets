@@ -27,17 +27,17 @@
         "pdf_bytes": 54857542,
         "text_epub_bytes": 913546,
         "text_pdf_bytes": 2313817,
-        "package_7z_bytes": 610196
+        "package_7z_bytes": 610446
     },
     "illustration_count": 101,
     "word_stats": {
-        "story_word_count": 326740,
+        "story_word_count": 327005,
         "lore_word_count": 8417,
-        "combined_word_count": 335157,
-        "story_page_count": 1188,
-        "combined_page_count": 1219,
+        "combined_word_count": 335422,
+        "story_page_count": 1189,
+        "combined_page_count": 1220,
         "reading_hours": 21.8,
-        "reading_minutes": 1307,
+        "reading_minutes": 1308,
         "novel_equivalent": 3.6,
         "scale_category": "Multi-Volume Epic Omnibus",
         "scale_badge": "Multi-Volume Omnibus",
@@ -634,7 +634,7 @@
             "part_count": 21,
             "backstage_count": 1,
             "stop_count": 22,
-            "word_count": 53115,
+            "word_count": 53129,
             "reading_minutes": 213,
             "reading_hours": 3.5,
             "stops": [
@@ -654,7 +654,7 @@
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                     "url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries",
                     "arc_url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries?arc=two-beanies-and-a-toque-cross-border-saga",
-                    "word_count": 3703,
+                    "word_count": 3721,
                     "reading_minutes": 15
                 },
                 {
@@ -730,7 +730,7 @@
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/the_golden_goal_bet.jpg",
                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
                     "arc_url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery?arc=two-beanies-and-a-toque-cross-border-saga",
-                    "word_count": 3636,
+                    "word_count": 3632,
                     "reading_minutes": 15
                 },
                 {
@@ -1805,7 +1805,7 @@
             "era_title": "Fresh Meat",
             "era_url": "/raggiesoft-books/books/alex-chloe/fresh-meat",
             "illustration_count": 3,
-            "word_count": 34345,
+            "word_count": 34363,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -1950,14 +1950,14 @@
                     "chap_title": "One Town, Two Countries",
                     "chap_url": "/raggiesoft-books/books/alex-chloe/fresh-meat/one-town-two-countries",
                     "illustration_count": 1,
-                    "word_count": 8213,
+                    "word_count": 8231,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Adventure Becomes Real & One Street, Two Countries",
                             "file_path": "e003/c003/p001.md",
                             "url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries",
-                            "word_count": 3703,
+                            "word_count": 3721,
                             "reading_minutes": 15,
                             "date": "2000-07-15",
                             "start_time": "04:30",
@@ -3200,7 +3200,7 @@
             "era_title": "Young Adults, New Worlds",
             "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds",
             "illustration_count": 3,
-            "word_count": 22239,
+            "word_count": 22235,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -3267,14 +3267,14 @@
                     "chap_title": "The Northern Road",
                     "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                     "illustration_count": 1,
-                    "word_count": 11338,
+                    "word_count": 11334,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Launch & A Sweet Discovery",
                             "file_path": "e010/c003/p001.md",
                             "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                            "word_count": 3636,
+                            "word_count": 3632,
                             "reading_minutes": 15,
                             "date": "2006-07-22",
                             "start_time": "05:00",
@@ -4262,7 +4262,7 @@
             "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach (4-Way Crossroads)",
             "title": "The 'What's Next?' Meeting: Stay Together at CCHR, Enroll Together at VDU, Split Tidewater Commutes, or Try Two Coasts?",
             "prompt": "All four parents have just laid out a two-step college plan sending Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Chlo\u00e9 knows Alex better than anyone outside his family\u2014she sees how devastated he would be, and between CCHR ten minutes away, Virginia Dominion University's local commuter freshman exemption on Lisa Court, and cousin Megan ready to move into the spare bedroom, there are four real roads ahead.",
-            "required_choices": [],
+            "required_choices": {},
             "options": [
                 {
                     "id": "chloe-stays-at-cchr-together",
@@ -4349,8 +4349,8 @@
                         "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                     },
                     "part_count": 6,
-                    "word_count": 7991,
-                    "reading_minutes": 32,
+                    "word_count": 8056,
+                    "reading_minutes": 33,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg"
                 },
                 {
@@ -4396,8 +4396,8 @@
                         "portsmouth-overnight-2003": "megan-intercepts-vera"
                     },
                     "part_count": 5,
-                    "word_count": 6477,
-                    "reading_minutes": 26,
+                    "word_count": 6539,
+                    "reading_minutes": 27,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg"
                 },
                 {
@@ -4499,8 +4499,8 @@
                         "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
                     },
                     "part_count": 5,
-                    "word_count": 6213,
-                    "reading_minutes": 25,
+                    "word_count": 6275,
+                    "reading_minutes": 26,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg"
                 },
                 {
@@ -4518,7 +4518,7 @@
                         "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
                     },
                     "part_count": 5,
-                    "word_count": 3859,
+                    "word_count": 3921,
                     "reading_minutes": 16,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg"
                 },
@@ -4550,7 +4550,7 @@
             "kicker": "Story Crossroads \u2022 Wednesday, November 26, 2003, 4:30 PM PST \u2014 196th Street SW, Lynnwood, Washington",
             "title": "The Thanksgiving Eve Call Home: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
             "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 dials Lisa Court and Norfolk on speakerphone and emails over a screenshot of her laptop portal\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to the newest webcam snapshot from Megan's desk in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
-            "required_choices": [],
+            "required_choices": {},
             "options": [
                 {
                     "id": "stay-west-lynnwood-2004",
@@ -4578,7 +4578,7 @@
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     },
                     "part_count": 58,
-                    "word_count": 124530,
+                    "word_count": 124526,
                     "reading_minutes": 499,
                     "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg"
                 }
@@ -4591,7 +4591,7 @@
             "kicker": "Story Crossroads \u2022 Wednesday, July 19, 2028, 9:30 AM PDT \u2014 Echo Bridge Founders' Office, Lynnwood",
             "title": "Answering Pinnacle Health Assurance: Slam the Door Forever or Demand a Public DME Reform Charter?",
             "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance\u2014the very insurer that once called Alex's standing wheelchair 'not medically necessary'\u2014wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the four founders wield their hard-won leverage?",
-            "required_choices": [],
+            "required_choices": {},
             "options": [
                 {
                     "id": "pinnacle-reform-mandate",
@@ -4632,7 +4632,7 @@
             "kicker": "Story Crossroads \u2022 Late Summer 2030 \u2014 Leclerc Farmhouse Back Porch, Stanstead, Qu\u00e9bec",
             "title": "After Alex's Qu\u00e9b\u00e9cois Declaration: Settle Full-Time on Lake Memphremagog or Bridge Both Coasts?",
             "prompt": "Forty-five-year-old Alex has just stunned Chlo\u00e9, Megan, and Sarah by switching Echo Bridge Axon into effortless, lifelong Qu\u00e9b\u00e9cois French and asking to build their next chapter together in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the four of them shape their sanctuary?",
-            "required_choices": [],
+            "required_choices": {},
             "options": [
                 {
                     "id": "memphremagog-homestead-mainline",
@@ -4677,9 +4677,9 @@
             "entry_part": "e001/c001/p001.md",
             "entry_url": "/alex-chloe/alex-s-childhood/the-carter-house/the-first-meeting",
             "next_crossroads_id": "senior-college-fork-2002",
-            "required_choices": [],
+            "required_choices": {},
             "part_count": 38,
-            "word_count": 87859,
+            "word_count": 87877,
             "reading_minutes": 352,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/1990_oak_tree_recess_sanctuary.jpg",
             "eras": [
@@ -5009,7 +5009,7 @@
                     "era_title": "Fresh Meat",
                     "era_url": "/raggiesoft-books/books/alex-chloe/fresh-meat",
                     "illustration_count": 3,
-                    "word_count": 34345,
+                    "word_count": 34363,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -5154,14 +5154,14 @@
                             "chap_title": "One Town, Two Countries",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/fresh-meat/one-town-two-countries",
                             "illustration_count": 1,
-                            "word_count": 8213,
+                            "word_count": 8231,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Adventure Becomes Real & One Street, Two Countries",
                                     "file_path": "e003/c003/p001.md",
                                     "url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries",
-                                    "word_count": 3703,
+                                    "word_count": 3721,
                                     "reading_minutes": 15,
                                     "date": "2000-07-15",
                                     "start_time": "04:30",
@@ -5719,7 +5719,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-chloe-stays-at-cchr-together",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -5786,14 +5786,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -8777,8 +8777,8 @@
                 "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
             },
             "part_count": 6,
-            "word_count": 7991,
-            "reading_minutes": 32,
+            "word_count": 8056,
+            "reading_minutes": 33,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg",
             "eras": [
                 {
@@ -8786,7 +8786,7 @@
                     "era_title": "Separate Coasts, Trusted Harbor",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor",
                     "illustration_count": 7,
-                    "word_count": 6344,
+                    "word_count": 6409,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -8833,7 +8833,7 @@
                             "chap_title": "Autumn Days & Holidays on Lisa Court",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court",
                             "illustration_count": 6,
-                            "word_count": 4771,
+                            "word_count": 4836,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -8866,8 +8866,8 @@
                                     "part_title": "Part 2: Christmas Eve Afternoon on Lisa Court",
                                     "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p002.md",
                                     "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-2-christmas-eve-afternoon-on-lisa-court",
-                                    "word_count": 1221,
-                                    "reading_minutes": 5,
+                                    "word_count": 1286,
+                                    "reading_minutes": 6,
                                     "path_id": "accept-sarah-cchr-anchor",
                                     "date": "2003-12-24",
                                     "start_time": "14:00",
@@ -9014,7 +9014,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-accept-sarah-cchr-anchor",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -9081,14 +9081,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -10000,8 +10000,8 @@
                 "portsmouth-overnight-2003": "megan-intercepts-vera"
             },
             "part_count": 5,
-            "word_count": 6477,
-            "reading_minutes": 26,
+            "word_count": 6539,
+            "reading_minutes": 27,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg",
             "eras": [
                 {
@@ -10009,7 +10009,7 @@
                     "era_title": "Separate Coasts, Unbroken Shield",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield",
                     "illustration_count": 7,
-                    "word_count": 4984,
+                    "word_count": 5046,
                     "chapters": [
                         {
                             "chap_num": 2,
@@ -10058,15 +10058,15 @@
                             "chap_title": "Autumn Peace & Holidays on Lisa Court",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court",
                             "illustration_count": 6,
-                            "word_count": 2840,
+                            "word_count": 2902,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon",
                                     "file_path": "paths/megan-intercepts-vera/e008/c010/p001.md",
                                     "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon",
-                                    "word_count": 1242,
-                                    "reading_minutes": 5,
+                                    "word_count": 1304,
+                                    "reading_minutes": 6,
                                     "path_id": "megan-intercepts-vera",
                                     "date": "2003-11-27",
                                     "start_time": "17:30",
@@ -10225,7 +10225,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-megan-intercepts-vera",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -10292,14 +10292,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -11431,8 +11431,8 @@
                 "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
             },
             "part_count": 5,
-            "word_count": 6213,
-            "reading_minutes": 25,
+            "word_count": 6275,
+            "reading_minutes": 26,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg",
             "eras": [
                 {
@@ -11440,7 +11440,7 @@
                     "era_title": "Separate Coasts, Safe Harbor",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor",
                     "illustration_count": 8,
-                    "word_count": 5417,
+                    "word_count": 5479,
                     "chapters": [
                         {
                             "chap_num": 5,
@@ -11497,15 +11497,15 @@
                             "chap_title": "Autumn Days & Holidays on Lisa Court",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court",
                             "illustration_count": 6,
-                            "word_count": 3343,
+                            "word_count": 3405,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon",
                                     "file_path": "paths/vdu-escape-sarah-safe-harbor/e008/c006/p001.md",
                                     "url": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon",
-                                    "word_count": 1442,
-                                    "reading_minutes": 6,
+                                    "word_count": 1504,
+                                    "reading_minutes": 7,
                                     "path_id": "vdu-escape-sarah-safe-harbor",
                                     "date": "2003-11-27",
                                     "start_time": "17:30",
@@ -11680,7 +11680,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-vdu-escape-sarah-safe-harbor",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -11747,14 +11747,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -12604,7 +12604,7 @@
                 "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
             },
             "part_count": 5,
-            "word_count": 3859,
+            "word_count": 3921,
             "reading_minutes": 16,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg",
             "eras": [
@@ -12613,7 +12613,7 @@
                     "era_title": "Separate Coasts, Unbroken Anchor",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor",
                     "illustration_count": 7,
-                    "word_count": 3209,
+                    "word_count": 3271,
                     "chapters": [
                         {
                             "chap_num": 5,
@@ -12666,14 +12666,14 @@
                             "chap_title": "Autumn Days & Holidays on Lisa Court",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court",
                             "illustration_count": 6,
-                            "word_count": 2326,
+                            "word_count": 2388,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon",
                                     "file_path": "paths/vdu-escape-platonic-anchor/e008/c006/p001.md",
                                     "url": "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon",
-                                    "word_count": 1124,
+                                    "word_count": 1186,
                                     "reading_minutes": 5,
                                     "path_id": "vdu-escape-platonic-anchor",
                                     "date": "2003-11-27",
@@ -12849,7 +12849,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-vdu-escape-platonic-anchor",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -12916,14 +12916,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -15049,7 +15049,7 @@
                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
             },
             "part_count": 58,
-            "word_count": 124530,
+            "word_count": 124526,
             "reading_minutes": 499,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
             "eras": [
@@ -15591,7 +15591,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -15658,14 +15658,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -17344,7 +17344,7 @@
             "era_title": "Fresh Meat",
             "era_url": "/raggiesoft-books/books/alex-chloe/fresh-meat",
             "illustration_count": 3,
-            "word_count": 34345,
+            "word_count": 34363,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -17489,14 +17489,14 @@
                     "chap_title": "One Town, Two Countries",
                     "chap_url": "/raggiesoft-books/books/alex-chloe/fresh-meat/one-town-two-countries",
                     "illustration_count": 1,
-                    "word_count": 8213,
+                    "word_count": 8231,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Adventure Becomes Real & One Street, Two Countries",
                             "file_path": "e003/c003/p001.md",
                             "url": "/alex-chloe/fresh-meat/one-town-two-countries/part-1-the-adventure-becomes-real-one-street-two-countries",
-                            "word_count": 3703,
+                            "word_count": 3721,
                             "reading_minutes": 15,
                             "date": "2000-07-15",
                             "start_time": "04:30",
@@ -18054,7 +18054,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-chloe-stays-at-cchr-together",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -18121,14 +18121,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -21112,8 +21112,8 @@
                 "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
             },
             "part_count": 6,
-            "word_count": 7991,
-            "reading_minutes": 32,
+            "word_count": 8056,
+            "reading_minutes": 33,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_library_carrel_sarah_lifeline.jpg",
             "eras": [
                 {
@@ -21121,7 +21121,7 @@
                     "era_title": "Separate Coasts, Trusted Harbor",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor",
                     "illustration_count": 7,
-                    "word_count": 6344,
+                    "word_count": 6409,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -21168,7 +21168,7 @@
                             "chap_title": "Autumn Days & Holidays on Lisa Court",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court",
                             "illustration_count": 6,
-                            "word_count": 4771,
+                            "word_count": 4836,
                             "parts": [
                                 {
                                     "part_num": 1,
@@ -21201,8 +21201,8 @@
                                     "part_title": "Part 2: Christmas Eve Afternoon on Lisa Court",
                                     "file_path": "paths/accept-sarah-cchr-anchor/e008/c004/p002.md",
                                     "url": "/alex-chloe/paths/accept-sarah-cchr-anchor/separate-coasts-trusted-harbor/autumn-days-holidays-on-lisa-court/part-2-christmas-eve-afternoon-on-lisa-court",
-                                    "word_count": 1221,
-                                    "reading_minutes": 5,
+                                    "word_count": 1286,
+                                    "reading_minutes": 6,
                                     "path_id": "accept-sarah-cchr-anchor",
                                     "date": "2003-12-24",
                                     "start_time": "14:00",
@@ -21349,7 +21349,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-accept-sarah-cchr-anchor",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -21416,14 +21416,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -22335,8 +22335,8 @@
                 "portsmouth-overnight-2003": "megan-intercepts-vera"
             },
             "part_count": 5,
-            "word_count": 6477,
-            "reading_minutes": 26,
+            "word_count": 6539,
+            "reading_minutes": 27,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_what_if_megan_lisa_court_driveway.jpg",
             "eras": [
                 {
@@ -22344,7 +22344,7 @@
                     "era_title": "Separate Coasts, Unbroken Shield",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield",
                     "illustration_count": 7,
-                    "word_count": 4984,
+                    "word_count": 5046,
                     "chapters": [
                         {
                             "chap_num": 2,
@@ -22393,15 +22393,15 @@
                             "chap_title": "Autumn Peace & Holidays on Lisa Court",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court",
                             "illustration_count": 6,
-                            "word_count": 2840,
+                            "word_count": 2902,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon",
                                     "file_path": "paths/megan-intercepts-vera/e008/c010/p001.md",
                                     "url": "/alex-chloe/paths/megan-intercepts-vera/separate-coasts-unbroken-shield/autumn-peace-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon",
-                                    "word_count": 1242,
-                                    "reading_minutes": 5,
+                                    "word_count": 1304,
+                                    "reading_minutes": 6,
                                     "path_id": "megan-intercepts-vera",
                                     "date": "2003-11-27",
                                     "start_time": "17:30",
@@ -22560,7 +22560,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-megan-intercepts-vera",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -22627,14 +22627,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -23766,8 +23766,8 @@
                 "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
             },
             "part_count": 5,
-            "word_count": 6213,
-            "reading_minutes": 25,
+            "word_count": 6275,
+            "reading_minutes": 26,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg",
             "eras": [
                 {
@@ -23775,7 +23775,7 @@
                     "era_title": "Separate Coasts, Safe Harbor",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor",
                     "illustration_count": 8,
-                    "word_count": 5417,
+                    "word_count": 5479,
                     "chapters": [
                         {
                             "chap_num": 5,
@@ -23832,15 +23832,15 @@
                             "chap_title": "Autumn Days & Holidays on Lisa Court",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court",
                             "illustration_count": 6,
-                            "word_count": 3343,
+                            "word_count": 3405,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon",
                                     "file_path": "paths/vdu-escape-sarah-safe-harbor/e008/c006/p001.md",
                                     "url": "/alex-chloe/paths/vdu-escape-sarah-safe-harbor/separate-coasts-safe-harbor/autumn-days-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon",
-                                    "word_count": 1442,
-                                    "reading_minutes": 6,
+                                    "word_count": 1504,
+                                    "reading_minutes": 7,
                                     "path_id": "vdu-escape-sarah-safe-harbor",
                                     "date": "2003-11-27",
                                     "start_time": "17:30",
@@ -24015,7 +24015,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-vdu-escape-sarah-safe-harbor",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -24082,14 +24082,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -24939,7 +24939,7 @@
                 "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
             },
             "part_count": 5,
-            "word_count": 3859,
+            "word_count": 3921,
             "reading_minutes": 16,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_cchr_kempsville_courtyard_monday_breakup_shield.jpg",
             "eras": [
@@ -24948,7 +24948,7 @@
                     "era_title": "Separate Coasts, Unbroken Anchor",
                     "era_url": "/raggiesoft-books/books/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor",
                     "illustration_count": 7,
-                    "word_count": 3209,
+                    "word_count": 3271,
                     "chapters": [
                         {
                             "chap_num": 5,
@@ -25001,14 +25001,14 @@
                             "chap_title": "Autumn Days & Holidays on Lisa Court",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court",
                             "illustration_count": 6,
-                            "word_count": 2326,
+                            "word_count": 2388,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: Thanksgiving Speakerphone & Christmas Eve Afternoon",
                                     "file_path": "paths/vdu-escape-platonic-anchor/e008/c006/p001.md",
                                     "url": "/alex-chloe/paths/vdu-escape-platonic-anchor/separate-coasts-unbroken-anchor/autumn-days-holidays-on-lisa-court/part-1-thanksgiving-speakerphone-christmas-eve-afternoon",
-                                    "word_count": 1124,
+                                    "word_count": 1186,
                                     "reading_minutes": 5,
                                     "path_id": "vdu-escape-platonic-anchor",
                                     "date": "2003-11-27",
@@ -25184,7 +25184,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds#rejoin-vdu-escape-platonic-anchor",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -25251,14 +25251,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -27384,7 +27384,7 @@
                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
             },
             "part_count": 58,
-            "word_count": 124530,
+            "word_count": 124526,
             "reading_minutes": 499,
             "image": "/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
             "eras": [
@@ -27926,7 +27926,7 @@
                     "era_title": "Young Adults, New Worlds",
                     "era_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds",
                     "illustration_count": 3,
-                    "word_count": 22239,
+                    "word_count": 22235,
                     "chapters": [
                         {
                             "chap_num": 1,
@@ -27993,14 +27993,14 @@
                             "chap_title": "The Northern Road",
                             "chap_url": "/raggiesoft-books/books/alex-chloe/young-adults-new-worlds/the-northern-road",
                             "illustration_count": 1,
-                            "word_count": 11338,
+                            "word_count": 11334,
                             "parts": [
                                 {
                                     "part_num": 1,
                                     "part_title": "Part 1: The Launch & A Sweet Discovery",
                                     "file_path": "e010/c003/p001.md",
                                     "url": "/alex-chloe/young-adults-new-worlds/the-northern-road/part-1-the-launch-a-sweet-discovery",
-                                    "word_count": 3636,
+                                    "word_count": 3632,
                                     "reading_minutes": 15,
                                     "date": "2006-07-22",
                                     "start_time": "05:00",
@@ -29352,5 +29352,5 @@
             ]
         }
     },
-    "content_revision": "6bdea9c1efc5"
+    "content_revision": "2d005fea8d3c"
 }
