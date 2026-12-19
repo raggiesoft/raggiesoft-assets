@@ -29,6 +29,7 @@
  *   5. cedarrun.raggiesoft.com (Cedar Run — Pacific Northwest Wilderness Guide)
  *   6. backstage.raggiesoft.com (RaggieSoft Backstage — Bonus Features & Dossiers)
  *   7. engineroom.raggiesoft.com (Engine Room Records + Band Roster Menu)
+ *      ├── planetarium.raggiesoft.com (Engine Room Records Planetarium — Twin Moons double feature)
  *      └── Alphabetical Band Roster (A–Z):
  *          • Crimson Node (engineroom.raggiesoft.com/artists/crimson-node)
  *          • Firelight (engineroom.raggiesoft.com/artists/firelight)
@@ -1511,7 +1512,12 @@
     var isEngineRoomGroupActive =
       currentHost === 'engineroom.raggiesoft.com' ||
       currentHost === 'stardust.raggiesoft.com' ||
-      currentHost === 'music.raggiesoft.com';
+      currentHost === 'music.raggiesoft.com' ||
+      currentHost === 'planetarium.raggiesoft.com';
+    // The Engine Room Records Planetarium (PHP 8.5 + Web Awesome Pro) sits
+    // right under The Listening Room, since Engine Room Records is the label
+    // behind all of the music.
+    var isPlanetariumActive = currentHost === 'planetarium.raggiesoft.com';
     var isImprintHomeActive =
       currentHost === 'engineroom.raggiesoft.com' &&
       currentPath.indexOf('/artists') !== 0;
@@ -1557,6 +1563,14 @@
       ' data-no-spa="true">' +
       '<span aria-hidden="true">🎧</span>' +
       '<span>The Listening Room</span>' +
+      '</a>' +
+      '</li>' +
+      '<li>' +
+      '<a href="https://planetarium.raggiesoft.com"' +
+      (isPlanetariumActive ? ' class="is-active" aria-current="page"' : '') +
+      ' data-no-spa="true">' +
+      '<span aria-hidden="true">🪐</span>' +
+      '<span>Engine Room Records Planetarium</span>' +
       '</a>' +
       '</li>' +
       '<li>' +
@@ -2241,6 +2255,18 @@
       '</a>' +
       '</li>';
 
+    // Engine Room Records Planetarium (mobile drawer item, under The Listening Room).
+    var isPlanetariumMobileActive = currentHost === 'planetarium.raggiesoft.com';
+    var planetariumMobileItem =
+      '<li>' +
+      '<a href="https://planetarium.raggiesoft.com" class="rs-mobile-network-link' + (isPlanetariumMobileActive ? ' is-active' : '') + '"' +
+      (isPlanetariumMobileActive ? ' aria-current="page"' : '') +
+      ' data-no-spa="true">' +
+      '<span class="rs-mobile-network-icon" aria-hidden="true">🪐</span>' +
+      '<span class="rs-mobile-network-text">ERR Planetarium</span>' +
+      '</a>' +
+      '</li>';
+
     var isEngineRoomHubActive =
       currentHost === 'engineroom.raggiesoft.com' &&
       (currentPath === '/' || currentPath === '/index.html');
@@ -2391,6 +2417,7 @@
       '<div id="rs-mob-err-' + uid + '" class="rs-mobile-submenu-body" hidden>' +
       '<ul class="rs-mobile-network-grid">' +
       listeningRoomMobileItem +
+      planetariumMobileItem +
       engineRoomHubMobileItem +
       bandsHtml +
       '</ul>' +
@@ -2837,6 +2864,7 @@
               'https://music.raggiesoft.com',
               'https://stardust.raggiesoft.com',
               'https://engineroom.raggiesoft.com',
+              'https://planetarium.raggiesoft.com',
               'https://corporate.raggiesoft.com',
               'https://storetrainer.raggiesoft.com',
               'https://michaelpragsdale.com',
