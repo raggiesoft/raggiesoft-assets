@@ -180,7 +180,9 @@ Side by side...
 ***
 
 **LORE NOTE:**
-The "late-night radio" ballad Apex demanded to balance out the album's "weirdness." The studio marketed this as a romantic "breakup what-if" song. In reality, Cassidy sang it to Ryan. Isolated by the studio's attempts to separate their "Stardust" and "Engine" personas, this was her genuine expression of fear that he might actually leave her alone in the machine.
+Originally recorded in the studio as a standard late-1980s radio breakup ballad—and completely absent from The Stardust Engine's opening-act setlist during the first eight stops of the fall 1989 tour—*"If You Walked Away"* started out to Cassidy as just a simple, harmless pop breakup song on a lyric sheet. Everything changed on **October 14, 1989** in Chicago when early retail and radio numbers confirmed *Neon Hearts* was stalling out as a commercial dud.
+
+Panicking, Apex Records quietly added *"If You Walked Away"* onto that night's *Live in Chicago* recording setlist—and **during the afternoon in Chicago hours ahead of the concert**, dragged Ryan and Cassidy (still marketing them as a romantic couple after grudgingly caving on their prescription glasses) into a blacked-out brick warehouse to shoot an emergency promotional video. Spending four afternoon hours watching a label director physically block Ryan—take after take—to turn his back on Cassidy at the keyboard and walk out the steel exit door morphed a routine eighties breakup track into **real, raw, literal terror** that Ryan would actually walk away from their sibling bond—setting off both Ryan's defiant 7:30 PM *"my sister"* introduction and Cassidy's devastating onstage breakdown three hours later.
 
 **LYRICS:**
 

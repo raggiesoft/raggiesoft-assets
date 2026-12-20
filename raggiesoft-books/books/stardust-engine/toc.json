@@ -12,26 +12,26 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "33 MB",
-        "pdf": "40.8 MB",
+        "epub": "34.2 MB",
+        "pdf": "43.6 MB",
         "text_epub": "206 KB",
-        "text_pdf": "591 KB",
+        "text_pdf": "593 KB",
         "package_7z": "162 KB",
-        "epub_bytes": 34594828,
-        "pdf_bytes": 42731188,
-        "text_epub_bytes": 210448,
-        "text_pdf_bytes": 605047,
-        "package_7z_bytes": 165474
+        "epub_bytes": 35839147,
+        "pdf_bytes": 45669662,
+        "text_epub_bytes": 211270,
+        "text_pdf_bytes": 606948,
+        "package_7z_bytes": 166377
     },
-    "illustration_count": 50,
+    "illustration_count": 52,
     "word_stats": {
-        "story_word_count": 75029,
-        "lore_word_count": 27573,
-        "combined_word_count": 102602,
-        "story_page_count": 273,
-        "combined_page_count": 373,
+        "story_word_count": 75371,
+        "lore_word_count": 28267,
+        "combined_word_count": 103638,
+        "story_page_count": 274,
+        "combined_page_count": 377,
         "reading_hours": 5,
-        "reading_minutes": 300,
+        "reading_minutes": 301,
         "novel_equivalent": 0.8,
         "scale_category": "Full-Length Contemporary Novel",
         "scale_badge": "Full-Length Novel",
@@ -39,7 +39,7 @@
         "era_count": 7,
         "chapter_count": 17,
         "part_count": 30,
-        "illustration_count": 50,
+        "illustration_count": 52,
         "story_arc_count": 2
     },
     "story_arcs": [
@@ -57,8 +57,8 @@
             "part_count": 11,
             "backstage_count": 1,
             "stop_count": 12,
-            "word_count": 29291,
-            "reading_minutes": 118,
+            "word_count": 29633,
+            "reading_minutes": 119,
             "reading_hours": 2,
             "stops": [
                 {
@@ -112,11 +112,11 @@
                     "date": "1989-10-14",
                     "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
                     "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the cinderblock wall of Dressing Room 3, twenty-five-year-old\u2026",
-                    "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg",
+                    "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-07-take-fourteen-exit-door-slam-raw-terror.jpg",
                     "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
                     "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow?arc=apex-records-to-engine-room-independence",
-                    "word_count": 4551,
-                    "reading_minutes": 19
+                    "word_count": 4893,
+                    "reading_minutes": 20
                 },
                 {
                     "stop_num": 4,
@@ -655,30 +655,38 @@
             "era_num": 2,
             "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
             "era_url": "/raggiesoft-books/books/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
-            "illustration_count": 19,
-            "word_count": 13059,
+            "illustration_count": 21,
+            "word_count": 13401,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
                     "chap_url": "/raggiesoft-books/books/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989",
-                    "illustration_count": 9,
-                    "word_count": 7090,
+                    "illustration_count": 11,
+                    "word_count": 7432,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
                             "file_path": "e002/c001/p001.md",
                             "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
-                            "word_count": 4551,
-                            "reading_minutes": 19,
+                            "word_count": 4893,
+                            "reading_minutes": 20,
                             "date": "1989-10-14",
                             "start_time": "19:15",
                             "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
                             "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the cinderblock wall of Dressing Room 3, twenty-five-year-old\u2026",
-                            "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg",
-                            "image_alt": "October 14, 1989 at 7:30 PM inside The Midwest Horizon Arena in Chicago: stepping onto a cramped twelve-foot bare plywood opening-act apron under half-dimmed work lights before mostly empty maroon seats and scattered pockets of early arrivals, Ryan O'Connell introduces Cassidy O'Connell as his sister alongside twins Tyler and Evan Wright.",
+                            "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-07-take-fourteen-exit-door-slam-raw-terror.jpg",
+                            "image_alt": "October 14, 1989 at 4:45 PM inside a blacked-out Chicago brick loft warehouse during Take 14 of the daytime promotional video shoot for 'If You Walked Away': real tears glisten behind Cassidy O'Connell's round wire-frame glasses behind her matte-black synthesizer as Ryan's sunburst guitar sits abandoned on its floor stand and Ryan steps out through the open steel exit door into the gray alley.",
                             "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-07-take-fourteen-exit-door-slam-raw-terror.jpg",
+                                    "alt": "October 14, 1989 at 4:45 PM inside a blacked-out Chicago brick loft warehouse during Take 14 of the daytime promotional video shoot for 'If You Walked Away': real tears glisten behind Cassidy O'Connell's round wire-frame glasses behind her matte-black synthesizer as Ryan's sunburst guitar sits abandoned on its floor stand and Ryan steps out through the open steel exit door into the gray alley."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-08-wrap-515pm-setlist-ambush-and-vow.jpg",
+                                    "alt": "At 5:15 PM wrap inside the Chicago brick loft warehouse, exhausted Cassidy wipes off the stylist's pink lip gloss on a black road case beneath Ryan's plaid concert flannel while Ryan holds her hand tight, Holly and twins Evan and Tyler stand behind them, and Arthur Pembrook holds out the revised evening setlist adding 'If You Walked Away' to tonight's live-album concert."
+                                },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg",
                                     "alt": "October 14, 1989 at 7:30 PM inside The Midwest Horizon Arena in Chicago: stepping onto a cramped twelve-foot bare plywood opening-act apron under half-dimmed work lights before mostly empty maroon seats and scattered pockets of early arrivals, Ryan O'Connell introduces Cassidy O'Connell as his sister alongside twins Tyler and Evan Wright."
@@ -708,7 +716,7 @@
                                     "alt": "Inside dimly lit Dressing Room 3 under a single warm amber corner lamp after Track 7, Cassidy sobs hard in Ryan's arms beneath his heavy wool coat as Ryan cries quietly, Holly snuggles tight beside both of them staying strong, and identical twins Evan and Tyler stand sentry before the bolted number 3 steel door."
                                 }
                             ],
-                            "image_count": 7,
+                            "image_count": 9,
                             "backstage": [
                                 "music/live-in-chicago-opening-act-crowd-and-dual-editions"
                             ]
@@ -1421,5 +1429,5 @@
             ]
         }
     ],
-    "content_revision": "3c87e628111b"
+    "content_revision": "abc2df01580f"
 }
