@@ -172,7 +172,7 @@ Watch it shatter!
 **LORE NOTE:**
 Immediately following the catastrophic collision of *Impact*, Ryan is trapped in the wreckage. This track serves as the narrative bridge between the two albums. Operating from his isolated perspective, he intercepts the clean, mathematical data stream sent by Cassidy in *Moon 1, Track 9 (Telemetry)*. 
 
-Realizing his sister is out there in a stable orbit, Ryan broadcasts a frantic, heavy-rock distress signal—a Mayday call begging her to come quickly before his life support fails. The second half of the track shifts from isolation to salvation as Cassidy arrives, bringing the rest of the family (Holly and the twins) to pull the broken "Engine" out of the dark and transport him to safety. It is a massive, emotional 1980s arena rock anthem of survival and family loyalty.
+Realizing his sister is out there in a stable orbit, Ryan broadcasts a frantic, heavy-rock distress signal—a Mayday call begging her to come quickly before his life support fails. The second half of the track shifts from isolation to salvation as Cassidy triangulates his signal, patches the whole family onto Ryan’s radio line alongside Orbital Emergency Search & Rescue, and races aboard U.S.S. Ad Astra to meet him at Star City: Orbital Ward while the heavy rescue cutter extricates the broken "Engine" from the dark. It is a massive, emotional 1980s arena rock anthem of survival and family loyalty.
 
 **LYRICS:**
 
