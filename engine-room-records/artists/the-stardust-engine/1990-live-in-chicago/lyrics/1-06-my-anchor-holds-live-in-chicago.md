@@ -1,7 +1,7 @@
 **LORE NOTE:**
 A love letter between siblings disguised as a power ballad—and the on-stage rescue that saved the concert. Seeing Cassidy's hands still shaking behind her keyboard tier after *"If You Walked Away"* and *"Light Up the Night,"* Ryan looks right at her and dedicates the song into the mic: *"This is a song for that one person who keeps you sane... the one who's your anchor."*
 
-During the guitar solo, Ryan walks across the stage and stands pressed **back-to-back** against Cassidy at her keyboard rig, using his own spine to give her deep-pressure grounding right in front of 18,000 people at Midwest Horizon. While Apex marketed the song as a romance, the "Ironheads" knew the truth: this was Ryan physically anchoring his sister so she could make it to the end of the set.
+During the guitar solo, Ryan walks across the stage and stands pressed **back-to-back** against Cassidy at her keyboard rig, using his own spine to give her deep-pressure grounding right in front of the swelling Midwest Horizon crowd that had steadily filtered in from the concourses over the last twenty minutes ahead of headliners Ray Dalton and Iron Ridge. While Apex marketed the song as a romance, the "Ironheads" knew the truth: this was Ryan physically anchoring his sister so she could make it to the end of the set.
 
 **LYRICS:**
 
