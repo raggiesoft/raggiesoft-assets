@@ -12,7 +12,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "c7614ebc7502",
+        "content_revision": "744da52418b1",
         "ebook_sizes": {
             "epub": "26.7 MB",
             "pdf": "34.8 MB",
@@ -23,7 +23,7 @@
             "pdf_bytes": 36473561,
             "text_epub_bytes": 106368,
             "text_pdf_bytes": 318363,
-            "package_7z_bytes": 85893
+            "package_7z_bytes": 85895
         },
         "illustration_count": 42,
         "story_arc_count": 0,
@@ -60,7 +60,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "7f706312cb74",
+        "content_revision": "345383c59579",
         "ebook_sizes": {
             "epub": "295 KB",
             "pdf": "837 KB",
@@ -71,7 +71,7 @@
             "pdf_bytes": 857574,
             "text_epub_bytes": 301927,
             "text_pdf_bytes": 857574,
-            "package_7z_bytes": 229114
+            "package_7z_bytes": 229115
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -114,20 +114,20 @@
             }
         ],
         "hide": false,
-        "content_revision": "4fbb84cac7d1",
+        "content_revision": "a78965493941",
         "ebook_sizes": {
-            "epub": "44.9 MB",
-            "pdf": "52.3 MB",
-            "text_epub": "897 KB",
+            "epub": "37.9 MB",
+            "pdf": "43.7 MB",
+            "text_epub": "899 KB",
             "text_pdf": "2.2 MB",
-            "package_7z": "599 KB",
-            "epub_bytes": 47116734,
-            "pdf_bytes": 54869457,
-            "text_epub_bytes": 918391,
-            "text_pdf_bytes": 2324513,
-            "package_7z_bytes": 613044
+            "package_7z": "600 KB",
+            "epub_bytes": 39729393,
+            "pdf_bytes": 45787980,
+            "text_epub_bytes": 920646,
+            "text_pdf_bytes": 2328896,
+            "package_7z_bytes": 614488
         },
-        "illustration_count": 101,
+        "illustration_count": 102,
         "story_arc_count": 3,
         "story_arcs": [
             {
@@ -144,8 +144,8 @@
                 "part_count": 28,
                 "backstage_count": 1,
                 "stop_count": 29,
-                "word_count": 70971,
-                "reading_minutes": 284,
+                "word_count": 70135,
+                "reading_minutes": 281,
                 "reading_hours": 4.7
             },
             {
@@ -162,9 +162,9 @@
                 "part_count": 21,
                 "backstage_count": 1,
                 "stop_count": 22,
-                "word_count": 53129,
-                "reading_minutes": 213,
-                "reading_hours": 3.5
+                "word_count": 53256,
+                "reading_minutes": 214,
+                "reading_hours": 3.6
             },
             {
                 "slug": "standing-tall-and-echo-bridge-axon",
@@ -174,33 +174,33 @@
                 "backstage_playlist_url": "https://backstage.raggiesoft.com/arcs/alex-chloe-standing-tall-and-echo-bridge-axon/",
                 "title": "Standing Tall & Echo Bridge Axon: Engineering Accessibility Without Compromise",
                 "subtitle": "1998\u20132032 \u2022 Delivery Day, Custom KeyScript Vows, The Lynnwood Sanctuary & Answering Pinnacle",
-                "description": "Trace Alex Miller's journey from teenaged level-editor tinkerer to CEO of Echo Bridge, LLC\u2014sharing the very first standing hug of his life in his five-point supported Quantum Glide standing power chair, rolling down the lakeside wedding aisle pushed symbolically by Best Woman Megan with Maid of Honor Sarah beside her before rising to stand for his bilingual vows, building the Lynnwood Discovery and Care Center with Chlo\u00e9, Megan, and Sarah, and choosing at the 2028 Story Crossroads how the four founders answer the insurer that once denied his voice.",
+                "description": "Trace Alex Miller's journey from teenaged level-editor tinkerer to CEO of Echo Bridge, LLC\u2014sharing the very first standing hug of his life in his five-point supported Quantum Glide standing power chair, rolling down the lakeside wedding aisle pushed symbolically by Best Woman Megan with Groomswoman Sarah walking right alongside her before rising to stand for his bilingual vows, building the Lynnwood Discovery and Care Center with Chlo\u00e9, Megan, and Sarah, and choosing at the 2028 Story Crossroads how the four founders answer the insurer that once denied his voice.",
                 "image": "/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
                 "start_url": "/alex-chloe/alex-s-childhood/alex-as-a-teenager/a-quiet-place-in-the-chaos-the-training-montage-the-sign?arc=standing-tall-and-echo-bridge-axon",
                 "part_count": 20,
                 "backstage_count": 1,
                 "stop_count": 21,
-                "word_count": 36332,
-                "reading_minutes": 146,
-                "reading_hours": 2.4
+                "word_count": 34915,
+                "reading_minutes": 140,
+                "reading_hours": 2.3
             }
         ],
         "word_stats": {
-            "story_word_count": 328671,
-            "lore_word_count": 8417,
-            "combined_word_count": 337088,
-            "story_page_count": 1195,
-            "combined_page_count": 1226,
+            "story_word_count": 328135,
+            "lore_word_count": 8476,
+            "combined_word_count": 336611,
+            "story_page_count": 1193,
+            "combined_page_count": 1224,
             "reading_hours": 21.9,
-            "reading_minutes": 1315,
-            "novel_equivalent": 3.7,
+            "reading_minutes": 1313,
+            "novel_equivalent": 3.6,
             "scale_category": "Multi-Volume Epic Omnibus",
             "scale_badge": "Multi-Volume Omnibus",
-            "benchmark_note": "3.7\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
+            "benchmark_note": "3.6\u00d7 a standard 90,000-word contemporary novel (~4-volume print series)",
             "era_count": 19,
             "chapter_count": 99,
             "part_count": 165,
-            "illustration_count": 101,
+            "illustration_count": 102,
             "story_arc_count": 3
         }
     },
@@ -217,7 +217,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "8e588cf1e1e7",
+        "content_revision": "c9e228bbc9cc",
         "ebook_sizes": {
             "epub": "590 KB",
             "pdf": "1.7 MB",
@@ -228,7 +228,7 @@
             "pdf_bytes": 1746485,
             "text_epub_bytes": 603691,
             "text_pdf_bytes": 1746485,
-            "package_7z_bytes": 422669
+            "package_7z_bytes": 422695
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -313,7 +313,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "105bbad48c94",
+        "content_revision": "25819d607e6f",
         "ebook_sizes": {
             "epub": "66 MB",
             "pdf": "54.7 MB",
@@ -324,7 +324,7 @@
             "pdf_bytes": 57382270,
             "text_epub_bytes": 1005464,
             "text_pdf_bytes": 5143932,
-            "package_7z_bytes": 726549
+            "package_7z_bytes": 726547
         },
         "illustration_count": 72,
         "story_arc_count": 2,
@@ -398,7 +398,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": true,
-        "content_revision": "aaecc9e13194",
+        "content_revision": "1de3e5547315",
         "ebook_sizes": {
             "epub": "5.3 KB",
             "pdf": "3.5 KB",
@@ -409,7 +409,7 @@
             "pdf_bytes": 3540,
             "text_epub_bytes": 5403,
             "text_pdf_bytes": 3540,
-            "package_7z_bytes": 1253
+            "package_7z_bytes": 1254
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -446,7 +446,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "67a8b735633f",
+        "content_revision": "bb78fb3ace2e",
         "ebook_sizes": {
             "epub": "84 KB",
             "pdf": "229 KB",
@@ -457,7 +457,7 @@
             "pdf_bytes": 234787,
             "text_epub_bytes": 85521,
             "text_pdf_bytes": 234787,
-            "package_7z_bytes": 63754
+            "package_7z_bytes": 63750
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -494,7 +494,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "1b05387e9705",
+        "content_revision": "4d0ce2fd179a",
         "ebook_sizes": {
             "epub": "11.8 MB",
             "pdf": "5.5 MB",
@@ -505,7 +505,7 @@
             "pdf_bytes": 5735068,
             "text_epub_bytes": 114594,
             "text_pdf_bytes": 258599,
-            "package_7z_bytes": 74441
+            "package_7z_bytes": 74445
         },
         "illustration_count": 31,
         "story_arc_count": 0,
@@ -542,7 +542,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "59a6a3d5a518",
+        "content_revision": "4225c1ede2fb",
         "ebook_sizes": {
             "epub": "32.8 MB",
             "pdf": "28.5 MB",
@@ -553,7 +553,7 @@
             "pdf_bytes": 29850735,
             "text_epub_bytes": 255601,
             "text_pdf_bytes": 699308,
-            "package_7z_bytes": 203729
+            "package_7z_bytes": 203731
         },
         "illustration_count": 58,
         "story_arc_count": 0,
@@ -590,18 +590,18 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "5e7f109ce758",
+        "content_revision": "3abbd78909e4",
         "ebook_sizes": {
             "epub": "72 KB",
             "pdf": "201 KB",
             "text_epub": "72 KB",
             "text_pdf": "201 KB",
-            "package_7z": "57 KB",
+            "package_7z": "56 KB",
             "epub_bytes": 74050,
             "pdf_bytes": 206087,
             "text_epub_bytes": 74044,
             "text_pdf_bytes": 206087,
-            "package_7z_bytes": 57861
+            "package_7z_bytes": 57853
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -664,7 +664,7 @@
         ],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "45dc6874696e",
+        "content_revision": "1bc282f0f4ed",
         "ebook_sizes": {
             "epub": "728 KB",
             "pdf": "333 KB",
@@ -675,7 +675,7 @@
             "pdf_bytes": 340948,
             "text_epub_bytes": 8011,
             "text_pdf_bytes": 19167,
-            "package_7z_bytes": 4425
+            "package_7z_bytes": 4423
         },
         "illustration_count": 2,
         "story_arc_count": 0,
@@ -712,7 +712,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "8ba3c42b9e61",
+        "content_revision": "5bdcb40d9a23",
         "ebook_sizes": {
             "epub": "20 KB",
             "pdf": "72 KB",
@@ -723,7 +723,7 @@
             "pdf_bytes": 73850,
             "text_epub_bytes": 20271,
             "text_pdf_bytes": 73850,
-            "package_7z_bytes": 15311
+            "package_7z_bytes": 15309
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -760,7 +760,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "15c2e40d1a22",
+        "content_revision": "285481f39b7a",
         "ebook_sizes": {
             "epub": "5.3 KB",
             "pdf": "3.7 KB",
@@ -771,7 +771,7 @@
             "pdf_bytes": 3759,
             "text_epub_bytes": 5425,
             "text_pdf_bytes": 3759,
-            "package_7z_bytes": 2075
+            "package_7z_bytes": 2071
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -862,7 +862,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "7c6863eddbbf",
+        "content_revision": "772110ed7099",
         "ebook_sizes": {
             "epub": "717 KB",
             "pdf": "767 KB",
@@ -873,7 +873,7 @@
             "pdf_bytes": 785826,
             "text_epub_bytes": 15393,
             "text_pdf_bytes": 47154,
-            "package_7z_bytes": 13932
+            "package_7z_bytes": 13934
         },
         "illustration_count": 2,
         "story_arc_count": 1,
@@ -929,7 +929,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "b433be1e05ec",
+        "content_revision": "8d790a5879ca",
         "ebook_sizes": {
             "epub": "185 KB",
             "pdf": "3.2 MB",
@@ -940,7 +940,7 @@
             "pdf_bytes": 3364960,
             "text_epub_bytes": 189423,
             "text_pdf_bytes": 3364958,
-            "package_7z_bytes": 144852
+            "package_7z_bytes": 144847
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -977,7 +977,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "9d05636d2203",
+        "content_revision": "c2bf4b4598b4",
         "ebook_sizes": {
             "epub": "165 KB",
             "pdf": "470 KB",
@@ -988,7 +988,7 @@
             "pdf_bytes": 480994,
             "text_epub_bytes": 168756,
             "text_pdf_bytes": 480994,
-            "package_7z_bytes": 125779
+            "package_7z_bytes": 125780
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1025,7 +1025,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "292515bb7f34",
+        "content_revision": "8d0f41d67da7",
         "ebook_sizes": {
             "epub": "61.2 MB",
             "pdf": "59.1 MB",
@@ -1036,7 +1036,7 @@
             "pdf_bytes": 61991228,
             "text_epub_bytes": 749589,
             "text_pdf_bytes": 2037661,
-            "package_7z_bytes": 566388
+            "package_7z_bytes": 566397
         },
         "illustration_count": 135,
         "story_arc_count": 4,
@@ -1146,7 +1146,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "576ed4f5c6fa",
+        "content_revision": "283a0cd7692c",
         "ebook_sizes": {
             "epub": "44.2 MB",
             "pdf": "47.6 MB",
@@ -1157,7 +1157,7 @@
             "pdf_bytes": 49906874,
             "text_epub_bytes": 797875,
             "text_pdf_bytes": 2349786,
-            "package_7z_bytes": 574037
+            "package_7z_bytes": 574062
         },
         "illustration_count": 27,
         "story_arc_count": 0,
@@ -1194,7 +1194,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "90b191fb5154",
+        "content_revision": "033ce5184cad",
         "ebook_sizes": {
             "epub": "9.4 KB",
             "pdf": "25 KB",
@@ -1205,7 +1205,7 @@
             "pdf_bytes": 25934,
             "text_epub_bytes": 9640,
             "text_pdf_bytes": 25934,
-            "package_7z_bytes": 4956
+            "package_7z_bytes": 4955
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1290,7 +1290,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "f2436c185eba",
+        "content_revision": "e4dfb75d0937",
         "ebook_sizes": {
             "epub": "69 KB",
             "pdf": "199 KB",
@@ -1301,7 +1301,7 @@
             "pdf_bytes": 203530,
             "text_epub_bytes": 71031,
             "text_pdf_bytes": 203530,
-            "package_7z_bytes": 54043
+            "package_7z_bytes": 54041
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1344,7 +1344,7 @@
             }
         ],
         "hide": false,
-        "content_revision": "87e4801fc789",
+        "content_revision": "b2e13da56894",
         "ebook_sizes": {
             "epub": "15.5 MB",
             "pdf": "21.5 MB",
@@ -1355,7 +1355,7 @@
             "pdf_bytes": 22569553,
             "text_epub_bytes": 532182,
             "text_pdf_bytes": 1417850,
-            "package_7z_bytes": 377257
+            "package_7z_bytes": 377263
         },
         "illustration_count": 44,
         "story_arc_count": 0,
@@ -1398,7 +1398,7 @@
         ],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "d68b8bd0a8f9",
+        "content_revision": "67d851580556",
         "ebook_sizes": {
             "epub": "4.1 MB",
             "pdf": "1.7 MB",
@@ -1409,7 +1409,7 @@
             "pdf_bytes": 1763186,
             "text_epub_bytes": 20773,
             "text_pdf_bytes": 52479,
-            "package_7z_bytes": 12863
+            "package_7z_bytes": 12867
         },
         "illustration_count": 16,
         "story_arc_count": 0,
@@ -1446,7 +1446,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "087b169014b1",
+        "content_revision": "ed84208e1290",
         "ebook_sizes": {
             "epub": "495 KB",
             "pdf": "1.4 MB",
@@ -1457,7 +1457,7 @@
             "pdf_bytes": 1444031,
             "text_epub_bytes": 507292,
             "text_pdf_bytes": 1444031,
-            "package_7z_bytes": 370695
+            "package_7z_bytes": 370690
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1494,7 +1494,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "358988ccd1c7",
+        "content_revision": "e96ed99431f5",
         "ebook_sizes": {
             "epub": "137 KB",
             "pdf": "386 KB",
@@ -1505,7 +1505,7 @@
             "pdf_bytes": 395013,
             "text_epub_bytes": 140537,
             "text_pdf_bytes": 395013,
-            "package_7z_bytes": 111997
+            "package_7z_bytes": 112009
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1542,7 +1542,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "5aee97162476",
+        "content_revision": "daa45a3242c5",
         "ebook_sizes": {
             "epub": "13.7 MB",
             "pdf": "6.3 MB",
@@ -1553,7 +1553,7 @@
             "pdf_bytes": 6568562,
             "text_epub_bytes": 151784,
             "text_pdf_bytes": 420417,
-            "package_7z_bytes": 124000
+            "package_7z_bytes": 124006
         },
         "illustration_count": 42,
         "story_arc_count": 2,
@@ -1675,7 +1675,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "92cb715030e8",
+        "content_revision": "325f013c5ba7",
         "ebook_sizes": {
             "epub": "77 KB",
             "pdf": "5.3 MB",
@@ -1686,7 +1686,7 @@
             "pdf_bytes": 5510845,
             "text_epub_bytes": 79016,
             "text_pdf_bytes": 5510845,
-            "package_7z_bytes": 61370
+            "package_7z_bytes": 61377
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1723,7 +1723,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "99e7aa3a8289",
+        "content_revision": "caa306c756a6",
         "ebook_sizes": {
             "epub": "5.1 MB",
             "pdf": "4.8 MB",
@@ -1734,7 +1734,7 @@
             "pdf_bytes": 5056900,
             "text_epub_bytes": 407482,
             "text_pdf_bytes": 1261854,
-            "package_7z_bytes": 305000
+            "package_7z_bytes": 305013
         },
         "illustration_count": 10,
         "story_arc_count": 2,
@@ -1893,7 +1893,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "cd7c3fe9f795",
+        "content_revision": "abd0776dedbc",
         "ebook_sizes": {
             "epub": "232 KB",
             "pdf": "648 KB",
@@ -1904,7 +1904,7 @@
             "pdf_bytes": 663654,
             "text_epub_bytes": 237664,
             "text_pdf_bytes": 663654,
-            "package_7z_bytes": 172425
+            "package_7z_bytes": 172428
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1941,7 +1941,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "fd78eb621f94",
+        "content_revision": "3a038c2d23ec",
         "ebook_sizes": {
             "epub": "14 KB",
             "pdf": "41 KB",
@@ -1952,7 +1952,7 @@
             "pdf_bytes": 41824,
             "text_epub_bytes": 14621,
             "text_pdf_bytes": 41824,
-            "package_7z_bytes": 46350
+            "package_7z_bytes": 46352
         },
         "illustration_count": 10,
         "story_arc_count": 0,
@@ -1989,7 +1989,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "1be3e3c30548",
+        "content_revision": "1729958d4011",
         "ebook_sizes": {
             "epub": "6.7 MB",
             "pdf": "3.3 MB",
@@ -2000,7 +2000,7 @@
             "pdf_bytes": 3418694,
             "text_epub_bytes": 123332,
             "text_pdf_bytes": 345917,
-            "package_7z_bytes": 101917
+            "package_7z_bytes": 101909
         },
         "illustration_count": 27,
         "story_arc_count": 1,
@@ -2056,7 +2056,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "2d8277d5bb6b",
+        "content_revision": "8eb24d30eb05",
         "ebook_sizes": {
             "epub": "26.5 MB",
             "pdf": "30.4 MB",
@@ -2067,7 +2067,7 @@
             "pdf_bytes": 31865745,
             "text_epub_bytes": 209474,
             "text_pdf_bytes": 602385,
-            "package_7z_bytes": 163483
+            "package_7z_bytes": 163482
         },
         "illustration_count": 41,
         "story_arc_count": 2,
@@ -2189,7 +2189,7 @@
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "d47aa3202638",
+        "content_revision": "5d72beed50f4",
         "ebook_sizes": {
             "epub": "24 MB",
             "pdf": "22.4 MB",
@@ -2200,7 +2200,7 @@
             "pdf_bytes": 23443745,
             "text_epub_bytes": 535942,
             "text_pdf_bytes": 1272944,
-            "package_7z_bytes": 289033
+            "package_7z_bytes": 289031
         },
         "illustration_count": 84,
         "story_arc_count": 0,

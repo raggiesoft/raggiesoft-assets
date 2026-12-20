@@ -135,12 +135,12 @@
             "trigger_part": "e008/c004/p003.md",
             "kicker": "Story Crossroads • Saturday, October 25, 2003, 8:20 PM — Dominion Village Apartment (VDU), Norfolk",
             "title": "A Trusted Second Opinion in the Dorm: Call Sarah Up From Virginia Beach, or Keep Tonight Just the Two Cousins?",
-            "prompt": "Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now—and VDU allows only one registered overnight guest. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before visitor curfew and return Sunday morning as a trusted CCHR second opinion.",
+            "prompt": "Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now—and VDU allows only one registered overnight guest, with daily visiting hours from 10:00 AM to 11:59 PM and mandatory resident escort from the front lobby desk around to the first-floor residential entrance. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before 11:59 PM sign-out and return at 10:00 AM Sunday with bagels as a trusted CCHR second opinion.",
             "options": [
                 {
                     "id": "invite-sarah-vdu-second-opinion",
-                    "label": "Call Sarah for a Trusted Second Opinion (Visitor Sign-Out Before Curfew)",
-                    "subtitle": "Bring Megan's lifelong best friend up I-264 with cold chocolate milk before VDU's 11:30 PM visitor curfew and back with Sunday bagels—bringing Vera's Friday accusation and an unspoken three-way blessing out into plain English.",
+                    "label": "Call Sarah for a Trusted Second Opinion (10:00 AM–11:59 PM Escorted Visit)",
+                    "subtitle": "Sign Megan's lifelong best friend in at the Dominion Village lobby desk with cold chocolate milk before VDU's 11:59 PM visitor cutoff and back at 10:00 AM Sunday with bagels—bringing Vera's Friday accusation, Megan and Sarah's joint winter apartment plan, and an unspoken three-way blessing out into plain English.",
                     "source_type": "paths_dir",
                     "source_dir": "paths/invite-sarah-vdu-second-opinion",
                     "entry_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
@@ -159,9 +159,9 @@
         {
             "id": "vdu-sunday-lifeline-decision-2003",
             "trigger_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
-            "kicker": "Story Crossroads • Sunday, October 26, 2003, 11:15 AM — Dominion Village Kitchen Table (VDU), Norfolk (3-Way Crossroads)",
-            "title": "Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan's Plan & Sarah's Safe-Harbor Offer?",
-            "prompt": "Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan's plan to stand beside him at CCHR tomorrow and welcome him into her off-campus apartment after December graduation, and the standing permission he never knew he had from Chloé, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chloé is at NPU.",
+            "kicker": "Story Crossroads • Sunday, October 26, 2003, 11:35 AM — Dominion Village Dining Table (VDU), Norfolk (3-Way Crossroads)",
+            "title": "Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan & Sarah's Apartment Plan and Safe-Harbor Offer?",
+            "prompt": "Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan and Sarah's plan to stand beside him at CCHR tomorrow and welcome him into the ground-floor off-campus apartment they are leasing together after Megan's December graduation, and the standing permission he never knew he had from Chloé, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chloé is at NPU.",
             "options": [
                 {
                     "id": "vdu-escape-sarah-safe-harbor",
