@@ -1,5 +1,5 @@
 **LORE NOTE:**
-After being salvaged from the debris field in *Mayday*, the album's tempo slows into a brooding 1980s hard rock ballad. *Star City (Orbital Ward)* transposes Ryan's actual 1990 recovery at Star City General Hospital into an orbital medical bay. 
+After being salvaged from the debris field in *Mayday*, the album's tempo slows into a brooding 1980s hard rock ballad. *Star City: Orbital Ward* transposes Ryan's actual 1990 recovery at Star City General Hospital into an orbital medical bay. 
 
 The planetarium narrator returns to clinically assess the damage, juxtaposing Ryan's visceral frustration. The lyrics adapt the strict survival routines of "Protocol T-10". The "four-hour clock" for hydration, the "Iron Dome" morning routine, the 15-minute pressure "weight shifts," and the "Freight Dog" twin-lift are all translated into the mechanical maintenance of a heavily damaged but surviving starship. 
 
@@ -8,7 +8,7 @@ The planetarium narrator returns to clinically assess the damage, juxtaposing Ry
 [Spoken Intro]
 *(Spoken clearly, calmly, and methodically, like a narrator in a planetarium documentary. A slow, echoing heartbeat monitor beeps in the background, accompanied by a brooding, clean electric guitar picking a dark melody.)*
 Welcome back to the Engine Room Records Planetarium. 
-Following the fragmentation event, the central engine has been salvaged and transported to the Star City Orbital Ward. 
+Following the fragmentation event, the central engine has been salvaged and transported to the Star City: Orbital Ward. 
 Diagnostics indicate a complete and permanent severing of the T-10 power conduit. 
 Automated systems below the damage threshold have officially failed. 
 Strict manual maintenance protocols must now be initiated to ensure system survival. 
@@ -32,7 +32,7 @@ Lock the Iron Dome, keep the perimeter tight
 I'm learning how to fly it in the middle of the night!
 
 [Chorus]
-Star City Orbital Ward!
+Star City: Orbital Ward!
 Strapped to the table, strapped to the board!
 I hate the heavy chair, I hate the diagnostic room
 But I'm pushing through the fire and I'm pushing through the gloom
@@ -55,7 +55,7 @@ Lock the Iron Dome, keep the perimeter tight
 I'm learning how to fly it in the middle of the night!
 
 [Chorus]
-Star City Orbital Ward!
+Star City: Orbital Ward!
 Strapped to the table, strapped to the board!
 I hate the heavy chair, I hate the diagnostic room
 But I'm pushing through the fire and I'm pushing through the gloom
@@ -73,7 +73,7 @@ The legs are silent.
 But the engine still roars!
 
 [Chorus]
-Star City Orbital Ward!
+Star City: Orbital Ward!
 Strapped to the table, strapped to the board!
 I hate the heavy chair, I hate the diagnostic room
 But I'm pushing through the fire and I'm pushing through the gloom

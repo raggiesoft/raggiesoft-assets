@@ -254,7 +254,7 @@ The cavalry is here.
 ***
 
 **LORE NOTE:**
-After being salvaged from the debris field in *Mayday*, the album's tempo slows into a brooding 1980s hard rock ballad. *Star City (Orbital Ward)* transposes Ryan's actual 1990 recovery at Star City General Hospital into an orbital medical bay. 
+After being salvaged from the debris field in *Mayday*, the album's tempo slows into a brooding 1980s hard rock ballad. *Star City: Orbital Ward* transposes Ryan's actual 1990 recovery at Star City General Hospital into an orbital medical bay. 
 
 The planetarium narrator returns to clinically assess the damage, juxtaposing Ryan's visceral frustration. The lyrics adapt the strict survival routines of "Protocol T-10". The "four-hour clock" for hydration, the "Iron Dome" morning routine, the 15-minute pressure "weight shifts," and the "Freight Dog" twin-lift are all translated into the mechanical maintenance of a heavily damaged but surviving starship. 
 
@@ -263,7 +263,7 @@ The planetarium narrator returns to clinically assess the damage, juxtaposing Ry
 [Spoken Intro]
 *(Spoken clearly, calmly, and methodically, like a narrator in a planetarium documentary. A slow, echoing heartbeat monitor beeps in the background, accompanied by a brooding, clean electric guitar picking a dark melody.)*
 Welcome back to the Engine Room Records Planetarium. 
-Following the fragmentation event, the central engine has been salvaged and transported to the Star City Orbital Ward. 
+Following the fragmentation event, the central engine has been salvaged and transported to the Star City: Orbital Ward. 
 Diagnostics indicate a complete and permanent severing of the T-10 power conduit. 
 Automated systems below the damage threshold have officially failed. 
 Strict manual maintenance protocols must now be initiated to ensure system survival. 
@@ -287,7 +287,7 @@ Lock the Iron Dome, keep the perimeter tight
 I'm learning how to fly it in the middle of the night!
 
 [Chorus]
-Star City Orbital Ward!
+Star City: Orbital Ward!
 Strapped to the table, strapped to the board!
 I hate the heavy chair, I hate the diagnostic room
 But I'm pushing through the fire and I'm pushing through the gloom
@@ -310,7 +310,7 @@ Lock the Iron Dome, keep the perimeter tight
 I'm learning how to fly it in the middle of the night!
 
 [Chorus]
-Star City Orbital Ward!
+Star City: Orbital Ward!
 Strapped to the table, strapped to the board!
 I hate the heavy chair, I hate the diagnostic room
 But I'm pushing through the fire and I'm pushing through the gloom
@@ -328,7 +328,7 @@ The legs are silent.
 But the engine still roars!
 
 [Chorus]
-Star City Orbital Ward!
+Star City: Orbital Ward!
 Strapped to the table, strapped to the board!
 I hate the heavy chair, I hate the diagnostic room
 But I'm pushing through the fire and I'm pushing through the gloom
@@ -347,7 +347,7 @@ Star City dock.
 ***
 
 **LORE NOTE:**
-Slowing down the tempo but maintaining the heavy 1980s rock edge, *The Anchor's Hold* is a massive, emotional power ballad. Operating entirely from Ryan's perspective, this track details the early days of his recovery in the Star City Orbital Ward. 
+Slowing down the tempo but maintaining the heavy 1980s rock edge, *The Anchor's Hold* is a massive, emotional power ballad. Operating entirely from Ryan's perspective, this track details the early days of his recovery in the Star City: Orbital Ward. 
 
 The core of the song is a tribute to Cassidy. Refusing to leave his side, the "Anchor" grounds the broken "Engine." The lyrics explicitly reference their physical bond—the grounding comfort of a tight embrace—as the only force strong enough to hold his fragmented pieces together while the medical diagnostics run in the background. It is raw, vulnerable, and unmistakably heavy.
 
@@ -439,7 +439,7 @@ Holding me in place.
 ***
 
 **LORE NOTE:**
-Released from the Star City Orbital Ward, Ryan and his family begin the long journey home. However, their trajectory inevitably carries them into the shadow of the parent planet. This track serves as the heavy-rock mirror to the coldest, most brooding track on *Sanctuary (Zero-G)*.
+Released from the Star City: Orbital Ward, Ryan and his family begin the long journey home. However, their trajectory inevitably carries them into the shadow of the parent planet. This track serves as the heavy-rock mirror to the coldest, most brooding track on *Sanctuary (Zero-G)*.
 
 Bringing back the 1990s planetarium narrator, the track opens with the same educational but ominous warning about the nature of a celestial shadow. Operating from Ryan's point of view, he is no longer alone in the freezing vacuum of space. With Cassidy piloting the vessel, the track beautifully fuses Ryan's driving 1980s hard rock with her signature analog synthesizers and icy spatial reverb. It is a heavy, atmospheric anthem about facing the darkest part of the journey together.
 

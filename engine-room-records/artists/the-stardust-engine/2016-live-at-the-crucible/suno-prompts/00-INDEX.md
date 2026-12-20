@@ -31,7 +31,7 @@ Each of the **34 concert tracks** in *Live at the Crucible* (`2016-live-at-the-c
 - **Track 17:** [`2-06-moon-2-roche-limit.md`](./2-06-moon-2-roche-limit.md) — *Moon 2: Roche Limit (Live at the Crucible)*
 - **Track 18:** [`2-07-impact-mile-marker-98.md`](./2-07-impact-mile-marker-98.md) — *Impact (Mile Marker 98) (Live at the Crucible)*
 - **Track 19:** [`2-08-mayday-the-intercept.md`](./2-08-mayday-the-intercept.md) — *Mayday: The Intercept (Live at the Crucible)*
-- **Track 20:** [`2-09-star-city-orbital-ward.md`](./2-09-star-city-orbital-ward.md) — *Star City (Orbital Ward) (Live at the Crucible)*
+- **Track 20:** [`2-09-star-city-orbital-ward.md`](./2-09-star-city-orbital-ward.md) — *Star City: Orbital Ward (Live at the Crucible)*
 - **Track 21:** [`2-10-twin-moons-touchdown.md`](./2-10-twin-moons-touchdown.md) — *Twin Moons (Touchdown) (Live at the Crucible)*
 ### Act V — Our Own Frequency: Intimate Acoustic Block
 

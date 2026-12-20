@@ -1,4 +1,4 @@
-# `2-09-star-city-orbital-ward` — *Star City (Orbital Ward) (Live at the Crucible)*
+# `2-09-star-city-orbital-ward` — *Star City: Orbital Ward (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act IV — Roche Limit & Mile Marker 98 (Moon 2))
@@ -49,7 +49,7 @@ Following the rescue of *"Mayday: The Intercept"*, **"Star City: Orbital Ward"**
 [Spoken Intro]
 *(Spoken clearly, calmly, and methodically by the Planetarium Narrator over a slow, echoing heartbeat monitor and Ryan's brooding clean electric guitar.)*
 Welcome back to the Engine Room Records Planetarium.
-Following the fragmentation event, the central engine has been salvaged and transported to the Star City Orbital Ward.
+Following the fragmentation event, the central engine has been salvaged and transported to the Star City: Orbital Ward.
 Diagnostics indicate a complete and permanent severing of the T-10 power conduit.
 Automated systems below the damage threshold have officially failed.
 Strict manual maintenance protocols must now be initiated to ensure system survival.
@@ -72,7 +72,7 @@ Lock the Iron Dome, keep the perimeter tight
 I'm learning how to fly it in the middle of the night!
 
 [Chorus]
-Star City Orbital Ward!
+Star City: Orbital Ward!
 Strapped to the table, strapped to the board!
 I hate the heavy chair, I hate the diagnostic room
 But I'm pushing through the fire and I'm pushing through the gloom
@@ -95,7 +95,7 @@ Lock the Iron Dome, keep the perimeter tight
 I'm learning how to fly it in the middle of the night!
 
 [Chorus]
-Star City Orbital Ward!
+Star City: Orbital Ward!
 Strapped to the table, strapped to the board!
 I hate the heavy chair, I hate the diagnostic room
 But I'm pushing through the fire and I'm pushing through the gloom
@@ -113,7 +113,7 @@ The legs are silent.
 But the engine still roars!
 
 [Chorus]
-Star City Orbital Ward!
+Star City: Orbital Ward!
 Strapped to the table, strapped to the board!
 I hate the heavy chair, I hate the diagnostic room
 But I'm pushing through the fire and I'm pushing through the gloom

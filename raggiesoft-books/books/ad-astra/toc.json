@@ -17,11 +17,11 @@
         "text_epub": "104 KB",
         "text_pdf": "311 KB",
         "package_7z": "84 KB",
-        "epub_bytes": 28034690,
-        "pdf_bytes": 36473561,
-        "text_epub_bytes": 106368,
-        "text_pdf_bytes": 318363,
-        "package_7z_bytes": 85895
+        "epub_bytes": 28034687,
+        "pdf_bytes": 36473581,
+        "text_epub_bytes": 106364,
+        "text_pdf_bytes": 318370,
+        "package_7z_bytes": 85891
     },
     "illustration_count": 42,
     "word_stats": {
@@ -610,7 +610,7 @@
         },
         {
             "era_num": 3,
-            "era_title": "Book 2: Twin Moons \u2014 Sanctuary Zero-G & Star City Orbital Ward",
+            "era_title": "Book 2: Twin Moons \u2014 Sanctuary Zero-G & Star City: Orbital Ward",
             "era_url": "/raggiesoft-books/books/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward",
             "illustration_count": 6,
             "word_count": 1889,
@@ -663,19 +663,19 @@
                 },
                 {
                     "chap_num": 2,
-                    "chap_title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+                    "chap_title": "Moon 2, Star City: Orbital Ward & Reentry Plasma",
                     "chap_url": "/raggiesoft-books/books/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma",
                     "illustration_count": 1,
                     "word_count": 972,
                     "parts": [
                         {
                             "part_num": 1,
-                            "part_title": "Moon 2, Star City Orbital Ward & Reentry Plasma",
+                            "part_title": "Moon 2, Star City: Orbital Ward & Reentry Plasma",
                             "file_path": "e003/c002/p001.md",
                             "url": "/ad-astra/book-2-twin-moons-sanctuary-zero-g-star-city-orbital-ward/moon-2-star-city-orbital-ward-reentry-plasma/moon-2-star-city-orbital-ward-reentry-plasma",
                             "word_count": 972,
                             "reading_minutes": 4,
-                            "realm_time": "Stardate 51204.4 \u2014 Roche Limit Debris Ring & Star City Orbital Ward",
+                            "realm_time": "Stardate 51204.4 \u2014 Roche Limit Debris Ring & Star City: Orbital Ward",
                             "start_time": "19:15",
                             "location": "Moon 2 Roche Limit, Star City: Orbital Ward & Atmospheric Reentry",
                             "excerpt": "Outside the frosted forward viewport of Survey Pod Two, silent shards of black water-ice and shattered basalt tumbled across Vespera's inner Roche-limit boundary like a midnight highway whiteout frozen in\u2026",
@@ -753,5 +753,5 @@
             ]
         }
     ],
-    "content_revision": "744da52418b1"
+    "content_revision": "dff1c2b061be"
 }
