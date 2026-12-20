@@ -671,7 +671,6 @@
       "loreNote": "This track is unabashedly Cassidy’s favorite song on the album. It is a brilliant execution of pure, driving 1980s synth-pop, but transposed entirely into the deep cosmos. Had Apex Records allowed them to write music this imaginative in 1987, this would have easily been the lead single on their debut. Lyrically, it uses the astrophysical concept of a \"tidal lock\"—where a moon is gravitationally bound to always show the exact same face to its planet—as a gorgeous metaphor for unwavering loyalty. It also features a clever lyrical callback to the \"anchor\" motif from Disc 1, proving that their terrestrial past and their cosmic future are completely aligned.",
       "duration": "5:29",
       "storyCinemaApproved": true,
-      "storyCinemaWip": true,
       "ogBadge": "WORK IN PROGRESS",
       "stageMedia": [
         {
@@ -709,8 +708,8 @@
       "stageShows": [
         {
           "id": "planetarium-2003",
-          "label": "2003 Planetarium Edition (Work in Progress)",
-          "shortLabel": "Planetarium (WIP)",
+          "label": "2003 Planetarium Edition (Show 1)",
+          "shortLabel": "Planetarium Show 1",
           "description": "Opening chapter of Show 1 inside the fictional Engine Room Records Planetarium dome: dusk arrival, dimming cove house lights, and 1:1 synchronous tidal lock.",
           "media": [
             {
@@ -744,12 +743,13 @@
               "bookSlug": "ad-astra",
               "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-4-the-48-hour-orbit-stardate-49601-5/the-48-hour-orbit-sun-cycle-ring-night-the-umbral-hush"
             }
-          ]
+          ],
+          "ogBadge": "PLANETARIUM SHOW 1"
         },
         {
           "id": "caelum-iv-sanctuary",
-          "label": "Caelum-IV Surface Edition (Work in Progress)",
-          "shortLabel": "Caelum-IV (WIP)",
+          "label": "Caelum-IV Surface Edition",
+          "shortLabel": "Caelum-IV Surface",
           "description": "Ring-night shoreline and Mother-Grove views on Caelum-IV beneath ringed super-Jovian Vespera.",
           "media": [
             {
@@ -787,7 +787,8 @@
               "bookSlug": "ad-astra",
               "bookUrl": "https://books.raggiesoft.com/ad-astra/book-1-sanctuary-on-caelum-iv-movement-iv-stardate-49601/chapter-9-the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions-stardate-49603-5/the-mother-grove-amphitheater-the-unburied-leitmotif-the-starfield-calibration-sessions"
             }
-          ]
+          ],
+          "ogBadge": "CAELUM-IV SURFACE"
         }
       ]
     },
@@ -803,19 +804,27 @@
       "loreNote": "Serving as the dark, aggressive counterpart to Cassidy's *Moon 1 (Tidal Lock)*, this track features Ryan’s only vocal performance on Disc 2. Where Cassidy’s track used the concept of a tidal lock to explore stable, unbreakable loyalty, Ryan uses the astrophysical \"Roche limit\"—the point at which a moon is literally torn apart by the gravity of the planet it orbits—to describe a toxic, fatal attraction. Sonically, it shatters the ethereal calm of the album's second half, introducing heavy, distorted electric guitars and a blistering rock tempo to the zero-gravity environment. The Twin Moons stand as a brilliant, contrasting thesis on the dual nature of gravity.",
       "duration": "4:15",
       "storyCinemaApproved": true,
-      "storyCinemaWip": true,
-      "ogBadge": "WORK IN PROGRESS",
+      "ogBadge": "PLANETARIUM SHOW 2",
       "stageMedia": [
         {
           "start": "0:00",
           "kind": "image",
           "motion": "push-in",
           "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-01-industrial-park-planetarium-arrival-dusk.jpg",
-          "kicker": "Show 2: Mile Marker 98 • Returning Under the Dome for Moon 2",
-          "caption": "The second half of the Twin Moons double feature begins inside our fictional dome theater as Ryan's orbit approaches the gravitational Roche limit.",
-          "alt": "Evening outside the fictional copper-domed Engine Room Records Planetarium as Show 2 begins",
+          "kicker": "Show 2: Mile Marker 98 • Returning Under the Story Dome",
+          "caption": "The second half of the Twin Moons double feature opens inside our fictional Blacksburg dome theater as Ryan's orbit approaches the gravitational Roche limit.",
+          "alt": "Evening outside the fictional copper-domed Engine Room Records Planetarium as Show 2 begins"
+        },
+        {
+          "start": "0:23.5",
+          "kind": "image",
+          "motion": "pan-right",
+          "src": "/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-01-roche-limit-tidal-shear-cockpit.jpg",
+          "kicker": "Crossing the Roche Limit • Tidal Shear Warning",
+          "caption": "\"I see the warning on the console screen / We crossed the Roche Limit!\" — Strapped into his four-point deck-anchored wheelchair and five-point flight harness beside pilot Evan Wright, Ryan watches Moon 2 fracture along molten tidal fissures outside the octagonal canopy.",
+          "alt": "Inside the octagonal Survey Pod 02 cockpit as Ryan O'Connell in his four-point deck-anchored wheelchair and five-point flight harness and twin cousin Evan Wright watch Moon 2 fracture from tidal shear before ringed Vespera",
           "ogHero": true,
-          "ogFocusY": 0.25
+          "ogFocusY": 0.22
         }
       ]
     },
