@@ -1,7 +1,7 @@
 **LORE NOTE:**
 The "Big Bet"—performed on pure survival autopilot. Apex Records had poured their entire marketing budget into this track, convinced it was the #1 hit that would define the album, putting the band under immense pressure to deliver a "perfect" rendition every night.
 
-Coming immediately after the emotional trigger of *"If You Walked Away,"* Cassidy is holding herself together here by a thread. You can hear her relying on years of classical muscle memory to hit every synth cue and vocal harmony with mechanical precision while Ryan shouts *"Are you ready to light up the night, Chicago?!"* to draw the arena's eyes onto himself and buy his sister three minutes of breathing room.
+Coming immediately after the emotional trigger of *"If You Walked Away,"* Cassidy is holding herself together here by a thread. Desperately trying to hang on and not slip into a meltdown on stage, she shouts *"Are you ready to light up the night, Chicago?!"* on pure rehearsed muscle memory—hitting every synth cue and vocal harmony with mechanical precision while Evan and Tyler kick the beat into high gear to keep her mind occupied and Ryan charges the front lip of the stage to draw the arena's eyes onto himself.
 
 **LYRICS:**
 

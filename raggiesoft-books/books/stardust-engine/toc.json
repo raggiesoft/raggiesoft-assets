@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "33.9 MB",
-        "pdf": "43.5 MB",
-        "text_epub": "207 KB",
-        "text_pdf": "593 KB",
-        "package_7z": "163 KB",
-        "epub_bytes": 35560698,
-        "pdf_bytes": 45648875,
-        "text_epub_bytes": 211485,
-        "text_pdf_bytes": 607378,
-        "package_7z_bytes": 166519
+        "epub": "61.5 MB",
+        "pdf": "89 MB",
+        "text_epub": "218 KB",
+        "text_pdf": "629 KB",
+        "package_7z": "175 KB",
+        "epub_bytes": 64511882,
+        "pdf_bytes": 93353179,
+        "text_epub_bytes": 223521,
+        "text_pdf_bytes": 644107,
+        "package_7z_bytes": 179567
     },
-    "illustration_count": 52,
+    "illustration_count": 95,
     "word_stats": {
-        "story_word_count": 75454,
-        "lore_word_count": 28699,
-        "combined_word_count": 104153,
-        "story_page_count": 274,
-        "combined_page_count": 379,
-        "reading_hours": 5,
-        "reading_minutes": 302,
-        "novel_equivalent": 0.8,
+        "story_word_count": 80435,
+        "lore_word_count": 28719,
+        "combined_word_count": 109154,
+        "story_page_count": 292,
+        "combined_page_count": 397,
+        "reading_hours": 5.4,
+        "reading_minutes": 322,
+        "novel_equivalent": 0.9,
         "scale_category": "Full-Length Contemporary Novel",
         "scale_badge": "Full-Length Novel",
-        "benchmark_note": "0.8\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
+        "benchmark_note": "0.9\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
         "era_count": 7,
         "chapter_count": 17,
-        "part_count": 30,
-        "illustration_count": 52,
+        "part_count": 31,
+        "illustration_count": 95,
         "story_arc_count": 2
     },
     "story_arcs": [
@@ -54,12 +54,12 @@
             "description": "Follow the O'Connell siblings and Wright twins from their 1986 breakout through the black-ice crash at Mile Marker 98, seizing Exhibit A in Los Angeles, founding Engine Room Records, and building Ad Astra on their own terms.",
             "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
             "start_url": "/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-3-ignition-the-1-00-cross-license-the-apex-years-1986-1989/ignition-the-1-00-cross-license-the-apex-years-1986-1989?arc=apex-records-to-engine-room-independence",
-            "part_count": 11,
+            "part_count": 13,
             "backstage_count": 1,
-            "stop_count": 12,
-            "word_count": 29716,
-            "reading_minutes": 119,
-            "reading_hours": 2,
+            "stop_count": 14,
+            "word_count": 35556,
+            "reading_minutes": 143,
+            "reading_hours": 2.4,
             "stops": [
                 {
                     "stop_num": 1,
@@ -105,18 +105,18 @@
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
                     "file_path": "e002/c001/p001.md",
-                    "title": "Part 1: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
+                    "title": "Part 1: Take Fourteen in the Brick Loft: The Afternoon Shoot for 'If You Walked Away'",
                     "subtitle": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989) \u2022 Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
                     "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
                     "chap_title": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
                     "date": "1989-10-14",
-                    "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
-                    "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the cinderblock wall of Dressing Room 3, twenty-five-year-old\u2026",
-                    "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-07-take-fourteen-exit-door-slam-raw-terror.jpg",
-                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
-                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow?arc=apex-records-to-engine-room-independence",
-                    "word_count": 4976,
-                    "reading_minutes": 20
+                    "location": "Converted West Loop Brick Loft Warehouse, Chicago, IL",
+                    "excerpt": "Cold Lake Michigan rain water hissed off the garden-sprayer nozzles of two stagehands in rubber boots, leaving dark, mirror-slick puddles across the scarred concrete floor of the third-story West Loop brick\u2026",
+                    "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-01-chicago-afternoon-clapperboard-innocent-start.jpg",
+                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-take-fourteen-in-the-brick-loft-the-afternoon-shoot-for-if-you-walked-away",
+                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-take-fourteen-in-the-brick-loft-the-afternoon-shoot-for-if-you-walked-away?arc=apex-records-to-engine-room-independence",
+                    "word_count": 3173,
+                    "reading_minutes": 13
                 },
                 {
                     "stop_num": 4,
@@ -124,21 +124,59 @@
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
                     "file_path": "e002/c001/p002.md",
-                    "title": "Part 2: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
+                    "title": "Part 2: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
+                    "subtitle": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989) \u2022 Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
+                    "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
+                    "chap_title": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
+                    "date": "1989-10-14",
+                    "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
+                    "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the painted cinderblock wall of Dressing Room 3, Ryan could feel\u2026",
+                    "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg",
+                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
+                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow?arc=apex-records-to-engine-room-independence",
+                    "word_count": 6786,
+                    "reading_minutes": 28
+                },
+                {
+                    "stop_num": 5,
+                    "kind": "part",
+                    "series_slug": "stardust-engine",
+                    "series_title": "The Stardust Engine",
+                    "file_path": "e002/c001/p003.md",
+                    "title": "Part 3: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
                     "subtitle": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989) \u2022 Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
                     "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
                     "chap_title": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
                     "date": "1989-10-14",
                     "location": "The Midwest Horizon Arena, Chicago, IL",
                     "excerpt": "Two hours and forty-five minutes after Mac Kowalski had chased Arthur Pembrook away from the steel door of Dressing Room 3, the final house-light roar of The Midwest Horizon Arena's second encore rolled down the\u2026",
-                    "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s03-mac-kowalski-blocking-pembrook-outside-door3.jpg",
-                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line",
-                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line?arc=apex-records-to-engine-room-independence",
-                    "word_count": 1680,
+                    "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg",
+                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-3-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line",
+                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-3-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line?arc=apex-records-to-engine-room-independence",
+                    "word_count": 1679,
                     "reading_minutes": 7
                 },
                 {
-                    "stop_num": 5,
+                    "stop_num": 6,
+                    "kind": "part",
+                    "series_slug": "stardust-engine",
+                    "series_title": "The Stardust Engine",
+                    "file_path": "e002/c001/p004.md",
+                    "title": "Part 4: Route 4 from The Law School & The First Century City W-2 Envelope",
+                    "subtitle": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989) \u2022 Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
+                    "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
+                    "chap_title": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
+                    "date": "1990-09-10",
+                    "location": "Falling Branch Park & Ride, Christiansburg, VA & Progress Street NE, Blacksburg, VA",
+                    "excerpt": "Bright early-autumn sunshine slanted across the asphalt turnaround loop at Falling Branch Park & Ride just off Interstate 81 Exit 118, warming the former US-460 Bypass construction staging parcel across the road\u2026",
+                    "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
+                    "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-4-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
+                    "arc_url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-4-route-4-from-the-law-school-the-first-century-city-w-2-envelope?arc=apex-records-to-engine-room-independence",
+                    "word_count": 858,
+                    "reading_minutes": 4
+                },
+                {
+                    "stop_num": 7,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -157,7 +195,7 @@
                     "reading_minutes": 16
                 },
                 {
-                    "stop_num": 6,
+                    "stop_num": 8,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -176,7 +214,7 @@
                     "reading_minutes": 9
                 },
                 {
-                    "stop_num": 7,
+                    "stop_num": 9,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -195,7 +233,7 @@
                     "reading_minutes": 10
                 },
                 {
-                    "stop_num": 8,
+                    "stop_num": 10,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -214,7 +252,7 @@
                     "reading_minutes": 9
                 },
                 {
-                    "stop_num": 9,
+                    "stop_num": 11,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -233,7 +271,7 @@
                     "reading_minutes": 6
                 },
                 {
-                    "stop_num": 10,
+                    "stop_num": 12,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -252,7 +290,7 @@
                     "reading_minutes": 10
                 },
                 {
-                    "stop_num": 11,
+                    "stop_num": 13,
                     "kind": "part",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -271,7 +309,7 @@
                     "reading_minutes": 20
                 },
                 {
-                    "stop_num": 12,
+                    "stop_num": 14,
                     "kind": "backstage",
                     "series_slug": "stardust-engine",
                     "series_title": "The Stardust Engine",
@@ -655,103 +693,295 @@
             "era_num": 2,
             "era_title": "Book 2: Live in Chicago & Mile Marker 98 (1989\u20131990)",
             "era_url": "/raggiesoft-books/books/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990",
-            "illustration_count": 21,
-            "word_count": 13484,
+            "illustration_count": 64,
+            "word_count": 18465,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Live in Chicago \u2014 The Thirty-Minute Box & The Backstage Vow (October 14, 1989)",
                     "chap_url": "/raggiesoft-books/books/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989",
-                    "illustration_count": 11,
-                    "word_count": 7515,
+                    "illustration_count": 54,
+                    "word_count": 12496,
                     "parts": [
                         {
                             "part_num": 1,
-                            "part_title": "Part 1: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
+                            "part_title": "Part 1: Take Fourteen in the Brick Loft: The Afternoon Shoot for 'If You Walked Away'",
                             "file_path": "e002/c001/p001.md",
-                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
-                            "word_count": 4976,
-                            "reading_minutes": 20,
+                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-take-fourteen-in-the-brick-loft-the-afternoon-shoot-for-if-you-walked-away",
+                            "word_count": 3173,
+                            "reading_minutes": 13,
                             "date": "1989-10-14",
-                            "start_time": "19:15",
-                            "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
-                            "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the cinderblock wall of Dressing Room 3, twenty-five-year-old\u2026",
-                            "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-07-take-fourteen-exit-door-slam-raw-terror.jpg",
-                            "image_alt": "October 14, 1989 at 4:45 PM inside a blacked-out Chicago brick loft warehouse during Take 14 of the daytime promotional video shoot for 'If You Walked Away': real tears glisten behind Cassidy O'Connell's round wire-frame glasses behind her matte-black synthesizer as Ryan's sunburst guitar sits abandoned on its floor stand and Ryan steps out through the open steel exit door into the gray alley.",
+                            "start_time": "13:15",
+                            "location": "Converted West Loop Brick Loft Warehouse, Chicago, IL",
+                            "excerpt": "Cold Lake Michigan rain water hissed off the garden-sprayer nozzles of two stagehands in rubber boots, leaving dark, mirror-slick puddles across the scarred concrete floor of the third-story West Loop brick\u2026",
+                            "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-01-chicago-afternoon-clapperboard-innocent-start.jpg",
+                            "image_alt": "October 14, 1989 at 1:30 PM inside a blacked-out Chicago brick warehouse loft showing a camera assistant holding a Take 1 clapperboard before a 35mm dolly camera while Cassidy behind her matte-black synthesizer and Ryan beside his guitar stand smile calmly in their eyeglasses.",
                             "images": [
                                 {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-01-chicago-afternoon-clapperboard-innocent-start.jpg",
+                                    "alt": "October 14, 1989 at 1:30 PM inside a blacked-out Chicago brick warehouse loft showing a camera assistant holding a Take 1 clapperboard before a 35mm dolly camera while Cassidy behind her matte-black synthesizer and Ryan beside his guitar stand smile calmly in their eyeglasses."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-02-pembrook-stalled-chart-director-blocking.jpg",
+                                    "alt": "Arthur Pembrook holding flat sales-chart fax pages beside a 4:3 CRT monitor as a leather-jacketed film director steps between Cassidy and Ryan on the wet brick warehouse floor."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-03-director-coaching-ryan-turn-your-back.jpg",
+                                    "alt": "Close-medium 1989 set photograph showing Cassidy freezing in sudden unease behind her solid-rear-panel matte-black synthesizer while the leather-jacketed director grips Ryan's shoulder to turn his back to Cassidy and points toward a gray steel exit door."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-04-take-four-ryan-walking-away-into-blue-fog.jpg",
+                                    "alt": "1989 behind-the-scenes set photograph showing Cassidy pale and stricken at her boom mic behind her matte-black synthesizer while Ryan walks away with his back turned into blue mist past his abandoned guitar stand as the 35mm camera crew rolls."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-05-cut-between-takes-ryan-rushing-back-hand-squeeze.jpg",
+                                    "alt": "Between takes inside the Chicago brick loft as a crew member refills dry-ice fog, Ryan stands beside Cassidy holding her left hand protectively above her matte-black synthesizer while glaring back at the director and Arthur Pembrook."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-06-holly-twins-sidelined-behind-crt-monitor.jpg",
+                                    "alt": "Behind Video Village in the dark brick warehouse shadows, twenty-year-old Holly writes on her yellow legal pad beside identical strawberry-blonde twins Evan and Tyler glaring at Arthur Pembrook smirking over a 4:3 CRT monitor showing Cassidy's frightened face."
+                                },
+                                {
                                     "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-07-take-fourteen-exit-door-slam-raw-terror.jpg",
-                                    "alt": "October 14, 1989 at 4:45 PM inside a blacked-out Chicago brick loft warehouse during Take 14 of the daytime promotional video shoot for 'If You Walked Away': real tears glisten behind Cassidy O'Connell's round wire-frame glasses behind her matte-black synthesizer as Ryan's sunburst guitar sits abandoned on its floor stand and Ryan steps out through the open steel exit door into the gray alley."
+                                    "alt": "Cold steel-blue 1989 close-medium photograph of Cassidy crying behind her round glasses at the microphone behind her matte-black synthesizer while Ryan steps out through the open gray steel exit doorway past his abandoned sunburst guitar."
                                 },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-08-wrap-515pm-setlist-ambush-and-vow.jpg",
-                                    "alt": "At 5:15 PM wrap inside the Chicago brick loft warehouse, exhausted Cassidy wipes off the stylist's pink lip gloss on a black road case beneath Ryan's plaid concert flannel while Ryan holds her hand tight, Holly and twins Evan and Tyler stand behind them, and Arthur Pembrook holds out the revised evening setlist adding 'If You Walked Away' to tonight's live-album concert."
-                                },
-                                {
-                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg",
-                                    "alt": "October 14, 1989 at 7:30 PM inside The Midwest Horizon Arena in Chicago: stepping onto a cramped twelve-foot bare plywood opening-act apron under half-dimmed work lights before mostly empty maroon seats and scattered pockets of early arrivals, Ryan O'Connell introduces Cassidy O'Connell as his sister alongside twins Tyler and Evan Wright."
-                                },
-                                {
-                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s04-ryan-coded-stop-signal-to-twins.jpg",
-                                    "alt": "Under stark cold steel-blue spotlights near the end of Track 4 ('If You Walked Away'), Ryan is the first person in the building to spot Cassidy's rising abandonment panic\u2014about to flash the family's coded emergency stop signal to Evan and Tyler just as Arthur Pembrook strides out of the Stage-Right exit shadow to cut him off."
-                                },
-                                {
-                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s04-holly-sprinting-from-foh-aisle.jpg",
-                                    "alt": "Out at the mid-floor Front-of-House soundboard gate during Track 5 ('Light Up the Night'), twenty-year-old Holly O'Connell clutches her yellow legal pad and lanyard stopwatch and bolts into a dead sprint toward the backstage corridor after taking Gordy's glowing Clear-Com call."
-                                },
-                                {
-                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s01-empty-center-mic-coiled-cable-to-cassidy.jpg",
-                                    "alt": "At the start of Track 6 ('My Anchor Holds'), Ryan's empty center microphone stand sits unattended in the foreground while his twenty-foot coiled guitar cable stretches taut across eight feet of bare unpainted plywood to Cassidy's synthesizer riser where Ryan stands right beside his sister."
-                                },
-                                {
-                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12-track6-spine-to-spine-closeup-solo.jpg",
-                                    "alt": "During the guitar solo of Track 6 ('My Anchor Holds'), Ryan stands pressed firmly back-to-back against Cassidy behind her two-tier synthesizer under warm golden-amber and cobalt spotlights, transferring steady deep-pressure grounding straight into his sister's spine."
-                                },
-                                {
-                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s04-behind-curtain-catch-gordy-guitar-handoff.jpg",
-                                    "alt": "Split second behind the Stage-Left black velour curtain after Track 7: Ryan holds a tearful Cassidy safely upright in his left arm as she covers her ears against the arena roar while handing his unplugged cherry-sunburst guitar off to bearded monitor engineer Gordy, with twins Evan and Tyler flanking them into the corridor."
-                                },
-                                {
-                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-13-dressing-room-3-collapse-and-sentries.jpg",
-                                    "alt": "Inside dimly lit Dressing Room 3 under a single warm amber corner lamp after Track 7, Cassidy sobs hard in Ryan's arms beneath his heavy wool coat as Ryan cries quietly, Holly snuggles tight beside both of them staying strong, and identical twins Evan and Tyler stand sentry before the bolted number 3 steel door."
+                                    "alt": "At 5:15 PM wrap in the Chicago brick loft as grips pull down window blackout curtains, Cassidy wipes off lip gloss on a black road case beneath Ryan's plaid flannel while Ryan holds her hand, Holly and twins Evan and Tyler stand behind them, and Arthur Pembrook points to a typed evening setlist."
                                 }
                             ],
-                            "image_count": 9,
+                            "image_count": 8,
                             "backstage": [
                                 "music/live-in-chicago-opening-act-crowd-and-dual-editions"
                             ]
                         },
                         {
                             "part_num": 2,
-                            "part_title": "Part 2: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
+                            "part_title": "Part 2: The Thirty-Minute Box, The Onstage Anchor & The Backstage Vow",
                             "file_path": "e002/c001/p002.md",
-                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line",
-                            "word_count": 1680,
+                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-2-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow",
+                            "word_count": 6786,
+                            "reading_minutes": 28,
+                            "date": "1989-10-14",
+                            "start_time": "19:15",
+                            "location": "The Midwest Horizon Arena (Midwest Horizon), Chicago, IL",
+                            "excerpt": "The concrete corridor underneath The Midwest Horizon Arena smelled like stale popcorn grease, diesel loading-dock exhaust, and hairspray. Through the painted cinderblock wall of Dressing Room 3, Ryan could feel\u2026",
+                            "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg",
+                            "image_alt": "October 14, 1989 at 7:30 PM inside The Midwest Horizon Arena in Chicago: stepping onto a cramped twelve-foot bare plywood opening-act apron under half-dimmed work lights before mostly empty maroon seats and scattered pockets of early arrivals, Ryan O'Connell introduces Cassidy O'Connell as his sister alongside twins Tyler and Evan Wright, with vocal boom microphones at both Cassidy's synthesizer station and Ryan's center stand.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-01-track1-opening-apron-scattered-early-crowd.jpg",
+                                    "alt": "October 14, 1989 at 7:30 PM inside The Midwest Horizon Arena in Chicago: stepping onto a cramped twelve-foot bare plywood opening-act apron under half-dimmed work lights before mostly empty maroon seats and scattered pockets of early arrivals, Ryan O'Connell introduces Cassidy O'Connell as his sister alongside twins Tyler and Evan Wright, with vocal boom microphones at both Cassidy's synthesizer station and Ryan's center stand."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t1-s02-high-gain-intro-riff-downbeat.jpg",
+                                    "alt": "1989 archival concert photograph of The Stardust Engine hitting the opening downbeat on twelve feet of bare unpainted plywood with both Cassidy behind her two-tier matte-black synthesizer and Ryan at center cherry-sunburst guitar singing into their station boom microphones."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t1-s01-remote-truck-2inch-tape-reel.jpg",
+                                    "alt": "Inside the cramped wooden-paneled mobile recording truck parked at the Chicago arena loading dock, a twenty-four-track two-inch analog tape machine rolls a single master reel at fifteen inches per second beneath glowing warm VU meters."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-02-track1-buried-leitmotif-foh-sabotage.jpg",
+                                    "alt": "Out at the roped-off mid-floor Front-of-House mixing console 120 feet from the stage, twenty-year-old Holly O'Connell glares at the label house engineer pulling down Cassidy's synthesizer channel faders while writing timestamps on her yellow legal pad."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t1-s04-cassidy-missing-slapback-scramble.jpg",
+                                    "alt": "Close-medium 1989 stage photograph showing Cassidy looking startled across her solid-rear-panel matte-black two-tier synthesizer and vocal boom mic toward Ryan at his center mic stand as the missing house PA slapback scrambles her second-verse timing."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t1-s05-ryan-guitar-solo-twins-glaring-foh.jpg",
+                                    "alt": "1989 concert photograph showing Ryan planting one foot on his monitor wedge beside his center mic stand to drive the Track 1 guitar solo on his cherry-sunburst guitar while Cassidy plays behind her boom mic on the left and twins Tyler and Evan glare fiercely toward Front-of-House."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t1-s07-final-chorus-early-crowd-won-over.jpg",
+                                    "alt": "From behind the front floor barricade at 7:34 PM, two dozen early concertgoers raise their hands cheering as Cassidy behind her synth boom mic, Ryan at center guitar mic, Tyler on drums, and Evan on bass slam the final chorus of The Stardust Engine."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-03-track2-neon-hearts-pembrook-gold-watch.jpg",
+                                    "alt": "From the Stage-Right wing under the glowing red EXIT sign on the right, Arthur Pembrook taps his gold wristwatch impatiently while Cassidy at her synth boom mic, Ryan at his center guitar mic, Evan, and Tyler launch into Track 2 before the sparse early arena bowl."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t2-s04-concourse-vomitory-fans-entering.jpg",
+                                    "alt": "Looking out from a glowing concrete concourse vomitory portal into the dimly lit Chicago arena bowl as incoming headliner fans carrying sodas and wearing denim jackets filter down the aisle stairs while The Stardust Engine performs on the distant plywood stage."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-04-track2-twin-engine-plus15-bpm-snarl.jpg",
+                                    "alt": "Tight 1989 stage photograph of Ryan snarling into his center vocal boom mic on his cherry-sunburst guitar alongside identical strawberry-blonde twins Tyler pounding his drum kit and Evan driving his electric bass fifteen beats per minute faster."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t2-s03-vip-skybox-15-radio-directors.jpg",
+                                    "alt": "Inside the warm-lit upper VIP skybox lounge looking down through wide plate glass at the distant stage below, fifteen 1989 radio program directors in blazers and suits watch with arms crossed beside nervous Apex Records promotional staff."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t2-s06-cassidy-defiant-analog-solo-plus15.jpg",
+                                    "alt": "Close-medium 1989 concert photograph of Cassidy grinning behind her round glasses and boom vocal mic as her hands fly across her two-tier matte-black synthesizer during the +15 BPM Track 2 solo while Ryan smiles proudly beside his center vocal mic on the right."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t2-s05-holly-foh-stopwatch-logging-plus15-bpm.jpg",
+                                    "alt": "At the Front-of-House mixing console on the arena floor, twenty-year-old Holly O'Connell checks her chrome lanyard stopwatch in one hand and logs fader settings onto her yellow legal pad while watching Cassidy perform at her synth boom mic on stage."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t3-s04-cassidy-spoken-intro-scattered-dancers.jpg",
+                                    "alt": "1989 stage photograph showing Cassidy leaning smiling into her synth boom microphone to call out to the early Chicago floor dancers while Ryan stands ready behind his center mic stand and twins Tyler and Evan lock in behind them."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-05-track3-dancing-in-the-neon-aisles-filling.jpg",
+                                    "alt": "Wide 1989 arena photograph from the lower-bowl seating tier showing incoming concertgoers carrying sodas and popcorn pausing mid-step on the concrete aisle stairs to watch The Stardust Engine play under pink and cyan lights on the distant plywood apron."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t3-s03-evan-tyler-tight-groove-pocket.jpg",
+                                    "alt": "Close two-shot of identical strawberry-blonde twins Tyler Wright on his acoustic drum kit and Evan Wright in his olive overshirt on his sunburst electric bass locking a tight, driving rhythm pocket on the bare wooden riser."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-06-track3-cassidy-ryan-front-rail-energy.jpg",
+                                    "alt": "Energetic 1989 stage photograph of Cassidy behind her synth boom mic and Ryan behind his center guitar mic trading vocal hooks across the bare plywood apron as front-row teenagers dance along the steel floor barricade."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t3-s06-ryan-overhead-clapalong-breakdown.jpg",
+                                    "alt": "1989 concert photograph of Ryan raising both hands high overhead behind his center vocal mic stand to rally the front-barricade clap-along while Cassidy sings into her synth boom mic on the left and Tyler and Evan drive the groove."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t3-s05-lower-bowl-rising-pembrook-wing-intercom.jpg",
+                                    "alt": "From the Stage-Right wing cinderblock wall under the red EXIT sign, Arthur Pembrook holds the handset of a conduit-fed black wall telephone to his ear while checking his gold watch as The Stardust Engine finishes Track 3 on the plywood stage to the left."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s02-lights-drop-cold-blue-piano-intro.jpg",
+                                    "alt": "Wide 1989 arena photograph as warm lights snap off, isolating Cassidy at her synth boom mic and Ryan at his center guitar mic inside two stark vertical shafts of cold steel-blue spotlight before the steadily filling lower bowl."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-07-track4-cold-blue-spotlights-abandonment-terror.jpg",
+                                    "alt": "Medium 1989 concert photograph under cold steel-blue spotlights showing Cassidy pale and stricken behind her round glasses and synth boom mic as abandonment terror floods over her while Ryan watches anxiously from his center guitar mic."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s05-gordy-cue-headphones-catching-breath-hitch.jpg",
+                                    "alt": "From the Stage-Left monitor wing on the left looking across the stage toward the audience on the right, bearded monitor engineer Gordy presses one hand tight to his cue headphones in alarm as he hears Cassidy's ragged breathing between vocal phrases while Ryan glances anxiously across from center stage."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s03-bridge-shallow-breath-splinter.jpg",
+                                    "alt": "Tight close-up under stark steel-blue stage light of Cassidy behind her round wire-frame glasses and vocal boom microphone as tears spill down her cheeks and her vibrato splinters into shallow, panicked breaths on the final chorus."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s04-ryan-coded-stop-signal-to-twins.jpg",
+                                    "alt": "Under cold steel-blue stage lighting, Ryan grips the volume knob of his cherry-sunburst guitar behind his center mic stand\u2014just about to turn and flash the family's coded stop signal to alert twins Evan and Tyler as Cassidy trembles behind her synth boom mic\u2014right as Arthur Pembrook already strides through the Stage-Right EXIT doorway."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-08-track4-voice-crack-pembrook-three-fingers.jpg",
+                                    "alt": "Lunging two steps out from the Stage-Right curtain under the red EXIT sign, furious Arthur Pembrook jabs three fingers beside his gold wristwatch and shouts across the deck while Ryan glares from his guitar volume knob and tearful Cassidy flinches behind her synth boom microphone."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t4-s06-cassidy-trembling-hands-locking-track5-patch.jpg",
+                                    "alt": "Close-up on Cassidy's trembling hands and tear-streaked face behind her round glasses and boom microphone as she locks her fingers onto the glowing preset buttons and home chord of her two-tier matte-black synthesizer, refusing to let the label ruin her brother."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-09-track5-ryan-front-lip-shielding-cassidy.jpg",
+                                    "alt": "Charging to the very front lip of the bare plywood stage beside his center vocal boom mic, Ryan sings and windmills his cherry-sunburst guitar to pull every cheering front-rail eye onto himself while tearful Cassidy hangs on through muscle memory behind her synth boom mic on the left."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s02-cassidy-silent-tears-classical-autopilot.jpg",
+                                    "alt": "Close-medium 1989 stage photograph of Cassidy singing her high vocal harmony into her boom mic with silent tears streaming behind her round glasses as seventeen years of classical piano training move her hands on autopilot, while Ryan glances anxiously back from his center mic stand."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-10-track5-stage-left-gordy-ray-mac-dispatch.jpg",
+                                    "alt": "Inside dark Stage-Left Monitor World beside the glowing monitor console, engineer Gordy presses the flashing white Clear-Com call button and speaks urgently into his headset mic while headliner Ray Dalton points six-foot-five security chief Mac Kowalski down the backstage corridor."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s04-holly-sprinting-from-foh-aisle.jpg",
+                                    "alt": "At the mid-floor Front-of-House mixing pit gate, twenty-year-old Holly O'Connell drops the wired Clear-Com handset, clutches her yellow legal pad and lanyard stopwatch against her olive vest, and bolts into a dead sprint up the side floor aisle toward backstage."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s05-mac-holly-prepping-dressing-room-3.jpg",
+                                    "alt": "Down in the backstage cinderblock corridor outside Dressing Room 3, massive security chief Mac Kowalski clears the hallway threshold while twenty-year-old Holly switches off the harsh overhead fluorescent wall switch so only a single warm amber corner lamp glows inside."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t5-s03-cassidy-knees-buckling-white-knuckle-rails.jpg",
+                                    "alt": "As the final chord of Track 5 fades, Cassidy's knees buckle behind her two-tier matte-black synthesizer and boom mic, staying upright only by locking both white-knuckled hands onto the top aluminum siderails while staring across the bare plywood at Ryan in silent panic."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s01-empty-center-mic-coiled-cable-to-cassidy.jpg",
+                                    "alt": "Foreground focus on Ryan's abandoned center-stage vocal microphone stand while his twenty-foot black coiled guitar cable stretches taut across eight feet of bare unpainted plywood to Cassidy's synthesizer station where Ryan now stands directly beside his sister."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s05-ryan-anchor-dedication-beside-cassidy.jpg",
+                                    "alt": "Standing right beside Cassidy at her two-tier synthesizer station with his empty center mic stand eight feet away on the right, Ryan looks warmly into his tearful sister's eyes as he speaks the anchor dedication into the boom microphone."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s03b-holly-stage-left-watching-ryan-anchor.jpg",
+                                    "alt": "From the dark folds of the Stage-Left black velour wing curtain on the left, breathless twenty-year-old Holly clutches her yellow legal pad and watches out across the stage as Ryan sings beside Cassidy at her synthesizer station before the arena crowd on the right."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s02-wide-swelling-arena-chorus.jpg",
+                                    "alt": "Wide 1989 arena photograph at 7:54 PM looking across thousands of fans now filling the lower and upper tiers with scattered warm lighter flames glowing in the dark bowl while Ryan stands right beside Cassidy at her left-side synthesizer station."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12-track6-spine-to-spine-closeup-solo.jpg",
+                                    "alt": "Close-up during the guitar solo of My Anchor Holds under warm golden-amber and cobalt spotlights showing Ryan pressed firmly spine-to-spine against tearful Cassidy behind her solid-rear-panel two-tier synthesizer and left boom vocal microphone."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s04-ryan-mouthing-one-more-over-shoulder.jpg",
+                                    "alt": "Tight over-the-shoulder close-up at the piano outro fade of Track 6 as Ryan stays pressed back-to-back against Cassidy behind her synthesizer and left boom mic, turning his head slightly to mouth a quiet reassurance over his shoulder."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12b-track7-electric-color-packed-bowl-sprint.jpg",
+                                    "alt": "High-energy wide 1989 concert photograph at 7:57 PM showing the now-packed Chicago arena bowl cheering ahead of the eight-o'clock changeover while Ryan stays planted right beside Cassidy's synthesizer station driving Track 7 alongside Evan and Tyler."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s02-ryan-sharing-cassidy-mic-chorus-sprint.jpg",
+                                    "alt": "Medium 1989 stage photograph showing Ryan and Cassidy leaning shoulder-to-shoulder into Cassidy's single keyboard boom microphone to belt the chorus of Electric Color together while Cassidy's fingers stay locked on her two-tier synthesizer."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s05-packed-standing-bowl-final-solo.jpg",
+                                    "alt": "Wide stage-to-arena 1989 photograph during the 2:05 finale guitar solo of Electric Color showing three packed tiers of The Midwest Horizon Arena standing and cheering on their feet as Cassidy behind her synth boom mic, Ryan at center-left guitar, Tyler, and Evan sprint for the finish."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s04-behind-curtain-catch-gordy-guitar-handoff.jpg",
+                                    "alt": "Split second behind the heavy Stage-Left black velour curtain as arena applause roars outside: Ryan holds a tearful Cassidy upright in his left arm while she clamps her hands over her ears, handing his unplugged cherry-sunburst guitar off to bearded engineer Gordy as twins Evan and Tyler close in beside them."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s04b-ryan-deadlift-carrying-cassidy-to-door3.jpg",
+                                    "alt": "In the painted cinderblock backstage corridor of The Midwest Horizon Arena, Ryan carries a sobbing Cassidy completely off the floor in a protective deadlift cradle carry\u2014her round wire-frame glasses tilted askew across her nose as tears stream down her cheeks\u2014flanked closely by twins Evan and Tyler toward the open number 3 steel door held by twenty-year-old Holly and guarded by Mac Kowalski."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s03-mac-kowalski-blocking-pembrook-outside-door3.jpg",
+                                    "alt": "Outside the closed steel door marked 3 in the fluorescent cinderblock backstage corridor, six-foot-five Iron Ridge security chief Mac Kowalski stands immovable with massive arms folded across his chest, stopping furious suit-clad Arthur Pembrook cold."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-13-dressing-room-3-collapse-and-sentries.jpg",
+                                    "alt": "Inside dimly lit Dressing Room 3 under a single warm amber corner lamp, Cassidy sobs hard in Ryan's arms beneath his heavy wool coat while Ryan cries quietly for his sister, twenty-year-old Holly snuggles close beside both of them remaining strong, and identical twins Evan and Tyler sit sentry on black road cases before the bolted number 3 door."
+                                }
+                            ],
+                            "image_count": 45,
+                            "backstage": [
+                                "music/live-in-chicago-opening-act-crowd-and-dual-editions"
+                            ]
+                        },
+                        {
+                            "part_num": 3,
+                            "part_title": "Part 3: The Headliner's Nuclear Option & Attorney David Gideon on the Line",
+                            "file_path": "e002/c001/p003.md",
+                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-3-the-headliner-s-nuclear-option-attorney-david-gideon-on-the-line",
+                            "word_count": 1679,
                             "reading_minutes": 7,
                             "date": "1989-10-14",
                             "start_time": "22:45",
                             "location": "The Midwest Horizon Arena, Chicago, IL",
                             "excerpt": "Two hours and forty-five minutes after Mac Kowalski had chased Arthur Pembrook away from the steel door of Dressing Room 3, the final house-light roar of The Midwest Horizon Arena's second encore rolled down the\u2026",
-                            "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s03-mac-kowalski-blocking-pembrook-outside-door3.jpg",
-                            "image_alt": "Outside the closed number 3 steel door of Dressing Room 3 in the fluorescent cinderblock corridor, six-foot-five Iron Ridge security chief Mac Kowalski folds his arms like a brick wall, stopping Apex representative Arthur Pembrook cold.",
+                            "image": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg",
+                            "image_alt": "At 10:45 PM inside Ray Dalton's backstage production office in Chicago, forty-six-year-old Ray Dalton leans calmly beside a glowing red-LED speakerphone connecting Century City entertainment attorney David Gideon while Ryan stands beside twenty-year-old Holly writing Gideon's direct number on her yellow legal pad, pale Arthur Pembrook folds his Sunset Boulevard thermal fax in defeat, and Mac Kowalski blocks the closed door.",
                             "images": [
-                                {
-                                    "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s03-mac-kowalski-blocking-pembrook-outside-door3.jpg",
-                                    "alt": "Outside the closed number 3 steel door of Dressing Room 3 in the fluorescent cinderblock corridor, six-foot-five Iron Ridge security chief Mac Kowalski folds his arms like a brick wall, stopping Apex representative Arthur Pembrook cold."
-                                },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg",
                                     "alt": "At 10:45 PM inside Ray Dalton's backstage production office in Chicago, forty-six-year-old Ray Dalton leans calmly beside a glowing red-LED speakerphone connecting Century City entertainment attorney David Gideon while Ryan stands beside twenty-year-old Holly writing Gideon's direct number on her yellow legal pad, pale Arthur Pembrook folds his Sunset Boulevard thermal fax in defeat, and Mac Kowalski blocks the closed door."
                                 }
                             ],
-                            "image_count": 2
+                            "image_count": 1
                         },
                         {
-                            "part_num": 3,
-                            "part_title": "Part 3: Route 4 from The Law School & The First Century City W-2 Envelope",
-                            "file_path": "e002/c001/p003.md",
-                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-3-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
-                            "word_count": 859,
+                            "part_num": 4,
+                            "part_title": "Part 4: Route 4 from The Law School & The First Century City W-2 Envelope",
+                            "file_path": "e002/c001/p004.md",
+                            "url": "/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-4-route-4-from-the-law-school-the-first-century-city-w-2-envelope",
+                            "word_count": 858,
                             "reading_minutes": 4,
                             "date": "1990-09-10",
                             "start_time": "10:15",
@@ -1429,5 +1659,5 @@
             ]
         }
     ],
-    "content_revision": "8de9da1bdade"
+    "content_revision": "d1071f8c0b57"
 }
