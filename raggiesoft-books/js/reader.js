@@ -2754,6 +2754,7 @@ function initOceanViewReader() {
                 translationMode: String(rawSettings.translationMode || 'original'),
                 customThemeEnabled: rawSettings.customThemeEnabled !== false,
                 eveningWindDown: Boolean(rawSettings.eveningWindDown),
+                unrollDestinationSigns: Boolean(rawSettings.unrollDestinationSigns),
                 readAloudRate: parseFloat(rawSettings.readAloudRate) || 1.0
             },
             bookmarks: cleanBookmarks,
@@ -2806,6 +2807,7 @@ function initOceanViewReader() {
                 translationMode: String(p.translationMode || existing.translationMode || 'original'),
                 customThemeEnabled: p.customThemeEnabled !== false,
                 eveningWindDown: p.eveningWindDown !== undefined ? Boolean(p.eveningWindDown) : Boolean(existing.eveningWindDown),
+                unrollDestinationSigns: p.unrollDestinationSigns !== undefined ? Boolean(p.unrollDestinationSigns) : Boolean(existing.unrollDestinationSigns),
                 readAloudRate: p.readAloudRate ? (parseFloat(p.readAloudRate) || 1.0) : (parseFloat(existing.readAloudRate) || 1.0)
             });
             localStorage.setItem('reader-settings', JSON.stringify(merged));
@@ -6089,12 +6091,32 @@ function initOceanViewReader() {
         const buildSemanticNarrationText = (blockEl) => {
             if (!blockEl) return { text: '', lang: 'en-US' };
             const clone = blockEl.cloneNode(true);
+            const formatLedSpoken = (signEl) => {
+                const routeEl = signEl.querySelector('.led-route');
+                const topEl = signEl.querySelector('.led-line-top');
+                const botEl = signEl.querySelector('.led-line-bottom');
+                const singleEl = signEl.querySelector('.led-line-single');
+                const parts = [];
+                if (routeEl && routeEl.textContent.trim()) parts.push('Route ' + routeEl.textContent.trim());
+                const lines = [];
+                if (topEl && topEl.textContent.trim()) lines.push(topEl.textContent.trim());
+                if (botEl && botEl.textContent.trim()) lines.push(botEl.textContent.trim());
+                if (singleEl && singleEl.textContent.trim()) lines.push(singleEl.textContent.trim());
+                if (lines.length) parts.push(lines.join(' / '));
+                return parts.join(' — ') || (signEl.textContent || '').trim();
+            };
+            clone.querySelectorAll('.led-sign-group').forEach((grp) => {
+                const frames = Array.from(grp.querySelectorAll('.led-sign')).map(formatLedSpoken).filter(Boolean);
+                grp.textContent = frames.length ? ('Destination sign: ' + frames.join('; alternating with: ')) : '';
+            });
+            clone.querySelectorAll('.led-sign').forEach((n) => {
+                n.textContent = 'Destination sign: ' + formatLedSpoken(n);
+            });
             clone.querySelectorAll('.visually-hidden').forEach((n) => n.remove());
             clone.querySelectorAll('.aac-device').forEach((n) => { n.textContent = 'On tablet: ' + n.textContent; });
             clone.querySelectorAll('.asl-sign, .generic-sign').forEach((n) => { n.textContent = 'Signing: ' + n.textContent; });
             clone.querySelectorAll('.sms-message').forEach((n) => { n.textContent = 'Text message: ' + n.textContent; });
             clone.querySelectorAll('.pa-announcement').forEach((n) => { n.textContent = 'Over intercom: ' + n.textContent; });
-            clone.querySelectorAll('.led-sign').forEach((n) => { n.textContent = 'Destination sign: ' + n.textContent; });
             // Substitute explicit `aria-label` pronunciations on inline `<span>` tags (e.g. `<span aria-label="€96.40">EUR 96.40</span>`)
             clone.querySelectorAll('span[aria-label]').forEach((n) => {
                 const spoken = n.getAttribute('aria-label');
@@ -6823,12 +6845,111 @@ if (!window.oceanViewReaderInitialized) {
         }
     }, true);
 
-    /* Run `initOceanViewReader()` on initial load AND after every `stardust:loaded` SPA swap! */
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initOceanViewReader);
-    } else {
-        initOceanViewReader();
+    /* Multi-Screen `<led>` Destination Sign Cycling & Unrolling (`||` -> `.led-sign-group`):
+     * Automatically unrolls all screens side-by-side under `prefers-reduced-motion: reduce`,
+     * RaggieSoft Settings "Prefer Gentle Still Transitions" (`data-rs-motion="reduce"`), or
+     * "Show All Transit Sign Screens Side by Side" (`data-rs-unroll-signs="true"`).
+     */
+    let rsWebLedCycleTimer = 0;
+    function shouldUnrollDestinationSigns() {
+        const root = document.documentElement;
+        if (root.getAttribute('data-rs-unroll-signs') === 'true') return true;
+        if (root.getAttribute('data-rs-motion') === 'reduce') return true;
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return true;
+        try {
+            const st = JSON.parse(localStorage.getItem('reader-settings') || '{}') || {};
+            if (st.unrollDestinationSigns) return true;
+        } catch (e) {}
+        return false;
     }
-    document.addEventListener('stardust:loaded', initOceanViewReader);
+
+    function syncMultiScreenDestinationSigns() {
+        if (rsWebLedCycleTimer) {
+            clearInterval(rsWebLedCycleTimer);
+            rsWebLedCycleTimer = 0;
+        }
+        const groups = document.querySelectorAll('.led-sign-group[data-led-group]');
+        if (!groups.length) return;
+        const unroll = shouldUnrollDestinationSigns();
+        groups.forEach((grp) => {
+            if (unroll) {
+                grp.classList.remove('is-cycling');
+                grp.removeAttribute('title');
+            } else {
+                grp.classList.add('is-cycling');
+                grp.setAttribute('title', 'Tap to switch destination sign screen');
+                if (!grp.dataset.ledBound) {
+                    grp.dataset.ledBound = '1';
+                    grp.addEventListener('click', () => {
+                        if (shouldUnrollDestinationSigns()) return;
+                        const screens = grp.querySelectorAll('.led-sign[data-led-screen]');
+                        if (screens.length < 2) return;
+                        let activeIdx = 0;
+                        screens.forEach((sc, idx) => {
+                            if (sc.classList.contains('is-active')) activeIdx = idx;
+                            sc.classList.remove('is-active');
+                        });
+                        screens[(activeIdx + 1) % screens.length].classList.add('is-active');
+                        grp.dataset.pausedUntil = String(Date.now() + 6400);
+                    });
+                }
+            }
+        });
+        if (!unroll) {
+            rsWebLedCycleTimer = setInterval(() => {
+                if (shouldUnrollDestinationSigns()) {
+                    syncMultiScreenDestinationSigns();
+                    return;
+                }
+                const now = Date.now();
+                document.querySelectorAll('.led-sign-group.is-cycling').forEach((grp) => {
+                    if (grp.matches(':hover') || Number(grp.dataset.pausedUntil || 0) > now) return;
+                    const screens = grp.querySelectorAll('.led-sign[data-led-screen]');
+                    if (screens.length < 2) return;
+                    let activeIdx = 0;
+                    screens.forEach((sc, idx) => {
+                        if (sc.classList.contains('is-active')) activeIdx = idx;
+                        sc.classList.remove('is-active');
+                    });
+                    screens[(activeIdx + 1) % screens.length].classList.add('is-active');
+                });
+            }, 3200);
+        }
+    }
+
+    window.applyUnrollDestinationSigns = function(unrollFlag) {
+        const flag = Boolean(unrollFlag);
+        document.documentElement.setAttribute('data-rs-unroll-signs', flag ? 'true' : 'false');
+        syncMultiScreenDestinationSigns();
+    };
+
+    try {
+        const initSt = JSON.parse(localStorage.getItem('reader-settings') || '{}') || {};
+        document.documentElement.setAttribute('data-rs-unroll-signs', initSt.unrollDestinationSigns ? 'true' : 'false');
+    } catch (e) {}
+
+    window.addEventListener('rs:preferences-change', (ev) => {
+        if (ev && ev.detail && ev.detail.books) {
+            window.applyUnrollDestinationSigns(Boolean(ev.detail.books.unrollDestinationSigns));
+        }
+        syncMultiScreenDestinationSigns();
+    });
+    if (window.matchMedia) {
+        try {
+            window.matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', syncMultiScreenDestinationSigns);
+        } catch (e) {}
+    }
+
+    /* Run `initOceanViewReader()` on initial load AND after every `stardust:loaded` SPA swap! */
+    const bootReaderAndSigns = () => {
+        initOceanViewReader();
+        syncMultiScreenDestinationSigns();
+    };
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', bootReaderAndSigns);
+    } else {
+        bootReaderAndSigns();
+    }
+    document.addEventListener('stardust:loaded', bootReaderAndSigns);
     window.oceanViewReaderInitialized = true;
 }

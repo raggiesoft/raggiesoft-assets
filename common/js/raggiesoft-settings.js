@@ -130,7 +130,8 @@
         customThemeEnabled: true,
         eveningWindDown: false,
         showOfflineCta: true,
-        launchBehavior: 'home'
+        launchBehavior: 'home',
+        unrollDestinationSigns: false
       },
       music: {
         preferredDsp: detectDefaultDsp(),
@@ -266,6 +267,7 @@
         audioToggle: 'Enable Chapter Background Soundtrack',
         narrativeToggle: 'Allow Chapter-Specific Atmospheric Themes',
         windDownToggle: 'Evening Wind-Down (Warm Night from 7:30 PM to 6:30 AM)',
+        unrollSignsToggle: 'Show All Transit Sign Screens Side by Side',
         offlineCtaToggle: 'Show "Take This Story Offline" Download Prompt'
       },
       music: {
@@ -363,6 +365,7 @@
       d.books.eveningWindDown = Boolean(raw.books.eveningWindDown);
       d.books.showOfflineCta = raw.books.showOfflineCta !== false;
       d.books.launchBehavior = pickEnum(raw.books.launchBehavior, VALID_BOOK_LAUNCH, d.books.launchBehavior);
+      d.books.unrollDestinationSigns = Boolean(raw.books.unrollDestinationSigns);
     }
 
     if (raw.music && typeof raw.music === 'object') {
@@ -436,7 +439,8 @@
         p.books.customThemeEnabled ? 1 : 0,
         p.books.eveningWindDown ? 1 : 0,
         p.books.showOfflineCta ? 1 : 0,
-        p.books.launchBehavior
+        p.books.launchBehavior,
+        p.books.unrollDestinationSigns ? 1 : 0
       ],
       m: [
         p.music.preferredDsp,
@@ -496,7 +500,8 @@
           customThemeEnabled: b[11] === undefined ? true : Boolean(b[11]),
           eveningWindDown: Boolean(b[12]),
           showOfflineCta: b[13] === undefined ? true : Boolean(b[13]),
-          launchBehavior: b[14]
+          launchBehavior: b[14],
+          unrollDestinationSigns: Boolean(b[15])
         },
         music: {
           preferredDsp: m[0],
@@ -613,6 +618,7 @@
           p.books.customThemeEnabled = br.customThemeEnabled !== false;
           p.books.eveningWindDown = Boolean(br.eveningWindDown);
           p.books.showOfflineCta = br.showOfflineCta !== false;
+          p.books.unrollDestinationSigns = Boolean(br.unrollDestinationSigns);
         }
       }
       var lh = safeGetLocal('rs-line-height');
@@ -723,6 +729,7 @@
     safeSetLocal('raggiesoft-site-settings', JSON.stringify({ theme: p.general.colorMode }));
     if (typeof document !== 'undefined') {
       document.documentElement.setAttribute('data-rs-motion', p.general.reducedMotion);
+      document.documentElement.setAttribute('data-rs-unroll-signs', p.books.unrollDestinationSigns ? 'true' : 'false');
       if (host === 'raggiesoft.com' || host === 'www.raggiesoft.com' || host === 'settings.raggiesoft.com' || host === 'localhost' || host === '') {
         var html = document.documentElement;
         var sysDark = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -764,7 +771,8 @@
       autoPlayAudio: p.books.autoPlayAudio ? 'true' : 'false',
       customThemeEnabled: p.books.customThemeEnabled,
       eveningWindDown: p.books.eveningWindDown,
-      showOfflineCta: p.books.showOfflineCta
+      showOfflineCta: p.books.showOfflineCta,
+      unrollDestinationSigns: p.books.unrollDestinationSigns
     });
     safeSetLocal('reader-settings', JSON.stringify(nextBr));
     safeSetLocal('rs-line-height', p.books.lineHeight);
@@ -790,6 +798,7 @@
       if (typeof window.rsApplyLineFocusMode === 'function') window.rsApplyLineFocusMode(p.books.lineFocusMode);
       if (typeof window.applyTranslationMode === 'function') window.applyTranslationMode(p.books.translationMode);
       if (typeof window.applyOfflineCtaSetting === 'function') window.applyOfflineCtaSetting(p.books.showOfflineCta, false);
+      if (typeof window.applyUnrollDestinationSigns === 'function') window.applyUnrollDestinationSigns(p.books.unrollDestinationSigns);
     }
 
     /* 5. The Listening Room (`engine_room_settings`, `user_preferred_dsp`, `engine_room_audio_prefs_v1`) */
@@ -1478,6 +1487,8 @@
                         '<input type="checkbox" class="rss-checkbox" data-rss-check="books.customThemeEnabled"' + (p.books.customThemeEnabled ? ' checked' : '') + ' /></label>' +
                       '<label class="rss-toggle-row"><span class="rss-label">' + escapeHtml(t.books.windDownToggle) + '</span>' +
                         '<input type="checkbox" class="rss-checkbox" data-rss-check="books.eveningWindDown"' + (p.books.eveningWindDown ? ' checked' : '') + ' /></label>' +
+                      '<label class="rss-toggle-row"><span class="rss-label">' + escapeHtml(t.books.unrollSignsToggle) + '</span>' +
+                        '<input type="checkbox" class="rss-checkbox" data-rss-check="books.unrollDestinationSigns"' + (p.books.unrollDestinationSigns ? ' checked' : '') + ' /></label>' +
                       '<label class="rss-toggle-row"><span class="rss-label">' + escapeHtml(t.books.offlineCtaToggle) + '</span>' +
                         '<input type="checkbox" class="rss-checkbox" data-rss-check="books.showOfflineCta"' + (p.books.showOfflineCta ? ' checked' : '') + ' /></label>' +
                     '</div>' +
