@@ -1113,7 +1113,13 @@ function initOceanViewReader() {
             const url = lyricsBtn.getAttribute('data-url');
             
             if(lyricsTitle) lyricsTitle.textContent = title;
-            if(lyricsContent) lyricsContent.innerHTML = '<div style="text-align: center; padding: 1rem; opacity: 0.7;">Retrieving data from the Vault...</div>';
+            if(lyricsContent) {
+                if (!lyricsContent.hasAttribute('tabindex')) {
+                    lyricsContent.setAttribute('tabindex', '0');
+                }
+                lyricsContent.innerHTML = '<div style="text-align: center; padding: 1rem; opacity: 0.7;">Retrieving data from the Vault...</div>';
+                lyricsContent.scrollTop = 0;
+            }
             lyricsDialog.showModal();
             
             // Fetch raw markdown/text file
@@ -3039,9 +3045,130 @@ function initOceanViewReader() {
 
     if (!window.oceanViewKeydownBound) {
         window.oceanViewKeydownBound = true;
+        // Keyboard scrolling helper for open modal `<dialog>` elements:
+        // Why is this needed?
+        //   When `.showModal()` opens a `<dialog>` (such as `#rs-backstage-dialog` for
+        //   RaggieSoft Backstage dossiers or `#narrative-lyrics-dialog`), the browser
+        //   places initial keyboard focus on the header's "Close" `<button>`—which sits
+        //   OUTSIDE the scrollable `#rs-backstage-dialog-body` container! Without this
+        //   delegate, pressing `ArrowUp` or `ArrowDown` right after opening a dossier
+        //   does nothing until the reader clicks inside the body with a mouse.
+        const scrollOpenModalDialogByKey = (ev, openDlg) => {
+            if (!openDlg || ev.defaultPrevented) return false;
+            if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.shiftKey) return false;
+
+            const key = ev.key;
+            if (
+                key !== 'ArrowDown' &&
+                key !== 'ArrowUp' &&
+                key !== 'PageDown' &&
+                key !== 'PageUp' &&
+                key !== 'Home' &&
+                key !== 'End'
+            ) {
+                return false;
+            }
+
+            // Leave zero-scroll full-bleed illustration lightboxes untouched.
+            if (openDlg.id === 'ova-illus-lightbox' || openDlg.id === 'lib-illus-lightbox') {
+                return false;
+            }
+
+            // Never hijack arrow keys or Home/End when typing in an input, select, slider, or ARIA menu/tablist.
+            const focusNode = (ev.target && ev.target.nodeType === 1) ? ev.target : document.activeElement;
+            if (focusNode) {
+                if (focusNode.isContentEditable) return false;
+                if (
+                    focusNode.closest &&
+                    focusNode.closest(
+                        'input, textarea, select, audio, video, [contenteditable="true"], [role="listbox"], [role="menu"], [role="menuitem"], [role="slider"], [role="spinbutton"], [role="tablist"], [role="tab"], [role="radiogroup"], [role="radio"]'
+                    )
+                ) {
+                    return false;
+                }
+            }
+
+            const isVerticallyScrollable = (el) => {
+                if (!el || el.nodeType !== 1) return false;
+                if (el.scrollHeight <= el.clientHeight + 1) return false;
+                const cs = window.getComputedStyle ? window.getComputedStyle(el) : null;
+                return Boolean(cs && (cs.overflowY === 'auto' || cs.overflowY === 'scroll'));
+            };
+
+            // Step 1: If focus is already inside a nested scrollable element within the dialog, scroll that inner box.
+            let scrollBox = null;
+            let cursor = (focusNode && openDlg.contains(focusNode)) ? focusNode : null;
+            while (cursor && cursor !== openDlg) {
+                if (isVerticallyScrollable(cursor)) {
+                    scrollBox = cursor;
+                    break;
+                }
+                cursor = cursor.parentElement;
+            }
+
+            // Step 2: Otherwise (e.g. focus is on the header "Close" button or footer "Bounce to Backstage" button),
+            // route vertical scrolling directly to the dialog's primary scrollable reading body!
+            if (!scrollBox) {
+                const knownBodies = openDlg.querySelectorAll(
+                    '#rs-backstage-dialog-body, #narrative-lyrics-content, .rs-arc-dialog-body, .rs-inbook-search-results, [data-rs-dialog-scroll]'
+                );
+                for (let i = 0; i < knownBodies.length; i++) {
+                    if (knownBodies[i].scrollHeight > knownBodies[i].clientHeight + 1) {
+                        scrollBox = knownBodies[i];
+                        break;
+                    }
+                }
+            }
+            if (!scrollBox && isVerticallyScrollable(openDlg)) {
+                scrollBox = openDlg;
+            }
+            if (!scrollBox) {
+                const allDescendants = openDlg.querySelectorAll('div, section, article, ul, ol');
+                for (let i = 0; i < allDescendants.length; i++) {
+                    if (isVerticallyScrollable(allDescendants[i])) {
+                        scrollBox = allDescendants[i];
+                        break;
+                    }
+                }
+            }
+            if (!scrollBox) return false;
+
+            // Use smooth motion on single taps (unless OS Reduced Motion is enabled), and
+            // instant `auto` updates during held key-repeat (`ev.repeat`) so continuous
+            // scrolling glides at 60 FPS without restarting smooth-scroll animations!
+            const reduceMotion = Boolean(
+                window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+            );
+            const behavior = (ev.repeat || reduceMotion) ? 'auto' : 'smooth';
+            const lineStepPx = 56;
+            const pageStepPx = Math.max(120, Math.round(scrollBox.clientHeight * 0.85));
+
+            ev.preventDefault();
+            if (key === 'ArrowDown') {
+                scrollBox.scrollBy({ top: lineStepPx, behavior });
+            } else if (key === 'ArrowUp') {
+                scrollBox.scrollBy({ top: -lineStepPx, behavior });
+            } else if (key === 'PageDown') {
+                scrollBox.scrollBy({ top: pageStepPx, behavior });
+            } else if (key === 'PageUp') {
+                scrollBox.scrollBy({ top: -pageStepPx, behavior });
+            } else if (key === 'Home') {
+                scrollBox.scrollTo({ top: 0, behavior });
+            } else if (key === 'End') {
+                scrollBox.scrollTo({ top: scrollBox.scrollHeight, behavior });
+            }
+            return true;
+        };
+
         document.addEventListener('keydown', (e) => {
-            // Ignore if any modal `<dialog>` is open or if typing in an input field / slider
-            if (document.querySelector('dialog[open]')) {
+            // When any modal `<dialog>` is open, allow `ArrowUp` / `ArrowDown` / `PageUp` /
+            // `PageDown` / `Home` / `End` to scroll the active dialog's reading body while
+            // blocking underlying chapter shortcuts (`T`, `L`, `[`, page turns, etc.).
+            const openDialogs = document.querySelectorAll('dialog[open]');
+            if (openDialogs.length > 0) {
+                const targetDialog = (e.target && e.target.closest && e.target.closest('dialog[open]'))
+                    || openDialogs[openDialogs.length - 1];
+                scrollOpenModalDialogByKey(e, targetDialog);
                 return;
             }
             const active = document.activeElement;
@@ -5300,7 +5427,19 @@ function initOceanViewReader() {
                 metaEl.textContent = '';
             }
             if (bodyEl) {
+                // Ensure the scrollable dossier pane is keyboard-focusable (`tabindex="0"`) even on
+                // previously cached offline HTML chapters, and reset scroll position to the top!
+                if (!bodyEl.hasAttribute('tabindex')) {
+                    bodyEl.setAttribute('tabindex', '0');
+                }
+                if (!bodyEl.hasAttribute('role')) {
+                    bodyEl.setAttribute('role', 'region');
+                }
+                if (!bodyEl.hasAttribute('aria-labelledby')) {
+                    bodyEl.setAttribute('aria-labelledby', 'rs-backstage-dialog-title');
+                }
                 bodyEl.innerHTML = '<p style="text-indent: 0; opacity: 0.8;">Fetching correspondence &amp; behind-the-scenes dossier from RaggieSoft Backstage...</p>';
+                bodyEl.scrollTop = 0;
             }
             if (bounceEl) {
                 bounceEl.setAttribute('href', fullBackstageUrl);
@@ -5341,6 +5480,7 @@ function initOceanViewReader() {
                     }
                     if (bodyEl) {
                         bodyEl.innerHTML = data.html || '<p>No content available.</p>';
+                        bodyEl.scrollTop = 0;
                     }
                     if (bounceEl && data.canonicalUrl) {
                         bounceEl.setAttribute('href', data.canonicalUrl);

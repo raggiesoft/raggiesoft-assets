@@ -363,8 +363,81 @@ body:where(:not(.theme-oceanview)).theme-dark-sepia {
  * 4. NATIVE DIALOGS, ONBOARDING WIZARD, MOBILE SCROLL & iOS / PWA CHROME
  * ============================================================================
  * Native `<dialog>::backdrop` styles the browser's built-in modal scrim behind
- * `.showModal()` dialogs (Settings, Welcome Wizard, Lyrics, Backstage, Crossroads). */
-dialog::backdrop { background: rgba(0,0,0,0.5); backdrop-filter: blur(2px); }
+ * `.showModal()` dialogs (Settings, Welcome Wizard, Lyrics, Backstage, Crossroads),
+ * while `overscroll-behavior: contain` stops scroll wheel / trackpad inertia inside
+ * an open modal from chaining through to the chapter underneath. */
+dialog:modal {
+    overscroll-behavior: contain;
+}
+dialog::backdrop {
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(2px);
+    overflow: hidden;
+    overscroll-behavior: contain;
+}
+
+/* Flex-Column Layout for Scrollable Reader Modals (`[open]` ONLY!):
+ * Why scope `display: flex` strictly to `[open]`?
+ *   Because the browser's built-in User-Agent stylesheet hides closed `<dialog>`
+ *   elements via `dialog:not([open]) { display: none; }`. Writing `display: flex`
+ *   without `[open]` would force closed modals visible on the page!
+ * Why `flex-direction: column` + `min-height: 0` instead of `calc(86vh - 165px)`?
+ *   When a Backstage dossier has a 2-line wrapped title AND a date/location metadata
+ *   strip (`#rs-backstage-dialog-meta`), fixed `calc(...)` guesses overflow `86vh`
+ *   and slice off the bottom-right "Bounce to RaggieSoft Backstage" footer button.
+ *   Flexbox keeps the header, metadata bar, and footer at `flex-shrink: 0` (`100%`
+ *   uncut at every font size and window height) while the middle reading body
+ *   (`flex: 1 1 auto; min-height: 0; overflow-y: auto`) takes the exact remaining
+ *   vertical space! (`!important` on `max-height: none` also heals previously
+ *   offline-cached HTML chapters that still carry older inline `max-height` styles.) */
+:is(
+    #rs-backstage-dialog,
+    #narrative-lyrics-dialog,
+    .rs-arc-playlist-dialog,
+    .rs-crossroads-dialog,
+    .rs-inbook-search-dialog
+)[open] {
+    display: flex;
+    flex-direction: column;
+    max-height: 86vh;
+    max-height: 86dvh;
+    overflow: hidden;
+}
+
+#rs-backstage-dialog > div:not(#rs-backstage-dialog-body),
+#narrative-lyrics-dialog > div:not(#narrative-lyrics-content),
+.rs-arc-dialog-header,
+.rs-arc-dialog-footer,
+.rs-inbook-search-header,
+.rs-inbook-search-controls,
+#rs-note-composer {
+    flex-shrink: 0;
+}
+
+#rs-backstage-dialog-body,
+#narrative-lyrics-content,
+.rs-arc-dialog-body,
+.rs-inbook-search-results {
+    flex: 1 1 auto;
+    min-height: 0;
+    max-height: none !important;
+    max-block-size: none !important;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+/* Inset keyboard focus ring when a scrollable dialog body (`tabindex="0"`) is focused,
+ * using negative `outline-offset` so the parent `<dialog>`'s `overflow: hidden` rounded
+ * corners never clip the visible focus indicator. */
+:is(
+    #rs-backstage-dialog-body,
+    #narrative-lyrics-content,
+    .rs-arc-dialog-body,
+    .rs-inbook-search-results
+):focus-visible {
+    outline: 2px solid var(--rs-primary);
+    outline-offset: -2px;
+}
 
 /* Split 35%/65% 2-column Onboarding Wizard Modal (`.wizard-dialog`), collapsing
  * cleanly to a single full-width column on phones (`@media (max-width: 768px)`). */
