@@ -5,7 +5,7 @@
 ***
 
 **LORE NOTE:**
-The "safe" title track. Apex forced the band to include a callback lyric to their first hit ("It's an electric-colored feeling") to ensure brand consistency. The studio demanded this track open the album to assure fans that the "Stardust" sound hadn't changed, despite the band's desire to move toward rock.
+The "safe" title track. Apex forced the band to include a callback lyric to their first hit ("It's an electric-colored feeling") to ensure brand consistency, demanding it open the album to assure fans the "Stardust" sound hadn't changed. To Los Angeles's panic, however, the formulaic lead single stalled out mid-chart in autumn 1989—leaving *Neon Hearts* on the verge of being a commercial dud until *"If You Walked Away"* rescued the album.
 
 **LYRICS:**
 
@@ -70,7 +70,7 @@ My neon heart...
 ***
 
 **LORE NOTE:**
-Ryan's act of "malicious compliance." He delivered the requested synth-pop sound but made the track **5:31 long**—knowing it was too long for radio—and included the protest line, "They're all afraid of the burning cross" (a reference to the canceled "Promise" single). [cite_start]It stands as a middle finger to the studio's "safe" direction.
+Ryan's act of "malicious compliance." He delivered the requested synth-pop sound but made the track **5:31 long**—knowing it was too long for radio—and included the protest line, "They're all afraid of the burning cross" (a reference to the canceled "Promise" single). It stands as a middle finger to the studio's "safe" direction.
 
 **LYRICS:**
 
@@ -110,6 +110,8 @@ I'm singing all alone
 
 (Bridge)
 (A very clean, melodic, studio-approved keyboard solo)
+A hollow sound...
+Just a hollow sound...
 
 (Chorus)
 It's just a hollow sound
@@ -118,11 +120,8 @@ But the words are not my own
 It's just a hollow sound
 Another plastic fix
 I'm singing all alone
-
-(Outro)
-A hollow sound...
-Just a hollow sound...
 (fades)
+
 
 ***
 ### **1-03-side-by-side.md**
@@ -180,9 +179,11 @@ Side by side...
 ***
 
 **LORE NOTE:**
-Originally recorded in the studio as a standard late-1980s radio breakup ballad—and completely absent from The Stardust Engine's opening-act setlist during the first eight stops of the fall 1989 tour—*"If You Walked Away"* started out to Cassidy as just a simple, harmless pop breakup song on a lyric sheet. Up to this point in October 1989, **no one in the general public knew Ryan and Cassidy O'Connell were siblings at all**: because they shared the surname *O'Connell*, Apex Records had marketed them since 1987 as a **husband-and-wife team**, barely knowing what to do with the five-cousin band and really only wanting Cassidy singing lead out front with Ryan standing quietly at her side as her guitar-playing husband. Everything came to a head on **October 14, 1989** in Chicago when early retail and radio numbers confirmed *Neon Hearts* was stalling out as a commercial dud.
+The breakout **#1 national smash hit** that single-handedly rescued *Neon Hearts* from being a commercial dud—and the one song The Stardust Engine never performed live again.
 
-Panicking, Apex Records quietly added *"If You Walked Away"* onto that night's *Live in Chicago* recording setlist—and **during the afternoon in Chicago hours ahead of the concert**, dragged Ryan and Cassidy (after grudgingly caving on their prescription glasses) into a blacked-out brick warehouse for an emergency promotional camera shoot. Spending four afternoon hours watching a label director physically block Ryan—as her supposed departing husband—take after take to turn his back on Cassidy at the keyboard and walk out the steel exit door morphed a routine eighties breakup track into **real, raw, literal terror** that Ryan would actually walk away from their sibling bond—setting off both Ryan's defiant 7:30 PM *"And this is my sister, Cassidy!"* introduction and Cassidy's devastating onstage breakdown three hours later.
+When Cassidy tracked this piano ballad in April 1989, she didn't have the slightest issue with it: in the 1980s, virtually every synth-pop duo, sister-fronted rock act, and stadium guitar band on the radio carried a sweeping heartbreak breakup ballad near the end of Side A, so to Cassidy's pattern-loving autistic mind *"If You Walked Away"* was simply a harmless, textbook eighties genre exercise on a studio chord sheet. Completely absent from their thirty-minute opening-act setlist during the first eight arenas of the fall 1989 tour, the song only entered the spotlight on **October 14, 1989** in Chicago when flat retail and radio numbers proved *Neon Hearts* was stalling out as a commercial dud. Up to that afternoon, **no one in the general public knew Ryan and Cassidy O'Connell were siblings at all**—sharing the surname *O'Connell*, Apex Records had marketed them since 1987 as a **husband-and-wife team**, wanting only Cassidy singing lead out front with Ryan standing quietly at her side as her guitar-playing husband.
+
+Panicking to salvage the album, Apex quietly added *"If You Walked Away"* onto that night's *Live in Chicago* recording setlist—and **during the afternoon in Chicago hours ahead of the concert**, dragged Ryan and Cassidy (after grudgingly caving on their prescription glasses) into a blacked-out brick warehouse for an emergency promotional shoot. Watching a label director physically block her real older brother—as her supposed departing husband—fourteen takes in a row to turn his back on Cassidy at the keyboard and walk out the steel exit door rewired an ordinary eighties breakup ballad into **real, raw, literal terror** that Ryan would walk away from their sibling bond, sparking Ryan's defiant 7:30 PM *"And this is my sister, Cassidy!"* introduction and Cassidy's onstage breakdown three hours later. Serviced to radio that winter, the pure, aching vulnerability in Cassidy's studio vocal propelled *"If You Walked Away"* all the way to **#1** (topping *"Electric Color"*'s 1987 #2 peak) and saved *Neon Hearts* commercially—yet Ryan, Holly, Evan, and Tyler honored their Dressing Room 3 vow and permanently retired their #1 hit from every concert stage thereafter.
 
 **Engine Room Records Archival Note (Behind-the-Scenes Documentary Feature):** Cassidy still hates looking back at that afternoon Chicago shoot—yet when Engine Room Records reclaimed the 1987–1990 vault, she personally begged Holly to keep this behind-the-scenes documentary reconstruction (cameras, clapperboard, studio rigging, and playback monitor intact) on the permanent historical record as another undeniable example of Apex Records not handling the band correctly. Holly told her sister that she didn't need to be told twice.
 
@@ -304,49 +305,51 @@ The start of the "Side B Rebellion." After an A-Side full of studio-mandated syn
 **LYRICS:**
 
 (Verse 1)
-Been counting the days in this neon cage
-Smiling for the cameras on a plastic stage
-They turned the synths up, drowned the sound
-But you can't keep a good thing down
+Another day, another line to say
+They're trying to wash the real me away
+But there's a fire, a burning sound
+You can't keep a good thing down
 
 (Chorus)
-We're gonna break the walls tonight! (Yeah!)
-Turn up the volume, hit the light!
-No more whispers, time to shout
-The Engine's roaring, let it out!
+It's a chain reaction! (Oh-oh)
+I can't be contained
+Starting up a fire that can't be explained
+A chain reaction!
+It's time to break the mold
+A story that's about to be told!
 
-(Verse 2)
-I'm tired of the glitter, tired of the gloss
-Tired of the suits who think they're the boss
-This guitar is loaded, it's ready to scream
-Waking up from their pretty dream
-
-(Chorus)
-We're gonna break the walls tonight! (Yeah!)
-Turn up the volume, hit the light!
-No more whispers, time to shout
-The Engine's roaring, let it out!
-
-(Guitar Solo)
+(Guitar Solo 1)
 (A blistering, technical, shredding solo that Ryan fought to keep on the record)
 
-(Bridge)
-For every kid who feels the same
-Trapped in a world, playing their game
-This one's for you, this one's for me
-Time to be free!
+(Verse 2)
+This plastic world is gonna crack
+I'm never ever looking back
+I'm turning up my guitar loud
+I'm gonna stand out from the crowd
 
 (Chorus)
-We're gonna break the walls tonight! (Yeah!)
-Turn up the volume, hit the light!
-No more whispers, time to shout
-The Engine's roaring, let it out!
+A chain reaction!
+I can't be contained
+Starting up a fire that can't be explained
+A chain reaction!
+It's time to break the mold
+A story that's about to be told!
+
+(Guitar Solo 2)
+(Extended technical guitar solo)
+
+(Chorus)
+A chain reaction!
+I can't be contained
+Starting up a fire that can't be explained
+A chain reaction!
+It's time to break the mold
+A story that's about to be told!
 
 (Outro)
-Let it out!
-Break the walls!
-C'mon!
+Chain reaction...
 (fades on a hanging guitar chord)
+
 
 ***
 ### **1-07-not-your-doll.md**
@@ -458,7 +461,8 @@ After the laughter...
 (Outro)
 After the laughter...
 Just... quiet...
-(fades out on a single piano note)s
+(fades out on a single piano note)
+
 
 ***
 ### **1-09-shadow-dancing.md**
@@ -521,7 +525,7 @@ Shadow dancing...
 ***
 
 **LORE NOTE:**
-Ryan's final laugh. As "punishment" for the heavy rock tracks earlier on Side B, Apex ordered him to close the album with a quiet ballad, explicitly forbidding "pounding drums" on the track sheet. [cite_start]Ryan complied by recording the song using **percussive acoustic guitar**—slapping the body of the instrument to simulate a beat. It was a subtle, rhythmic "middle finger" to the executives who tried to silence the "Engine."
+Ryan's final laugh. As "punishment" for the heavy rock tracks earlier on Side B, Apex ordered him to close the album with a quiet ballad, explicitly forbidding "pounding drums" on the track sheet. Ryan complied by recording the song using **percussive acoustic guitar**—slapping the body of the instrument to simulate a beat. It was a subtle, rhythmic "middle finger" to the executives who tried to silence the "Engine."
 
 **LYRICS:**
 
@@ -549,8 +553,6 @@ Another day...
 Another way...
 
 (Chorus)
-We're just echoes in the city
-It's not so bad, it's not so pretty
 Just echoes, turning to gray
 We'll come back and fight another day
 
@@ -558,6 +560,7 @@ We'll come back and fight another day
 After the show...
 Goodnight...
 (fades out on acoustic guitar)
+
 
 ***
 ### **1-11-the-promise-corporate-demo.md**
@@ -698,3 +701,4 @@ Feel The Promise! (Oh-oh-oh)
 Hear The Call!
 (The Promise... inside of me)
 (track cuts out abruptly)
+
