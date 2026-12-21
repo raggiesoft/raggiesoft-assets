@@ -17,18 +17,18 @@
         "text_epub": "982 KB",
         "text_pdf": "4.9 MB",
         "package_7z": "710 KB",
-        "epub_bytes": 69222166,
-        "pdf_bytes": 57382519,
-        "text_epub_bytes": 1005579,
-        "text_pdf_bytes": 5144193,
-        "package_7z_bytes": 726608
+        "epub_bytes": 69222383,
+        "pdf_bytes": 57383014,
+        "text_epub_bytes": 1005798,
+        "text_pdf_bytes": 5144669,
+        "package_7z_bytes": 726774
     },
     "illustration_count": 72,
     "word_stats": {
-        "story_word_count": 413388,
+        "story_word_count": 413482,
         "lore_word_count": 60428,
-        "combined_word_count": 473816,
-        "story_page_count": 1503,
+        "combined_word_count": 473910,
+        "story_page_count": 1504,
         "combined_page_count": 1723,
         "reading_hours": 27.6,
         "reading_minutes": 1654,
@@ -2011,7 +2011,7 @@
             "era_title": "Spring Semester 2015",
             "era_url": "/raggiesoft-books/books/aubrie/spring-semester-2015",
             "illustration_count": 6,
-            "word_count": 40068,
+            "word_count": 40162,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -2114,7 +2114,7 @@
                     "chap_title": "The Leviathan Cut, Electric Color, & The Call from Bluewater",
                     "chap_url": "/raggiesoft-books/books/aubrie/spring-semester-2015/the-leviathan-cut-electric-color-the-call-from-bluewater",
                     "illustration_count": 0,
-                    "word_count": 6138,
+                    "word_count": 6232,
                     "parts": [
                         {
                             "part_num": 1,
@@ -2157,8 +2157,8 @@
                             "part_title": "Part 4: Starfield Calibration & The Call from Bluewater",
                             "file_path": "e004/c003/p004.md",
                             "url": "/aubrie/spring-semester-2015/the-leviathan-cut-electric-color-the-call-from-bluewater/part-4-starfield-calibration-the-call-from-bluewater",
-                            "word_count": 2664,
-                            "reading_minutes": 11,
+                            "word_count": 2758,
+                            "reading_minutes": 12,
                             "date": "2015-01-19",
                             "start_time": "21:30",
                             "location": "Room 214, Bennett Hall, Commonwealth Polytechnic Institute, Blacksburg, Virginia",
@@ -3926,5 +3926,5 @@
             ]
         }
     ],
-    "content_revision": "44d3b628e484"
+    "content_revision": "d61a31895d75"
 }
