@@ -152,7 +152,7 @@ A centralized reference guide for all job applications submitted, including full
 * **Dedicated Packet Folder:** `~/Developer/_resume/virginia-beach-jr01652/` (`job-description.md` + `interview-prep.md`)
 * **Resume Used:** `~/Developer/_resume/virginia-beach-jr01652/mragsdale-resume-vb-budget-admin-jr01652-portal.pdf` (`2/2` pages verified)
 * **Cover Letter Used:** `~/Developer/_resume/virginia-beach-jr01652/vb-budget-admin-jr01652-cover-letter.pdf` (`1/1` page verified)
-* **Status:** Submitted via City of Virginia Beach Internal Workday (`Overall Status: Successfully Completed` — Dec 7, 2026; mandatory internal candidate interview guaranteed per City HR policy)
+* **Status:** **Position Cancelled by City (December 2026 — Zero Hires)** after submission via Internal Workday (`Dec 7, 2026`); pivoted immediately to Full-Time Clerk-Cashier (`JR-01892`)
 
 ### Elevator Pitch & Interview Talking Points:
 * **Why Transition Internally to Municipal Center Building 1:** You have served the City dependably in Parks & Recreation since May 2023—handling municipal payments, daily reconciliations, and ActiveNet recordkeeping—and want to grow your career inside the City of Virginia Beach in a Monday–Friday administrative office environment where meticulous recordkeeping, Microsoft 365 fluency, and deadline tracking shine.
@@ -172,3 +172,20 @@ A centralized reference guide for all job applications submitted, including full
 
 
 
+---
+
+## 7. City of Virginia Beach — Full-Time Clerk-Cashier (`JR-01892`, Bayside Recreation Center)
+* **Organization:** City of Virginia Beach — Department of Parks & Recreation (`PAR-Member Services`)
+* **Workday Classification & Requisition ID:** `Cashier/Customer Care Representative – Clerk Cashier` — `JR-01892` (Internal Workday Jobs Hub — Full-Time `40 hrs/wk`, `Alpha I`; **distinct from Bow Creek regular Part-Time posting**)
+* **Applied Date:** December 21, 2026 (Submitted at 4:16 PM EST ahead of closing deadline)
+* **Location:** Bayside Recreation Center (`PAR Bayside Rec Ctr`, 4500 First Court Road, Virginia Beach, VA)
+* **Pay Grade:** `G15` ($33,529.60 – $52,208.00 Full-Time annual range across `2,080` hrs; non-exempt / overtime-eligible)
+* **Dedicated Packet Folder:** `~/Developer/_resume/virginia-beach-jr01892/` (`job-description.md` + `interview-prep.md`)
+* **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/virginia-beach-jr01892/mragsdale-resume-vb-clerk-cashier-jr01892-portal.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/virginia-beach-jr01892/vb-clerk-cashier-jr01892-cover-letter.pdf`
+* **Status:** Submitted via City of Virginia Beach Internal Workday (`Application Status: Application Received` — Dec 21, 2026 at 4:16 PM EST; zero pending tasks; panel interviews expected January 2027)
+
+### Elevator Pitch & "Fresh Off the Street" Panel Strategy:
+* **Zero-Spoiler Generic Packet + Full Self-Contained Answers:** Keep the written packet generically addressed to the Parks & Recreation Hiring Panel (`JR-01892`) and anchored strictly on Kempsville Recreation Center (`May 2023 – Present`) with zero personal name-dropping. In the civil-service panel interview, spell out every step of the workflow out loud (even if a familiar supervisor sits on the panel) and note float coverage across five additional City recreation centers.
+* **All-In on Elevated ActiveNet Mastery:** Highlight elevated ActiveNet POS, refund, and Over/Under reconciliation rights (beyond `ActiveNet/Basic`), self-service Scan Station kiosk authentication, `Pay On Account` contracted room-rental payments, class/Aquatics transfers, policy-tiered refunds (`>7 days` / `<7 days 50%` / post-start rules), official residency & minor guardian verification, Virginia Beach Foster Care & Location Code `810` Notice of Action `50%` assistance memberships, and 3-part account suspensions (Customer Notes + Membership + Transactions).
+* **Down-to-the-Penny Cash Custody & Bank-Run Readiness:** Detail opening/closing safe money-bag counts and logbook sign-offs, dual-cashier closing audits (*Receipt*, *Overall Receipt*, and *POS Sales Reports*), dual-initialed Bank of America deposit slips and numbered sealed deposit bags, immediate pre-`11:59 PM` Office Supervisor / Account Clerk II / Department of Finance Over/Under escalation, and valid Virginia Driver's License + reliable vehicle for scheduled off-site bank deposit runs.
