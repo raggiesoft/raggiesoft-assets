@@ -5,7 +5,7 @@
 ***
 
 **LORE NOTE:**
-The "safe" title track. Apex forced the band to include a callback lyric to their first hit ("It's an electric-colored feeling") to ensure brand consistency, demanding it open the album to assure fans the "Stardust" sound hadn't changed. To Los Angeles's panic, however, the formulaic lead single stalled out mid-chart in autumn 1989—leaving *Neon Hearts* on the verge of being a commercial dud until *"If You Walked Away"* rescued the album.
+The "safe" title track—rushed together from scratch in forty-eight hours after Apex Records slammed on the brakes on their aborted February 1989 gospel-pop project (*"The Promise"*) and refused to move the album's April 18 release deadline. Apex forced the band to include a callback lyric to their first hit ("It's an electric-colored feeling") to ensure brand consistency, demanding it open the hurriedly rebuilt album to assure fans the "Stardust" sound hadn't changed. To Los Angeles's panic, however, the formulaic lead single stalled out mid-chart in autumn 1989—leaving *Neon Hearts* on the verge of being a commercial dud until *"If You Walked Away"* rescued the album.
 
 **LYRICS:**
 
@@ -70,7 +70,7 @@ My neon heart...
 ***
 
 **LORE NOTE:**
-Ryan's act of "malicious compliance." He delivered the requested synth-pop sound but made the track **5:31 long**—knowing it was too long for radio—and included the protest line, "They're all afraid of the burning cross" (a reference to the canceled "Promise" single). It stands as a middle finger to the studio's "safe" direction.
+Ryan's act of "malicious compliance" recorded the Monday morning after Cydele's burning-cross *"Worship"* broadcast clip blew up Cobalt Cola's *"Count Your Blessings"* commercial and terrified Apex into scrapping *"The Promise."* Ordered to deliver a polite synth-pop track on a frantic six-week deadline to rebuild the album from scratch, Ryan delivered the requested polished keyboard sheen—but stretched the song to **5:31** so radio wouldn't touch it and sang straight into the mic, "They're all afraid of the burning cross / Terrified of what they lost." Too desperate for finished minutes of tape to throw it away, producer Vance Sterling had to keep it on Side A.
 
 **LYRICS:**
 
@@ -567,7 +567,7 @@ Goodnight...
 ***
 
 **LORE NOTE:**
-The exact sound Apex Records wanted: safe, sterile, and perfectly calibrated for a televangelist broadcast. This was the studio's cynical attempt to cash in on the "religious pop" trend. The guitar solo is painfully restrained, engineered specifically not to offend anyone. The entire project was scrapped in a panic by executives after the massive controversy surrounding Cydele's "Worship" broadcast clip dropped on national music television the very next day. Never released on the original 10-track 1989 pressing of *Neon Hearts*, this locked studio demo remained unheard for a decade until Holly O'Connell personally approved it for the 1999 10th-Anniversary Engine Room Records reissue—after Cassidy won the 1996 lottery and the family went into business for themselves.
+The exact sound Apex Records wanted in February 1989: safe, sterile, and calibrated for a Sunday televangelist broadcast. Hearing rumors of pop megastar Cydele's upcoming gospel-pop project *"Worship,"* Apex tried to cash in fast—assigning *"The Promise"* to The Stardust Engine solely because every other act on Apex's roster was already in the middle of a project, even though the five Blacksburg cousins aren't religious at all and never wanted to make a gospel-pop song in the first place. On this *Corporate Demo*, the family reluctantly toes the line down to Ryan's tiny, painfully restrained clean guitar solo. Apex felt completely vindicated on March 2, 1989 when Cydele's wholesome Cobalt Cola television commercial (*"Count Your Blessings"*) aired—then slammed on the brakes in panic the very next day when Cydele's actual *"Worship"* broadcast clip dropped with burning crosses on national music television. Relieved to have the song scrapped, the band had to build *Neon Hearts* from scratch in six rushed weeks to meet the release deadline, later including both vault demos strictly for completeness on Holly O'Connell's 1999 10th-Anniversary Engine Room Records reissue.
 
 **LYRICS:**
 
@@ -637,7 +637,7 @@ Hear The Call!
 ***
 
 **LORE NOTE:**
-Ryan's malicious compliance caught on tape. Forced to record a manufactured "synth-gospel" pop track against the band's wishes, Ryan played the label's game right up until the bridge. Then, he unleashed the "devil's music," violently shoving a blistering, unholy rock solo into the middle of their squeaky-clean religious hit. It gave the horrified executives a second massive reason to pull the plug the second the Cydele controversy hit national music television. Like the Corporate Demo, this tape was never released in 1989—first appearing ten years later on Holly O'Connell's approved 1999 10th-Anniversary Engine Room Records reissue of *Neon Hearts* after Cassidy's 1996 lottery win enabled the family to go into business for themselves.
+Ryan's protest take caught on two-inch tape. Forced into a manufactured gospel-pop single solely because no other artist on Apex's whiteboard had an open schedule—despite The Stardust Engine not being religious at all and wanting nothing to do with *"The Promise"*—Ryan played the label's game right up until the bridge. Then, remembering the old moral-panic myth that rock & roll was *"devil-worshipping music,"* he stomped on his overdrive and unleashed some proper "evil rock & roll": a longer, blistering electric guitar solo shredding straight through the middle of Apex's squeaky-clean religious hit. Less than twenty-four hours after Cobalt Cola's *"Count Your Blessings"* commercial briefly made Apex gloat, Cydele's burning-cross *"Worship"* video exploded on national music television and horrified executives slammed on the brakes—to the family's huge relief—before the band included both unreleased takes strictly for completeness on the 1999 10th-Anniversary Engine Room Records reissue of *Neon Hearts*.
 
 **LYRICS:**
 
