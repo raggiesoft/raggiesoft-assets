@@ -258,7 +258,7 @@ Ad astra...
 ***
 
 **LORE NOTE:**
-The "Lost Gem" from the canceled 1992 *Friction* sessions. The band wrote this song about the literal, scientific friction of a space shuttle re-entering Earth's atmosphere ("Here comes the friction / Feel the fire"). The "rogue" executive, Julian Vance, misinterpreted these lyrics as sexual metaphors, leading to the catastrophic misunderstanding that destroyed the contract. This is the original 1992 demo, released here for the first time.
+The "Lost Gem" from the canceled 1992 *Friction* sessions. When newly assigned Apex executive Julian Vance came up with the album title *Friction* (secretly chasing Sunset Boulevard rumors that pop star Cydele was working on an explicit project called *Sanctuary*—rumors the band knew nothing about), the band thought the studio was finally going to let them explore their love of the cosmos. Writing about the literal thermal friction of an orbital space shuttle re-entering Earth's atmosphere ("Here comes the friction / Feel the fire"), The Stardust Engine had no idea the label planned to promote sexual friction until "Shot 12"—where Vance, unaware Ryan and Cassidy were siblings, destroyed the contract. This is the original 1992 demo, released here for the first time.
 
 **LYRICS:**
 

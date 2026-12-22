@@ -1920,7 +1920,7 @@ I am not your grace
 I'm the one who's spitting in your face
 ## Atmosphere (Warehouse Demo)
 ### Lore
-The "Lost Gem" from the canceled 1992 *Friction* sessions. The band wrote this song about the literal, scientific friction of a space shuttle re-entering Earth's atmosphere ("Here comes the friction / Feel the fire"). The "rogue" executive, Julian Vance, misinterpreted these lyrics as sexual metaphors, leading to the catastrophic misunderstanding that destroyed the contract. This is the original 1992 demo, released here for the first time.
+The "Lost Gem" from the canceled 1992 *Friction* sessions. When newly assigned Apex executive Julian Vance came up with the album title *Friction* (secretly chasing Sunset Boulevard rumors that pop star Cydele was working on an explicit project called *Sanctuary*—rumors the band knew nothing about), the band thought the studio was finally going to let them explore their love of the cosmos. Writing about the literal thermal friction of an orbital space shuttle re-entering Earth's atmosphere ("Here comes the friction / Feel the fire"), The Stardust Engine had no idea the label planned to promote sexual friction until "Shot 12"—where Vance, unaware Ryan and Cassidy were siblings, destroyed the contract. This is the original 1992 demo, released here for the first time.
 
 ### Lyrics
 
@@ -2440,7 +2440,7 @@ Ad astra...
 (fades out)
 ## Atmosphere (1992 Demo)
 ### Lore
-The "Lost Gem" from the canceled 1992 *Friction* sessions. The band wrote this song about the literal, scientific friction of a space shuttle re-entering Earth's atmosphere ("Here comes the friction / Feel the fire"). The "rogue" executive, Julian Vance, misinterpreted these lyrics as sexual metaphors, leading to the catastrophic misunderstanding that destroyed the contract. This is the original 1992 demo, released here for the first time.
+The "Lost Gem" from the canceled 1992 *Friction* sessions. When newly assigned Apex executive Julian Vance came up with the album title *Friction* (secretly chasing Sunset Boulevard rumors that pop star Cydele was working on an explicit project called *Sanctuary*—rumors the band knew nothing about), the band thought the studio was finally going to let them explore their love of the cosmos. Writing about the literal thermal friction of an orbital space shuttle re-entering Earth's atmosphere ("Here comes the friction / Feel the fire"), The Stardust Engine had no idea the label planned to promote sexual friction until "Shot 12"—where Vance, unaware Ryan and Cassidy were siblings, destroyed the contract. This is the original 1992 demo, released here for the first time.
 
 ### Lyrics
 
@@ -12648,7 +12648,7 @@ Hear The Call!
 (track cuts out abruptly)
 ## Atmosphere (Warehouse Demo)
 ### Lore
-The "Lost Gem" from the canceled 1992 *Friction* sessions. The band wrote this song about the literal, scientific friction of a space shuttle re-entering Earth's atmosphere ("Here comes the friction / Feel the fire"). The "rogue" executive, Julian Vance, misinterpreted these lyrics as sexual metaphors, leading to the catastrophic misunderstanding that destroyed the contract. This is the original 1992 demo, released here for the first time.
+The "Lost Gem" from the canceled 1992 *Friction* sessions. When newly assigned Apex executive Julian Vance came up with the album title *Friction* (secretly chasing Sunset Boulevard rumors that pop star Cydele was working on an explicit project called *Sanctuary*—rumors the band knew nothing about), the band thought the studio was finally going to let them explore their love of the cosmos. Writing about the literal thermal friction of an orbital space shuttle re-entering Earth's atmosphere ("Here comes the friction / Feel the fire"), The Stardust Engine had no idea the label planned to promote sexual friction until "Shot 12"—where Vance, unaware Ryan and Cassidy were siblings, destroyed the contract. This is the original 1992 demo, released here for the first time.
 
 ### Lyrics
 
@@ -13870,7 +13870,7 @@ All this Stardust shining clear...
 
 ## Atmosphere (Cosmic Tidal Lock Mix)
 ### Lore
-Originally recorded in September 1992 for the canceled *Friction* album (where rogue Apex executive Julian Vance infamously misinterpreted its literal space-shuttle re-entry physics—*"Here comes the friction, feel the fire"*—as sexual innuendo), *"Atmosphere"* existed for nineteen years only as an early rough cut (*"Atmosphere (1992 Demo)"* on the 1996 *Ad Astra* single and *"Atmosphere (Warehouse Demo)"* on 2007's *Lost Sounds*). Because that 1992 rough demo sounded like an early-1990s track tracked under label pressure, the band was never happy with it. On 2011's *Starfield Calibration*, Cassidy and Ryan finally deliver the **definitive, finalized version** of *"Atmosphere"*—using **The Cosmic Tidal Lock Sound™** to bring the song back to the lush, shimmering 1980s sound they love so much.
+Originally recorded in September 1992 for the canceled *Friction* album—when newly assigned Apex executive Julian Vance coined the title *Friction* (secretly chasing rumors of Cydele's *Sanctuary*, which the band knew nothing about), leading the band to think the studio was finally letting them explore the thermal friction of an orbital space shuttle re-entering Earth's atmosphere (*"Here comes the friction, feel the fire"*) with zero idea the label meant sexual friction until "Shot 12"—*"Atmosphere"* existed for nineteen years only as an early rough cut (*"Atmosphere (1992 Demo)"* on the 1996 *Ad Astra* single and *"Atmosphere (Warehouse Demo)"* on 2007's *Lost Sounds*). Because that 1992 rough demo sounded like an early-1990s track tracked under label pressure, the band was never happy with it. On 2011's *Starfield Calibration*, Cassidy and Ryan finally deliver the **definitive, finalized version** of *"Atmosphere"*—using **The Cosmic Tidal Lock Sound™** to bring the song back to the lush, shimmering 1980s sound they love so much.
 
 ### Lyrics
 

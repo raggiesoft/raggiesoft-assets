@@ -14,24 +14,24 @@
     "ebook_sizes": {
         "epub": "65 MB",
         "pdf": "99.3 MB",
-        "text_epub": "236 KB",
-        "text_pdf": "678 KB",
-        "package_7z": "189 KB",
-        "epub_bytes": 68135142,
-        "pdf_bytes": 104160908,
-        "text_epub_bytes": 241462,
-        "text_pdf_bytes": 694693,
-        "package_7z_bytes": 193438
+        "text_epub": "238 KB",
+        "text_pdf": "683 KB",
+        "package_7z": "190 KB",
+        "epub_bytes": 68137028,
+        "pdf_bytes": 104165900,
+        "text_epub_bytes": 243350,
+        "text_pdf_bytes": 699462,
+        "package_7z_bytes": 194879
     },
     "illustration_count": 96,
     "word_stats": {
-        "story_word_count": 87550,
-        "lore_word_count": 39233,
-        "combined_word_count": 126783,
-        "story_page_count": 318,
-        "combined_page_count": 461,
-        "reading_hours": 5.8,
-        "reading_minutes": 350,
+        "story_word_count": 88403,
+        "lore_word_count": 40887,
+        "combined_word_count": 129290,
+        "story_page_count": 321,
+        "combined_page_count": 470,
+        "reading_hours": 5.9,
+        "reading_minutes": 354,
         "novel_equivalent": 1,
         "scale_category": "Full-Length Contemporary Novel",
         "scale_badge": "Full-Length Novel",
@@ -57,9 +57,9 @@
             "part_count": 15,
             "backstage_count": 1,
             "stop_count": 16,
-            "word_count": 42642,
-            "reading_minutes": 171,
-            "reading_hours": 2.8,
+            "word_count": 43495,
+            "reading_minutes": 174,
+            "reading_hours": 2.9,
             "stops": [
                 {
                     "stop_num": 1,
@@ -267,8 +267,8 @@
                     "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
                     "url": "/stardust-engine/book-3-the-friction-narrative-the-warehouse-tapes-1992-1995/chapter-1-the-beverly-hills-mansion-the-hostage-photo-september-1992/the-beverly-hills-mansion-the-hostage-photo-september-1992",
                     "arc_url": "/stardust-engine/book-3-the-friction-narrative-the-warehouse-tapes-1992-1995/chapter-1-the-beverly-hills-mansion-the-hostage-photo-september-1992/the-beverly-hills-mansion-the-hostage-photo-september-1992?arc=apex-records-to-engine-room-independence",
-                    "word_count": 2433,
-                    "reading_minutes": 10
+                    "word_count": 2948,
+                    "reading_minutes": 12
                 },
                 {
                     "stop_num": 12,
@@ -286,8 +286,8 @@
                     "image": "/stardust-engine/images/story/ad-astra/ad-astra-hero.jpg",
                     "url": "/stardust-engine/book-3-the-friction-narrative-the-warehouse-tapes-1992-1995/chapter-2-the-subpoena-the-felony-trial-the-wilderness-1992-1995/the-subpoena-the-felony-trial-the-wilderness-1992-1995",
                     "arc_url": "/stardust-engine/book-3-the-friction-narrative-the-warehouse-tapes-1992-1995/chapter-2-the-subpoena-the-felony-trial-the-wilderness-1992-1995/the-subpoena-the-felony-trial-the-wilderness-1992-1995?arc=apex-records-to-engine-room-independence",
-                    "word_count": 2192,
-                    "reading_minutes": 9
+                    "word_count": 2530,
+                    "reading_minutes": 11
                 },
                 {
                     "stop_num": 13,
@@ -1167,26 +1167,29 @@
             "era_title": "Book 3: The Friction Narrative & The Warehouse Tapes (1992\u20131995)",
             "era_url": "/raggiesoft-books/books/stardust-engine/book-3-the-friction-narrative-the-warehouse-tapes-1992-1995",
             "illustration_count": 0,
-            "word_count": 4625,
+            "word_count": 5478,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: The Beverly Hills Mansion & The Hostage Photo (September 1992)",
                     "chap_url": "/raggiesoft-books/books/stardust-engine/book-3-the-friction-narrative-the-warehouse-tapes-1992-1995/chapter-1-the-beverly-hills-mansion-the-hostage-photo-september-1992",
                     "illustration_count": 0,
-                    "word_count": 2433,
+                    "word_count": 2948,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Beverly Hills Mansion & The Hostage Photo (September 1992)",
                             "file_path": "e003/c001/p001.md",
                             "url": "/stardust-engine/book-3-the-friction-narrative-the-warehouse-tapes-1992-1995/chapter-1-the-beverly-hills-mansion-the-hostage-photo-september-1992/the-beverly-hills-mansion-the-hostage-photo-september-1992",
-                            "word_count": 2433,
-                            "reading_minutes": 10,
+                            "word_count": 2948,
+                            "reading_minutes": 12,
                             "date": "1992-09-18",
                             "start_time": "08:30",
                             "location": "Rented Gated Mansion (Beverly Hills, CA) & Los Angeles Warehouse Studio",
-                            "excerpt": "Sitting at the bottom of twenty slick travertine marble steps inside a gated Mediterranean villa off Coldwater Canyon in Beverly Hills, California, twenty-eight-year-old Ryan O'Connell gripped the push-rims of\u2026"
+                            "excerpt": "Sitting at the bottom of twenty slick travertine marble steps inside a gated Mediterranean villa off Coldwater Canyon in Beverly Hills, California, twenty-eight-year-old Ryan O'Connell gripped the push-rims of\u2026",
+                            "backstage": [
+                                "music/friction-1992-shuttle-reentry-cydele-rumors-and-shot-12"
+                            ]
                         }
                     ]
                 },
@@ -1195,19 +1198,22 @@
                     "chap_title": "Chapter 2: The Subpoena, The Felony Trial & The Wilderness (1992\u20131995)",
                     "chap_url": "/raggiesoft-books/books/stardust-engine/book-3-the-friction-narrative-the-warehouse-tapes-1992-1995/chapter-2-the-subpoena-the-felony-trial-the-wilderness-1992-1995",
                     "illustration_count": 0,
-                    "word_count": 2192,
+                    "word_count": 2530,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Subpoena, The Felony Trial & The Wilderness (1992\u20131995)",
                             "file_path": "e003/c002/p001.md",
                             "url": "/stardust-engine/book-3-the-friction-narrative-the-warehouse-tapes-1992-1995/chapter-2-the-subpoena-the-felony-trial-the-wilderness-1992-1995/the-subpoena-the-felony-trial-the-wilderness-1992-1995",
-                            "word_count": 2192,
-                            "reading_minutes": 9,
+                            "word_count": 2530,
+                            "reading_minutes": 11,
                             "date": "1992-09-19",
                             "start_time": "09:00",
                             "location": "Century City & Criminal Courts Building (Los Angeles, CA) / Progress Street NE (Blacksburg, VA)",
-                            "excerpt": "At nine o'clock the next morning, Ryan sat beside Cassidy, Evan, and Tyler in the Century City conference room of California entertainment attorney David Gideon, wrapping his cold fingers around a paper cup of\u2026"
+                            "excerpt": "At nine o'clock the next morning, Ryan sat beside Cassidy, Evan, and Tyler in the Century City conference room of California entertainment attorney David Gideon, wrapping his cold fingers around a paper cup of\u2026",
+                            "backstage": [
+                                "music/friction-1992-shuttle-reentry-cydele-rumors-and-shot-12"
+                            ]
                         }
                     ]
                 }
@@ -1746,5 +1752,5 @@
             ]
         }
     ],
-    "content_revision": "6c4b7edc4a2f"
+    "content_revision": "a63bafad3667"
 }
