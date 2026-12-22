@@ -1,5 +1,5 @@
 **LORE NOTE:**
-The exact sound Apex Records wanted: safe, sterile, and perfectly calibrated for a televangelist broadcast. This was the studio's cynical attempt to cash in on the "religious pop" trend. The guitar solo is painfully restrained, engineered specifically not to offend anyone. The entire project was scrapped in a panic by executives after the massive controversy surrounding Cydele's "Worship" video dropped on MTV the very next day.
+The exact sound Apex Records wanted: safe, sterile, and perfectly calibrated for a televangelist broadcast. This was the studio's cynical attempt to cash in on the "religious pop" trend. The guitar solo is painfully restrained, engineered specifically not to offend anyone. The entire project was scrapped in a panic by executives after the massive controversy surrounding Cydele's "Worship" broadcast clip dropped on national music television the very next day. Never released on the original 10-track 1989 pressing of *Neon Hearts*, this locked studio demo remained unheard for a decade until Holly O'Connell personally approved it for the 1999 10th-Anniversary Engine Room Records reissue—after Cassidy won the 1996 lottery and the family went into business for themselves.
 
 **LYRICS:**
 

@@ -1,5 +1,5 @@
 **LORE NOTE:**
-Ryan's malicious compliance caught on tape. Forced to record a manufactured "synth-gospel" pop track against the band's wishes, Ryan played the label's game right up until the bridge. Then, he unleashed the "devil's music," violently shoving a blistering, unholy rock solo into the middle of their squeaky-clean religious hit. It gave the horrified executives a second massive reason to pull the plug the second the Cydele controversy hit MTV.
+Ryan's malicious compliance caught on tape. Forced to record a manufactured "synth-gospel" pop track against the band's wishes, Ryan played the label's game right up until the bridge. Then, he unleashed the "devil's music," violently shoving a blistering, unholy rock solo into the middle of their squeaky-clean religious hit. It gave the horrified executives a second massive reason to pull the plug the second the Cydele controversy hit national music television. Like the Corporate Demo, this tape was never released in 1989—first appearing ten years later on Holly O'Connell's approved 1999 10th-Anniversary Engine Room Records reissue of *Neon Hearts* after Cassidy's 1996 lottery win enabled the family to go into business for themselves.
 
 **LYRICS:**
 

@@ -12,33 +12,33 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "77 KB",
+        "epub": "93 KB",
         "pdf": "5.3 MB",
-        "text_epub": "77 KB",
+        "text_epub": "93 KB",
         "text_pdf": "5.3 MB",
-        "package_7z": "60 KB",
-        "epub_bytes": 79014,
-        "pdf_bytes": 5510845,
-        "text_epub_bytes": 79016,
-        "text_pdf_bytes": 5510845,
-        "package_7z_bytes": 61371
+        "package_7z": "72 KB",
+        "epub_bytes": 95420,
+        "pdf_bytes": 5554283,
+        "text_epub_bytes": 95421,
+        "text_pdf_bytes": 5554275,
+        "package_7z_bytes": 73982
     },
     "illustration_count": 0,
     "word_stats": {
-        "story_word_count": 30410,
+        "story_word_count": 36248,
         "lore_word_count": 138,
-        "combined_word_count": 30548,
-        "story_page_count": 111,
-        "combined_page_count": 111,
-        "reading_hours": 2,
-        "reading_minutes": 122,
-        "novel_equivalent": 0.3,
+        "combined_word_count": 36386,
+        "story_page_count": 132,
+        "combined_page_count": 132,
+        "reading_hours": 2.4,
+        "reading_minutes": 145,
+        "novel_equivalent": 0.4,
         "scale_category": "Novella",
         "scale_badge": "Novella",
         "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
-        "era_count": 3,
-        "chapter_count": 11,
-        "part_count": 15,
+        "era_count": 4,
+        "chapter_count": 12,
+        "part_count": 16,
         "illustration_count": 0,
         "story_arc_count": 0
     },
@@ -317,7 +317,37 @@
             "illustration_count": 0,
             "word_count": 0,
             "chapters": []
+        },
+        {
+            "era_num": 4,
+            "era_title": "The Floorboards",
+            "era_url": "/raggiesoft-books/books/quantum-directive-2-kelly/the-floorboards",
+            "illustration_count": 0,
+            "word_count": 5838,
+            "chapters": [
+                {
+                    "chap_num": 1,
+                    "chap_title": "Two-Point White Font",
+                    "chap_url": "/raggiesoft-books/books/quantum-directive-2-kelly/the-floorboards/two-point-white-font",
+                    "illustration_count": 0,
+                    "word_count": 5838,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Read Aloud & The OpenScribe Ghost",
+                            "file_path": "e004/c001/p001.md",
+                            "url": "/quantum-directive-2-kelly/the-floorboards/two-point-white-font/read-aloud-the-openscribe-ghost",
+                            "word_count": 5838,
+                            "reading_minutes": 24,
+                            "date": "2026-12-03",
+                            "start_time": "06:30",
+                            "location": "Capitol Hill, Seattle & Building Four, Quantum Campus, Redmond, WA",
+                            "excerpt": "Cold December rain ticked steadily against the triple-paned bedroom glass above Capitol Hill, soft and gray in the pre-dawn dark before the streetlamps flickered off. Under the heavy flannel duvet of their\u2026"
+                        }
+                    ]
+                }
+            ]
         }
     ],
-    "content_revision": "6c62d95f52d5"
+    "content_revision": "500fe98a4445"
 }

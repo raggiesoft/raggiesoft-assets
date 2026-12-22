@@ -567,7 +567,7 @@ Goodnight...
 ***
 
 **LORE NOTE:**
-The exact sound Apex Records wanted: safe, sterile, and perfectly calibrated for a televangelist broadcast. This was the studio's cynical attempt to cash in on the "religious pop" trend. The guitar solo is painfully restrained, engineered specifically not to offend anyone. The entire project was scrapped in a panic by executives after the massive controversy surrounding Cydele's "Worship" video dropped on MTV the very next day.
+The exact sound Apex Records wanted: safe, sterile, and perfectly calibrated for a televangelist broadcast. This was the studio's cynical attempt to cash in on the "religious pop" trend. The guitar solo is painfully restrained, engineered specifically not to offend anyone. The entire project was scrapped in a panic by executives after the massive controversy surrounding Cydele's "Worship" broadcast clip dropped on national music television the very next day. Never released on the original 10-track 1989 pressing of *Neon Hearts*, this locked studio demo remained unheard for a decade until Holly O'Connell personally approved it for the 1999 10th-Anniversary Engine Room Records reissue—after Cassidy won the 1996 lottery and the family went into business for themselves.
 
 **LYRICS:**
 
@@ -637,7 +637,7 @@ Hear The Call!
 ***
 
 **LORE NOTE:**
-Ryan's malicious compliance caught on tape. Forced to record a manufactured "synth-gospel" pop track against the band's wishes, Ryan played the label's game right up until the bridge. Then, he unleashed the "devil's music," violently shoving a blistering, unholy rock solo into the middle of their squeaky-clean religious hit. It gave the horrified executives a second massive reason to pull the plug the second the Cydele controversy hit MTV.
+Ryan's malicious compliance caught on tape. Forced to record a manufactured "synth-gospel" pop track against the band's wishes, Ryan played the label's game right up until the bridge. Then, he unleashed the "devil's music," violently shoving a blistering, unholy rock solo into the middle of their squeaky-clean religious hit. It gave the horrified executives a second massive reason to pull the plug the second the Cydele controversy hit national music television. Like the Corporate Demo, this tape was never released in 1989—first appearing ten years later on Holly O'Connell's approved 1999 10th-Anniversary Engine Room Records reissue of *Neon Hearts* after Cassidy's 1996 lottery win enabled the family to go into business for themselves.
 
 **LYRICS:**
 
