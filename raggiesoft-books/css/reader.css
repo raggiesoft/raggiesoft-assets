@@ -56,7 +56,7 @@
  * whichever is larger: `1rem` on normal desktop screens, or the physical iOS
  * notch / Dynamic Island height plus `0.75rem` breathing room on phones. */
 .reader-page {
-    max-width: 800px;
+    max-width: var(--rs-reading-max-width, 800px);
     margin: 0 auto;
     padding-top: max(1rem, calc(env(safe-area-inset-top, 0px) + 0.75rem));
     padding-right: max(1rem, env(safe-area-inset-right, 0px));
@@ -64,11 +64,23 @@
     padding-left: max(1rem, env(safe-area-inset-left, 0px));
 }
 
-/* Modern CSS Parent Selector `:has(.landing-shell)`:
- * Widens `.reader-page` to `920px` ONLY when it contains a Series Overview page,
- * giving the 2:3 book cover and synopsis comfortable side-by-side room. */
-.reader-page:has(.landing-shell) {
-    max-width: 920px;
+/* Multi-Column Views & Story Crossroads Surfaces Break Free of Prose Reading Margins:
+ * Novel chapters honor `--rs-reading-max-width` (`800px` default for 60–75 char lines),
+ * while multi-column Story Maps, Crossroads TOCs, Series Overviews, and Illustration
+ * Galleries automatically expand to comfortable multi-card widths (still honoring `100%`
+ * if the reader explicitly selected Full Width in Settings). */
+.reader-page:has(.landing-shell),
+.reader-page:has(.illustrations-toc-wrapper) {
+    max-width: max(1120px, var(--rs-reading-max-width, 800px));
+}
+
+.reader-page:has(.rs-crossroads-toc-page),
+.reader-page:has(#rs-toc-crossroads) {
+    max-width: max(1260px, var(--rs-reading-max-width, 800px));
+}
+
+.reader-page:has(.rs-story-map-page) {
+    max-width: max(1400px, var(--rs-reading-max-width, 800px));
 }
 
 /* Preserve `.rs-btn` and `.rs-btn-primary` foreground contrast when rendered inside `<article class="story-content">`
@@ -569,6 +581,7 @@ dialog::backdrop {
 
 #stardust-reading-pane {
     background: var(--rs-bg) !important;
+    overflow-x: clip;
 }
 
 /* ==========================================================================
@@ -1411,12 +1424,30 @@ dialog::backdrop {
  * whenever a keyboard user `Tab`s onto the "Choose Path" button inside it!
  * ============================================================================ */
 .rs-crossroads-section {
+    container-type: inline-size;
     margin-block-start: 3rem;
     padding: 1.85rem 1.65rem;
     border-radius: 14px;
     border: 2px solid var(--rs-primary);
     background: var(--rs-surface);
     box-shadow: 0 8px 28px rgba(0, 0, 0, 0.09);
+    box-sizing: border-box;
+}
+
+/* In Continuous-Scroll chapter reading (`800px` default prose measure), let the end-of-scene
+ * `#rs-story-crossroads` decision deck expand smoothly across the available reading pane
+ * so 3-way and 4-way Signpost cards never cram into narrow ~215px columns! */
+@media (min-width: 992px) {
+    html[data-reading-flow="scroll"] #stardust-reading-pane[data-file-path]:not([data-file-path=""]) #rs-story-crossroads.rs-crossroads-section {
+        width: min(1240px, calc(100vw - 365px));
+        max-width: none;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    html[data-reading-flow="scroll"][data-sidebar-collapsed="true"] #stardust-reading-pane[data-file-path]:not([data-file-path=""]) #rs-story-crossroads.rs-crossroads-section {
+        width: min(1240px, calc(100vw - 3.5rem));
+    }
 }
 .rs-crossroads-header {
     margin-block-end: 1.4rem;
@@ -1446,9 +1477,15 @@ dialog::backdrop {
 }
 .rs-crossroads-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
     gap: 1.15rem;
     align-items: stretch;
+}
+/* Keep 4-option Crossroads in a balanced 2x2 grid so every card stays generous and readable with zero orphan card on row 2 */
+@container (min-width: 640px) {
+    .rs-crossroads-grid:has(> :nth-child(4):last-child) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 .rs-crossroads-card {
     display: flex;
@@ -2659,8 +2696,9 @@ html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:no
     padding-bottom: max(0.45rem, env(safe-area-inset-bottom, 0px)) !important;
 }
 
-/* Expand `.reader-page` smoothly on wide screens when 2-page open-book spread is active */
-html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) > .reader-page.is-spread-two {
+/* Expand `.reader-page` smoothly on wide screens when 2-page open-book spread OR a dedicated Story Crossroads decision spread is active */
+html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) > .reader-page.is-spread-two,
+html:not([data-reading-flow="scroll"]) #stardust-reading-pane[data-file-path]:not([data-file-path=""]) > .reader-page:has(.rs-paged-viewport.is-crossroads-spread) {
     max-width: min(1460px, 96vw) !important;
 }
 
@@ -2741,7 +2779,7 @@ html:not([data-reading-flow="scroll"]) .rs-crossroads-spread-stage {
 html:not([data-reading-flow="scroll"]) .rs-crossroads-spread-stage > .rs-crossroads-section {
     margin: auto;
     width: 100%;
-    max-width: 1180px;
+    max-width: 1260px;
     padding: 1.3rem 1.45rem;
     box-sizing: border-box;
 }

@@ -1530,16 +1530,19 @@ function initOceanViewReader() {
     }
 
     function applyWidth(width, persist = true) {
-        currentWidth = width || 'default';
-        if (readerPage) {
-            if (currentWidth === 'wide') {
-                readerPage.style.maxWidth = '1200px';
-            } else if (currentWidth === 'full') {
-                readerPage.style.maxWidth = '100%';
-            } else {
-                readerPage.style.maxWidth = '800px';
-            }
-        }
+        currentWidth = (width === 'wide' || width === 'full') ? width : 'default';
+        const resolvedMaxWidth = (currentWidth === 'wide')
+            ? '1200px'
+            : ((currentWidth === 'full') ? '100%' : '800px');
+        // Drive prose reading measure through `--rs-reading-max-width` on `<html>` rather than
+        // writing an inline `style="max-width: 800px"` onto `.reader-page`—so multi-column
+        // Story Crossroads surfaces (`/story-map`, Crossroads TOCs, Series Overviews, and
+        // end-of-chapter Signpost spreads) are never squeezed into narrow prose margins!
+        document.documentElement.style.setProperty('--rs-reading-max-width', resolvedMaxWidth);
+        document.documentElement.setAttribute('data-reading-width', currentWidth);
+        document.querySelectorAll('.reader-page').forEach((el) => {
+            el.style.removeProperty('max-width');
+        });
         if (widthSelect) widthSelect.value = currentWidth;
         if (persist) saveSettings();
         if (typeof window.rsSchedulePaginationRecalc === 'function') window.rsSchedulePaginationRecalc(true);
