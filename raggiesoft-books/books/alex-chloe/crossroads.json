@@ -1,4 +1,17 @@
 {
+    "default_path": {
+        "label": "Original Storyline",
+        "description": "Follow the complete story route as Beyond Words was originally written before Story Crossroads branches were added.",
+        "choices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+            "townships-retirement-2030": "memphremagog-homestead-mainline"
+        }
+    },
     "crossroads": [
         {
             "id": "senior-college-fork-2002",

@@ -6904,13 +6904,30 @@ if (!window.oceanViewReaderInitialized) {
                 } catch (err) {}
 
                 /* `'reset'` clears either one Crossroads decision (`delete choicesMap[cxId]`)
-                 * or all decisions in the novel; otherwise merge any ancestor `data-story-required-choices`
-                 * (used when jumping directly into a nested branch from `/<book>/story-map`) and save `choicesMap[cxId] = pathId`. */
+                 * or all decisions in the novel; `'default'` replaces `choicesMap` completely with the
+                 * Original Storyline (`data-story-required-choices`); otherwise merge any ancestor
+                 * `data-story-required-choices` (used when jumping directly into a nested sub-branch
+                 * from `/<book>/story-map`) and save `choicesMap[cxId] = pathId`. */
                 if (pathId === 'reset' || pathId === '') {
                     if (cxId && Object.prototype.hasOwnProperty.call(choicesMap, cxId)) {
                         delete choicesMap[cxId];
                     } else {
                         choicesMap = {};
+                    }
+                } else if (pathId === 'default') {
+                    choicesMap = {};
+                    const defChoicesAttr = pathTrigger.getAttribute('data-story-required-choices');
+                    if (defChoicesAttr) {
+                        try {
+                            const parsedDef = JSON.parse(defChoicesAttr);
+                            if (parsedDef && typeof parsedDef === 'object') {
+                                Object.keys(parsedDef).forEach((dk) => {
+                                    if (typeof parsedDef[dk] === 'string' && parsedDef[dk] !== '') {
+                                        choicesMap[dk] = parsedDef[dk];
+                                    }
+                                });
+                            }
+                        } catch (defErr) {}
                     }
                 } else {
                     const reqChoicesAttr = pathTrigger.getAttribute('data-story-required-choices');

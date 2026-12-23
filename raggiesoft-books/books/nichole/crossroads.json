@@ -1,4 +1,15 @@
 {
+    "default_path": {
+        "label": "Original Storyline",
+        "description": "Follow the complete story route as Nichole was originally written before Story Crossroads branches were added.",
+        "choices": {
+            "shenandoah-farm-sanctuary-2003": "pack-for-tidewater-and-vermont-mainline",
+            "vdu-tidewater-homefront-2003": "head-north-to-vermont-mainline",
+            "route-18-diner-aunt-carol-2003": "decline-condo-call-uncle-mark-mainline",
+            "portsmouth-fortress-vs-foundry-2004": "sign-foundry-lofts-lease-mainline",
+            "magnapad-voice-revolution-2010": "keep-boutique-manual-studio-mainline"
+        }
+    },
     "crossroads": [
         {
             "id": "shenandoah-farm-sanctuary-2003",

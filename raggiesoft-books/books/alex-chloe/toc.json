@@ -22,12 +22,12 @@
         "pdf": "43.7 MB",
         "text_epub": "899 KB",
         "text_pdf": "2.2 MB",
-        "package_7z": "600 KB",
+        "package_7z": "601 KB",
         "epub_bytes": 39729393,
         "pdf_bytes": 45787980,
         "text_epub_bytes": 920646,
         "text_pdf_bytes": 2328896,
-        "package_7z_bytes": 614475
+        "package_7z_bytes": 615097
     },
     "illustration_count": 102,
     "word_stats": {
@@ -4261,12 +4261,14 @@
     "crossroads": [
         {
             "id": "senior-college-fork-2002",
+            "signpost_num": 1,
             "trigger_part": "e006/c003/p001.md",
             "trigger_url": "/alex-chloe/seniors-rule-the-school/the-fork-in-the-road/the-what-s-next-meeting",
             "kicker": "Story Crossroads \u2022 Sunday, October 27, 2002, 7:10 PM \u2014 Lisa Court, Virginia Beach (4-Way Crossroads)",
             "title": "The 'What's Next?' Meeting: Stay Together at CCHR, Enroll Together at VDU, Split Tidewater Commutes, or Try Two Coasts?",
             "prompt": "All four parents have just laid out a two-step college plan sending Chlo\u00e9 three thousand miles west to Northwest Pacific University in Seattle while Alex starts at the Community College of Hampton Roads alone. Chlo\u00e9 knows Alex better than anyone outside his family\u2014she sees how devastated he would be, and between CCHR ten minutes away, Virginia Dominion University's local commuter freshman exemption on Lisa Court, and cousin Megan ready to move into the spare bedroom, there are four real roads ahead.",
             "required_choices": [],
+            "fallback_choices": [],
             "options": [
                 {
                     "id": "chloe-stays-at-cchr-together",
@@ -4278,6 +4280,10 @@
                     "required_choices": {
                         "senior-college-fork-2002": "chloe-stays-at-cchr-together"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+                    },
+                    "is_default_path": false,
                     "part_count": 4,
                     "word_count": 5903,
                     "reading_minutes": 24,
@@ -4293,6 +4299,10 @@
                     "required_choices": {
                         "senior-college-fork-2002": "both-enroll-at-vdu-together"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "both-enroll-at-vdu-together"
+                    },
+                    "is_default_path": false,
                     "part_count": 4,
                     "word_count": 6142,
                     "reading_minutes": 25,
@@ -4308,6 +4318,10 @@
                     "required_choices": {
                         "senior-college-fork-2002": "virginia-dominion-trio"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "virginia-dominion-trio"
+                    },
+                    "is_default_path": false,
                     "part_count": 4,
                     "word_count": 6342,
                     "reading_minutes": 26,
@@ -4323,6 +4337,10 @@
                     "required_choices": {
                         "senior-college-fork-2002": "two-coast-plan-mainline"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 7,
                     "word_count": 14272,
                     "reading_minutes": 58,
@@ -4332,12 +4350,16 @@
         },
         {
             "id": "sarah-library-lifeline-2003",
+            "signpost_num": 2,
             "trigger_part": "e008/c001/p002.md",
             "trigger_url": "/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-2-how-i-met-her-mother-a-lifeline-offered",
             "kicker": "Story Crossroads \u2022 Wednesday, September 10, 2003, 2:15 PM \u2014 CCHR Library Study Carrel, Virginia Beach",
             "title": "Sarah's Lifeline in the Library: Stay & Spend CCHR Days With Sarah, or Walk Back Out to Vera?",
             "prompt": "Inside a quiet CCHR library carrel, Megan's childhood best friend Sarah Jenkins has just asked Alex if everything is really okay\u2014hearing his honest 'No' and offering a warm, zero-drama friend hug and safe harbor whenever he needs it. As Vera's check-in text buzzes in his pocket, Alex knows Sarah has cherished his bond with Megan since kindergarten and wholeheartedly respects his devotion to Chlo\u00e9.",
             "required_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline"
+            },
+            "fallback_choices": {
                 "senior-college-fork-2002": "two-coast-plan-mainline"
             },
             "options": [
@@ -4352,6 +4374,11 @@
                         "senior-college-fork-2002": "two-coast-plan-mainline",
                         "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
+                    },
+                    "is_default_path": false,
                     "part_count": 6,
                     "word_count": 8155,
                     "reading_minutes": 33,
@@ -4368,6 +4395,11 @@
                         "senior-college-fork-2002": "two-coast-plan-mainline",
                         "sarah-library-lifeline-2003": "walk-back-to-vera-mainline"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 1,
                     "word_count": 548,
                     "reading_minutes": 3,
@@ -4377,12 +4409,17 @@
         },
         {
             "id": "portsmouth-overnight-2003",
+            "signpost_num": 3,
             "trigger_part": "e008/c001/p003.md",
             "trigger_url": "/alex-chloe/separate-coast-separate-lives/a-community-college-beginning/part-3-the-presentation-and-the-friday-invitation",
             "kicker": "Story Crossroads \u2022 Friday, September 19, 2003, 4:30 PM \u2014 CCHR Virginia Beach & Lisa Court",
             "title": "Vera's Empty-Apartment Invitation: Does Sarah Tip Off Megan Before 6:15 PM, or Stay Quiet?",
             "prompt": "With Chlo\u00e9 three thousand miles away in Lynnwood, older classmate Vera Kowalski has just invited eighteen-year-old Alex to pack an overnight bag for a weekend alone at her Portsmouth apartment. Across the CCHR courtyard, Megan's childhood best friend Sarah Jenkins holds her flip phone open over Megan's VDU number after seeing the quiet dread in Alex's eyes.",
             "required_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline"
+            },
+            "fallback_choices": {
                 "senior-college-fork-2002": "two-coast-plan-mainline",
                 "sarah-library-lifeline-2003": "walk-back-to-vera-mainline"
             },
@@ -4399,6 +4436,12 @@
                         "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                         "portsmouth-overnight-2003": "megan-intercepts-vera"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "megan-intercepts-vera"
+                    },
+                    "is_default_path": false,
                     "part_count": 5,
                     "word_count": 6625,
                     "reading_minutes": 27,
@@ -4416,6 +4459,12 @@
                         "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 6,
                     "word_count": 20199,
                     "reading_minutes": 81,
@@ -4425,12 +4474,18 @@
         },
         {
             "id": "vdu-second-opinion-sarah-2003",
+            "signpost_num": 4,
             "trigger_part": "e008/c004/p003.md",
             "trigger_url": "/alex-chloe/separate-coast-separate-lives/the-vdu-open-house/part-3-the-residential-tour-the-second-call-to-lynnwood",
             "kicker": "Story Crossroads \u2022 Saturday, October 25, 2003, 8:20 PM \u2014 Dominion Village Apartment (VDU), Norfolk",
             "title": "A Trusted Second Opinion in the Dorm: Call Sarah Up From Virginia Beach, or Keep Tonight Just the Two Cousins?",
             "prompt": "Because Dominion Village is a single-occupancy on-campus VDU dorm, Alex cannot move in with Megan now\u2014and VDU allows only one registered overnight guest, with daily visiting hours from 10:00 AM to 11:59 PM and mandatory resident escort from the front lobby desk around to the first-floor residential entrance. Before Sunday morning's heart-to-heart about leaving Vera, Megan weighs whether to call her lifelong best friend Sarah Jenkins at her parents' house in Virginia Beach to drive up before 11:59 PM sign-out and return at 10:00 AM Sunday with bagels as a trusted CCHR second opinion.",
             "required_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            },
+            "fallback_choices": {
                 "senior-college-fork-2002": "two-coast-plan-mainline",
                 "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                 "portsmouth-overnight-2003": "portsmouth-trap-mainline"
@@ -4449,6 +4504,13 @@
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 2877,
                     "reading_minutes": 12,
@@ -4467,6 +4529,13 @@
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 8,
                     "word_count": 18212,
                     "reading_minutes": 73,
@@ -4476,12 +4545,19 @@
         },
         {
             "id": "vdu-sunday-lifeline-decision-2003",
+            "signpost_num": 5,
             "trigger_part": "paths/invite-sarah-vdu-second-opinion/e008/c004/p004.md",
             "trigger_url": "/alex-chloe/paths/invite-sarah-vdu-second-opinion/separate-coast-trusted-second-opinion/the-vdu-open-house-a-trusted-second-opinion/part-4-visitor-curfew-sunday-bagels-plain-spoken-rules",
             "kicker": "Story Crossroads \u2022 Sunday, October 26, 2003, 11:35 AM \u2014 Dominion Village Dining Table (VDU), Norfolk (3-Way Crossroads)",
             "title": "Plain Spoken Rules Around Megan's Table: How Does Alex Answer Megan & Sarah's Apartment Plan and Safe-Harbor Offer?",
             "prompt": "Over Sunday bagels and a speakerphone call to Lynnwood, literal-minded Alex has just learned two truths at once: Megan and Sarah's plan to stand beside him at CCHR tomorrow and welcome him into the ground-floor off-campus apartment they are leasing together after Megan's December graduation, and the standing permission he never knew he had from Chlo\u00e9, Megan, and Sarah to share a safe, affectionate, platonic sexual relationship with Sarah while Chlo\u00e9 is at NPU.",
             "required_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
+            },
+            "fallback_choices": {
                 "senior-college-fork-2002": "two-coast-plan-mainline",
                 "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
                 "portsmouth-overnight-2003": "portsmouth-trap-mainline",
@@ -4502,6 +4578,14 @@
                         "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
                         "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                        "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
+                    },
+                    "is_default_path": false,
                     "part_count": 5,
                     "word_count": 6339,
                     "reading_minutes": 26,
@@ -4521,6 +4605,14 @@
                         "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
                         "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                        "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
+                    },
+                    "is_default_path": false,
                     "part_count": 5,
                     "word_count": 4071,
                     "reading_minutes": 17,
@@ -4540,6 +4632,14 @@
                         "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
                         "vdu-sunday-lifeline-decision-2003": "vdu-freeze-return-to-vera"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                        "vdu-sunday-lifeline-decision-2003": "vdu-freeze-return-to-vera"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 647,
                     "reading_minutes": 3,
@@ -4549,12 +4649,23 @@
         },
         {
             "id": "thanksgiving-lynnwood-2003",
+            "signpost_num": 6,
             "trigger_part": "e008/c007/p001.md",
             "trigger_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-1-two-bags-of-fluids-an-urgent-call-home-a-healing-nap",
             "kicker": "Story Crossroads \u2022 Wednesday, November 26, 2003, 4:30 PM PST \u2014 196th Street SW, Lynnwood, Washington",
             "title": "The Thanksgiving Eve Call Home: Stay West in Lynnwood & Keep NPU, or Fly Home to Lisa Court?",
             "prompt": "Hours after rescuing Alex from Kent, Chlo\u00e9 dials Lisa Court and Norfolk on speakerphone and emails over a screenshot of her laptop portal\u2014revealing she has already registered to transfer back to CCHR in Virginia Beach for Spring 2004. Looking from Chlo\u00e9's NPU linguistics textbooks to the newest webcam snapshot from Megan's desk in Norfolk just two weeks before her December VDU graduation, Alex realizes there are two ways to keep their family together forever.",
-            "required_choices": [],
+            "required_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            },
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
+            },
             "options": [
                 {
                     "id": "stay-west-lynnwood-2004",
@@ -4564,8 +4675,19 @@
                     "entry_part": "paths/stay-west-lynnwood-2004/e009/c001/p001.md",
                     "entry_url": "/alex-chloe/paths/stay-west-lynnwood-2004/already-home-in-puget-sound/196th-street-sanctuary-long-distance-shield/thanksgiving-in-lynnwood-keeping-npu-long-distance-armor",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                        "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
+                    },
+                    "is_default_path": false,
                     "part_count": 3,
                     "word_count": 5508,
                     "reading_minutes": 23,
@@ -4579,8 +4701,19 @@
                     "entry_part": "e008/c007/p002.md",
                     "entry_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-2-a-quiet-thanksgiving",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                        "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 58,
                     "word_count": 122654,
                     "reading_minutes": 491,
@@ -4590,12 +4723,20 @@
         },
         {
             "id": "pinnacle-licensing-2028",
+            "signpost_num": 7,
             "trigger_part": "e017/c006/p002.md",
             "trigger_url": "/alex-chloe/a-dream-built/from-the-ground-up/part-2-the-inquiry-from-pinnacle",
             "kicker": "Story Crossroads \u2022 Wednesday, July 19, 2028, 9:30 AM PDT \u2014 Echo Bridge Founders' Office, Lynnwood",
             "title": "Answering Pinnacle Health Assurance: Slam the Door Forever or Demand a Public DME Reform Charter?",
             "prompt": "Richard Sterling, Vice President of Procurement at Pinnacle Health Assurance\u2014the very insurer that once called Alex's standing wheelchair 'not medically necessary'\u2014wants an enterprise license for Echo Bridge Axon. With cool heads around Megan's desk, how do the four founders wield their hard-won leverage?",
             "required_choices": [],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
+            },
             "options": [
                 {
                     "id": "pinnacle-reform-mandate",
@@ -4607,6 +4748,15 @@
                     "required_choices": {
                         "pinnacle-licensing-2028": "pinnacle-reform-mandate"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                        "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                        "pinnacle-licensing-2028": "pinnacle-reform-mandate"
+                    },
+                    "is_default_path": false,
                     "part_count": 2,
                     "word_count": 2884,
                     "reading_minutes": 12,
@@ -4622,6 +4772,15 @@
                     "required_choices": {
                         "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                        "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                        "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 3,
                     "word_count": 3305,
                     "reading_minutes": 14,
@@ -4631,12 +4790,21 @@
         },
         {
             "id": "townships-retirement-2030",
+            "signpost_num": 8,
             "trigger_part": "e018/c001/p001.md",
             "trigger_url": "/alex-chloe/the-long-quiet/a-future-in-the-townships/part-1-a-quiet-question",
             "kicker": "Story Crossroads \u2022 Late Summer 2030 \u2014 Leclerc Farmhouse Back Porch, Stanstead, Qu\u00e9bec",
             "title": "After Alex's Qu\u00e9b\u00e9cois Declaration: Settle Full-Time on Lake Memphremagog or Bridge Both Coasts?",
             "prompt": "Forty-five-year-old Alex has just stunned Chlo\u00e9, Megan, and Sarah by switching Echo Bridge Axon into effortless, lifelong Qu\u00e9b\u00e9cois French and asking to build their next chapter together in the Eastern Townships. As they map out the decades ahead with Lily in Lynnwood and Mathieu and Isabelle in Stanstead, how do the four of them shape their sanctuary?",
             "required_choices": [],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
+            },
             "options": [
                 {
                     "id": "memphremagog-homestead-mainline",
@@ -4648,6 +4816,16 @@
                     "required_choices": {
                         "townships-retirement-2030": "memphremagog-homestead-mainline"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                        "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                        "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+                        "townships-retirement-2030": "memphremagog-homestead-mainline"
+                    },
+                    "is_default_path": true,
                     "part_count": 3,
                     "word_count": 3828,
                     "reading_minutes": 16,
@@ -4663,6 +4841,16 @@
                     "required_choices": {
                         "townships-retirement-2030": "cascadia-townships-bridge"
                     },
+                    "fallback_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                        "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                        "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                        "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+                        "townships-retirement-2030": "cascadia-townships-bridge"
+                    },
+                    "is_default_path": false,
                     "part_count": 1,
                     "word_count": 1747,
                     "reading_minutes": 7,
@@ -4671,6 +4859,19 @@
             ]
         }
     ],
+    "default_path": {
+        "label": "Original Storyline",
+        "description": "Follow the complete story route as Beyond Words was originally written before Story Crossroads branches were added.",
+        "choices": {
+            "senior-college-fork-2002": "two-coast-plan-mainline",
+            "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+            "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+            "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+            "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+            "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+            "townships-retirement-2030": "memphremagog-homestead-mainline"
+        }
+    },
     "root_segment_id": "__root__",
     "segments": {
         "__root__": {
@@ -6633,7 +6834,11 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+            },
+            "is_default_path": false
         },
         "both-enroll-at-vdu-together": {
             "id": "both-enroll-at-vdu-together",
@@ -7562,7 +7767,11 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "both-enroll-at-vdu-together"
+            },
+            "is_default_path": false
         },
         "virginia-dominion-trio": {
             "id": "virginia-dominion-trio",
@@ -8491,7 +8700,11 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "virginia-dominion-trio"
+            },
+            "is_default_path": false
         },
         "two-coast-plan-mainline": {
             "id": "two-coast-plan-mainline",
@@ -8778,7 +8991,11 @@
                         "senior-college-fork-2002": "two-coast-plan-mainline"
                     }
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline"
+            },
+            "is_default_path": true
         },
         "accept-sarah-cchr-anchor": {
             "id": "accept-sarah-cchr-anchor",
@@ -9940,7 +10157,12 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
+            },
+            "is_default_path": false
         },
         "walk-back-to-vera-mainline": {
             "id": "walk-back-to-vera-mainline",
@@ -10004,7 +10226,12 @@
                         "sarah-library-lifeline-2003": "walk-back-to-vera-mainline"
                     }
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline"
+            },
+            "is_default_path": true
         },
         "megan-intercepts-vera": {
             "id": "megan-intercepts-vera",
@@ -11155,7 +11382,13 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "megan-intercepts-vera"
+            },
+            "is_default_path": false
         },
         "portsmouth-trap-mainline": {
             "id": "portsmouth-trap-mainline",
@@ -11352,7 +11585,13 @@
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                     }
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            },
+            "is_default_path": true
         },
         "invite-sarah-vdu-second-opinion": {
             "id": "invite-sarah-vdu-second-opinion",
@@ -11437,7 +11676,14 @@
                         "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
                     }
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
+            },
+            "is_default_path": false
         },
         "vdu-escape-sarah-safe-harbor": {
             "id": "vdu-escape-sarah-safe-harbor",
@@ -12614,7 +12860,15 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
+            },
+            "is_default_path": false
         },
         "vdu-escape-platonic-anchor": {
             "id": "vdu-escape-platonic-anchor",
@@ -13787,7 +14041,15 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
+            },
+            "is_default_path": false
         },
         "vdu-freeze-return-to-vera": {
             "id": "vdu-freeze-return-to-vera",
@@ -14032,7 +14294,15 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                "vdu-sunday-lifeline-decision-2003": "vdu-freeze-return-to-vera"
+            },
+            "is_default_path": false
         },
         "keep-weekend-cousins-only-mainline": {
             "id": "keep-weekend-cousins-only-mainline",
@@ -14264,7 +14534,14 @@
                         "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
                     }
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
+            },
+            "is_default_path": true
         },
         "stay-west-lynnwood-2004": {
             "id": "stay-west-lynnwood-2004",
@@ -14275,6 +14552,9 @@
             "entry_url": "/alex-chloe/paths/stay-west-lynnwood-2004/already-home-in-puget-sound/196th-street-sanctuary-long-distance-shield/thanksgiving-in-lynnwood-keeping-npu-long-distance-armor",
             "next_crossroads_id": "pinnacle-licensing-2028",
             "required_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                 "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
             },
             "part_count": 3,
@@ -14309,18 +14589,27 @@
                                     "location": "Lynnwood & Seattle, Washington",
                                     "excerpt": "Three firm knocks sounded against the apartment door on 196th Street Southwest at eleven o'clock on the Friday morning after Thanksgiving, and before Chlo\u00e9 even finished turning the deadbolt, the hallway filled\u2026",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                                     }
                                 }
                             ],
                             "path_id": "stay-west-lynnwood-2004",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                             }
                         }
                     ],
                     "path_id": "stay-west-lynnwood-2004",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                     }
                 },
@@ -14360,18 +14649,27 @@
                                     ],
                                     "image_count": 1,
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                                     }
                                 }
                             ],
                             "path_id": "stay-west-lynnwood-2004",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                             }
                         }
                     ],
                     "path_id": "stay-west-lynnwood-2004",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                     }
                 },
@@ -14402,18 +14700,27 @@
                                     "location": "Seattle, Lynnwood & Vancouver, British Columbia",
                                     "excerpt": "Sunlight poured through the diamond-patterned glass-and-steel lattice of the Seattle Central Library at one o'clock on Saturday afternoon, casting geometric ribbons of gold across the continuous, gently sloping\u2026",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                                     }
                                 }
                             ],
                             "path_id": "stay-west-lynnwood-2004",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                             }
                         }
                     ],
                     "path_id": "stay-west-lynnwood-2004",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                     }
                 },
@@ -15071,7 +15378,15 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
+            },
+            "is_default_path": false
         },
         "return-virginia-2004-mainline": {
             "id": "return-virginia-2004-mainline",
@@ -15082,6 +15397,9 @@
             "entry_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-2-a-quiet-thanksgiving",
             "next_crossroads_id": "pinnacle-licensing-2028",
             "required_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
             },
             "part_count": 58,
@@ -15116,12 +15434,18 @@
                                     "excerpt": "The first pale light of Thanksgiving morning 2003 filtered through the blinds of Chlo\u00e9 Mason\u2019s small one-bedroom Lynnwood apartment. Last evening's speakerphone call had ended in unanimous, tearful agreement\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -15145,6 +15469,9 @@
                                     "excerpt": "The days following Thanksgiving in Chlo\u00e9\u2019s Lynnwood apartment were a cocoon of quiet healing for Alex. Sunlight streamed into the small living room, illuminating dust motes dancing in the air. Alex had spent the\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -15161,12 +15488,18 @@
                                     "excerpt": "The whirlwind of remote coursework for Alex at the Community College of Hampton Roads (CCHR) and Chlo\u00e9\u2019s demanding quarter at Northwest Pacific University (NPU) was finally drawing to a close. The small Lynnwood\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -15190,6 +15523,9 @@
                                     "excerpt": "A cold, persistent rain, so quintessentially Pacific Northwest, fell on the evergreen trees outside Chlo\u00e9\u2019s Lynnwood apartment. Inside, a quiet, healing routine had taken hold. The weeks since Alex\u2019s rescue had\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -15206,12 +15542,18 @@
                                     "excerpt": "After the commencement ceremony, the entire family gathered at a large, round table at a nearby restaurant to celebrate Megan's incredible achievement. The mood was joyous and full of pride. Alex, seated between\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -15235,6 +15577,9 @@
                                     "excerpt": "The flight from Seattle to Norfolk for winter break had been Alex Miller\u2019s first, and having Chlo\u00e9 Mason and Megan Carter steadfastly by his side had made all the difference. The weeks spent in the quiet\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -15260,6 +15605,9 @@
                                     "image_count": 1,
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -15289,18 +15637,27 @@
                                     "image_count": 2,
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         }
                     ],
                     "path_id": "return-virginia-2004-mainline",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     }
                 },
@@ -15331,12 +15688,18 @@
                                     "excerpt": "The rest of the week was a happy, domestic blur of preparation. On Thursday, they made a trip to the CCHR bookstore, a place that had felt intimidating and lonely to Alex just a few months ago. This time, they\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -15360,12 +15723,18 @@
                                     "excerpt": "Vera Kowalski walked into her first English 101 class at the CCHR Portsmouth campus with a sense of triumphant ownership. The past month had been an exercise in frustration\u2014Alex had been distant, his parents\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -15389,6 +15758,9 @@
                                     "excerpt": "The week after the lawyer's letter arrived was a period of quiet, focused preparation. The initial shock and terror had been replaced by a cold, hard resolve. The six of them\u2014the Millers and the Masons\u2014were a\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -15405,6 +15777,9 @@
                                     "excerpt": "Vera had been back with Robyn in Virginia for several tense weeks, a period fraught with anxiety since Alex Miller\u2019s lawyers had first responded to her paternity claim by unequivocally stating Alex's infertility\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -15421,12 +15796,18 @@
                                     "excerpt": "The weekend after the Cease and Desist was confirmed, a new kind of energy filled the Miller house. The heavy, anxious weight of the legal battle was gone, replaced by a bright, purposeful sense of mission. It\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -15450,12 +15831,18 @@
                                     "excerpt": "The alarm clock in Alex Miller's room on Lisa Court beeped at 6:30 AM, heralding another bright weekday of their spring rhythm. Chlo\u00e9 stirred beside him in their queen-sized bed, a sleepy murmur escaping her\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -15479,6 +15866,9 @@
                                     "excerpt": "The next morning was a beautiful Saturday without a cloud in the sky. When Alex, Chlo\u00e9, Megan, and Sarah\u2014who had arrived at eight-thirty with warm bagels in her Vancouver Cascades knit toque\u2014walked into the\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -15495,12 +15885,18 @@
                                     "excerpt": "The apartment hunt on Saturday had been an exhilarating success, cementing the first half of their new four-person future. On Sunday afternoon, the Millers and Masons plus Megan and Sarah reconvened in the\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -15524,12 +15920,18 @@
                                     "excerpt": "The first week of March 2004 arrived, bringing with it CCHR's Spring Break. The four-signature lease on their ground-floor three-bedroom Buckner Boulevard apartment was signed, the April move-in date a tangible\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -15553,12 +15955,18 @@
                                     "excerpt": "The first week of April arrived on a wave of warm, sunny Virginia weather, matching the bright anticipation humming through all four young adults. Move-in weekend had finally arrived. After their last Friday\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -15591,6 +15999,9 @@
                                     "image_count": 1,
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -15607,18 +16018,27 @@
                                     "excerpt": "Slowly, the roaring in Alex's ears subsided, replaced by the gentle, steady anchor of Chlo\u00e9's voice. His breathing evened out. The rigid terror gripping his muscles began to loosen. He was back in the CCHR\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         }
                     ],
                     "path_id": "return-virginia-2004-mainline",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     }
                 },
@@ -16537,7 +16957,15 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
+            },
+            "is_default_path": true
         },
         "pinnacle-reform-mandate": {
             "id": "pinnacle-reform-mandate",
@@ -16691,7 +17119,16 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                "pinnacle-licensing-2028": "pinnacle-reform-mandate"
+            },
+            "is_default_path": false
         },
         "reject-pinnacle-outright-mainline": {
             "id": "reject-pinnacle-outright-mainline",
@@ -16823,7 +17260,16 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
+            },
+            "is_default_path": true
         },
         "cascadia-townships-bridge": {
             "id": "cascadia-townships-bridge",
@@ -16943,7 +17389,17 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+                "townships-retirement-2030": "cascadia-townships-bridge"
+            },
+            "is_default_path": false
         },
         "memphremagog-homestead-mainline": {
             "id": "memphremagog-homestead-mainline",
@@ -17054,7 +17510,17 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+                "townships-retirement-2030": "memphremagog-homestead-mainline"
+            },
+            "is_default_path": true
         }
     },
     "trunk_eras": [
@@ -19004,7 +19470,11 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "chloe-stays-at-cchr-together"
+            },
+            "is_default_path": false
         },
         "both-enroll-at-vdu-together": {
             "id": "both-enroll-at-vdu-together",
@@ -19933,7 +20403,11 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "both-enroll-at-vdu-together"
+            },
+            "is_default_path": false
         },
         "virginia-dominion-trio": {
             "id": "virginia-dominion-trio",
@@ -20862,7 +21336,11 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "virginia-dominion-trio"
+            },
+            "is_default_path": false
         },
         "two-coast-plan-mainline": {
             "id": "two-coast-plan-mainline",
@@ -21149,7 +21627,11 @@
                         "senior-college-fork-2002": "two-coast-plan-mainline"
                     }
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline"
+            },
+            "is_default_path": true
         },
         "accept-sarah-cchr-anchor": {
             "id": "accept-sarah-cchr-anchor",
@@ -22311,7 +22793,12 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "accept-sarah-cchr-anchor"
+            },
+            "is_default_path": false
         },
         "walk-back-to-vera-mainline": {
             "id": "walk-back-to-vera-mainline",
@@ -22375,7 +22862,12 @@
                         "sarah-library-lifeline-2003": "walk-back-to-vera-mainline"
                     }
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline"
+            },
+            "is_default_path": true
         },
         "megan-intercepts-vera": {
             "id": "megan-intercepts-vera",
@@ -23526,7 +24018,13 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "megan-intercepts-vera"
+            },
+            "is_default_path": false
         },
         "portsmouth-trap-mainline": {
             "id": "portsmouth-trap-mainline",
@@ -23723,7 +24221,13 @@
                         "portsmouth-overnight-2003": "portsmouth-trap-mainline"
                     }
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline"
+            },
+            "is_default_path": true
         },
         "invite-sarah-vdu-second-opinion": {
             "id": "invite-sarah-vdu-second-opinion",
@@ -23808,7 +24312,14 @@
                         "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
                     }
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion"
+            },
+            "is_default_path": false
         },
         "vdu-escape-sarah-safe-harbor": {
             "id": "vdu-escape-sarah-safe-harbor",
@@ -24985,7 +25496,15 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                "vdu-sunday-lifeline-decision-2003": "vdu-escape-sarah-safe-harbor"
+            },
+            "is_default_path": false
         },
         "vdu-escape-platonic-anchor": {
             "id": "vdu-escape-platonic-anchor",
@@ -26158,7 +26677,15 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                "vdu-sunday-lifeline-decision-2003": "vdu-escape-platonic-anchor"
+            },
+            "is_default_path": false
         },
         "vdu-freeze-return-to-vera": {
             "id": "vdu-freeze-return-to-vera",
@@ -26403,7 +26930,15 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "invite-sarah-vdu-second-opinion",
+                "vdu-sunday-lifeline-decision-2003": "vdu-freeze-return-to-vera"
+            },
+            "is_default_path": false
         },
         "keep-weekend-cousins-only-mainline": {
             "id": "keep-weekend-cousins-only-mainline",
@@ -26635,7 +27170,14 @@
                         "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
                     }
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline"
+            },
+            "is_default_path": true
         },
         "stay-west-lynnwood-2004": {
             "id": "stay-west-lynnwood-2004",
@@ -26646,6 +27188,9 @@
             "entry_url": "/alex-chloe/paths/stay-west-lynnwood-2004/already-home-in-puget-sound/196th-street-sanctuary-long-distance-shield/thanksgiving-in-lynnwood-keeping-npu-long-distance-armor",
             "next_crossroads_id": "pinnacle-licensing-2028",
             "required_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                 "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
             },
             "part_count": 3,
@@ -26680,18 +27225,27 @@
                                     "location": "Lynnwood & Seattle, Washington",
                                     "excerpt": "Three firm knocks sounded against the apartment door on 196th Street Southwest at eleven o'clock on the Friday morning after Thanksgiving, and before Chlo\u00e9 even finished turning the deadbolt, the hallway filled\u2026",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                                     }
                                 }
                             ],
                             "path_id": "stay-west-lynnwood-2004",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                             }
                         }
                     ],
                     "path_id": "stay-west-lynnwood-2004",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                     }
                 },
@@ -26731,18 +27285,27 @@
                                     ],
                                     "image_count": 1,
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                                     }
                                 }
                             ],
                             "path_id": "stay-west-lynnwood-2004",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                             }
                         }
                     ],
                     "path_id": "stay-west-lynnwood-2004",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                     }
                 },
@@ -26773,18 +27336,27 @@
                                     "location": "Seattle, Lynnwood & Vancouver, British Columbia",
                                     "excerpt": "Sunlight poured through the diamond-patterned glass-and-steel lattice of the Seattle Central Library at one o'clock on Saturday afternoon, casting geometric ribbons of gold across the continuous, gently sloping\u2026",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                                     }
                                 }
                             ],
                             "path_id": "stay-west-lynnwood-2004",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                             }
                         }
                     ],
                     "path_id": "stay-west-lynnwood-2004",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
                     }
                 },
@@ -27442,7 +28014,15 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "stay-west-lynnwood-2004"
+            },
+            "is_default_path": false
         },
         "return-virginia-2004-mainline": {
             "id": "return-virginia-2004-mainline",
@@ -27453,6 +28033,9 @@
             "entry_url": "/alex-chloe/separate-coast-separate-lives/a-new-plan/part-2-a-quiet-thanksgiving",
             "next_crossroads_id": "pinnacle-licensing-2028",
             "required_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
             },
             "part_count": 58,
@@ -27487,12 +28070,18 @@
                                     "excerpt": "The first pale light of Thanksgiving morning 2003 filtered through the blinds of Chlo\u00e9 Mason\u2019s small one-bedroom Lynnwood apartment. Last evening's speakerphone call had ended in unanimous, tearful agreement\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -27516,6 +28105,9 @@
                                     "excerpt": "The days following Thanksgiving in Chlo\u00e9\u2019s Lynnwood apartment were a cocoon of quiet healing for Alex. Sunlight streamed into the small living room, illuminating dust motes dancing in the air. Alex had spent the\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -27532,12 +28124,18 @@
                                     "excerpt": "The whirlwind of remote coursework for Alex at the Community College of Hampton Roads (CCHR) and Chlo\u00e9\u2019s demanding quarter at Northwest Pacific University (NPU) was finally drawing to a close. The small Lynnwood\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -27561,6 +28159,9 @@
                                     "excerpt": "A cold, persistent rain, so quintessentially Pacific Northwest, fell on the evergreen trees outside Chlo\u00e9\u2019s Lynnwood apartment. Inside, a quiet, healing routine had taken hold. The weeks since Alex\u2019s rescue had\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -27577,12 +28178,18 @@
                                     "excerpt": "After the commencement ceremony, the entire family gathered at a large, round table at a nearby restaurant to celebrate Megan's incredible achievement. The mood was joyous and full of pride. Alex, seated between\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -27606,6 +28213,9 @@
                                     "excerpt": "The flight from Seattle to Norfolk for winter break had been Alex Miller\u2019s first, and having Chlo\u00e9 Mason and Megan Carter steadfastly by his side had made all the difference. The weeks spent in the quiet\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -27631,6 +28241,9 @@
                                     "image_count": 1,
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -27660,18 +28273,27 @@
                                     "image_count": 2,
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         }
                     ],
                     "path_id": "return-virginia-2004-mainline",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     }
                 },
@@ -27702,12 +28324,18 @@
                                     "excerpt": "The rest of the week was a happy, domestic blur of preparation. On Thursday, they made a trip to the CCHR bookstore, a place that had felt intimidating and lonely to Alex just a few months ago. This time, they\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -27731,12 +28359,18 @@
                                     "excerpt": "Vera Kowalski walked into her first English 101 class at the CCHR Portsmouth campus with a sense of triumphant ownership. The past month had been an exercise in frustration\u2014Alex had been distant, his parents\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -27760,6 +28394,9 @@
                                     "excerpt": "The week after the lawyer's letter arrived was a period of quiet, focused preparation. The initial shock and terror had been replaced by a cold, hard resolve. The six of them\u2014the Millers and the Masons\u2014were a\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -27776,6 +28413,9 @@
                                     "excerpt": "Vera had been back with Robyn in Virginia for several tense weeks, a period fraught with anxiety since Alex Miller\u2019s lawyers had first responded to her paternity claim by unequivocally stating Alex's infertility\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -27792,12 +28432,18 @@
                                     "excerpt": "The weekend after the Cease and Desist was confirmed, a new kind of energy filled the Miller house. The heavy, anxious weight of the legal battle was gone, replaced by a bright, purposeful sense of mission. It\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -27821,12 +28467,18 @@
                                     "excerpt": "The alarm clock in Alex Miller's room on Lisa Court beeped at 6:30 AM, heralding another bright weekday of their spring rhythm. Chlo\u00e9 stirred beside him in their queen-sized bed, a sleepy murmur escaping her\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -27850,6 +28502,9 @@
                                     "excerpt": "The next morning was a beautiful Saturday without a cloud in the sky. When Alex, Chlo\u00e9, Megan, and Sarah\u2014who had arrived at eight-thirty with warm bagels in her Vancouver Cascades knit toque\u2014walked into the\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -27866,12 +28521,18 @@
                                     "excerpt": "The apartment hunt on Saturday had been an exhilarating success, cementing the first half of their new four-person future. On Sunday afternoon, the Millers and Masons plus Megan and Sarah reconvened in the\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -27895,12 +28556,18 @@
                                     "excerpt": "The first week of March 2004 arrived, bringing with it CCHR's Spring Break. The four-signature lease on their ground-floor three-bedroom Buckner Boulevard apartment was signed, the April move-in date a tangible\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -27924,12 +28591,18 @@
                                     "excerpt": "The first week of April arrived on a wave of warm, sunny Virginia weather, matching the bright anticipation humming through all four young adults. Move-in weekend had finally arrived. After their last Friday\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         },
@@ -27962,6 +28635,9 @@
                                     "image_count": 1,
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 },
@@ -27978,18 +28654,27 @@
                                     "excerpt": "Slowly, the roaring in Alex's ears subsided, replaced by the gentle, steady anchor of Chlo\u00e9's voice. His breathing evened out. The rigid terror gripping his muscles began to loosen. He was back in the CCHR\u2026",
                                     "path_id": "return-virginia-2004-mainline",
                                     "required_choices": {
+                                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                                     }
                                 }
                             ],
                             "path_id": "return-virginia-2004-mainline",
                             "required_choices": {
+                                "senior-college-fork-2002": "two-coast-plan-mainline",
+                                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                                 "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                             }
                         }
                     ],
                     "path_id": "return-virginia-2004-mainline",
                     "required_choices": {
+                        "senior-college-fork-2002": "two-coast-plan-mainline",
+                        "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                        "portsmouth-overnight-2003": "portsmouth-trap-mainline",
                         "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
                     }
                 },
@@ -28908,7 +29593,15 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline"
+            },
+            "is_default_path": true
         },
         "pinnacle-reform-mandate": {
             "id": "pinnacle-reform-mandate",
@@ -29062,7 +29755,16 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                "pinnacle-licensing-2028": "pinnacle-reform-mandate"
+            },
+            "is_default_path": false
         },
         "reject-pinnacle-outright-mainline": {
             "id": "reject-pinnacle-outright-mainline",
@@ -29194,7 +29896,16 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline"
+            },
+            "is_default_path": true
         },
         "cascadia-townships-bridge": {
             "id": "cascadia-townships-bridge",
@@ -29314,7 +30025,17 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+                "townships-retirement-2030": "cascadia-townships-bridge"
+            },
+            "is_default_path": false
         },
         "memphremagog-homestead-mainline": {
             "id": "memphremagog-homestead-mainline",
@@ -29425,8 +30146,18 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "fallback_choices": {
+                "senior-college-fork-2002": "two-coast-plan-mainline",
+                "sarah-library-lifeline-2003": "walk-back-to-vera-mainline",
+                "portsmouth-overnight-2003": "portsmouth-trap-mainline",
+                "vdu-second-opinion-sarah-2003": "keep-weekend-cousins-only-mainline",
+                "thanksgiving-lynnwood-2003": "return-virginia-2004-mainline",
+                "pinnacle-licensing-2028": "reject-pinnacle-outright-mainline",
+                "townships-retirement-2030": "memphremagog-homestead-mainline"
+            },
+            "is_default_path": true
         }
     },
-    "content_revision": "ab5ad570691e"
+    "content_revision": "55ca969d5611"
 }
