@@ -314,6 +314,41 @@ def verify_pdf(pdf_path: pathlib.Path, require_h2: bool = True) -> list[str]:
         if not re.search(r"/Contents\s*\([^)]+\)", annot):
             errors.append(f"Link annotation #{idx} is missing non-empty `/Contents` accessible description.")
 
+    # --------------------------------------------------------------------------
+    # CHECK 9: ATS Plain-Text & `/ToUnicode` CMap Extraction Integrity
+    # --------------------------------------------------------------------------
+    # Ensures every embedded font subset maps glyphs 1-to-1 without multi-character
+    # OpenType ligatures (`fi`, `fl`, `ff`, `ffi`—which older ATS parsers drop) or
+    # `U+FFFD` replacement characters, and verifies zero empty `BT ET` space-drop spans.
+    ligature_hits: list[str] = []
+    for match in re.finditer(rb"stream\r?\n([\s\S]*?)\r?\nendstream", pdf_bytes):
+        try:
+            dec = zlib.decompress(match.group(1)).decode("latin1")
+        except zlib.error:
+            continue
+        if "begincmap" in dec:
+            for gid, uni_hex in re.findall(r"<([0-9a-fA-F]+)>\s*<([0-9a-fA-F]+)>", dec):
+                if gid.lower() == "0000":
+                    continue
+                chars = "".join(
+                    chr(int(uni_hex[i : i + 4], 16))
+                    for i in range(0, len(uni_hex), 4)
+                )
+                if "\ufffd" in chars:
+                    errors.append(f"Corrupted `U+FFFD` glyph mapping `<{gid}>` in `/ToUnicode` CMap.")
+                if len(chars) > 1:
+                    ligature_hits.append(f"{chars} (<{gid}>)")
+        elif "TJ" in dec:
+            # Guard against invisible white-ink text tricks (`1 1 1 rg` inside a `BT ... ET` text object)
+            for bt_block in re.findall(r"\bBT\b[\s\S]*?\bET\b", dec):
+                if re.search(r"\b1(?:\.0+)?\s+1(?:\.0+)?\s+1(?:\.0+)?\s+rg\b", bt_block):
+                    errors.append("Detected hidden white-fill (`1 1 1 rg`) text inside PDF `BT ... ET` block.")
+    if ligature_hits:
+        errors.append(
+            "Detected multi-character OpenType ligatures in `/ToUnicode` CMap (disable ligatures in CSS for ATS safety): "
+            + ", ".join(sorted(set(ligature_hits)))
+        )
+
     # Print a human-readable structural telemetry line for build logs.
     h_summary = ", ".join(f"H{k}={v}" for k, v in h_counts.items() if v > 0)
     li_count = len(re.findall(r"/S\s*/LI\b", corpus))

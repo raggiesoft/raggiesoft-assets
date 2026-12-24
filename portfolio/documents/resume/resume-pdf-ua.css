@@ -62,13 +62,18 @@
 }
 
 /* Base Document Typography: `9.6pt` sans-serif with `1.36` line spacing balances
- * executive information density with clean ATS OCR/text scanability. */
+ * executive information density with clean ATS OCR/text scanability.
+ * Disabling OpenType ligatures (`fi`, `fl`, `ff`, `ffi`) ensures every glyph in
+ * the PDF `/ToUnicode` CMap maps 1-to-1 to a single ASCII/Unicode character so
+ * legacy ATS parsers never drop multi-character ligature glyphs. */
 html {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 9.6pt;
   line-height: 1.36;
   color: #0f172a;
   background-color: #ffffff;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "clig" 0, "dlig" 0, "hlig" 0;
 }
 
 /* Zero out default browser margins on `body` and `main` because `@page` already
@@ -186,11 +191,14 @@ strong {
   color: #0f172a;
 }
 
-/* Inline technical identifiers if backticks are used */
+/* Inline technical identifiers if backticks are used:
+ * `white-space: nowrap` prevents Menlo/monospace hyphenated tokens (like `forced-colors`)
+ * from breaking across a line edge and emitting a `U+FFFD` glyph in PDFium/ATS extractors. */
 code {
   font-family: Menlo, Consolas, "Liberation Mono", monospace;
   font-size: 8.8pt;
   color: #0f172a;
+  white-space: nowrap;
 }
 
 /* ----------------------------------------------------------------------------

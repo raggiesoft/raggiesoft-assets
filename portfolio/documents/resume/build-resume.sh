@@ -237,7 +237,15 @@ if body_start != -1 and body_end != -1:
                 r'<span class="nowrap-compound">\1</span>',
                 tok,
             )
-    p.write_text(prefix + "".join(parts) + suffix, encoding="utf-8")
+    joined_main = "".join(parts)
+    # Tuck isolated inter-tag spaces inside preceding `</strong>` or `</em>` tags so
+    # WeasyPrint emits an explicit `<0003>` space glyph before adjacent `<span class="nowrap-compound">` blocks.
+    joined_main = re.sub(
+        r"</(strong|em)> +(<(?:span|strong|em|code|a)\b)",
+        r" </\1>\2",
+        joined_main,
+    )
+    p.write_text(prefix + joined_main + suffix, encoding="utf-8")
 PY
 
 # ------------------------------------------------------------------------------
@@ -366,8 +374,10 @@ PY
 # the build halts right here and existing files on disk remain 100% untouched!
 python3 ./verify-pdf-508.py "$STAGE_PDF" "$STAGE_DOCX"
 
-cp "$STAGE_PDF" "$OUT_PDF"
-cp "$STAGE_DOCX" "$OUT_DOCX"
+# Use atomic same-directory `cp` + `mv -f` (`rename(2)`) instead of truncating `$OUT_PDF`
+# in place so open IDE/PDF-preview file watchers never see a transient 0-byte file mid-write.
+cp "$STAGE_PDF" "${OUT_PDF}.tmp.$$" && mv -f "${OUT_PDF}.tmp.$$" "$OUT_PDF"
+cp "$STAGE_DOCX" "${OUT_DOCX}.tmp.$$" && mv -f "${OUT_DOCX}.tmp.$$" "$OUT_DOCX"
 
 if [ "$PORTAL_MODE" = false ]; then
     if [ "$BASENAME" = "mragsdale-resume" ]; then

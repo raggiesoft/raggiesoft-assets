@@ -34,13 +34,17 @@
   box-sizing: border-box;
 }
 
-/* Base Letter Typography: `10.5pt` sans-serif at `1.48` line-height with `17.8:1` AAA contrast */
+/* Base Letter Typography: `10.5pt` sans-serif at `1.48` line-height with `17.8:1` AAA contrast.
+ * Disabling OpenType ligatures (`fi`, `fl`, `ff`, `ffi`) guarantees 1-to-1 single-character
+ * `/ToUnicode` CMap entries for 100% clean ATS plain-text extraction. */
 html {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 10.5pt;
   line-height: 1.48;
   color: #0f172a;
   background-color: #ffffff;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "clig" 0, "dlig" 0, "hlig" 0;
 }
 
 /* Remove default browser body/main spacing so `@page` margins govern the page edges */
@@ -100,11 +104,14 @@ strong {
   color: #0f172a;
 }
 
-/* Monospace inline code spans if technical identifiers are cited */
+/* Monospace inline code spans if technical identifiers are cited:
+ * `white-space: nowrap` prevents Menlo/monospace hyphenated tokens (like `forced-colors`)
+ * from breaking across a line edge and emitting a `U+FFFD` glyph in PDFium/ATS extractors. */
 code {
   font-family: Menlo, Consolas, "Liberation Mono", monospace;
   font-size: 9.5pt;
   color: #0f172a;
+  white-space: nowrap;
 }
 
 /* Accessible Hyperlinks (PDF `<Link>` tag + WCAG 1.4.1 explicit underline + `10.4:1` contrast) */

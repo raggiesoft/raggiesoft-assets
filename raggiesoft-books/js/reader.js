@@ -3761,7 +3761,7 @@ function initOceanViewReader() {
         const WORLD_GROUPS = {
             northwood: new Set(['samantha', 'katie', 'nate', 'heather', 'paige', 'nichole', 'alex-chloe', 'luna-leo', 'crimson-node', 'rachel', 'pieralta']),
             blacksburg: new Set(['stardust-engine', 'ad-astra', 'aubrie', 'drew', 'cedar-run', 'erin', 'meredith', 'fractured-prisms']),
-            vaeloria: new Set(['waystation', 'aethel', 'runebreaker', 'pebble-borrow', 'ruby-mountain', 'ashley-tower'])
+            vaeloria: new Set(['waystation', 'aethel', 'runebreaker', 'pebble-borrow', 'ruby-mountain', 'ashley-tower', 'rebecca'])
         };
         const loadReadingQueue = () => {
             try {

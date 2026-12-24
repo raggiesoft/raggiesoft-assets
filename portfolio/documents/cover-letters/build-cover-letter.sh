@@ -174,7 +174,15 @@ if body_start != -1 and body_end != -1:
                 r'<span class="nowrap-compound">\1</span>',
                 tok,
             )
-    p.write_text(prefix + "".join(parts) + suffix, encoding="utf-8")
+    joined_main = "".join(parts)
+    # Tuck isolated inter-tag spaces inside preceding `</strong>` or `</em>` tags so
+    # WeasyPrint emits an explicit `<0003>` space glyph before adjacent inline spans.
+    joined_main = re.sub(
+        r"</(strong|em)> +(<(?:span|strong|em|code|a)\b)",
+        r" </\1>\2",
+        joined_main,
+    )
+    p.write_text(prefix + joined_main + suffix, encoding="utf-8")
 PY
 
 # ------------------------------------------------------------------------------
@@ -266,6 +274,7 @@ PY
 # Pass `--cover-letter` so `verify-pdf-508.py` enforces `pages <= 1` plus `<H1>`,
 # `<P>`, links, fonts, language, and tab order BEFORE promoting to `$OUTPUT_DIR`.
 python3 ../resume/verify-pdf-508.py --cover-letter "$STAGE_PDF" "$STAGE_DOCX"
-cp "$STAGE_PDF" "$PDF_FILE"
-cp "$STAGE_DOCX" "$DOCX_FILE"
+# Atomic same-directory `mv -f` swap prevents IDE PDF previewers from catching a 0-byte truncation mid-write.
+cp "$STAGE_PDF" "${PDF_FILE}.tmp.$$" && mv -f "${PDF_FILE}.tmp.$$" "$PDF_FILE"
+cp "$STAGE_DOCX" "${DOCX_FILE}.tmp.$$" && mv -f "${DOCX_FILE}.tmp.$$" "$DOCX_FILE"
 echo "Done! Generated and verified 1-page $PDF_FILE and $DOCX_FILE"
