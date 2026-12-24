@@ -21,7 +21,7 @@
         "pdf_bytes": 3759,
         "text_epub_bytes": 5425,
         "text_pdf_bytes": 3759,
-        "package_7z_bytes": 2074
+        "package_7z_bytes": 2084
     },
     "illustration_count": 0,
     "word_stats": {
@@ -43,6 +43,7 @@
         "story_arc_count": 0
     },
     "story_arcs": [],
+    "transit_schedules": [],
     "eras": [
         {
             "era_num": 1,
@@ -233,5 +234,5 @@
             ]
         }
     ],
-    "content_revision": "ba14f896aeb9"
+    "content_revision": "d26f3b622d27"
 }

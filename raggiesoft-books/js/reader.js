@@ -5391,6 +5391,311 @@ function initOceanViewReader() {
         });
     }
 
+    // ========================================================================
+    // 10B-2. POCKET TRANSIT TIMETABLE `<dialog>` CONTROLLER (100% OFFLINE-READY)
+    // ========================================================================
+    // 100-Level Walkthrough:
+    //   1. Chapters that reference a plain-text CSV transit timetable embed the
+    //      compiled JSON directly in `<script id="rs-transit-schedules-json">`
+    //      (and inside `toc.json` / `<slug>-package.7z`), so clicking "Open Pocket
+    //      Schedule" renders in 0ms even without Wi-Fi!
+    //   2. If an inline `[schedule:<agency>/<route>]` button references a route not
+    //      yet in `#rs-transit-schedules-json`, we transparently fetch `/data/transit/<id>.json`
+    //      with CDN failover to `https://assets.raggiesoft.com/raggiesoft-books/json/transit/<id>.json`.
+    //   3. Supports Direction (`Outbound` / `Inbound`) + Service Day (`Weekdays` /
+    //      `Saturdays` / `Sundays`) tabs, AM regular / PM bold typography, `(T)`
+    //      Timed Transfer Hub badges, amber LED headsigns, and single-row story-trip
+    //      highlighting (`"6:35 AM@8 Forest Point"`) with automatic smooth scroll!
+    const transitDialog = document.getElementById('rs-transit-dialog');
+    const transitCloseBtn = document.getElementById('rs-transit-dialog-close');
+    if (transitDialog && transitCloseBtn && !transitDialog.dataset.trBound) {
+        transitDialog.dataset.trBound = 'true';
+        transitCloseBtn.addEventListener('click', () => transitDialog.close());
+        transitDialog.addEventListener('click', (e) => {
+            if (e.target === transitDialog) transitDialog.close();
+        });
+    }
+
+    if (!window.__rsTransitScheduleClickBound) {
+        window.__rsTransitScheduleClickBound = true;
+        const runtimeTransitCache = {};
+
+        const escapeTrHtml = (val) =>
+            String(val == null ? '' : val)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+
+        const readEmbeddedTransitPayloads = () => {
+            const el = document.getElementById('rs-transit-schedules-json');
+            if (!el) return {};
+            try {
+                return JSON.parse(el.textContent || '{}') || {};
+            } catch (err) {
+                return {};
+            }
+        };
+
+        const findBestStoryRowIndex = (table, rawTripSpec) => {
+            const trimmed = String(rawTripSpec || '').trim();
+            if (!trimmed || !table || !Array.isArray(table.rows) || !Array.isArray(table.columns)) {
+                return -1;
+            }
+            let clockTarget = trimmed;
+            let stopFilter = '';
+            const atPos = trimmed.indexOf('@');
+            if (atPos !== -1) {
+                clockTarget = trimmed.slice(0, atPos).trim();
+                stopFilter = trimmed.slice(atPos + 1).trim().toLowerCase();
+            }
+            const clockLower = clockTarget.toLowerCase();
+            let bestRow = -1;
+            let bestCol = Number.MAX_SAFE_INTEGER;
+            table.rows.forEach((row, rIdx) => {
+                const cells = Array.isArray(row.cells) ? row.cells : [];
+                for (let c = 2; c < cells.length; c++) {
+                    const colHdr = String((table.columns[c] && table.columns[c].label) || '').toLowerCase();
+                    if (stopFilter && !colHdr.includes(stopFilter)) continue;
+                    if (String(cells[c] || '').trim().toLowerCase() === clockLower) {
+                        if (c < bestCol) {
+                            bestCol = c;
+                            bestRow = rIdx;
+                        }
+                        break;
+                    }
+                }
+            });
+            return bestRow;
+        };
+
+        const renderTransitDialogView = (schedule, state) => {
+            const dlg = document.getElementById('rs-transit-dialog');
+            const kickerEl = document.getElementById('rs-transit-dialog-kicker');
+            const titleEl = document.getElementById('rs-transit-dialog-title');
+            const controlsEl = document.getElementById('rs-transit-dialog-controls');
+            const bodyEl = document.getElementById('rs-transit-dialog-body');
+            if (!dlg || !titleEl || !controlsEl || !bodyEl || !schedule) return;
+
+            const tables = Array.isArray(schedule.tables) ? schedule.tables : [];
+            if (tables.length === 0) return;
+
+            // Collect unique ordered service keys (`weekdays`, `saturdays`, `sundays`) and directions (`outbound`, `inbound`)
+            const serviceMap = new Map();
+            const directionMap = new Map();
+            tables.forEach((t) => {
+                if (t.service && !serviceMap.has(t.service)) {
+                    serviceMap.set(t.service, t.service_label || t.service);
+                }
+                if (t.direction && !directionMap.has(t.direction)) {
+                    directionMap.set(t.direction, t.direction_label || t.direction);
+                }
+            });
+
+            if (!state.service || !serviceMap.has(state.service)) {
+                state.service = serviceMap.keys().next().value;
+            }
+            if (!state.direction || !directionMap.has(state.direction)) {
+                state.direction = directionMap.keys().next().value;
+            }
+
+            let activeTable = tables.find((t) => t.service === state.service && t.direction === state.direction)
+                || tables.find((t) => t.service === state.service)
+                || tables[0];
+
+            if (kickerEl) {
+                kickerEl.innerHTML = `<i class="ph ph-bus" aria-hidden="true"></i> <span>${escapeTrHtml(schedule.agency_name || 'Public Transit')} &bull; Pocket Schedule</span>`;
+            }
+            titleEl.textContent = `${schedule.agency_code || ''} Route ${schedule.route_number || ''}: ${schedule.route_title || ''}`.trim();
+
+            // Build Direction & Service Day tabs + optional "In This Chapter" banner
+            const dirButtonsHtml = Array.from(directionMap.entries()).map(([dKey, dLabel]) =>
+                `<button type="button" class="rs-transit-tab-btn${dKey === activeTable.direction ? ' is-active' : ''}" data-tr-set-dir="${escapeTrHtml(dKey)}" aria-pressed="${dKey === activeTable.direction ? 'true' : 'false'}">${escapeTrHtml(dLabel)}</button>`
+            ).join('');
+
+            const svcButtonsHtml = Array.from(serviceMap.entries()).map(([sKey, sLabel]) =>
+                `<button type="button" class="rs-transit-tab-btn${sKey === activeTable.service ? ' is-active' : ''}" data-tr-set-svc="${escapeTrHtml(sKey)}" aria-pressed="${sKey === activeTable.service ? 'true' : 'false'}">${escapeTrHtml(sLabel)}</button>`
+            ).join('');
+
+            const isInitialStoryTab = (!state.storyService || state.storyService === activeTable.service) &&
+                (!state.storyDirection || state.storyDirection === activeTable.direction);
+            const matchedStoryRowIdx = isInitialStoryTab ? findBestStoryRowIndex(activeTable, state.storyTrip) : -1;
+
+            const storyBannerHtml = state.storyCaption
+                ? `<div class="rs-transit-story-banner"><i class="ph ph-clock" aria-hidden="true"></i><span><strong>Scene Connection:</strong> ${escapeTrHtml(state.storyCaption)}</span></div>`
+                : '';
+
+            controlsEl.innerHTML = `
+                <div class="rs-transit-tabs-row">
+                    <div class="rs-transit-tab-group" role="group" aria-label="Travel direction">${dirButtonsHtml}</div>
+                    <div class="rs-transit-tab-group" role="group" aria-label="Service day">${svcButtonsHtml}</div>
+                </div>
+                ${storyBannerHtml}
+            `;
+
+            controlsEl.querySelectorAll('[data-tr-set-dir]').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    state.direction = btn.getAttribute('data-tr-set-dir') || state.direction;
+                    renderTransitDialogView(schedule, state);
+                });
+            });
+            controlsEl.querySelectorAll('[data-tr-set-svc]').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    state.service = btn.getAttribute('data-tr-set-svc') || state.service;
+                    renderTransitDialogView(schedule, state);
+                });
+            });
+
+            // Build Timetable Grid (`<th scope="col">`, `<th scope="row">`, Transfer Hub tags, PM bold)
+            const cols = Array.isArray(activeTable.columns) ? activeTable.columns : [];
+            const rows = Array.isArray(activeTable.rows) ? activeTable.rows : [];
+            const theadCells = cols.map((col) => {
+                const isTr = Boolean(col.is_transfer);
+                const tagHtml = isTr ? '<span class="rs-transit-transfer-tag">Transfer Hub</span><br>' : '';
+                return `<th scope="col" class="${isTr ? 'is-transfer-col' : ''}">${tagHtml}${escapeTrHtml(col.label || '')}</th>`;
+            }).join('');
+
+            const tbodyRows = rows.map((row, rIdx) => {
+                const cells = Array.isArray(row.cells) ? row.cells : [];
+                const isStory = rIdx === matchedStoryRowIdx;
+                const rowClasses = [
+                    row.is_short_turn ? 'is-short-turn' : '',
+                    isStory ? 'is-story-trip' : ''
+                ].filter(Boolean).join(' ');
+
+                const cellHtml = cells.map((val, cIdx) => {
+                    const textVal = String(val == null ? '—' : val);
+                    const isTr = Boolean(cols[cIdx] && cols[cIdx].is_transfer);
+                    if (cIdx === 0) {
+                        const storyBadge = isStory ? '<span class="rs-transit-story-pill">In Scene</span>' : '';
+                        return `<th scope="row">${escapeTrHtml(textVal)}${storyBadge}</th>`;
+                    }
+                    const tdClasses = [
+                        cIdx === 1 ? 'is-dest-col' : '',
+                        isTr ? 'is-transfer-col' : '',
+                        /\bPM\b/i.test(textVal) ? 'is-pm-time' : '',
+                        textVal === '—' ? 'is-skipped-stop' : ''
+                    ].filter(Boolean).join(' ');
+                    return `<td class="${tdClasses}">${escapeTrHtml(textVal)}</td>`;
+                }).join('');
+
+                return `<tr class="${rowClasses}">${cellHtml}</tr>`;
+            }).join('');
+
+            // Build Headsigns & Rider Notes Reference Boxes below the grid
+            const headsigns = Array.isArray(schedule.headsigns) ? schedule.headsigns : [];
+            const headsignsHtml = headsigns.length > 0
+                ? `<div class="rs-transit-meta-box">
+                       <h4>Destination Signs</h4>
+                       ${headsigns.map((h) => `
+                           <div class="rs-transit-headsign-item">
+                               <span class="rs-transit-led-preview">${escapeTrHtml(String(h.led || '').replace(/\s*\|\s*/g, ' • '))}</span>
+                               <span>${escapeTrHtml(h.description || '')}</span>
+                           </div>`).join('')}
+                   </div>`
+                : '';
+
+            const notesList = [];
+            if (schedule.fare_note) notesList.push(schedule.fare_note);
+            if (schedule.rail_connection) notesList.push(schedule.rail_connection);
+            if (schedule.accessibility_note) notesList.push(schedule.accessibility_note);
+            if (Array.isArray(schedule.notes)) {
+                schedule.notes.forEach((n) => { if (n) notesList.push(n); });
+            }
+            const notesHtml = notesList.length > 0
+                ? `<div class="rs-transit-meta-box">
+                       <h4>Rider &amp; Transfer Notes</h4>
+                       <ul class="rs-transit-notes-list">
+                           ${notesList.map((n) => `<li>${escapeTrHtml(n)}</li>`).join('')}
+                       </ul>
+                   </div>`
+                : '';
+
+            bodyEl.innerHTML = `
+                ${activeTable.summary ? `<p class="rs-transit-table-summary">${escapeTrHtml(activeTable.summary)}</p>` : ''}
+                <div class="rs-transit-table-scroll">
+                    <table class="rs-transit-grid" aria-label="${escapeTrHtml(titleEl.textContent)}">
+                        <thead><tr>${theadCells}</tr></thead>
+                        <tbody>${tbodyRows}</tbody>
+                    </table>
+                </div>
+                <div class="rs-transit-meta-cards">${headsignsHtml}${notesHtml}</div>
+            `;
+
+            const storyRowEl = bodyEl.querySelector('tr.is-story-trip');
+            if (storyRowEl && typeof storyRowEl.scrollIntoView === 'function') {
+                setTimeout(() => {
+                    try {
+                        storyRowEl.scrollIntoView({ block: 'center', behavior: 'auto' });
+                    } catch (err) {}
+                }, 30);
+            } else {
+                bodyEl.scrollTop = 0;
+            }
+        };
+
+        document.addEventListener('click', (e) => {
+            const btn = e.target && e.target.closest ? e.target.closest('[data-transit-schedule]') : null;
+            if (!btn) return;
+            const routeId = String(btn.getAttribute('data-transit-schedule') || '').trim().toLowerCase();
+            if (!routeId) return;
+            const dlg = document.getElementById('rs-transit-dialog');
+            if (!dlg) return;
+
+            e.preventDefault();
+            e.stopPropagation();
+
+            const viewState = {
+                direction: String(btn.getAttribute('data-transit-direction') || '').trim().toLowerCase(),
+                service: String(btn.getAttribute('data-transit-service') || '').trim().toLowerCase(),
+                storyDirection: String(btn.getAttribute('data-transit-direction') || '').trim().toLowerCase(),
+                storyService: String(btn.getAttribute('data-transit-service') || '').trim().toLowerCase(),
+                storyTrip: String(btn.getAttribute('data-transit-trip') || '').trim(),
+                storyCaption: String(btn.getAttribute('data-transit-caption') || '').trim()
+            };
+
+            const openWithPayload = (payload) => {
+                renderTransitDialogView(payload, viewState);
+                if (!dlg.open) {
+                    if (typeof dlg.showModal === 'function') dlg.showModal();
+                    else dlg.setAttribute('open', 'open');
+                }
+            };
+
+            const embedded = readEmbeddedTransitPayloads();
+            if (embedded[routeId]) {
+                runtimeTransitCache[routeId] = embedded[routeId];
+                openWithPayload(embedded[routeId]);
+                return;
+            }
+            if (runtimeTransitCache[routeId]) {
+                openWithPayload(runtimeTransitCache[routeId]);
+                return;
+            }
+
+            const bodyEl = document.getElementById('rs-transit-dialog-body');
+            if (bodyEl) bodyEl.innerHTML = '<p style="opacity:0.8;">Loading Pocket Schedule...</p>';
+            if (!dlg.open) {
+                if (typeof dlg.showModal === 'function') dlg.showModal();
+                else dlg.setAttribute('open', 'open');
+            }
+
+            fetch('/data/transit/' + routeId + '.json')
+                .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+                .catch(() => fetch('https://assets.raggiesoft.com/raggiesoft-books/json/transit/' + routeId + '.json').then((r) => {
+                    if (!r.ok) throw new Error(String(r.status));
+                    return r.json();
+                }))
+                .then((payload) => {
+                    runtimeTransitCache[routeId] = payload;
+                    openWithPayload(payload);
+                })
+                .catch(() => {
+                    if (bodyEl) bodyEl.innerHTML = '<p>This transit schedule could not be loaded right now.</p>';
+                });
+        });
+    }
+
     if (!window.__rsBackstageClickBound) {
         window.__rsBackstageClickBound = true;
         document.addEventListener('click', (e) => {

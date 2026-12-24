@@ -404,6 +404,7 @@ dialog::backdrop {
  *   offline-cached HTML chapters that still carry older inline `max-height` styles.) */
 :is(
     #rs-backstage-dialog,
+    #rs-transit-dialog,
     #narrative-lyrics-dialog,
     .rs-arc-playlist-dialog,
     .rs-crossroads-dialog,
@@ -417,6 +418,7 @@ dialog::backdrop {
 }
 
 #rs-backstage-dialog > div:not(#rs-backstage-dialog-body),
+#rs-transit-dialog > div:not(#rs-transit-dialog-body),
 #narrative-lyrics-dialog > div:not(#narrative-lyrics-content),
 .rs-arc-dialog-header,
 .rs-arc-dialog-footer,
@@ -427,6 +429,7 @@ dialog::backdrop {
 }
 
 #rs-backstage-dialog-body,
+#rs-transit-dialog-body,
 #narrative-lyrics-content,
 .rs-arc-dialog-body,
 .rs-inbook-search-results {
@@ -443,6 +446,7 @@ dialog::backdrop {
  * corners never clip the visible focus indicator. */
 :is(
     #rs-backstage-dialog-body,
+    #rs-transit-dialog-body,
     #narrative-lyrics-content,
     .rs-arc-dialog-body,
     .rs-inbook-search-results
@@ -3206,4 +3210,433 @@ html:not([data-reading-flow="scroll"]) .rs-paged-columns .bottom-nav-container {
 .text-caps {
     text-transform: uppercase;
     letter-spacing: 0.03em;
+}
+
+/* ==========================================================================
+ * Pocket Transit Schedule Ticket Card & Full-Width Timetable Modal
+ * ==========================================================================
+ * 100-LEVEL CSS ARCHITECTURE NOTES:
+ *   1. `break-inside: avoid` prevents multi-column `Book Pages` mode from slicing
+ *      the compact Pocket Schedule Ticket Card across two columns!
+ *   2. Inside `#rs-transit-dialog`, the wide timetable uses `position: sticky` on
+ *      BOTH the top header row (`top: 0`) and the left `Route` column (`left: 0`)
+ *      so riders scrolling horizontally across 9–11 bus stops on a phone or tablet
+ *      always see which route (`348` vs `348S`) and which stop they are inspecting.
+ *   3. Every color inherits `--rs-bg`, `--rs-surface`, `--rs-text`, and `--rs-border`
+ *      so Daylight, Sepia, Night, Warm Night, and chapter themes stay >= 4.5:1! */
+.rs-transit-callout {
+    margin-top: 2.5rem;
+    padding: 1.35rem 1.5rem;
+    border: 1px solid var(--rs-border);
+    border-left: 5px solid #103b2e;
+    border-radius: 12px;
+    background: var(--rs-surface);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.rs-transit-callout-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.76rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--rs-primary);
+    margin-bottom: 0.35rem;
+}
+
+.rs-transit-callout-title {
+    margin: 0 0 0.9rem;
+    font-size: 1.16rem;
+    color: var(--rs-text);
+}
+
+.rs-transit-ticket-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.rs-transit-ticket-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0.95rem 1.15rem;
+    border: 1px solid var(--rs-border);
+    border-radius: 10px;
+    background: var(--rs-bg);
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.rs-transit-ticket-info {
+    flex: 1 1 240px;
+    min-width: 0;
+}
+
+.rs-transit-ticket-badges {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.3rem;
+}
+
+.rs-transit-route-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+}
+
+.rs-transit-agency-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--rs-text-muted);
+}
+
+.rs-transit-route-heading {
+    font-size: 1.04rem;
+    font-weight: 800;
+    color: var(--rs-text);
+    line-height: 1.3;
+}
+
+.rs-transit-scene-caption {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 0.25rem;
+    font-size: 0.86rem;
+    color: var(--rs-text);
+    opacity: 0.88;
+}
+
+.rs-transit-open-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    padding: 0.55rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.rs-transit-inline-ticket {
+    margin: 1rem 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.rs-transit-dialog {
+    padding: 0;
+    border: 1px solid var(--rs-border);
+    border-radius: 14px;
+    background: var(--rs-bg);
+    color: var(--rs-text);
+    box-shadow: 0 18px 54px rgba(0, 0, 0, 0.48);
+    max-width: 1120px;
+    width: 95%;
+}
+
+.rs-transit-dialog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.95rem 1.35rem;
+    border-bottom: 1px solid var(--rs-border);
+    background: var(--rs-surface);
+}
+
+.rs-transit-dialog-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--rs-primary);
+}
+
+.rs-transit-dialog-title {
+    margin: 0.15rem 0 0;
+    font-size: 1.2rem;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.rs-transit-dialog-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 0.8rem 1.35rem;
+    border-bottom: 1px solid var(--rs-border);
+    background: var(--rs-surface);
+}
+
+.rs-transit-tabs-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+}
+
+.rs-transit-tab-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.rs-transit-tab-btn {
+    min-height: 38px;
+    padding: 0.38rem 0.82rem;
+    border-radius: 999px;
+    border: 1px solid var(--rs-border);
+    background: var(--rs-bg);
+    color: var(--rs-text);
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.rs-transit-tab-btn.is-active {
+    background: var(--rs-primary);
+    color: #ffffff;
+    border-color: var(--rs-primary);
+}
+
+.rs-transit-story-banner {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    padding: 0.48rem 0.8rem;
+    border-radius: 8px;
+    border: 1px solid rgba(217, 119, 6, 0.45);
+    background: rgba(245, 158, 11, 0.13);
+    color: var(--rs-text);
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.rs-transit-dialog-body {
+    padding: 1.1rem 1.35rem 1.35rem;
+}
+
+.rs-transit-table-summary {
+    margin: 0 0 0.75rem;
+    font-size: 0.88rem;
+    color: var(--rs-text-muted);
+}
+
+.rs-transit-table-scroll {
+    overflow-x: auto;
+    border: 1px solid var(--rs-border);
+    border-radius: 10px;
+    background: var(--rs-bg);
+}
+
+.rs-transit-grid {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 0.83rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.rs-transit-grid th,
+.rs-transit-grid td {
+    padding: 0.5rem 0.65rem;
+    border-bottom: 1px solid var(--rs-border);
+    border-right: 1px solid var(--rs-border);
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.rs-transit-grid thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: var(--rs-surface);
+    color: var(--rs-text);
+    font-size: 0.76rem;
+    font-weight: 800;
+    line-height: 1.28;
+    white-space: normal;
+    min-width: 104px;
+    max-width: 150px;
+}
+
+.rs-transit-grid thead th:first-child {
+    min-width: 64px;
+    z-index: 4;
+    left: 0;
+}
+
+.rs-transit-grid tbody th[scope="row"] {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: var(--rs-surface);
+    font-weight: 800;
+}
+
+.rs-transit-grid th.is-transfer-col {
+    background: rgba(245, 158, 11, 0.16);
+}
+
+.rs-transit-grid td.is-transfer-col {
+    background: rgba(245, 158, 11, 0.07);
+}
+
+.rs-transit-transfer-tag {
+    display: inline-block;
+    margin-bottom: 0.18rem;
+    padding: 0.08rem 0.4rem;
+    border-radius: 999px;
+    background: #b45309;
+    color: #ffffff;
+    font-size: 0.66rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.rs-transit-grid td.is-dest-col {
+    text-align: left;
+    font-weight: 600;
+}
+
+.rs-transit-grid td.is-pm-time {
+    font-weight: 800;
+}
+
+.rs-transit-grid td.is-skipped-stop {
+    opacity: 0.52;
+}
+
+.rs-transit-grid tr.is-short-turn td,
+.rs-transit-grid tr.is-short-turn th[scope="row"] {
+    background-image: linear-gradient(rgba(148, 163, 184, 0.09), rgba(148, 163, 184, 0.09));
+}
+
+.rs-transit-grid tr.is-story-trip td,
+.rs-transit-grid tr.is-story-trip th[scope="row"] {
+    background-color: rgba(245, 158, 11, 0.24) !important;
+    border-top: 2px solid #d97706;
+    border-bottom: 2px solid #d97706;
+    font-weight: 800;
+}
+
+.rs-transit-story-pill {
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0.08rem 0.42rem;
+    border-radius: 999px;
+    background: #b45309;
+    color: #ffffff;
+    font-size: 0.66rem;
+    font-weight: 800;
+    vertical-align: middle;
+}
+
+.rs-transit-meta-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 0.85rem;
+    margin-top: 1.05rem;
+}
+
+.rs-transit-meta-box {
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--rs-border);
+    border-radius: 10px;
+    background: var(--rs-surface);
+    font-size: 0.84rem;
+    line-height: 1.5;
+}
+
+.rs-transit-meta-box h4 {
+    margin: 0 0 0.45rem;
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--rs-primary);
+}
+
+.rs-transit-headsign-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: 0.4rem 0;
+    border-bottom: 1px dashed var(--rs-border);
+}
+
+.rs-transit-headsign-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.rs-transit-led-preview {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 0.18rem 0.52rem;
+    border-radius: 5px;
+    background: #141414;
+    color: #ffb703;
+    border: 1px solid #3f3f46;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+}
+
+.rs-transit-notes-list {
+    margin: 0;
+    padding-left: 1.15rem;
+}
+
+.rs-transit-notes-list li + li {
+    margin-top: 0.3rem;
+}
+
+.rs-transit-dialog-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    padding: 0.75rem 1.35rem;
+    border-top: 1px solid var(--rs-border);
+    background: var(--rs-surface);
+    font-size: 0.82rem;
+    color: var(--rs-text-muted);
+}
+
+@media (forced-colors: active) {
+    .rs-transit-ticket-card,
+    .rs-transit-tab-btn.is-active,
+    .rs-transit-grid tr.is-story-trip td,
+    .rs-transit-grid tr.is-story-trip th[scope="row"] {
+        background: Canvas;
+        color: CanvasText;
+        border: 2px solid Highlight;
+    }
 }
