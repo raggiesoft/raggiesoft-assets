@@ -12,18 +12,18 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "9.5 MB",
-        "pdf": "6.4 MB",
+        "epub": "10.3 MB",
+        "pdf": "6.6 MB",
         "text_epub": "74 KB",
         "text_pdf": "213 KB",
-        "package_7z": "66 KB",
-        "epub_bytes": 9953141,
-        "pdf_bytes": 6692065,
-        "text_epub_bytes": 75624,
+        "package_7z": "67 KB",
+        "epub_bytes": 10817247,
+        "pdf_bytes": 6945483,
+        "text_epub_bytes": 75628,
         "text_pdf_bytes": 218380,
-        "package_7z_bytes": 67637
+        "package_7z_bytes": 68113
     },
-    "illustration_count": 37,
+    "illustration_count": 40,
     "word_stats": {
         "story_word_count": 26805,
         "lore_word_count": 164,
@@ -39,7 +39,7 @@
         "era_count": 1,
         "chapter_count": 9,
         "part_count": 13,
-        "illustration_count": 37,
+        "illustration_count": 40,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -3362,7 +3362,7 @@
             "era_num": 1,
             "era_title": "Book 1: Sanctuary in the Clouds",
             "era_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds",
-            "illustration_count": 37,
+            "illustration_count": 40,
             "word_count": 26805,
             "chapters": [
                 {
@@ -3508,7 +3508,7 @@
                     "chap_num": 4,
                     "chap_title": "Chapter 4: Plastic Daisies and Brass Keys",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys",
-                    "illustration_count": 5,
+                    "illustration_count": 8,
                     "word_count": 6791,
                     "parts": [
                         {
@@ -3528,9 +3528,13 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-b1-checkerboard-kitchen-potato-prep.jpg",
                                     "alt": "Alone during the late-evening prep shift inside the 1960s grey-and-white checkerboard tiled Main Commercial Kitchen on Level B1 of Mount Horeb Tabernacle, eighteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair wearing a white canvas kitchen apron beside a stainless-steel prep island, a burlap sack of russet potatoes on a rolling dolly, and a deep metal pan of peeled potatoes while gazing wistfully across the tiles toward the warm amber-lit enclosed wooden service staircase he cannot climb."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-crimson-ssa-zero-dollar-rejection.jpg",
+                                    "alt": "Inside the windowless light-grey painted cinderblock basement room beside the imitation-gold plastic bed and three stacked hard-shell suitcases topped with glowing battery-powered LED candles, balding filing-office clerk Brother Gable stands inside the open white doorway in a dark vest holding the red-stamped zero-dollar benefit rejection notice angled toward bewildered eighteen-year-old Preston Fletcher in his chrome folding wheelchair while Kendra Sloane glares bitterly with crossed arms in her pastel-pink cardigan and dark ankle-length skirt."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 2
                         },
                         {
                             "part_num": 2,
@@ -3551,6 +3555,10 @@
                                     "alt": "At the base of the soaring Level B2 Tall Escalators of Mount Horeb Tabernacle\u2014framed by ochre-yellow gold-trimmed walls, ornate filigree metal sconces, and the glass partition wall looking into Covenant Banquet Hall\u2014eighteen-year-old Preston Fletcher pauses in his chrome hospital folding wheelchair gazing steeply up the twin 1960s cream-enamel moving stairways while silver-haired Elder Hollis stands watch on the right holding his tubular brass elevator key."
                                 },
                                 {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-b2-cleft-rock-sanctuary-back-pew.jpg",
+                                    "alt": "Seated quietly in his chrome hospital folding wheelchair beside the segregated back-right dark-oak pew of subterranean wood-paneled Cleft Rock Sanctuary beneath the ornate golden amber-glass floral petal chandeliers and retrofitted white cylindrical drum lights, eighteen-year-old Preston Fletcher listens in subdued homesickness next to Kendra Sloane while elderly white-haired Father Horeb Dougan preaches from the distant raised chancel rail and cool white indoor illumination glows behind the diamond-leaded bay windows."
+                                },
+                                {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-covenant-banquet-hall-elevation-medallion.jpg",
                                     "alt": "Inside Covenant Banquet Hall beneath the colossal gilded 1960s oil portrait of patriarch Horeb Dougan and Mrs. Dougan flanked by crimson sunburst tapestries, silver-haired Elder Hollis gestures with an open palm toward the illuminated circular stone-and-brass Elevation Medallion inlaid flush into the beige carpet while eighteen-year-old Preston sits tense and downcast in his chrome folding wheelchair gripping his armrests in quiet dread and Kendra Sloane stands beside his push-handle gazing ambitiously up at the founders' portrait."
                                 },
@@ -3559,7 +3567,7 @@
                                     "alt": "Inside the windowless underground Garden of Eden atrium sealed beneath a flat matte-white drywall ceiling gridded with round 4000K recessed LED downlights and stone-veneer walls whose three leaded-glass bay windows look back into the dimly lit wooden sanctuary, eighteen-year-old Preston sits alone in his chrome folding wheelchair on the tan resin walkway holding a stiff white plastic daisy beside his spoked wheel as he stares down in quiet, aching homesickness."
                                 }
                             ],
-                            "image_count": 3
+                            "image_count": 4
                         },
                         {
                             "part_num": 3,
@@ -3578,9 +3586,13 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-shipping-receiving-freight-elevator-chores.jpg",
                                     "alt": "Inside the enclosed 1960s board-formed concrete Shipping and Receiving Bay of Mount Horeb Tabernacle beside the open Peelle-style vertical bi-parting steel Freight Elevator, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair checking off dry-goods cartons on an angled wooden clipboard while an older grey-bearded warehouse steward in grey coveralls loads cardboard boxes onto a flatbed dolly beside a vintage round dial platform scale and the distant SERVICE ONLY double doors remain closed."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-b4-dougan-detention-door-grate-warning.jpg",
+                                    "alt": "Seen from inside the stark white-painted cinderblock Level B4 detention quarters\u2014with its twin green inflatable air mattresses on cracked raw concrete, bare porcelain toilet and wall showerhead, and vintage rabbit-ear CRT television resting on a brown leather steamer trunk\u2014barefoot twenty-four-year-old Naomi Dougan in her faded blue-and-black plaid flannel crouches at the square wire-mesh speaking grate of the locked rust-orange hazard-striped steel security door while her bespectacled brother Ezra stands watch barefoot behind her shoulder, whispering the escape blueprint to nineteen-year-old Preston Fletcher visible in his wheelchair outside the grate."
                                 }
                             ],
-                            "image_count": 1,
+                            "image_count": 2,
                             "backstage": [
                                 "books/rebecca/august-24-2024-the-other-side-of-the-wire-grate"
                             ]
@@ -3853,5 +3865,5 @@
             ]
         }
     ],
-    "content_revision": "8b0180be4dd2"
+    "content_revision": "68ccae86a707"
 }
