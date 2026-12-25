@@ -199,7 +199,7 @@ A centralized reference guide for all job applications submitted, including full
 * **Location:** 3599 Progress Avenue, Unit 6, Portsmouth, VA 23703 (West Norfolk / VIG corridor — toll-free via I-64 High Rise Bridge -> I-664 N -> VA-164 E)
 * **Compensation & Schedule:** `$16.00 – $26.00 / hr` (Full-Time `40 hrs/wk`, Health, Dental & Vision Insurance; target `$21.00 – $25.00 / hr`)
 * **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
-* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/mragsdale-cover-letter-atlantic-coast-hauling.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/atlantic-coast-hauling/mragsdale-cover-letter-atlantic-coast-hauling.pdf` (`job-details.md` archived in folder)
 * **Status:** Submitted via Indeed (`Dec 24, 2026`); automated welcome message received in Indeed Messages inviting optional transferable-skills note (`hr@atlantichauling.com`)
 
 ### Elevator Pitch & Interview Talking Points:
@@ -213,10 +213,10 @@ A centralized reference guide for all job applications submitted, including full
 * **Organization:** Oddball (`oddball.io` — Federal Digital Services / Centers for Medicare & Medicaid Services)
 * **Channel:** Direct Employer Application (LinkedIn Job Alert -> Oddball Careers)
 * **Applied Date:** December 24, 2026
-* **Location:** Fully Remote (United States)
+* **Location:** Fully Remote (United States) • Corporate HQ: 1775 Tysons Blvd, 5th Floor, McLean, VA 22102
 * **Compensation & Schedule:** `$100,000 – $135,000 / yr` (Full-Time, Salaried, 401(k) match, Annual Stipend)
 * **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-web-accessibility/mragsdale-resume-web-accessibility.pdf`
-* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-web-accessibility/tailored/mragsdale-cover-letter-oddball-cms-fullstack.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-web-accessibility/tailored/oddball/mragsdale-cover-letter-oddball-cms-fullstack.pdf` (`job-details.md` archived in folder)
 * **Status:** Submitted (`Dec 24, 2026` — high-upside remote engineering reach shot; answered conferred-degree dropdown honestly as `High School` while `117` ODU credits and TCC A.S. in IT remain in progress)
 
 ### Elevator Pitch & Interview Talking Points:
@@ -233,7 +233,7 @@ A centralized reference guide for all job applications submitted, including full
 * **Location:** 1128 Independence Blvd., Virginia Beach, VA 23455 (Private Corporate Office — 10-minute surface-street drive to TCC Virginia Beach Campus)
 * **Compensation & Schedule:** `$23.00 / hr` (`$47,840 / yr` Full-Time, `7:00 AM – 4:00 PM` Monday–Friday; 401(k) with match, Health, Dental, FSA, Life, PTO)
 * **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
-* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/mragsdale-cover-letter-kotarides-maintenance-admin.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/kotarides-property-management/mragsdale-cover-letter-kotarides-maintenance-admin.pdf` (`job-details.md` archived in folder)
 * **Status:** Submitted via Indeed (`Dec 24, 2026` — kept commercial property-management years honestly at `0` while highlighting facility CRM scheduling and ODU Residence Hall Association housing governance in the cover letter)
 
 ### Elevator Pitch & Interview Talking Points:
@@ -247,10 +247,10 @@ A centralized reference guide for all job applications submitted, including full
 * **Organization:** Top Guard Security (Corporate Headquarters — Accounts Receivable & Payroll)
 * **Channel:** Indeed Apply (`hello@michaelpragsdale.com` — resume + detailed questionnaire; no cover-letter upload slot on listing)
 * **Applied Date:** December 24, 2026
-* **Location:** Norfolk, VA 23505
+* **Location:** 7400 Granby St, Suite G, Norfolk, VA 23505
 * **Compensation & Schedule:** `$20.00 – $22.00 / hr` (Full-Time, `8:00 AM – 5:00 PM` Monday–Friday with 1-hr unpaid lunch; requested `$22.00 / hr` and noted Tuesday `4:30 PM` departure / 30-min lunch option for `5:30 PM` college class)
 * **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
-* **Prepared Cover Letter (Local Reference Copy):** `~/Developer/_resume/external-admin-records/tailored/mragsdale-cover-letter-top-guard-ar-payroll.pdf`
+* **Prepared Cover Letter (Local Reference Copy):** `~/Developer/_resume/external-admin-records/tailored/top-guard-security/mragsdale-cover-letter-top-guard-ar-payroll.pdf` (`job-details.md` archived in folder)
 * **Status:** Submitted via Indeed (`Dec 24, 2026` — deferred professional reference contact details to the interview stage per questionnaire instructions)
 
 ### Elevator Pitch & Interview Talking Points:
@@ -267,7 +267,7 @@ A centralized reference guide for all job applications submitted, including full
 * **Location:** Virginia Beach, VA 23456 (Hybrid — Landstown / Princess Anne corridor, ~5 minutes from TCC Virginia Beach Campus)
 * **Compensation & Schedule:** Full-Time (`40 hrs/wk`, Hybrid; 401(k) with match, Health, Dental, Vision, PTO — target `$22.00 – $25.00 / hr` / `$45,000 – $52,000 / yr` on initial phone screen)
 * **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
-* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/mragsdale-cover-letter-proximity-sales-ops.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/proximity-management/mragsdale-cover-letter-proximity-sales-ops.pdf` (`job-details.md` archived in folder)
 * **Status:** Submitted via Indeed (`Dec 24, 2026`)
 
 ### Elevator Pitch & Interview Talking Points:
@@ -281,12 +281,28 @@ A centralized reference guide for all job applications submitted, including full
 * **Organization:** Steward Partners Global Advisory LLC (Employee-Owned Private Wealth Management)
 * **Channel:** Indeed Apply (`hello@michaelpragsdale.com`)
 * **Applied Date:** December 24, 2026
-* **Location:** Chesapeake, VA 23320 (Greenbrier Corporate Office Park — In-Person, Full-Time)
+* **Location:** 1214 Progressive Drive, Suite 200, Chesapeake, VA 23320 (Greenbrier Corporate Office Park — In-Person, Full-Time)
 * **Compensation & Schedule:** Full-Time (`40 hrs/wk`; 401(k), HSA/FSA, Health, Dental, Vision, Life, PTO — target `$48,000 – $55,000 / yr` on initial screen)
 * **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
-* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/mragsdale-cover-letter-steward-partners-cam.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/steward-partners-global-advisory/mragsdale-cover-letter-steward-partners-cam.pdf` (`job-details.md` archived in folder)
 * **Status:** Submitted via Indeed (`Dec 24, 2026`)
 
 ### Elevator Pitch & Interview Talking Points:
 * **White-Glove Account Onboarding, KYC Documentation & Excel Briefings:** Connect `3.5+` years of auditing official identity, residency, and financial-eligibility paperwork and reconciling daily financial reports down to the penny—plus `4+` years of university governance, minutes, and compliance logs at Old Dominion University—to preparing error-free client onboarding packets and Financial Advisor Excel reports.
 * **Rapid Systems Mastery & Colleague Training:** Highlight the exact trait called out in their posting—quickly mastering enterprise CRM/custodian software and coaching colleagues side-by-side—backed by website/digital publishing fluency for branch marketing support.
+
+---
+
+## 14. BECO Asset Management — Accounts Payable Specialist
+* **Organization:** BECO Asset Management (Corporate Headquarters — Multifamily & Commercial Real Estate Accounting)
+* **Channel:** Indeed Apply (`hello@michaelpragsdale.com` — resume + AP questionnaire; no cover-letter upload slot on listing)
+* **Applied Date:** December 24, 2026
+* **Location:** 609 Independence Parkway, Suite 200, Chesapeake, VA 23320 (Greenbrier — ~20 min commute; bypass Battlefield/Volvo via Greenbrier Pkwy -> Eden Way N -> Independence Pkwy)
+* **Compensation & Schedule:** `$50,000 – $55,000 / yr` (`$24.04 – $26.44 / hr`, Full-Time In-Person; Tuition Reimbursement, 401(k) match, Health, Dental, Vision, Disability, PTO)
+* **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
+* **Prepared Cover Letter (Local Reference / Interview Copy):** `~/Developer/_resume/external-admin-records/tailored/beco-asset-management/mragsdale-cover-letter-beco-accounts-payable.pdf` (`job-details.md` archived in folder)
+* **Status:** Submitted via Indeed (`Dec 24, 2026` — answered dedicated AP tenure honestly as `Less than 1 year` while highlighting payment discrepancy investigation and recurring payment processing)
+
+### Elevator Pitch & Interview Talking Points:
+* **Discrepancy Ownership, Bank Reconciliations & Multi-Unit Controls:** Lead directly with what BECO's job description calls *"What Sets You Apart"*—taking ownership to spot inconsistencies, reconciling daily financial reports and dual-verified Bank of America commercial deposits down to the penny under elevated permissions, and entering daily post-cost expenditure figures across multiple campus cost centers at Old Dominion University.
+* **Process-Improvement & Excel Automation Mindset:** Highlight building deterministic spreadsheet trackers and developing an automated C# / .NET compliance audit utility at ODU that eliminated manual review bottlenecks.
