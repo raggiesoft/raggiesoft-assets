@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "10.4 MB",
-        "pdf": "6.6 MB",
-        "text_epub": "75 KB",
-        "text_pdf": "216 KB",
-        "package_7z": "68 KB",
-        "epub_bytes": 10932548,
-        "pdf_bytes": 6956148,
-        "text_epub_bytes": 76969,
-        "text_pdf_bytes": 221165,
-        "package_7z_bytes": 69330
+        "epub": "13.7 MB",
+        "pdf": "12.2 MB",
+        "text_epub": "93 KB",
+        "text_pdf": "268 KB",
+        "package_7z": "83 KB",
+        "epub_bytes": 14384544,
+        "pdf_bytes": 12813471,
+        "text_epub_bytes": 95623,
+        "text_pdf_bytes": 274766,
+        "package_7z_bytes": 84798
     },
-    "illustration_count": 40,
+    "illustration_count": 44,
     "word_stats": {
-        "story_word_count": 27381,
+        "story_word_count": 34904,
         "lore_word_count": 164,
-        "combined_word_count": 27545,
-        "story_page_count": 100,
-        "combined_page_count": 100,
-        "reading_hours": 1.8,
-        "reading_minutes": 110,
-        "novel_equivalent": 0.3,
+        "combined_word_count": 35068,
+        "story_page_count": 127,
+        "combined_page_count": 128,
+        "reading_hours": 2.3,
+        "reading_minutes": 140,
+        "novel_equivalent": 0.4,
         "scale_category": "Novella",
         "scale_badge": "Novella",
         "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
         "era_count": 1,
         "chapter_count": 9,
-        "part_count": 13,
-        "illustration_count": 40,
+        "part_count": 17,
+        "illustration_count": 44,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -3362,8 +3362,8 @@
             "era_num": 1,
             "era_title": "Book 1: Sanctuary in the Clouds",
             "era_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds",
-            "illustration_count": 40,
-            "word_count": 27381,
+            "illustration_count": 44,
+            "word_count": 34904,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -3725,19 +3725,19 @@
                     "chap_num": 7,
                     "chap_title": "Chapter 7: Warm Springs and Joint Authority",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority",
-                    "illustration_count": 3,
-                    "word_count": 2265,
+                    "illustration_count": 5,
+                    "word_count": 6297,
                     "parts": [
                         {
                             "part_num": 1,
-                            "part_title": "Warm Springs and Joint Authority",
+                            "part_title": "Part 1: Ninety-Eight Degrees and Emergency Letters",
                             "file_path": "e001/c007/p001.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/warm-springs-and-joint-authority",
-                            "word_count": 2265,
-                            "reading_minutes": 10,
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/part-1-ninety-eight-degrees-and-emergency-letters",
+                            "word_count": 2525,
+                            "reading_minutes": 11,
                             "date": "2024-09-29",
                             "start_time": "09:15",
-                            "location": "Fletcher Beanstalk Sanctuary & Meridian City, Eldridge County, Washington",
+                            "location": "Fletcher Beanstalk Sanctuary & Downtown Meridian City, Eldridge County, Washington",
                             "excerpt": "Thin ribbons of white mineral steam curled off the emerald water into blinding September sunshine, drifting past purple water-lily pads before vanishing over the forty-two-inch steel-cable cliff guardrail into\u2026",
                             "image": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-geothermal-spring-pond-hydrotherapy.jpg",
                             "image_alt": "On a crisp sunny Sunday morning at 2,850 feet above a dazzling white sea of valley clouds, twenty-three-year-old Rebecca Fletcher and nineteen-year-old Preston Fletcher soak in modest swimwear inside the steaming emerald geothermal mineral spring pond beside the stone sky-cottage while Preston's chrome folding manual wheelchair rests parked beside the smooth eighteen-inch slate transfer bench.",
@@ -3749,13 +3749,61 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-superior-court-emergency-joint-guardianship.jpg",
                                     "alt": "Inside the walnut-paneled fifth-floor probate courtroom of Eldridge County Superior Court overlooking rainy Downtown Meridian City, Judge Elaine Takahashi signs the sixty-day emergency decree on the bench while nineteen-year-old Preston sits proudly at the open wheelchair end of the oak counsel table flanked by his parents Martin and Evelyn, twenty-three-year-old Rebecca in a forest-green blazer, and family attorney Henrik Lindqvist."
-                                },
-                                {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-sunroom-court-visitor-marisol-vega.jpg",
-                                    "alt": "Inside the warm fairy-lit glass sunroom conservatory of Rebecca's 2,850-foot sky-cottage wrapped in soft October mountain mist, nineteen-year-old Preston sits in his chrome folding wheelchair beside the round rattan table with his Meridian Community College admission letter and new mPhone while Rebecca rests both hands reassuringly on his shoulders across from smiling Superior Court Visitor Marisol Vega."
                                 }
                             ],
-                            "image_count": 3
+                            "image_count": 2
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: A Door and Curtains on the Sunroom",
+                            "file_path": "e001/c007/p002.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/part-2-a-door-and-curtains-on-the-sunroom",
+                            "word_count": 2162,
+                            "reading_minutes": 9,
+                            "date": "2024-10-05",
+                            "start_time": "10:20",
+                            "location": "Fletcher Beanstalk Sanctuary (2,850 Feet), 26218 Forest Point Drive NE, Eldridge County, Washington",
+                            "excerpt": "Two thousand eight hundred fifty feet above the rain-washed cedars of Forest Point Drive Northeast, the brushed-steel upper doors of the beanstalk hoistway glided open into cool October cloud mist\u2014and Martin\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p002-sunroom-bedroom-conversion-door-and-curtains.jpg",
+                            "image_alt": "Inside the newly converted sunroom bedroom of Rebecca's 2,850-foot sky-cottage, nineteen-year-old Preston sits beaming in his chrome folding wheelchair beside his new nineteen-inch oak Full bed and open thirty-six-inch locking white beadboard door while twenty-three-year-old Rebecca tests the wrap-around forest-green thermal blackout curtains on their bronze track and Evelyn and Martin Fletcher arrange fresh sweaters in his oak dresser.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p002-sunroom-bedroom-conversion-door-and-curtains.jpg",
+                                    "alt": "Inside the newly converted sunroom bedroom of Rebecca's 2,850-foot sky-cottage, nineteen-year-old Preston sits beaming in his chrome folding wheelchair beside his new nineteen-inch oak Full bed and open thirty-six-inch locking white beadboard door while twenty-three-year-old Rebecca tests the wrap-around forest-green thermal blackout curtains on their bronze track and Evelyn and Martin Fletcher arrange fresh sweaters in his oak dresser."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p002-choosing-rebecca-queen-bed-comfort.jpg",
+                                    "alt": "Inside Rebecca's warm lamp-lit botanical-wallpapered sky-cottage bedroom beneath exposed oak ceiling beams as October rain mists the diamond-leaded casement windows, nineteen-year-old Preston\u2014dressed in modest heather-grey pajama pants and a navy long-sleeve sleep shirt with his folding chrome wheelchair parked neatly beside the left nightstand\u2014sits tucked safely beneath the green botanical quilt alongside twenty-three-year-old Rebecca in her modest forest-green cotton sleep tee and grey sweatpants as the two siblings share a quiet, reassuring bedtime conversation."
+                                }
+                            ],
+                            "image_count": 2,
+                            "backstage": [
+                                "books/rebecca/maiden-name-restoration-and-aps-sunroom-fortress"
+                            ]
+                        },
+                        {
+                            "part_num": 3,
+                            "part_title": "Part 3: Unfounded in the Clouds",
+                            "file_path": "e001/c007/p003.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/part-3-unfounded-in-the-clouds",
+                            "word_count": 1610,
+                            "reading_minutes": 7,
+                            "date": "2024-10-17",
+                            "start_time": "13:45",
+                            "location": "Fletcher Beanstalk Sanctuary (2,850 Feet), 26218 Forest Point Drive NE, Eldridge County, Washington",
+                            "excerpt": "Henrik Lindqvist's prediction missed by less than thirty-six hours. On Monday, October fourteenth, process servers delivered Judge Takahashi's court-compelled financial and clinic subpoenas directly to Mount\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p003-aps-and-court-visitor-sunroom-bedroom-inspection.jpg",
+                            "image_alt": "At the open thirty-six-inch locking white beadboard doorway of his newly converted sunroom bedroom inside Rebecca's 2,850-foot sky-cottage, nineteen-year-old Preston sits proudly in his chrome folding wheelchair demonstrating the interior privacy lock, wrap-around forest-green blackout curtains, and nineteen-inch oak Full bed to smiling Superior Court Visitor Marisol Vega and DSHS Adult Protective Services Investigator Arthur Chen while twenty-three-year-old Rebecca stands warmly beside him.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p003-aps-and-court-visitor-sunroom-bedroom-inspection.jpg",
+                                    "alt": "At the open thirty-six-inch locking white beadboard doorway of his newly converted sunroom bedroom inside Rebecca's 2,850-foot sky-cottage, nineteen-year-old Preston sits proudly in his chrome folding wheelchair demonstrating the interior privacy lock, wrap-around forest-green blackout curtains, and nineteen-inch oak Full bed to smiling Superior Court Visitor Marisol Vega and DSHS Adult Protective Services Investigator Arthur Chen while twenty-three-year-old Rebecca stands warmly beside him."
+                                }
+                            ],
+                            "image_count": 1,
+                            "backstage": [
+                                "books/rebecca/maiden-name-restoration-and-aps-sunroom-fortress"
+                            ]
                         }
                     ]
                 },
@@ -3763,26 +3811,52 @@
                     "chap_num": 8,
                     "chap_title": "Chapter 8: The Subpoenaed Ledger and the Maiden Name",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name",
-                    "illustration_count": 2,
-                    "word_count": 1915,
+                    "illustration_count": 4,
+                    "word_count": 5406,
                     "parts": [
                         {
                             "part_num": 1,
-                            "part_title": "The Subpoenaed Ledger and the Maiden Name",
+                            "part_title": "Part 1: Seven Names Below Level B2",
                             "file_path": "e001/c008/p001.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/the-subpoenaed-ledger-and-the-maiden-name",
-                            "word_count": 1915,
-                            "reading_minutes": 8,
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/part-1-seven-names-below-level-b2",
+                            "word_count": 1695,
+                            "reading_minutes": 7,
                             "date": "2024-11-12",
                             "start_time": "10:30",
-                            "location": "Lindqvist & Associates & Eldridge County Superior Court, Meridian City, Washington",
-                            "excerpt": "Cold November rain slanted past the towering hundred-thirty-five-story concrete piers of Sterling Plaza three blocks east, casting steel-grey daylight across two white cardboard bankers' boxes stacked at the\u2026",
+                            "location": "Lindqvist & Associates, P.S., Downtown Meridian City, Eldridge County, Washington",
+                            "excerpt": "Cold November rain slanted past the towering hundred-thirty-five-story concrete piers of Sterling Plaza three blocks west, casting steel-grey daylight across two white cardboard bankers' boxes stacked at the\u2026",
                             "image": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-divorce-discovery-matt-truth-revealed.jpg",
                             "image_alt": "Inside a walnut-paneled Downtown Meridian City law conference room with the colossal 135-story concrete-and-bronze monolith of Sterling Plaza towering outside the rain-misted autumn window, twenty-three-year-old Rebecca Fletcher sits poised beside attorney Henrik Lindqvist and subpoenaed Mount Horeb Tabernacle evidence binders while across the table a ruddy, shaken Matt Caldwell\u2014with a white hospital discharge wristband peeking from his dress-shirt cuff beside his lawyer\u2014stares down in defeat.",
                             "images": [
                                 {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-divorce-discovery-matt-truth-revealed.jpg",
                                     "alt": "Inside a walnut-paneled Downtown Meridian City law conference room with the colossal 135-story concrete-and-bronze monolith of Sterling Plaza towering outside the rain-misted autumn window, twenty-three-year-old Rebecca Fletcher sits poised beside attorney Henrik Lindqvist and subpoenaed Mount Horeb Tabernacle evidence binders while across the table a ruddy, shaken Matt Caldwell\u2014with a white hospital discharge wristband peeking from his dress-shirt cuff beside his lawyer\u2014stares down in defeat."
+                                }
+                            ],
+                            "image_count": 1,
+                            "backstage": [
+                                "books/rebecca/ssa-oig-zero-dollar-fraud-and-rcw-11-130-filings",
+                                "books/rebecca/dougan-llc-lease-termination-and-dshs-paternity-cascade",
+                                "locations/mount-horeb-to-milepost-124"
+                            ]
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: Decree of Dissolution and the Iron Door",
+                            "file_path": "e001/c008/p002.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/part-2-decree-of-dissolution-and-the-iron-door",
+                            "word_count": 1814,
+                            "reading_minutes": 8,
+                            "date": "2024-11-18",
+                            "start_time": "10:15",
+                            "location": "Eldridge County Superior Court, Downtown Meridian City, Washington",
+                            "excerpt": "Sunlight slanted crisp and silver through the tall fifth-floor windows of Eldridge County Superior Court on Monday morning as the courtroom clerk called Calendar Item Four on the uncontested family-law docket\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p002-vapo-kendra-door-slammed-shut.jpg",
+                            "image_alt": "Inside the walnut-paneled fifth-floor courtroom of Eldridge County Superior Court, Judge Elaine Takahashi signs the Permanent Plenary Co-Guardianship, Co-Conservatorship, and Five-Year Vulnerable Adult Protection Order slamming the legal door shut on Kendra Sloane and Mount Horeb Tabernacle while newly restored twenty-three-year-old Rebecca Evelyn Fletcher stands tall beside nineteen-year-old Preston in his chrome wheelchair, Evelyn and Martin Fletcher, and attorney Henrik Lindqvist.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p002-vapo-kendra-door-slammed-shut.jpg",
+                                    "alt": "Inside the walnut-paneled fifth-floor courtroom of Eldridge County Superior Court, Judge Elaine Takahashi signs the Permanent Plenary Co-Guardianship, Co-Conservatorship, and Five-Year Vulnerable Adult Protection Order slamming the legal door shut on Kendra Sloane and Mount Horeb Tabernacle while newly restored twenty-three-year-old Rebecca Evelyn Fletcher stands tall beside nineteen-year-old Preston in his chrome wheelchair, Evelyn and Martin Fletcher, and attorney Henrik Lindqvist."
                                 },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-courthouse-plaza-fletcher-name-restored.jpg",
@@ -3791,9 +3865,32 @@
                             ],
                             "image_count": 2,
                             "backstage": [
-                                "books/rebecca/ssa-oig-zero-dollar-fraud-and-rcw-11-130-filings",
-                                "books/rebecca/dougan-llc-lease-termination-and-dshs-paternity-cascade",
-                                "locations/mount-horeb-to-milepost-124"
+                                "books/rebecca/maiden-name-restoration-and-aps-sunroom-fortress",
+                                "books/rebecca/ssa-oig-zero-dollar-fraud-and-rcw-11-130-filings"
+                            ]
+                        },
+                        {
+                            "part_num": 3,
+                            "part_title": "Part 3: Every Card in Her Wallet",
+                            "file_path": "e001/c008/p003.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/part-3-every-card-in-her-wallet",
+                            "word_count": 1897,
+                            "reading_minutes": 8,
+                            "date": "2024-11-20",
+                            "start_time": "09:15",
+                            "location": "Social Security Field Office, Eldridge County Administration Building, WA Department of Licensing & Puget Marine Credit Union, Meridian City, Washington",
+                            "excerpt": "Nobody ever tells you before a divorce how many invisible filing cabinets own pieces of your last name\u2014or the strict domino order in which the federal and state computers refuse to budge if you visit the wrong\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p003-wa-dol-fletcher-driver-license-restored.jpg",
+                            "image_alt": "At the lowered thirty-inch accessible Station 3 counter inside the Washington Driver Licensing & ID Services center in Downtown Meridian City, twenty-three-year-old Rebecca Evelyn Fletcher beams as she signs Rebecca E. Fletcher on the digital signature pad beside her gold-seal Superior Court divorce decree and her hole-punched voided Caldwell card while nineteen-year-old Preston sits grinning beside her in his chrome folding wheelchair holding his brand-new temporary Washington Enhanced ID receipt.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p003-wa-dol-fletcher-driver-license-restored.jpg",
+                                    "alt": "At the lowered thirty-inch accessible Station 3 counter inside the Washington Driver Licensing & ID Services center in Downtown Meridian City, twenty-three-year-old Rebecca Evelyn Fletcher beams as she signs Rebecca E. Fletcher on the digital signature pad beside her gold-seal Superior Court divorce decree and her hole-punched voided Caldwell card while nineteen-year-old Preston sits grinning beside her in his chrome folding wheelchair holding his brand-new temporary Washington Enhanced ID receipt."
+                                }
+                            ],
+                            "image_count": 1,
+                            "backstage": [
+                                "books/rebecca/maiden-name-restoration-and-aps-sunroom-fortress"
                             ]
                         }
                     ]
@@ -3865,5 +3962,5 @@
             ]
         }
     ],
-    "content_revision": "fe55f3019ec8"
+    "content_revision": "7fb3bc776989"
 }
