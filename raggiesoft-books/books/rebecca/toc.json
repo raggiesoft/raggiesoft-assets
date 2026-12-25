@@ -17,11 +17,11 @@
         "text_epub": "57 KB",
         "text_pdf": "170 KB",
         "package_7z": "52 KB",
-        "epub_bytes": 8425807,
-        "pdf_bytes": 5993162,
-        "text_epub_bytes": 58696,
-        "text_pdf_bytes": 174005,
-        "package_7z_bytes": 52747
+        "epub_bytes": 8425258,
+        "pdf_bytes": 5992670,
+        "text_epub_bytes": 58708,
+        "text_pdf_bytes": 174051,
+        "package_7z_bytes": 52782
     },
     "illustration_count": 32,
     "word_stats": {
@@ -44,10 +44,10 @@
     },
     "story_arcs": [],
     "transit_schedules": {
-        "mta/route-348": {
-            "id": "mta/route-348",
-            "agency_code": "MTA",
-            "agency_name": "Meridian Transit Authority",
+        "emta/route-348": {
+            "id": "emta/route-348",
+            "agency_code": "EMTA",
+            "agency_name": "Eldridge\u2013Meridian Transit Authority",
             "route_number": "348",
             "route_variants": [
                 "348",
@@ -58,9 +58,9 @@
             "badge_color": "#103b2e",
             "badge_text_color": "#ffffff",
             "accent_color": "#d97706",
-            "fare_note": "Standard MTA fare & contactless mPhone Wallet \u2022 Active Meridian Community College student IDs ride fare-free on all MTA buses and Metro lines.",
+            "fare_note": "Standard EMTA fare & contactless mPhone Wallet \u2022 Active Meridian Community College student IDs ride fare-free on all EMTA buses and Metro lines.",
             "accessibility_note": "Operated with 40-foot Prairie Coachworks XD40LF low-floor coaches featuring front-mounted stainless 3-bike racks, kneeling curbside ramps, dual forward wheelchair securement bays, and automated audio-visual next-stop announcements.",
-            "rail_connection": "Connects at (T1) Mt. Eldridge Transit Center (Bay C) with the end-of-the-line MTA Orange Line Metro (~45 minutes to downtown Sterling Plaza).",
+            "rail_connection": "Connects at (T1) Mt. Eldridge Transit Center (Bay C) with the end-of-the-line EMTA Orange Line Metro (~45 minutes to downtown Sterling Plaza).",
             "headsigns": [
                 {
                     "variant": "348",
@@ -3483,7 +3483,7 @@
                             "date": "2023-09-17",
                             "start_time": "15:30",
                             "location": "Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
-                            "excerpt": "Ten minutes past Birdsview, four lanes of Interstate 96 East vanished into two narrow ribbons of wet blacktop, and the green-and-silver Meridian Transit Authority bus shelters disappeared completely from the\u2026",
+                            "excerpt": "Ten minutes past Birdsview, four lanes of Interstate 96 East vanished into two narrow ribbons of wet blacktop, and the green-and-silver Eldridge-Meridian Transit Authority bus shelters disappeared completely\u2026",
                             "image": "/raggiesoft-books/images/scenes/rebecca/e001-c003-p002-arrival-cinderblock-faux-gold-room.jpg",
                             "image_alt": "Inside a windowless light-grey painted 1960s cinderblock basement room with a cheap faux-gold plastic bed sitting on cracked raw concrete and stacked suitcases topped with electric LED candles, eighteen-year-old Preston Fletcher sits bewildered in his chrome hospital folding wheelchair while Kendra Sloane\u2014changed into a pink cardigan and ankle-length dark church skirt\u2014stands by the door with arms crossed and a cold, bitter scowl.",
                             "images": [
@@ -3612,7 +3612,7 @@
                             "image_count": 5,
                             "transit": [
                                 {
-                                    "id": "mta/route-348",
+                                    "id": "emta/route-348",
                                     "direction": "outbound",
                                     "service": "saturdays",
                                     "trip": "6:55 PM@8 Forest Point",
@@ -3721,7 +3721,7 @@
                                 },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg",
-                                    "alt": "At the mist-wrapped Douglas-fir bus shelter at Forest Point Drive Northeast and 264th Avenue Northeast, a forty-foot green-and-silver Meridian Transit Authority low-floor bus equipped with a front-mounted stainless-steel three-bike rack and displaying 348 MT ELDRIDGE TC kneels at the right-hand curb with its flat aluminum wheelchair ramp deployed onto the yellow tactile boarding pad as nineteen-year-old Preston rolls his folding wheelchair independently aboard while twenty-three-year-old Rebecca stands smiling behind him with her college backpack."
+                                    "alt": "At the mist-wrapped Douglas-fir bus shelter at Forest Point Drive Northeast and 264th Avenue Northeast, a forty-foot green-and-silver Eldridge-Meridian Transit Authority low-floor bus equipped with a front-mounted stainless-steel three-bike rack and displaying 348 MT ELDRIDGE TC kneels at the right-hand curb with its flat aluminum wheelchair ramp deployed onto the yellow tactile boarding pad as nineteen-year-old Preston rolls his folding wheelchair independently aboard while twenty-three-year-old Rebecca stands smiling behind him with her college backpack."
                                 },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b9-metro-platform-center-elevator-arrival.jpg",
@@ -3743,7 +3743,7 @@
                             "image_count": 6,
                             "transit": [
                                 {
-                                    "id": "mta/route-348",
+                                    "id": "emta/route-348",
                                     "direction": "inbound",
                                     "service": "weekdays",
                                     "trip": "6:35 AM@8 Forest Point",
@@ -3756,5 +3756,5 @@
             ]
         }
     ],
-    "content_revision": "0efa5898dc54"
+    "content_revision": "a123e2215bf3"
 }

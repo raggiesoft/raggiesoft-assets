@@ -306,3 +306,19 @@ A centralized reference guide for all job applications submitted, including full
 ### Elevator Pitch & Interview Talking Points:
 * **Discrepancy Ownership, Bank Reconciliations & Multi-Unit Controls:** Lead directly with what BECO's job description calls *"What Sets You Apart"*—taking ownership to spot inconsistencies, reconciling daily financial reports and dual-verified Bank of America commercial deposits down to the penny under elevated permissions, and entering daily post-cost expenditure figures across multiple campus cost centers at Old Dominion University.
 * **Process-Improvement & Excel Automation Mindset:** Highlight building deterministic spreadsheet trackers and developing an automated C# / .NET compliance audit utility at ODU that eliminated manual review bottlenecks.
+
+---
+
+## 15. Dollar Tree, Inc. (Corporate Support Center) — Lease Accounting Associate (`R-374320`)
+* **Organization:** Dollar Tree, Inc. — Corporate Support Center (Lease Accounting Department)
+* **Requisition ID & Channel:** `R-374320` — Direct Official Dollar Tree Workday (`dollartree.wd5.myworkdayjobs.com` under `hello@michaelpragsdale.com`)
+* **Applied Date:** December 24, 2026 (~7:59 PM EST)
+* **Location:** 500 Volvo Parkway, Chesapeake, VA 23320 (Greenbrier Corporate Tower — In-Person, Full-Time)
+* **Compensation & Schedule:** `$46,000 – $53,000 / yr` (`~$22.00 – $25.50 / hr`, Full-Time; 401(k) with match, Health, Dental, Vision, Parental Leave, PTO)
+* **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/dollar-tree-corporate/mragsdale-cover-letter-dollar-tree-lease-accounting.pdf` (`job-details.md` archived in folder)
+* **Status:** Submitted via Official Dollar Tree Workday (`Dec 24, 2026` — `You have no more tasks`; entered `High School` in Workday's dateless Education dropdown for strict background-check accuracy while active TCC A.S. and `117` ODU credits appear on the uploaded PDF resume)
+
+### Elevator Pitch & Interview Talking Points:
+* **Desktop Audits, Contract Terms & Recurring Payment Accuracy:** Connect `3.5+` years of verifying contracted facility-rental balances, enforcing tiered policy rules, reconciling daily financial reports down to the penny under role-based elevated permissions, and preparing dual-verified Bank of America commercial deposits—paired with dedicated daily post-cost expenditure entry at Old Dominion University—directly to auditing store lease agreements, CAM reconciliations, and recurring occupancy schedules.
+* **High-Volume Portfolio Organization & Excel Precision:** Highlight managing `1,500–2,000` daily operational records/transactions calmly and tracking hundreds of strict multi-department deadlines in Microsoft Excel/CSV at ODU Online.

@@ -17,17 +17,17 @@
         "text_epub": "82 KB",
         "text_pdf": "235 KB",
         "package_7z": "67 KB",
-        "epub_bytes": 83731,
-        "pdf_bytes": 240591,
-        "text_epub_bytes": 83735,
-        "text_pdf_bytes": 240591,
-        "package_7z_bytes": 68239
+        "epub_bytes": 83827,
+        "pdf_bytes": 240755,
+        "text_epub_bytes": 83826,
+        "text_pdf_bytes": 240755,
+        "package_7z_bytes": 68310
     },
     "illustration_count": 0,
     "word_stats": {
-        "story_word_count": 32378,
-        "lore_word_count": 9968,
-        "combined_word_count": 42346,
+        "story_word_count": 32408,
+        "lore_word_count": 10007,
+        "combined_word_count": 42415,
         "story_page_count": 118,
         "combined_page_count": 154,
         "reading_hours": 2.2,
@@ -271,21 +271,21 @@
             "era_title": "Book 2: The Sterling Inheritance",
             "era_url": "/raggiesoft-books/books/ashley-tower/book-2-the-sterling-inheritance",
             "illustration_count": 0,
-            "word_count": 9525,
+            "word_count": 9555,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: The Longest Mile \u2013 Saturday, February 20, 2021",
                     "chap_url": "/raggiesoft-books/books/ashley-tower/book-2-the-sterling-inheritance/chapter-1-the-longest-mile-saturday-february-20-2021",
                     "illustration_count": 0,
-                    "word_count": 8700,
+                    "word_count": 8730,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: Arrival at EBF \u2013 10:45 AM & The Hearth \u2013 12:28 PM",
                             "file_path": "e002/c001/p001.md",
                             "url": "/ashley-tower/book-2-the-sterling-inheritance/chapter-1-the-longest-mile-saturday-february-20-2021/part-1-arrival-at-ebf-10-45-am-the-hearth-12-28-pm",
-                            "word_count": 3037,
+                            "word_count": 3067,
                             "reading_minutes": 13,
                             "date": "2021-02-20",
                             "start_time": "10:45",
@@ -342,5 +342,5 @@
             ]
         }
     ],
-    "content_revision": "0b00d283275e"
+    "content_revision": "2d997119deb6"
 }
