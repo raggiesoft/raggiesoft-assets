@@ -21,7 +21,7 @@
         "pdf_bytes": 240755,
         "text_epub_bytes": 83826,
         "text_pdf_bytes": 240755,
-        "package_7z_bytes": 68307
+        "package_7z_bytes": 68458
     },
     "illustration_count": 0,
     "word_stats": {
@@ -289,8 +289,12 @@
                             "reading_minutes": 13,
                             "date": "2021-02-20",
                             "start_time": "10:45",
-                            "location": "Unknown",
-                            "excerpt": "The air at Eldridge Field smelled like salt and pine\u00e2\u20ac\u201da sharp, bracing departure from the metallic, recycled atmosphere of the jet cabin. Victoria Vance stood on the tarmac, her coat buttoned against the biting\u2026"
+                            "location": "Eldridge Field (EBF) Metro Station & Sterling Plaza, Meridian City, Washington",
+                            "excerpt": "The air at Eldridge Field smelled like salt and pine\u00e2\u20ac\u201da sharp, bracing departure from the metallic, recycled atmosphere of the jet cabin. Victoria Vance stood on the tarmac, her coat buttoned against the biting\u2026",
+                            "backstage": [
+                                "books/ashley-tower/sterling-plaza-135-story-bundled-tube-and-day-one-elevators",
+                                "locations/eldridge-county-emta-and-sterling-plaza"
+                            ]
                         },
                         {
                             "part_num": 2,
@@ -342,5 +346,5 @@
             ]
         }
     ],
-    "content_revision": "8e48311671a5"
+    "content_revision": "ef20a9dfaf22"
 }

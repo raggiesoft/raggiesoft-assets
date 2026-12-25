@@ -21,7 +21,7 @@
         "pdf_bytes": 6692065,
         "text_epub_bytes": 75624,
         "text_pdf_bytes": 218380,
-        "package_7z_bytes": 67342
+        "package_7z_bytes": 67637
     },
     "illustration_count": 37,
     "word_stats": {
@@ -3580,7 +3580,10 @@
                                     "alt": "Inside the enclosed 1960s board-formed concrete Shipping and Receiving Bay of Mount Horeb Tabernacle beside the open Peelle-style vertical bi-parting steel Freight Elevator, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair checking off dry-goods cartons on an angled wooden clipboard while an older grey-bearded warehouse steward in grey coveralls loads cardboard boxes onto a flatbed dolly beside a vintage round dial platform scale and the distant SERVICE ONLY double doors remain closed."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 1,
+                            "backstage": [
+                                "books/rebecca/august-24-2024-the-other-side-of-the-wire-grate"
+                            ]
                         }
                     ]
                 },
@@ -3690,6 +3693,10 @@
                                 }
                             ],
                             "image_count": 5,
+                            "backstage": [
+                                "books/rebecca/beanstalk-traction-hoistway-and-smart-light-architecture",
+                                "books/rebecca/august-2024-leaving-meridian-and-the-pobox-firewall"
+                            ],
                             "transit": [
                                 {
                                     "id": "emta/route-348",
@@ -3770,7 +3777,12 @@
                                     "alt": "Outside on the sunlit grey granite plaza of Eldridge County Superior Court with the soaring 135-story stepped bundled-tube granite-and-bronze tower of Sterling Plaza rising three blocks behind them against crisp November clouds, nineteen-year-old Preston sits beaming in his chrome folding wheelchair with his court decree envelope across his lap slapping a joyful double high-five with twenty-three-year-old Rebecca Evelyn Fletcher in her forest-green blazer while their proud parents Martin and Evelyn smile beside them."
                                 }
                             ],
-                            "image_count": 2
+                            "image_count": 2,
+                            "backstage": [
+                                "books/rebecca/ssa-oig-zero-dollar-fraud-and-rcw-11-130-filings",
+                                "books/rebecca/dougan-llc-lease-termination-and-dshs-paternity-cascade",
+                                "locations/mount-horeb-to-milepost-124"
+                            ]
                         }
                     ]
                 },
@@ -3821,6 +3833,11 @@
                                 }
                             ],
                             "image_count": 6,
+                            "backstage": [
+                                "locations/eldridge-county-emta-and-sterling-plaza",
+                                "books/ashley-tower/sterling-plaza-135-story-bundled-tube-and-day-one-elevators",
+                                "universal/regional-public-transit-and-multi-agency-passes"
+                            ],
                             "transit": [
                                 {
                                     "id": "emta/route-348",
@@ -3836,5 +3853,5 @@
             ]
         }
     ],
-    "content_revision": "97289c09a465"
+    "content_revision": "8b0180be4dd2"
 }
