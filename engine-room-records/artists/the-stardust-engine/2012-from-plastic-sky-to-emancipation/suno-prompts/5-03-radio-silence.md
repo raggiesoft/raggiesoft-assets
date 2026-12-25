@@ -1,0 +1,16 @@
+# `5-03-radio-silence` — *Radio Silence*
+
+* **Artist:** The Stardust Engine
+* **Album:** *From Plastic Sky to Emancipation* (`2012-from-plastic-sky-to-emancipation`)
+* **Disc / Track:** Disc 5 (*Progress Street Blueprints: Early Worktapes & Rejected Songs (1986–1989)*), Track 03
+* **Build Status:** **ALREADY MASTERED & PRE-WIRED (`0` Suno Generations Needed)**
+* **ISRC:** `QTA7V2642602` • **Duration:** `4:29`
+* **Canonical Source Album:** `../2007-lost-sounds/suno-prompts/1-03-radio-silence.md`
+* **Master WAV Vault Path:** `studio/radio-silence.wav`
+* **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**)
+
+---
+
+## Zero-Duplicate Canonical Master Reference
+
+Under Engine Room Records' **Single-ISRC & Zero-Duplicate Storage Rule**, this track streams directly from `2007-lost-sounds` (`1-03-radio-silence`) and inherits its verified synchronized WebVTT lyrics and Story Cinema™ presentations automatically. See [`../2007-lost-sounds/suno-prompts/1-03-radio-silence.md`](../2007-lost-sounds/suno-prompts/1-03-radio-silence.md) for the original generation prompt and lyric sheet.
