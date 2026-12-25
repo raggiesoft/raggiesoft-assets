@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "8 MB",
-        "pdf": "5.7 MB",
-        "text_epub": "58 KB",
-        "text_pdf": "171 KB",
-        "package_7z": "52 KB",
-        "epub_bytes": 8425507,
-        "pdf_bytes": 5993633,
-        "text_epub_bytes": 58967,
-        "text_pdf_bytes": 174727,
-        "package_7z_bytes": 53012
+        "epub": "9.5 MB",
+        "pdf": "6.4 MB",
+        "text_epub": "74 KB",
+        "text_pdf": "213 KB",
+        "package_7z": "66 KB",
+        "epub_bytes": 9953011,
+        "pdf_bytes": 6691561,
+        "text_epub_bytes": 75507,
+        "text_pdf_bytes": 218186,
+        "package_7z_bytes": 67222
     },
-    "illustration_count": 32,
+    "illustration_count": 37,
     "word_stats": {
-        "story_word_count": 19991,
+        "story_word_count": 26770,
         "lore_word_count": 164,
-        "combined_word_count": 20155,
-        "story_page_count": 73,
-        "combined_page_count": 73,
-        "reading_hours": 1.3,
-        "reading_minutes": 80,
-        "novel_equivalent": 0.2,
+        "combined_word_count": 26934,
+        "story_page_count": 97,
+        "combined_page_count": 98,
+        "reading_hours": 1.8,
+        "reading_minutes": 107,
+        "novel_equivalent": 0.3,
         "scale_category": "Novella",
         "scale_badge": "Novella",
         "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
         "era_count": 1,
-        "chapter_count": 8,
-        "part_count": 10,
-        "illustration_count": 32,
+        "chapter_count": 9,
+        "part_count": 13,
+        "illustration_count": 37,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -3362,13 +3362,13 @@
             "era_num": 1,
             "era_title": "Book 1: Sanctuary in the Clouds",
             "era_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds",
-            "illustration_count": 32,
-            "word_count": 19991,
+            "illustration_count": 37,
+            "word_count": 26770,
             "chapters": [
                 {
                     "chap_num": 1,
-                    "chap_title": "Raised Beds and Thunder",
-                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/raised-beds-and-thunder",
+                    "chap_title": "Chapter 1: Raised Beds and Thunder",
+                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder",
                     "illustration_count": 5,
                     "word_count": 2415,
                     "parts": [
@@ -3376,7 +3376,7 @@
                             "part_num": 1,
                             "part_title": "Raised Beds and Thunder",
                             "file_path": "e001/c001/p001.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/raised-beds-and-thunder/raised-beds-and-thunder",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-raised-beds-and-thunder/raised-beds-and-thunder",
                             "word_count": 2415,
                             "reading_minutes": 10,
                             "date": "2019-06-15",
@@ -3413,8 +3413,8 @@
                 },
                 {
                     "chap_num": 2,
-                    "chap_title": "Chapter 1: Lab Partners",
-                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-lab-partners",
+                    "chap_title": "Chapter 2: Lab Partners",
+                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners",
                     "illustration_count": 2,
                     "word_count": 1594,
                     "parts": [
@@ -3422,7 +3422,7 @@
                             "part_num": 1,
                             "part_title": "Front Table by the Aisle",
                             "file_path": "e001/c002/p001.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-1-lab-partners/front-table-by-the-aisle",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/front-table-by-the-aisle",
                             "word_count": 1594,
                             "reading_minutes": 7,
                             "date": "2020-10-15",
@@ -3447,8 +3447,8 @@
                 },
                 {
                     "chap_num": 3,
-                    "chap_title": "Chapter 2: Affordable Apartments",
-                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments",
+                    "chap_title": "Chapter 3: Affordable Apartments",
+                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments",
                     "illustration_count": 4,
                     "word_count": 2676,
                     "parts": [
@@ -3456,7 +3456,7 @@
                             "part_num": 1,
                             "part_title": "Part 1: Eighteen and Moving Out",
                             "file_path": "e001/c003/p001.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments/part-1-eighteen-and-moving-out",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-1-eighteen-and-moving-out",
                             "word_count": 1189,
                             "reading_minutes": 5,
                             "date": "2023-09-16",
@@ -3477,7 +3477,7 @@
                             "part_num": 2,
                             "part_title": "Part 2: Behind the Brass Key",
                             "file_path": "e001/c003/p002.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-affordable-apartments/part-2-behind-the-brass-key",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-affordable-apartments/part-2-behind-the-brass-key",
                             "word_count": 1487,
                             "reading_minutes": 6,
                             "date": "2023-09-17",
@@ -3506,31 +3506,111 @@
                 },
                 {
                     "chap_num": 4,
-                    "chap_title": "Chapter 3: Star Recall",
-                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall",
+                    "chap_title": "Chapter 4: Plastic Daisies and Brass Keys",
+                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys",
                     "illustration_count": 5,
-                    "word_count": 2868,
+                    "word_count": 6754,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Part 1: Zero Dollars and Checkerboard Tile",
+                            "file_path": "e001/c004/p001.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
+                            "word_count": 2349,
+                            "reading_minutes": 10,
+                            "date": "2023-10-30",
+                            "start_time": "10:15",
+                            "location": "Levels B4 & B1, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
+                            "excerpt": "The white hollow-core door of Room B4-14 slammed inward hard enough to rattle its brass latch plate against the cinderblock frame without a single knock first. Preston flinched in his chrome folding wheelchair\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-b1-checkerboard-kitchen-potato-prep.jpg",
+                            "image_alt": "Alone during the late-evening prep shift inside the 1960s grey-and-white checkerboard tiled Main Commercial Kitchen on Level B1 of Mount Horeb Tabernacle, eighteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair wearing a white canvas kitchen apron beside a stainless-steel prep island, a burlap sack of russet potatoes on a rolling dolly, and a deep metal pan of peeled potatoes while gazing wistfully across the tiles toward the warm amber-lit enclosed wooden service staircase he cannot climb.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-b1-checkerboard-kitchen-potato-prep.jpg",
+                                    "alt": "Alone during the late-evening prep shift inside the 1960s grey-and-white checkerboard tiled Main Commercial Kitchen on Level B1 of Mount Horeb Tabernacle, eighteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair wearing a white canvas kitchen apron beside a stainless-steel prep island, a burlap sack of russet potatoes on a rolling dolly, and a deep metal pan of peeled potatoes while gazing wistfully across the tiles toward the warm amber-lit enclosed wooden service staircase he cannot climb."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: Plastic Daisies Under Fluorescent Cans",
+                            "file_path": "e001/c004/p002.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-2-plastic-daisies-under-fluorescent-cans",
+                            "word_count": 2108,
+                            "reading_minutes": 9,
+                            "date": "2024-02-18",
+                            "start_time": "11:10",
+                            "location": "Level B2 Liturgical Hall, Covenant Banquet Hall & The Garden of Eden, Mount Horeb Tabernacle, Eldridge County, Washington",
+                            "excerpt": "By the third Sunday of February, Preston had not felt outdoor wind on his face or seen a real cloud in one hundred fifty-four days. Ten minutes after the eleven o'clock pipe-organ prelude began reverberating\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-b2-tall-escalator-hall-wheelchair-barrier.jpg",
+                            "image_alt": "At the base of the soaring Level B2 Tall Escalators of Mount Horeb Tabernacle\u2014framed by ochre-yellow gold-trimmed walls, ornate filigree metal sconces, and the glass partition wall looking into Covenant Banquet Hall\u2014eighteen-year-old Preston Fletcher pauses in his chrome hospital folding wheelchair gazing steeply up the twin 1960s cream-enamel moving stairways while silver-haired Elder Hollis stands watch on the right holding his tubular brass elevator key.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-b2-tall-escalator-hall-wheelchair-barrier.jpg",
+                                    "alt": "At the base of the soaring Level B2 Tall Escalators of Mount Horeb Tabernacle\u2014framed by ochre-yellow gold-trimmed walls, ornate filigree metal sconces, and the glass partition wall looking into Covenant Banquet Hall\u2014eighteen-year-old Preston Fletcher pauses in his chrome hospital folding wheelchair gazing steeply up the twin 1960s cream-enamel moving stairways while silver-haired Elder Hollis stands watch on the right holding his tubular brass elevator key."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-covenant-banquet-hall-elevation-medallion.jpg",
+                                    "alt": "Inside Covenant Banquet Hall beneath the colossal gilded 1960s oil portrait of patriarch Horeb Dougan and Mrs. Dougan flanked by crimson sunburst tapestries, silver-haired Elder Hollis gestures with an open palm toward the illuminated circular stone-and-brass Elevation Medallion inlaid flush into the beige carpet while eighteen-year-old Preston sits tense and downcast in his chrome folding wheelchair gripping his armrests in quiet dread and Kendra Sloane stands beside his push-handle gazing ambitiously up at the founders' portrait."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-synthetic-garden-of-eden-plastic-daisies.jpg",
+                                    "alt": "Inside the windowless underground Garden of Eden atrium sealed beneath a flat matte-white drywall ceiling gridded with round 4000K recessed LED downlights and stone-veneer walls whose three leaded-glass bay windows look back into the dimly lit wooden sanctuary, eighteen-year-old Preston sits alone in his chrome folding wheelchair on the tan resin walkway holding a stiff white plastic daisy beside his spoked wheel as he stares down in quiet, aching homesickness."
+                                }
+                            ],
+                            "image_count": 3
+                        },
+                        {
+                            "part_num": 3,
+                            "part_title": "Part 3: The Door With the Hazard Stripes",
+                            "file_path": "e001/c004/p003.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-3-the-door-with-the-hazard-stripes",
+                            "word_count": 2297,
+                            "reading_minutes": 10,
+                            "date": "2024-08-24",
+                            "start_time": "14:45",
+                            "location": "Star Ground Shipping & Receiving Bay and Level B4 East Utility Corridor, Mount Horeb Tabernacle, Eldridge County, Washington",
+                            "excerpt": "Preston turned nineteen years old on a Wednesday in late August without a birthday card, a slice of chocolate sheet cake, or a three-minute phone call from home. When he asked Elder Hollis quietly outside the\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-shipping-receiving-freight-elevator-chores.jpg",
+                            "image_alt": "Inside the enclosed 1960s board-formed concrete Shipping and Receiving Bay of Mount Horeb Tabernacle beside the open Peelle-style vertical bi-parting steel Freight Elevator, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair checking off dry-goods cartons on an angled wooden clipboard while an older grey-bearded warehouse steward in grey coveralls loads cardboard boxes onto a flatbed dolly beside a vintage round dial platform scale and the distant SERVICE ONLY double doors remain closed.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-shipping-receiving-freight-elevator-chores.jpg",
+                                    "alt": "Inside the enclosed 1960s board-formed concrete Shipping and Receiving Bay of Mount Horeb Tabernacle beside the open Peelle-style vertical bi-parting steel Freight Elevator, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair checking off dry-goods cartons on an angled wooden clipboard while an older grey-bearded warehouse steward in grey coveralls loads cardboard boxes onto a flatbed dolly beside a vintage round dial platform scale and the distant SERVICE ONLY double doors remain closed."
+                                }
+                            ],
+                            "image_count": 1
+                        }
+                    ]
+                },
+                {
+                    "chap_num": 5,
+                    "chap_title": "Chapter 5: Star Recall",
+                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall",
+                    "illustration_count": 5,
+                    "word_count": 2893,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The First of the High Honors",
-                            "file_path": "e001/c004/p001.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall/part-1-the-first-of-the-high-honors",
-                            "word_count": 1430,
+                            "file_path": "e001/c005/p001.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-1-the-first-of-the-high-honors",
+                            "word_count": 1455,
                             "reading_minutes": 6,
                             "date": "2024-09-28",
                             "start_time": "15:10",
                             "location": "Level B4 Dormitories, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
                             "excerpt": "Four stories beneath the mountain hemlocks, every afternoon looked identical to midnight. Nineteen-year-old Preston sat with his wheel locks set on the hairline-cracked concrete floor between the imitation-gold\u2026",
-                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-honeypot-flip-phone-distress-call.jpg",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-honeypot-flip-phone-distress-call.jpg",
                             "image_alt": "Alone on the cracked raw concrete floor of the windowless painted cinderblock room in front of Kendra's glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair in a navy V-neck shirt and grey chinos pressing a scuffed plastic clamshell flip phone urgently to his ear while glancing nervously toward the closed hallway door.",
                             "images": [
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-honeypot-flip-phone-distress-call.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-honeypot-flip-phone-distress-call.jpg",
                                     "alt": "Alone on the cracked raw concrete floor of the windowless painted cinderblock room in front of Kendra's glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair in a navy V-neck shirt and grey chinos pressing a scuffed plastic clamshell flip phone urgently to his ear while glancing nervously toward the closed hallway door."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p001-vanity-mirror-caldwell-note-discovery.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-vanity-mirror-caldwell-note-discovery.jpg",
                                     "alt": "Inside the windowless light-grey painted cinderblock basement room between the imitation-gold plastic bed and the glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston sits in his chrome folding wheelchair holding Matt Caldwell's cream staff memo card angled toward his eyes in stunned realization while the church dormitory clinic sheet and closed black clamshell flip phone rest on the lavender laminate desk beside him."
                                 }
                             ],
@@ -3539,27 +3619,27 @@
                         {
                             "part_num": 2,
                             "part_title": "Part 2: Star Recall",
-                            "file_path": "e001/c004/p002.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-3-star-recall/part-2-star-recall",
+                            "file_path": "e001/c005/p002.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-2-star-recall",
                             "word_count": 1438,
                             "reading_minutes": 6,
                             "date": "2024-09-28",
                             "start_time": "16:50",
                             "location": "Mount Horeb Tabernacle, State Route 20 Milepost 124 to Whitney Way & Interstate 296, Eldridge County, Washington",
                             "excerpt": "Rain turned to wind-whipped sleet at four thousand feet on the granite switchbacks above State Route 20, and by the time Rebecca's all-wheel-drive wheelchair van crested the five-thousand-two-hundred-foot bench\u2026",
-                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-gold-elevator-ground-lobby-escape.jpg",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-gold-elevator-ground-lobby-escape.jpg",
                             "image_alt": "Inside the open-air 1960s concrete breeze-block ground lobby of Mount Horeb Tabernacle, the single gleaming gold-plated passenger elevator stands open at the Star Ground landing as nineteen-year-old Preston Fletcher propels his chrome hospital folding wheelchair urgently across the crimson carpet beneath the glowing red left-pointing American EXIT sign.",
                             "images": [
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-gold-elevator-ground-lobby-escape.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-gold-elevator-ground-lobby-escape.jpg",
                                     "alt": "Inside the open-air 1960s concrete breeze-block ground lobby of Mount Horeb Tabernacle, the single gleaming gold-plated passenger elevator stands open at the Star Ground landing as nineteen-year-old Preston Fletcher propels his chrome hospital folding wheelchair urgently across the crimson carpet beneath the glowing red left-pointing American EXIT sign."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-september-snow-breeze-block-extraction.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-september-snow-breeze-block-extraction.jpg",
                                     "alt": "At the zero-step carved-walnut main entrance of Mount Horeb Tabernacle with early-season September snow dusting the pines beyond the open 1960s concrete breeze-block walls, five-foot-ten Rebecca Fletcher in her maroon-and-black plaid flannel braces the heavy door wide and guides Preston's folding chrome wheelchair swiftly out to safety."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-whitney-pharmacy-lot-flip-phone-battery-pull.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-whitney-pharmacy-lot-flip-phone-battery-pull.jpg",
                                     "alt": "Safely parked nose-in between the white lines of a quiet neighborhood pharmacy parking stall off Whitney Way with the transmission in Park and warm storefront lights glowing beyond the rain-beaded windshield, twenty-three-year-old Rebecca turns toward the center console in her maroon-and-black plaid flannel to pull the lithium battery out of the church clamshell flip phone while nineteen-year-old Preston watches from his belted folding wheelchair in the front-right ADA passenger bay."
                                 }
                             ],
@@ -3568,44 +3648,44 @@
                     ]
                 },
                 {
-                    "chap_num": 5,
-                    "chap_title": "Chapter 4: Two Thousand Eight Hundred Fifty Feet",
-                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-two-thousand-eight-hundred-fifty-feet",
+                    "chap_num": 6,
+                    "chap_title": "Chapter 6: Two Thousand Eight Hundred Fifty Feet",
+                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet",
                     "illustration_count": 5,
                     "word_count": 3947,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Rebecca to the Rescue",
-                            "file_path": "e001/c005/p001.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue",
+                            "file_path": "e001/c006/p001.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue",
                             "word_count": 3947,
                             "reading_minutes": 16,
                             "date": "2024-09-28",
                             "start_time": "18:45",
                             "location": "Fletcher Beanstalk Sanctuary, Outer Eldridge County, Washington",
                             "excerpt": "Cold late-September rain drummed in steady sheets across the split-rail cedar fence and hissed through the knee-high drifts of blue delphiniums and coastal sword ferns as Rebecca pushed her brother's wheelchair\u2026",
-                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-rainy-arrival-tree-elevator.jpg",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-rainy-arrival-tree-elevator.jpg",
                             "image_alt": "In pouring Pacific Northwest twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds.",
                             "images": [
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-rainy-arrival-tree-elevator.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-rainy-arrival-tree-elevator.jpg",
                                     "alt": "In pouring Pacific Northwest twilight rain, five-foot-ten Rebecca Fletcher steadies her nineteen-year-old brother Preston's chrome hospital folding manual wheelchair on the zero-step wet flagstone garden walkway while entering her combination code beside the brushed-stainless-steel elevator doors recessed into a colossal ancient beanstalk-tree trunk as Preston gazes straight upward into the storm clouds."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-elevator-embrace-1420ft.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-elevator-embrace-1420ft.jpg",
                                     "alt": "Halfway up the 6.5-minute elevator climb at 1,420 feet, Rebecca kneels on the rain-puddled slate floor hugging Preston tightly in his folding hospital wheelchair while her eyes widen in stunned realization."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-sky-cottage-rainy-threshold.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-sky-cottage-rainy-threshold.jpg",
                                     "alt": "At 2,850 feet inside the swirling mountain cloud deck, Rebecca pushes Preston's folding wheelchair along the zero-step wet flagstone walk past the steaming geothermal spring pond and cliff-rim safety guardrail toward the warm glowing stone cottage and its two-story stone turret."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-laptop-mcc-offer.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-laptop-mcc-offer.jpg",
                                     "alt": "Inside the warm white-beadboard cottage, shivering Preston sits with arms crossed in his folding chrome hospital wheelchair while Rebecca smiles warmly and gestures toward the Meridian Community College admissions page open on the black laptop on her small white desk."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-botanical-bedroom-smart-washer-pulse.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-botanical-bedroom-smart-washer-pulse.jpg",
                                     "alt": "Inside Rebecca's cozy botanical-wallpapered sky-cottage bedroom beneath exposed oak ceiling beams as cloud-level rain streaks the diamond-leaded casement windows, nineteen-year-old Preston sits in dry heather-grey sweats on the edge of the white-framed queen bed beside his parked folding wheelchair looking up startled at the recessed ceiling lights while barefoot Rebecca in a modest forest-green tee and grey sweatpants stands smiling reassuringly by the open doorway explaining the synchronized smart-washer light pulse."
                                 }
                             ],
@@ -3623,36 +3703,36 @@
                     ]
                 },
                 {
-                    "chap_num": 6,
-                    "chap_title": "Warm Springs and Joint Authority",
-                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/warm-springs-and-joint-authority",
+                    "chap_num": 7,
+                    "chap_title": "Chapter 7: Warm Springs and Joint Authority",
+                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority",
                     "illustration_count": 3,
                     "word_count": 2265,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Warm Springs and Joint Authority",
-                            "file_path": "e001/c006/p001.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/warm-springs-and-joint-authority/warm-springs-and-joint-authority",
+                            "file_path": "e001/c007/p001.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/warm-springs-and-joint-authority",
                             "word_count": 2265,
                             "reading_minutes": 10,
                             "date": "2024-09-29",
                             "start_time": "09:15",
                             "location": "Fletcher Beanstalk Sanctuary & Meridian City, Eldridge County, Washington",
                             "excerpt": "Thin ribbons of white mineral steam curled off the emerald water into blinding September sunshine, drifting past purple water-lily pads before vanishing over the forty-two-inch steel-cable cliff guardrail into\u2026",
-                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-geothermal-spring-pond-hydrotherapy.jpg",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-geothermal-spring-pond-hydrotherapy.jpg",
                             "image_alt": "On a crisp sunny Sunday morning at 2,850 feet above a dazzling white sea of valley clouds, twenty-three-year-old Rebecca Fletcher and nineteen-year-old Preston Fletcher soak in modest swimwear inside the steaming emerald geothermal mineral spring pond beside the stone sky-cottage while Preston's chrome folding manual wheelchair rests parked beside the smooth eighteen-inch slate transfer bench.",
                             "images": [
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-geothermal-spring-pond-hydrotherapy.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-geothermal-spring-pond-hydrotherapy.jpg",
                                     "alt": "On a crisp sunny Sunday morning at 2,850 feet above a dazzling white sea of valley clouds, twenty-three-year-old Rebecca Fletcher and nineteen-year-old Preston Fletcher soak in modest swimwear inside the steaming emerald geothermal mineral spring pond beside the stone sky-cottage while Preston's chrome folding manual wheelchair rests parked beside the smooth eighteen-inch slate transfer bench."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-superior-court-emergency-joint-guardianship.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-superior-court-emergency-joint-guardianship.jpg",
                                     "alt": "Inside the walnut-paneled fifth-floor probate courtroom of Eldridge County Superior Court overlooking rainy Downtown Meridian City, Judge Elaine Takahashi signs the sixty-day emergency decree on the bench while nineteen-year-old Preston sits proudly at the open wheelchair end of the oak counsel table flanked by his parents Martin and Evelyn, twenty-three-year-old Rebecca in a forest-green blazer, and family attorney Henrik Lindqvist."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-sunroom-court-visitor-marisol-vega.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-sunroom-court-visitor-marisol-vega.jpg",
                                     "alt": "Inside the warm fairy-lit glass sunroom conservatory of Rebecca's 2,850-foot sky-cottage wrapped in soft October mountain mist, nineteen-year-old Preston sits in his chrome folding wheelchair beside the round rattan table with his Meridian Community College admission letter and new mPhone while Rebecca rests both hands reassuringly on his shoulders across from smiling Superior Court Visitor Marisol Vega."
                                 }
                             ],
@@ -3661,32 +3741,32 @@
                     ]
                 },
                 {
-                    "chap_num": 7,
-                    "chap_title": "The Subpoenaed Ledger and the Maiden Name",
-                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/the-subpoenaed-ledger-and-the-maiden-name",
+                    "chap_num": 8,
+                    "chap_title": "Chapter 8: The Subpoenaed Ledger and the Maiden Name",
+                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name",
                     "illustration_count": 2,
                     "word_count": 1915,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Subpoenaed Ledger and the Maiden Name",
-                            "file_path": "e001/c007/p001.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/the-subpoenaed-ledger-and-the-maiden-name/the-subpoenaed-ledger-and-the-maiden-name",
+                            "file_path": "e001/c008/p001.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/the-subpoenaed-ledger-and-the-maiden-name",
                             "word_count": 1915,
                             "reading_minutes": 8,
                             "date": "2024-11-12",
                             "start_time": "10:30",
                             "location": "Lindqvist & Associates & Eldridge County Superior Court, Meridian City, Washington",
                             "excerpt": "Cold November rain slanted past the towering hundred-thirty-five-story concrete piers of Sterling Plaza three blocks east, casting steel-grey daylight across two white cardboard bankers' boxes stacked at the\u2026",
-                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-divorce-discovery-matt-truth-revealed.jpg",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-divorce-discovery-matt-truth-revealed.jpg",
                             "image_alt": "Inside a walnut-paneled Downtown Meridian City law conference room with the colossal 135-story concrete-and-bronze monolith of Sterling Plaza towering outside the rain-misted autumn window, twenty-three-year-old Rebecca Fletcher sits poised beside attorney Henrik Lindqvist and subpoenaed Mount Horeb Tabernacle evidence binders while across the table a ruddy, shaken Matt Caldwell\u2014with a white hospital discharge wristband peeking from his dress-shirt cuff beside his lawyer\u2014stares down in defeat.",
                             "images": [
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-divorce-discovery-matt-truth-revealed.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-divorce-discovery-matt-truth-revealed.jpg",
                                     "alt": "Inside a walnut-paneled Downtown Meridian City law conference room with the colossal 135-story concrete-and-bronze monolith of Sterling Plaza towering outside the rain-misted autumn window, twenty-three-year-old Rebecca Fletcher sits poised beside attorney Henrik Lindqvist and subpoenaed Mount Horeb Tabernacle evidence binders while across the table a ruddy, shaken Matt Caldwell\u2014with a white hospital discharge wristband peeking from his dress-shirt cuff beside his lawyer\u2014stares down in defeat."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-courthouse-plaza-fletcher-name-restored.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-courthouse-plaza-fletcher-name-restored.jpg",
                                     "alt": "Outside on the sunlit grey granite plaza of Eldridge County Superior Court with the soaring 135-story stepped bundled-tube granite-and-bronze tower of Sterling Plaza rising three blocks behind them against crisp November clouds, nineteen-year-old Preston sits beaming in his chrome folding wheelchair with his court decree envelope across his lap slapping a joyful double high-five with twenty-three-year-old Rebecca Evelyn Fletcher in her forest-green blazer while their proud parents Martin and Evelyn smile beside them."
                                 }
                             ],
@@ -3695,48 +3775,48 @@
                     ]
                 },
                 {
-                    "chap_num": 8,
-                    "chap_title": "Bank A to Floor Eight",
-                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/bank-a-to-floor-eight",
+                    "chap_num": 9,
+                    "chap_title": "Chapter 9: Bank A to Floor Eight",
+                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-9-bank-a-to-floor-eight",
                     "illustration_count": 6,
                     "word_count": 2311,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Bank A to Floor Eight",
-                            "file_path": "e001/c008/p001.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/bank-a-to-floor-eight/bank-a-to-floor-eight",
+                            "file_path": "e001/c009/p001.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-9-bank-a-to-floor-eight/bank-a-to-floor-eight",
                             "word_count": 2311,
                             "reading_minutes": 10,
                             "date": "2025-01-06",
                             "start_time": "06:35",
                             "location": "26218 Forest Point Drive NE to Stop 8 (Forest Point Drive NE & 264th Avenue NE), Mt. Eldridge Transit Center & Sterling Plaza, Eldridge County, Washington",
                             "excerpt": "Three minutes after rolling out through the timber arbor gate at 26218 Forest Point Drive Northeast and turning left onto the continuous five-foot concrete sidewalk along the north side of the road, Preston and\u2026",
-                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b8-concourse-bank-a-mcc-elevators.jpg",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-b8-concourse-bank-a-mcc-elevators.jpg",
                             "image_alt": "Inside the monumental 1974 board-formed brutalist concrete and warm brushed-brass Level B8 Metro Transit Concourse beneath 135-story Sterling Plaza, nineteen-year-old Preston Fletcher in a warm winter jacket rolls his chrome folding manual wheelchair cleanly past the glass ADA fare gates checking his new mPhone while twenty-three-year-old Rebecca Fletcher\u2014wearing her own college backpack right beside him\u2014smiles and gestures toward the four gleaming brushed-brass Bank A Meridian Community College elevators.",
                             "images": [
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b8-concourse-bank-a-mcc-elevators.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-b8-concourse-bank-a-mcc-elevators.jpg",
                                     "alt": "Inside the monumental 1974 board-formed brutalist concrete and warm brushed-brass Level B8 Metro Transit Concourse beneath 135-story Sterling Plaza, nineteen-year-old Preston Fletcher in a warm winter jacket rolls his chrome folding manual wheelchair cleanly past the glass ADA fare gates checking his new mPhone while twenty-three-year-old Rebecca Fletcher\u2014wearing her own college backpack right beside him\u2014smiles and gestures toward the four gleaming brushed-brass Bank A Meridian Community College elevators."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-route-348-forest-point-ramp-boarding.jpg",
                                     "alt": "At the mist-wrapped Douglas-fir bus shelter at Forest Point Drive Northeast and 264th Avenue Northeast, a forty-foot green-and-silver Eldridge-Meridian Transit Authority low-floor bus equipped with a front-mounted stainless-steel three-bike rack and displaying 348 MT ELDRIDGE TC kneels at the right-hand curb with its flat aluminum wheelchair ramp deployed onto the yellow tactile boarding pad as nineteen-year-old Preston rolls his folding wheelchair independently aboard while twenty-three-year-old Rebecca stands smiling behind him with her college backpack."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b9-metro-platform-center-elevator-arrival.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-b9-metro-platform-center-elevator-arrival.jpg",
                                     "alt": "Deep beneath Downtown Meridian City on the vaulted 1974 board-formed brutalist concrete Level B9 heavy-rail platform of Sterling Plaza Station beside the full-height glass platform screen doors, nineteen-year-old Preston rolls his folding chrome wheelchair across the smooth granite platform gazing upward in awe as Rebecca points toward the open stainless-and-brass center-platform ADA Transit Elevator to the B8 Concourse."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-floor1-grand-atrium-thirty-second-peek.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-floor1-grand-atrium-thirty-second-peek.jpg",
                                     "alt": "At the open brushed-brass threshold of the Bank A Meridian Community College elevator on Floor 1, nineteen-year-old Preston pauses in his chrome folding wheelchair gazing out in awe across the soaring triple-height 1974 Grand Atrium of Sterling Plaza\u2014with its massive round concrete columns, coffered ceilings, glowing amber-glass chandeliers, dark-marble concierge desk, and three-story bronze-and-glass plaza walls\u2014while twenty-three-year-old Rebecca smiles and points out the lobby landmarks."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-mcc-floor6-joint-student-ids.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-mcc-floor6-joint-student-ids.jpg",
                                     "alt": "Up on Floor 6 of Sterling Plaza inside the Meridian Community College Student Commons and Admissions Atrium overlooking Downtown Meridian City and Eldridge Bay, nineteen-year-old Preston Fletcher sits beaming in his chrome folding wheelchair beside the lowered accessible wooden advising counter while twenty-three-year-old Rebecca Fletcher stands proudly beside him as both siblings hold up their matching new Meridian Community College student ID badges."
                                 },
                                 {
-                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-mcc-floor8-companion-lab-bench.jpg",
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-mcc-floor8-companion-lab-bench.jpg",
                                     "alt": "Inside Room 804 on Floor 8 of Sterling Plaza's Meridian Community College campus overlooking Meridian City and Eldridge Bay, nineteen-year-old Preston Fletcher sits rolled comfortably underneath the front-center ADA wheelchair lab bay with his notebook open while twenty-three-year-old Rebecca Fletcher sits right beside him in the companion student chair unpacking her botany binder and smiling warmly at her brother."
                                 }
                             ],
@@ -3756,5 +3836,5 @@
             ]
         }
     ],
-    "content_revision": "6c9ce385b755"
+    "content_revision": "ff3ee358f230"
 }

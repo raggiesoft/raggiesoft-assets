@@ -338,3 +338,20 @@ A centralized reference guide for all job applications submitted, including full
 ### Elevator Pitch & Interview Talking Points:
 * **Multi-Site Invoice Reconciliation, Commercial Deposits & Records Governance:** Connect `3.5+` years of daily zero-variance payment/receipt reconciliations and sealed Bank of America commercial deposits—plus ODU back-office cost-accounting database entry and `7+` combined years of municipal/university recordkeeping—directly to reconciling hotel vendor statements, permits/licenses, and mail/email correspondence.
 * **Phone-Screen Checkpoints:** Confirm full weekly hours (`8:00 AM – 4:00 PM` M–F = `37.5–40` hrs/wk despite the Indeed `Part-time` tag) and highlight valid Virginia Driver's License + reliable vehicle for the weekly Greenbrier invoice pickup.
+
+---
+
+## 17. Vortex Companies, LLC — Billing & Collections Analyst
+* **Organization:** Vortex Companies, LLC (Coastal Region / Tri-State Utilities — Water & Trenchless Infrastructure Services)
+* **Channel:** Indeed Apply (`hello@michaelpragsdale.com` — Resume PDF + Plain-Text Cover Letter + Questionnaire)
+* **Applied Date:** December 24, 2026 (~8:44 PM EST)
+* **Location:** 2111 Smith Avenue, Chesapeake, VA 23320 (North Greenbrier corridor off S. Military Hwy & Greenbrier Pkwy)
+* **Compensation & Schedule:** `$62,000 – $70,000 / yr` (`~$29.81 – $33.65 / hr`, Full-Time; requested `$62,000 – $65,000 / yr`; Health, Dental, Vision, 401(k), Income Protection, PTO)
+* **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
+* **Cover Letter Used (Plain-Text `2,616 / 4,000` chars + `1/1` Page PDF Archive):** `~/Developer/_resume/external-admin-records/tailored/vortex-companies/mragsdale-cover-letter-vortex-billing-analyst.txt` (`job-details.md` archived in folder)
+* **Status:** Submitted via Indeed (`Dec 24, 2026`)
+
+### Elevator Pitch & Interview Talking Points:
+* **Deliverable Tracking Across Project Leads & Contract Milestones:** Connect `3` years at Old Dominion University (`ODU Online`) coordinating directly with project leads across multiple departments to track hundreds of required deliverables and missing documentation in Microsoft Excel/CSV ahead of strict cutoffs—directly mirroring how Vortex's Billing & Collections Analyst coordinates inspection reports, certified payroll, and lien waivers with Project Managers before submitting payment applications.
+* **Contracted Account Balances, Reconciliations & ERP/CRM Accuracy:** Highlight `3.5+` years verifying contracted agreements, tracking outstanding account balances, reconciling daily financial reports down to the penny under elevated permissions, and preparing dual-verified Bank of America commercial deposits—paired with centralized cost-accounting database entry at ODU.
+* **Process-Improvement Bonus:** Emphasize strong ERP/portal fluency and process-automation initiative (including building deterministic compliance-audit tooling at ODU) to help Treasury Operations streamline billing and AR aging visibility.

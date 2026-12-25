@@ -110,16 +110,17 @@
           "description": "Holds private operational real estate (HQ, Residence, Vault) and the accessible touring fleet.",
           "children": [
             {
-              "title": "The Fortress",
-              "link": "https://engineroom.raggiesoft.com/corporate/strategic-assets/the-fortress",
-              "icon": "ph-duotone ph-house",
-              "role": "Private Residence (Progress Street)"
-            },
-            {
-              "title": "Stardust Studios",
+              "title": "Stardust Studios (\"The Fortress\")",
               "link": "https://engineroom.raggiesoft.com/corporate/strategic-assets/stardust-studios",
               "icon": "ph-duotone ph-warehouse",
-              "role": "Global HQ (Est. 2013)"
+              "role": "Global HQ, Studios & Public Planetarium",
+              "meta": "Industrial Park Rd (Est. 1996; Expanded 2013)"
+            },
+            {
+              "title": "The Progress Street Residence",
+              "link": "https://engineroom.raggiesoft.com/corporate/strategic-assets/the-fortress",
+              "icon": "ph-duotone ph-house",
+              "role": "Private Barrier-Free Farmhouse (Progress St NE)"
             },
             {
               "title": "The Vault",
