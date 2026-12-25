@@ -189,3 +189,104 @@ A centralized reference guide for all job applications submitted, including full
 * **Zero-Spoiler Generic Packet + Full Self-Contained Answers:** Keep the written packet generically addressed to the Parks & Recreation Hiring Panel (`JR-01892`) and anchored strictly on Kempsville Recreation Center (`May 2023 – Present`) with zero personal name-dropping. In the civil-service panel interview, spell out every step of the workflow out loud (even if a familiar supervisor sits on the panel) and note float coverage across five additional City recreation centers.
 * **All-In on Elevated ActiveNet Mastery:** Highlight elevated ActiveNet POS, refund, and Over/Under reconciliation rights (beyond `ActiveNet/Basic`), self-service Scan Station kiosk authentication, `Pay On Account` contracted room-rental payments, class/Aquatics transfers, policy-tiered refunds (`>7 days` / `<7 days 50%` / post-start rules), official residency & minor guardian verification, Virginia Beach Foster Care & Location Code `810` Notice of Action `50%` assistance memberships, and 3-part account suspensions (Customer Notes + Membership + Transactions).
 * **Down-to-the-Penny Cash Custody & Bank-Run Readiness:** Detail opening/closing safe money-bag counts and logbook sign-offs, dual-cashier closing audits (*Receipt*, *Overall Receipt*, and *POS Sales Reports*), dual-initialed Bank of America deposit slips and numbered sealed deposit bags, immediate pre-`11:59 PM` Office Supervisor / Account Clerk II / Department of Finance Over/Under escalation, and valid Virginia Driver's License + reliable vehicle for scheduled off-site bank deposit runs.
+
+---
+
+## 8. Atlantic Coast Hauling LLC — Administrative & Finance Assistant
+* **Organization:** Atlantic Coast Hauling LLC (Intermodal Trucking & Transloading — Ports of Virginia)
+* **Channel:** Indeed Apply (`hello@michaelpragsdale.com`) + Direct HR Inbox (`hr@atlantichauling.com`)
+* **Applied Date:** December 24, 2026 (Submitted at 5:23 PM EST)
+* **Location:** 3599 Progress Avenue, Unit 6, Portsmouth, VA 23703 (West Norfolk / VIG corridor — toll-free via I-64 High Rise Bridge -> I-664 N -> VA-164 E)
+* **Compensation & Schedule:** `$16.00 – $26.00 / hr` (Full-Time `40 hrs/wk`, Health, Dental & Vision Insurance; target `$21.00 – $25.00 / hr`)
+* **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/mragsdale-cover-letter-atlantic-coast-hauling.pdf`
+* **Status:** Submitted via Indeed (`Dec 24, 2026`); automated welcome message received in Indeed Messages inviting optional transferable-skills note (`hr@atlantichauling.com`)
+
+### Elevator Pitch & Interview Talking Points:
+* **Why Transition to Full-Time Back-Office Terminal Operations:** Moving from a part-time municipal schedule (`May 2023 – Present`) into a full-time 40-hour Monday–Friday back-office accounting and administrative operations role aligned with long-term business and Information Technology studies (TCC A.S. in IT, expected Dec 2027).
+* **Accounts Receivable, Supporting Tickets & Reconciliations:** Connect `3.5+` years of daily zero-variance municipal receipt/tender auditing, contracted account balance collection, and dual-verified Bank of America commercial deposit preparation—plus dedicated back-office cost-accounting data entry at Old Dominion University (`Monarch Dining`)—directly to matching freight bills, bills of lading, and transloading tickets against customer invoices and AR status summaries.
+* **Time/Attendance Tracking, Excel & Permit/Compliance Filing:** Highlight daily fluency in Microsoft Excel, Outlook, and Word tracking multi-staff schedules, compiling standardized operational reports, and maintaining organized digital and physical compliance files, backed by `117` ODU undergraduate credits in Leadership & Information Systems and a Certificate in Business & Information Technology.
+
+---
+
+## 9. Oddball — Full Stack Engineer (CMS Team)
+* **Organization:** Oddball (`oddball.io` — Federal Digital Services / Centers for Medicare & Medicaid Services)
+* **Channel:** Direct Employer Application (LinkedIn Job Alert -> Oddball Careers)
+* **Applied Date:** December 24, 2026
+* **Location:** Fully Remote (United States)
+* **Compensation & Schedule:** `$100,000 – $135,000 / yr` (Full-Time, Salaried, 401(k) match, Annual Stipend)
+* **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-web-accessibility/mragsdale-resume-web-accessibility.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-web-accessibility/tailored/mragsdale-cover-letter-oddball-cms-fullstack.pdf`
+* **Status:** Submitted (`Dec 24, 2026` — high-upside remote engineering reach shot; answered conferred-degree dropdown honestly as `High School` while `117` ODU credits and TCC A.S. in IT remain in progress)
+
+### Elevator Pitch & Interview Talking Points:
+* **React + TypeScript + Real Federal Section 508 / WCAG Depth:** Lead with `3` years of institutional WCAG 2.1 AA and Revised Section 508 source-code remediation at Old Dominion University (`ODU Online`) verified manually in JAWS, NVDA, VoiceOver, and Deque axe—paired with production React 19 + TypeScript engineering (`lore.raggiesoft.com` 60 FPS dual-layer HTML5 `<canvas>` + synchronized WAI-ARIA DOM tree) and structured VPAT 2.5 / SARIF 2.1.0 tooling.
+* **Honest Go & GraphQL Ramp-Up Strategy:** Be upfront that commercial backend delivery to date has been in PHP 8.5, TypeScript/Node.js, C# / .NET, and Win32 C++20 with REST/JSON APIs and SQL, emphasizing how strong static-typing and systems fundamentals make picking up Go services and Apollo GraphQL contracts straightforward.
+* **Federal Suitability Readiness:** Highlight U.S. Citizenship and `Prior Federal Public Trust (6C) Adjudication` (never characterizing it as active or linking it to omitted 2022 contractor history).
+
+---
+
+## 10. Kotarides Property Management — Apartment Maintenance Administrative Assistant
+* **Organization:** Kotarides Property Management / Kotarides Companies (Corporate Maintenance Services Division)
+* **Channel:** Indeed Apply (`hello@michaelpragsdale.com`)
+* **Applied Date:** December 24, 2026
+* **Location:** 1128 Independence Blvd., Virginia Beach, VA 23455 (Private Corporate Office — 10-minute surface-street drive to TCC Virginia Beach Campus)
+* **Compensation & Schedule:** `$23.00 / hr` (`$47,840 / yr` Full-Time, `7:00 AM – 4:00 PM` Monday–Friday; 401(k) with match, Health, Dental, FSA, Life, PTO)
+* **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/mragsdale-cover-letter-kotarides-maintenance-admin.pdf`
+* **Status:** Submitted via Indeed (`Dec 24, 2026` — kept commercial property-management years honestly at `0` while highlighting facility CRM scheduling and ODU Residence Hall Association housing governance in the cover letter)
+
+### Elevator Pitch & Interview Talking Points:
+* **Invoice, Packing-Slip & Purchase-Order Reconciliation for Accounting:** Connect `3.5+` years of daily zero-variance municipal receipt/tender auditing and Bank of America commercial deposit closeouts—plus dedicated back-office cost-accounting and inventory database entry at Old Dominion University—directly to matching vendor invoices, packing slips, and purchase orders for Kotarides' Accounting Department.
+* **CRM Scheduling, Work-Order Auditing & Multi-Site Coordination:** Highlight daily ActiveNet CRM schedule maintenance, pre-execution setup auditing across multi-zone facilities, vendor/inventory Excel tracking, and `2` years serving as elected, paid **Director of Administration** for Old Dominion University's Residence Hall Association.
+* **Ideal Long-Term Schedule Fit (`7:00 AM – 4:00 PM` M–F):** Emphasize dependable early-morning punctuality (`7:00 AM` start ready) and zero conflict with evening Information Technology coursework.
+
+---
+
+## 11. Top Guard Security — HR - AR Collections/Payroll Assistant
+* **Organization:** Top Guard Security (Corporate Headquarters — Accounts Receivable & Payroll)
+* **Channel:** Indeed Apply (`hello@michaelpragsdale.com` — resume + detailed questionnaire; no cover-letter upload slot on listing)
+* **Applied Date:** December 24, 2026
+* **Location:** Norfolk, VA 23505
+* **Compensation & Schedule:** `$20.00 – $22.00 / hr` (Full-Time, `8:00 AM – 5:00 PM` Monday–Friday with 1-hr unpaid lunch; requested `$22.00 / hr` and noted Tuesday `4:30 PM` departure / 30-min lunch option for `5:30 PM` college class)
+* **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
+* **Prepared Cover Letter (Local Reference Copy):** `~/Developer/_resume/external-admin-records/tailored/mragsdale-cover-letter-top-guard-ar-payroll.pdf`
+* **Status:** Submitted via Indeed (`Dec 24, 2026` — deferred professional reference contact details to the interview stage per questionnaire instructions)
+
+### Elevator Pitch & Interview Talking Points:
+* **AR Billing, Reconciliations & Financial Calculations:** Connect `3.5+` years of zero-variance daily municipal receipt/tender auditing, contracted account balance verification, and dual-verified Bank of America commercial deposits—plus ODU back-office cost-accounting database entry—directly to supporting the AR Manager with commercial invoicing and billing reconciliations.
+* **Payroll/Benefits Data Accuracy & Strict Confidentiality:** Highlight experience verifying official eligibility/benefit documents, tracking multi-staff schedules, and maintaining confidential records across Excel, Word, and Outlook.
+* **Offer-Stage Checkpoints:** Confirm `$22.00 / hr` rate, Tuesday `8:00 AM – 4:30 PM` (30-min lunch) class-night schedule, and clarify whether corporate HQ accounting staff are exempt from field-officer DCJS classes (or complete them paid on the clock).
+
+---
+
+## 12. Proximity Management & Staffing Services, LLC — Sales Support Associate
+* **Organization:** Proximity Management & Staffing Services, LLC (Corporate MSO for Multi-State Specialty Infusion Pharmacy)
+* **Channel:** Indeed Apply (`hello@michaelpragsdale.com`)
+* **Applied Date:** December 24, 2026
+* **Location:** Virginia Beach, VA 23456 (Hybrid — Landstown / Princess Anne corridor, ~5 minutes from TCC Virginia Beach Campus)
+* **Compensation & Schedule:** Full-Time (`40 hrs/wk`, Hybrid; 401(k) with match, Health, Dental, Vision, PTO — target `$22.00 – $25.00 / hr` / `$45,000 – $52,000 / yr` on initial phone screen)
+* **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/mragsdale-cover-letter-proximity-sales-ops.pdf`
+* **Status:** Submitted via Indeed (`Dec 24, 2026`)
+
+### Elevator Pitch & Interview Talking Points:
+* **Back-Office Sales Operations, Excel Dashboards & Expense Reconciliation:** Connect `3.5+` years of daily zero-variance financial auditing and ActiveNet CRM administration—plus `3` years at Old Dominion University (`ODU Online`) managing multi-department Excel/CSV performance trackers across hundreds of deadlines—directly to building referral-volume dashboards, tracking performance metrics, and reconciling multi-state sales expenses/budgets.
+* **Rare Website & CMS Bonus Skillset:** Highlight that unlike typical administrative candidates, you bring hands-on HTML5, CSS, CMS publishing, and digital analytics engineering experience to update their website and digital channels cleanly in-house.
+* **Phone-Screen Checkpoints:** Confirm base hourly/annual compensation early (`$45k–$52k` target), emphasize confidential government/Medicaid eligibility auditing experience for fast clinical/EMR workflow ramp-up, and evaluate day-to-day team culture.
+
+---
+
+## 13. Steward Partners Global Advisory LLC — Client Administrative Manager
+* **Organization:** Steward Partners Global Advisory LLC (Employee-Owned Private Wealth Management)
+* **Channel:** Indeed Apply (`hello@michaelpragsdale.com`)
+* **Applied Date:** December 24, 2026
+* **Location:** Chesapeake, VA 23320 (Greenbrier Corporate Office Park — In-Person, Full-Time)
+* **Compensation & Schedule:** Full-Time (`40 hrs/wk`; 401(k), HSA/FSA, Health, Dental, Vision, Life, PTO — target `$48,000 – $55,000 / yr` on initial screen)
+* **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/mragsdale-cover-letter-steward-partners-cam.pdf`
+* **Status:** Submitted via Indeed (`Dec 24, 2026`)
+
+### Elevator Pitch & Interview Talking Points:
+* **White-Glove Account Onboarding, KYC Documentation & Excel Briefings:** Connect `3.5+` years of auditing official identity, residency, and financial-eligibility paperwork and reconciling daily financial reports down to the penny—plus `4+` years of university governance, minutes, and compliance logs at Old Dominion University—to preparing error-free client onboarding packets and Financial Advisor Excel reports.
+* **Rapid Systems Mastery & Colleague Training:** Highlight the exact trait called out in their posting—quickly mastering enterprise CRM/custodian software and coaching colleagues side-by-side—backed by website/digital publishing fluency for branch marketing support.
