@@ -322,3 +322,19 @@ A centralized reference guide for all job applications submitted, including full
 ### Elevator Pitch & Interview Talking Points:
 * **Desktop Audits, Contract Terms & Recurring Payment Accuracy:** Connect `3.5+` years of verifying contracted facility-rental balances, enforcing tiered policy rules, reconciling daily financial reports down to the penny under role-based elevated permissions, and preparing dual-verified Bank of America commercial deposits—paired with dedicated daily post-cost expenditure entry at Old Dominion University—directly to auditing store lease agreements, CAM reconciliations, and recurring occupancy schedules.
 * **High-Volume Portfolio Organization & Excel Precision:** Highlight managing `1,500–2,000` daily operational records/transactions calmly and tracking hundreds of strict multi-department deadlines in Microsoft Excel/CSV at ODU Online.
+
+---
+
+## 16. Big Charlie's Truck Plaza (& Affiliated Hilton Garden Inn Hospitality Group) — Office Administrator / Bookkeeper
+* **Organization:** Big Charlie's Truck Plaza, Inc. & Affiliated Chesapeake/Greenbrier Hotel Operations (Shared Back-Office Accounting & HR)
+* **Channel:** Indeed Apply (`hello@michaelpragsdale.com`)
+* **Applied Date:** December 24, 2026 (~8:27 PM EST)
+* **Location:** 5792 Northampton Boulevard, Virginia Beach, VA 23455 (~15 min commute; 1x/week GSA-reimbursed invoice pickup at affiliated Greenbrier hotel via surface-street US-13 S / Military Hwy -> Greenbrier Pkwy -> Jarman Rd -> Crossways Blvd)
+* **Compensation & Schedule:** `$22.00 – $25.00 / hr` (`Monday – Friday, 8:00 AM – 4:00 PM`; 401(k) match, Health, Dental, Vision, PTO, GSA Mileage — confirm full `35–40` weekly hours on phone screen)
+* **Resume Used (`2/2` Pages Verified):** `~/Developer/_resume/external-admin-records/mragsdale-resume-admin-operations.pdf`
+* **Cover Letter Used (`1/1` Page Verified):** `~/Developer/_resume/external-admin-records/tailored/big-charlies-truck-plaza/mragsdale-cover-letter-big-charlies-office-admin.pdf` (`job-details.md` archived in folder)
+* **Status:** Submitted via Indeed (`Dec 24, 2026`)
+
+### Elevator Pitch & Interview Talking Points:
+* **Multi-Site Invoice Reconciliation, Commercial Deposits & Records Governance:** Connect `3.5+` years of daily zero-variance payment/receipt reconciliations and sealed Bank of America commercial deposits—plus ODU back-office cost-accounting database entry and `7+` combined years of municipal/university recordkeeping—directly to reconciling hotel vendor statements, permits/licenses, and mail/email correspondence.
+* **Phone-Screen Checkpoints:** Confirm full weekly hours (`8:00 AM – 4:00 PM` M–F = `37.5–40` hrs/wk despite the Indeed `Part-time` tag) and highlight valid Virginia Driver's License + reliable vehicle for the weekly Greenbrier invoice pickup.
