@@ -1,6 +1,6 @@
 
 # Mana Canvas - Master Discography & Lore
-Compiled on: 12-26-2026 01:45:23 PM
+Compiled on: 12-26-2026 02:18:27 PM
 
 # Runebreaker (1992)
 * **Narrative Era:** 1992
@@ -467,8 +467,4 @@ OH, BOW TO THE GRAND DECREE!
 (One final, echoing maniacal laugh...)
 (Deafening stadium applause and standing ovation)
 [End]
-
----
-### Production Disclaimer
-All lyrics and lore are human-authored. Audio composition, instrumentation, and vocals were generated via AI platforms.
 

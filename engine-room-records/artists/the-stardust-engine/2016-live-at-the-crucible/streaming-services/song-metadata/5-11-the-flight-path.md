@@ -7,7 +7,7 @@
 * **Primary Artist:** The Stardust Engine
 * **Genre:** Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock
 * **Real-World DSP Release Date:** 2026-10-28
-* **Already got an ISRC code? (US ISRC Prefix QTAHP):** 
+* **Already got an ISRC code? (US ISRC Prefix QTAHP):** QTAHP2600092
 
 **DistroKid Store Selection Policy (EXCLUDE ANTI-AI STORES):**
 * [ ] **Tidal:** **UNCHECK / DO NOT DELIVER** *(Catalog pulled Nov 25, 2026 ahead of Dec 9, 2026 AI ban)*
@@ -34,10 +34,10 @@
 
 ## 3. Internal Catalog Information
 * **Engine Room ID:** ERR-001-2016-511
-* **ISRC:** 
+* **ISRC:** QTAHP2600092
 * **US ISRC Agency Registrant:** Michael Ragsdale (Registrant ID: 185611 • Prefix: QTAHP • dsp.operations@engineroom-records.com)
 * **Album UPC / GTIN-12:** None
-* **Track Length:** 
+* **Track Length:** 7:17
 * **Fictional Narrative Release Date:** 2016-10-15
 * **Master File Located At:** ../../vault/wav/5-11-the-flight-path.wav
 
