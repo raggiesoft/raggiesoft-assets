@@ -12,22 +12,22 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "2 MB",
-        "pdf": "975 KB",
+        "epub": "2.7 MB",
+        "pdf": "1.8 MB",
         "text_epub": "36 KB",
         "text_pdf": "130 KB",
         "package_7z": "30 KB",
-        "epub_bytes": 2060330,
-        "pdf_bytes": 998821,
-        "text_epub_bytes": 36460,
-        "text_pdf_bytes": 132710,
-        "package_7z_bytes": 30534
+        "epub_bytes": 2880630,
+        "pdf_bytes": 1858999,
+        "text_epub_bytes": 36477,
+        "text_pdf_bytes": 132728,
+        "package_7z_bytes": 30595
     },
-    "illustration_count": 7,
+    "illustration_count": 8,
     "word_stats": {
-        "story_word_count": 11449,
+        "story_word_count": 11460,
         "lore_word_count": 197,
-        "combined_word_count": 11646,
+        "combined_word_count": 11657,
         "story_page_count": 42,
         "combined_page_count": 42,
         "reading_hours": 0.8,
@@ -39,7 +39,7 @@
         "era_count": 1,
         "chapter_count": 6,
         "part_count": 6,
-        "illustration_count": 7,
+        "illustration_count": 8,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -49,8 +49,8 @@
             "era_num": 1,
             "era_title": "Book 1: Down to Bare Rock",
             "era_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock",
-            "illustration_count": 7,
-            "word_count": 11449,
+            "illustration_count": 8,
+            "word_count": 11460,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -116,15 +116,15 @@
                     "chap_num": 3,
                     "chap_title": "Chapter 3: Certified Copies and Child Support",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-3-certified-copies-and-child-support",
-                    "illustration_count": 1,
-                    "word_count": 2532,
+                    "illustration_count": 2,
+                    "word_count": 2543,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Certified Copies and Child Support",
                             "file_path": "e001/c003/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-3-certified-copies-and-child-support/certified-copies-and-child-support",
-                            "word_count": 2532,
+                            "word_count": 2543,
                             "reading_minutes": 11,
                             "date": "2024-12-10",
                             "start_time": "10:20",
@@ -136,9 +136,13 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c003-p001-banquet-hall-fresh-start-packets.jpg",
                                     "alt": "Inside Covenant Banquet Hall with the founders' gilded portrait removed from the bare cream-and-walnut wainscoted wall behind them, nineteen-year-old Cassie Dougan\u2014very heavily built in her royal-blue knit beanie and oatmeal wool sweater\u2014slides a manila fresh-start envelope and notarized paternity ledger sheet across a white-draped table toward a humbled Kendra Sloane in a blue denim jacket with two suitcases beside her chair while county social workers assist departing young women behind them."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c003-p001-health-inspector-i901-breeze-block-logs.jpg",
+                                    "alt": "Inside the freezing unglazed 1964 concrete breeze-block Star Ground lobby right beside the curved-glass Mount Horeb Gift and Coffee display case and its small wooden tabletop NO SMOKING sign while snowy December pines show through the open concrete squares and the narrow single-leaf commercial front entrance door stands closed on the right, Andy Dougan sits in his chrome hospital wheelchair on the red carpet tapping bright-pink RCW 70.160 Initiative 901 violation sheets sticking out of an open green Eldridge County Public Health binder across his lap alongside Cindy fanning the pink sheets with her blue utility envelope, five-foot-eleven Taylor in her blue-and-black plaid flannel, and Cassie in her royal-blue beanie and forest-green fleece."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 2
                         }
                     ]
                 },
@@ -239,5 +243,5 @@
             ]
         }
     ],
-    "content_revision": "21b26554414e"
+    "content_revision": "799fb31a6d25"
 }
