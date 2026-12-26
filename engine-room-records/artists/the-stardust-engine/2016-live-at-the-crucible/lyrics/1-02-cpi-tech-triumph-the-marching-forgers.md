@@ -33,4 +33,3 @@ WIN! CPI!
 [Finale]
 (Massive sustained 300-horn triumph chord)
 (Sharp Drum Major cut-off snap to instant silence, followed by a deafening 65,000-person stadium eruption)
-

@@ -239,7 +239,7 @@ We are in orbit!
 ***
 
 **LORE NOTE:**
-A sleek, driving 126 BPM 1980s melodic synth-rocker celebrating younger sister and CEO Holly O'Connell passing the Delaware Bar in August 2015 and executing "The Delaware Migration"—folding *Engine Room Records, LLC*, *Artists First Management, LLC*, *Stardust Properties, LLC*, and *Pacific Rim Properties, LLC* into anonymous Delaware corporate structures beneath *The O'Connell Family Revocable Trust*. As Cassidy sings over a sequenced analog bassline, nine-tenths of the family's $2.4B+ fortress sits permanently beneath the waterline where the outside world can never see it.
+A sleek, driving 126 BPM 1980s melodic synth-rocker celebrating younger sister and CEO Holly O'Connell passing the Delaware Bar in August 2015 and executing "The Delaware Migration"—folding *Engine Room Records, LLC*, *Artists First Management, LLC*, *Stardust Properties, LLC*, *Pacific Rim Properties, LLC*, and *Aethelgard Holdings, LLC* into anonymous Delaware corporate structures beneath *The O'Connell Family Revocable Trust*. As Cassidy sings over a sequenced analog bassline, nine-tenths of the family's $2.4B+ fortress sits permanently beneath the waterline where the outside world can never see it. During the `4:12–4:45` coda, identical twins **Evan** (bass) and **Tyler Wright** (drums) spontaneously locked into a transient-aligned sixteenth-note kick-and-bass **one-instrument rhythmic unison** and synchronized stop-time ensemble punch where bass and drums sound like one single composite instrument—adopting it as their official twin signature on Track 7 (*"Twin Frequency"*) and future songs.
 
 **LYRICS:**
 
@@ -647,7 +647,7 @@ Go Forgers!
 ***
 
 **LORE NOTE:**
-A high-energy, groove-driven 130 BPM 1980s arena rocker spotlighting Ryan, Cassidy, and Holly's maternal cousins, identical twin brothers **Evan** (bass guitar) and **Tyler Wright** (drums)—the unshakeable rhythmic engine of The Stardust Engine since 1986. Built around a syncopated slap-and-fingerstyle bass groove locked to Tyler's booming octoban fills and gated-reverb snare, the track celebrates the twins' telepathic connection both on stage and behind the wheel of *The Iron Horse*.
+A high-energy, groove-driven 130 BPM 1980s arena rocker spotlighting Ryan, Cassidy, and Holly's maternal cousins, identical twin brothers **Evan** (bass guitar) and **Tyler Wright** (drums)—the unshakeable rhythmic engine of The Stardust Engine since 1986. Built around the signature **one-instrument rhythmic unison** (transient-locked sixteenth-note kick-and-bass attacks and synchronized stop-time ensemble punches where four-string bass and acoustic drums fuse into one single massive instrument) that the twins discovered during the `4:12–4:45` finale of Track 3 (*"The Iceberg: Submerged"*), the track celebrates their telepathic connection both on stage and behind the wheel of *The Iron Horse*.
 
 **LYRICS:**
 

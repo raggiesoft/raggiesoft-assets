@@ -5,7 +5,7 @@
 ***
 
 **LORE NOTE:**
-The very first time in history that **"Ignition: The Forger's Call"** was ever played and recorded for a live concert release (previously, the only way to hear *Ignition* was to attend a CPI Home Football Game in person inside **The Crucible**). With no opening act—just CPI Alumni (*Class of 1989*) coming home to play for their alma mater—Ryan O'Connell rolls out to the edge of the stage in his manual chair, recalls the October 1986 student contest cassette recorded by five kids (Ryan, Cassidy, Evan, Tyler, and 16-year-old dual-enrolled Holly O'Connell) in the garage on Progress Street and protected by Holly's `$1.00` Perpetual Mutual Cross-License, and cues the stadium blackout. As Tyler strikes his steel brake drum (`TING... BOOM!`), 65,000 Ironheads execute **The Stomp** on the galvanized bleachers of **The Anvil** until the Copernicus Hall seismographs spike, and Ryan shouts his triumphant November 2015 `52–0` ad-lib (*"We're taking the Anchor BACK to the Mountains!"*) while the four-piece rock band and the 300-piece **CPI Marching Forgers** erupt into a deafening call-and-response of **"IGNITION!"**
+The very first time in history that **"Ignition: The Forger's Call"** was ever played and recorded for a live concert release (previously, the only way to hear *Ignition* was to attend a CPI Home Football Game in person inside **The Crucible**). With no opening act—just CPI Alumni (*Class of 1989*) coming home to play for their alma mater—Ryan O'Connell rolls out to the edge of the stage in his manual chair, recalls the 1986 student contest cassette protected by 16-year-old Holly O'Connell's `$1.00` Perpetual Mutual Cross-License, and cues the stadium blackout. As Tyler strikes his steel brake drum and 65,000 Ironheads execute **The Stomp** on the galvanized bleachers of **The Anvil** until the Copernicus Hall seismographs spike, the four-piece rock band and the 300-piece **CPI Marching Forgers** erupt into a deafening call-and-response of **"IGNITION!"**
 
 **LYRICS:**
 
@@ -180,13 +180,12 @@ WIN! CPI!
 (Sharp Drum Major cut-off snap to instant silence, followed by a deafening 65,000-person stadium eruption)
 
 
-
 ***
 ### **1-03-the-stardust-engine.md**
 ***
 
 **LORE NOTE:**
-While standard Stardust Engine concerts open directly with **"The Stardust Engine"**, here at their alma mater it serves as the culminating third movement of the opening sequence—performed with all 300 members of the **CPI Marching Forgers** still on the stage! Ever since December 12, 1985 in the Progress Street NE basement, the heart of the song has been Cassidy's chorus vocal call answered immediately by her synthesizer's staccato brass leitmotif response (*Ba-da-DA-da-DAAA!*). Every student in the **CPI Marching Forgers** knows what that leitmotif means to Cassidy—they know it is her pride and joy, and they know how it broke her heart when Apex Records muted her synthesizer response out of the chorus on 1990's *Live in Chicago*. Here inside **The Crucible** (`01:44–01:47`, `02:02–02:06`, `02:42–02:45`, `04:00–04:03`), when Cassidy belts *"We're burning on the fuel of a brand new light!"* and *"Turning our future on, shining so bright!"* and sends up her soaring vocal call, **the entire CPI Marching Forgers trumpet and horn section blasts that leitmotif response in thunderous unison with Cassidy's Vektron Z-1 synthesizer**—CPI promising Cassidy that they have her back for this song, and that her vocal call will never go unanswered again.
+While standard Stardust Engine concerts open directly with **"The Stardust Engine"**, here at their alma mater it serves as the culminating third movement of the opening sequence—performed with all 300 members of the **CPI Marching Forgers** still on the stage! Harmonizing 300 collegiate brass instruments and sousaphones with Cassidy's iconic 1986 **"Stardust"** analog synthesizer leitmotif and locking the Kevlar snare battery to Ryan's **"Engine"** guitar and Tyler's gated drums, the performance brings the stadium to a fever pitch before the Marching Forgers march off through the field tunnel—convincing everyone in the building that their guest appearance for the night is over.
 
 **LYRICS:**
 
@@ -368,91 +367,139 @@ We are in orbit!
 
 
 ***
-### **1-05-hard-reset.md**
+### **1-05-same-old-song.md**
 ***
 
 **LORE NOTE:**
-Rewinding to the 1997 title track that launched their independent stadium era after buying out their masters in 1996, Ryan and Cassidy trade blistering verses over Evan and Tyler's pounding arena rhythm section.
+Unleashing the uncensored April 6, 1989 *Without the Leash* (*Raw Guitar Mix*) arrangement live inside The Crucible! Singing *"Turn on the keyboard, keep the guitar low... I'm dreaming of a feedback wail / A drum kit hit like a hammer on a nail"* in front of 65,000 hometown Forgers with Ryan's 100-watt tube stacks wide open turns a 1989 studio Trojan Horse into a roof-less stadium victory lap.
 
 **LYRICS:**
 
+(Spoken Intro)
+[male] Four years ago we opened the vault on Without the Leash—and tonight in our own house, zero nobody is telling us to keep the guitar low!
+(65,000 fans roar)
+
+[Intro]
+*(Soaring electric guitar harmonic feedback swell erupts into hammering 1989 stadium rock drums and a 46-second high-gain guitar overture)*
+
 [Verse 1]
-The G-force fades, the shaking stops
-We're floating past the mountain tops
-The old computer's dead and gone
-We're running on the break of dawn
+They hand me the chords, they're all the same
+A different title for the same old game
+Turn on the keyboard, keep the guitar low
+Just another track for the radio
+
+[Chorus]
+It's just the same old song (Oh-oh)
+Another right to make a wrong
+I'm singing words I don't believe
+It's getting harder and harder to breathe
+It's just the same old song!
 
 [Verse 2]
-The screens are black, the air is still
-We're drifting on a silent hill
-Engage the manual override
-There's nowhere left for us to hide
-
-[Pre-Chorus]
-Thrusters? Ready
-Vector? Steady
-We have to jump the spark
-To light up the dark!
+I'm dreaming of a feedback wail!
+A drum kit hit like a hammer on a nail!
+*(Thunderous acoustic drum fill and roaring guitar power chords answer the line)*
+Instead of all this polished sheen
+The safest sound you've ever seen
 
 [Chorus]
-Hard Reset!
-Flip the switch and clear the cache
-We’re rising from the static crash
-Hard Reset!
-The code is new, the core is bright
-We’re burning through the edge of night
-No ground control!
-No gravity!
-Just the Engine and the Galaxy!
-Hard Reset!
+It's just the same old song (Oh-oh)
+Another right to make a wrong
+I'm singing words I don't believe
+It's getting harder and harder to breathe
+It's just the same old song!
 
-[Verse 3]
-They said we'd burn, they said we'd break
-That freedom was a huge mistake
-But look at how the gauges glow
-We're generating our own flow
-
-[Pre-Chorus]
-Thrusters? Ready
-Vector? Steady
-We have to jump the spark
-To light up the dark!
+[Guitar Solo & Bridge]
+*(Heavy palm-muted stadium rhythm chug explodes into a fiery high-gain 1989 electric guitar shred solo)*
+Is anybody listening?
+Is anybody real?
+Or do you just like the way it feels?!
 
 [Chorus]
-Hard Reset!
-Flip the switch and clear the cache
-We’re rising from the static crash
-Hard Reset!
-The code is new, the core is bright
-We’re burning through the edge of night
-No ground control!
-No gravity!
-Just the Engine and the Galaxy!
-Hard Reset!
-
-[Bridge]
-Stabilizing...
-Synchronizing...
-The hull is holding
-The view is unfolding
-SYSTEM... ONLINE!
-
-[Guitar Solo]
-*(A soaring, melodic solo that mimics the feeling of zero-gravity flight. Lots of delay and chorus.)*
+It's just the same old song (Oh-oh)
+Another right to make a wrong
+I'm singing words I don't believe
+It's getting harder and harder to breathe
+It's just the same old song!
 
 [Outro]
-We are online
-Course laid in
-Let's fly
-*(Final power chord rings out, followed by the hum of a stable engine)*
+Not singing their same old song!
+*(Anthemic stadium guitar and analog synth finale resolves cleanly on a sustained overdriven chord)*
 
 
 ***
-### **1-06-not-your-doll.md**
+### **1-06-out-of-time.md**
 ***
 
 **LORE NOTE:**
-A massive, full-throttle stadium production number where Cassidy O'Connell hands her wraparound synthesizer rig over to touring keyboardist Claire Lindqvist, throws on a black leather jacket, and takes the stage **FRONT AND CENTER** at the lip of the thrust stage. Channeling ferocious 1980s hard-rock frontwoman grit, she tears apart Apex Records' 1980s attempt to package her as their fragile, obedient "Stardust" pop mascot while the 120-foot curved LED wall shatters a neon-pink porcelain doll mask into roaring crimson flames and twin fountains of gold pyrotechnics erupt across The Crucible.
+Setting up a blistering sister-fronted one-two rock punch straight into *"Not Your Doll"*, Cassidy throws on her black leather stage jacket early and tears into the ferocious `2:56` *Without the Leash* (*Uncut Garage Take*) arrangement of **"Out of Time"** (*"This ain't your product, this life is mine!"*)—reclaiming on home turf the exact 1987 vocal pass that terrified Sunset Boulevard into varispeeding a 95-second surfer-band camouflage cut.
+
+**LYRICS:**
+
+(Spoken Intro)
+[female] In nineteen eighty-seven, a studio in Los Angeles got so scared of this vocal they cut me off the mic and left it off the vinyl! Let's play it right, Blacksburg!
+[female] ONE! TWO! ONE-TWO-THREE-FOUR!
+
+[Intro]
+*(High-speed analog synth-punk hook locks in with overdriven basement guitar)*
+One! Two! One, two, three, four!
+
+[Verse 1]
+Tick-tock goes the plastic clock
+Another meeting on another block
+They're selling me a future that I don't want
+It's just the same old tired font!
+
+[Chorus]
+I'm out of patience!
+I'm out of time!
+This ain't your product, this life is mine!
+Out of patience!
+Out of time!
+Gonna break free—gonna cross the line!
+
+[Verse 2]
+You want another ballad, soft and slow
+Another song for the radio
+But I've got a fire burning in my hands
+You'll never, ever understand!
+
+[Chorus]
+I'm out of patience!
+I'm out of time!
+This ain't your product, this life is mine!
+Out of patience!
+Out of time!
+Gonna break free—gonna cross the line!
+
+[Extended Basement Guitar & Synth Jam]
+*(Thirty-five seconds of chaotic, exhilarating Progress Street garage-rock electric guitar shredding trading rapid-fire riffs with Cassidy's driving analog synthesizer and Tyler's thunderous tom rolls)*
+
+[Bridge]
+No suits in the basement!
+No clock on the wall!
+Turn the amps to ten before the breakers fall!
+
+[Chorus]
+I'm out of patience!
+I'm out of time!
+This ain't your product, this life is mine!
+Out of patience!
+Out of time!
+Gonna break free—gonna cross the line!
+
+[Outro]
+Out of time! (Out of time!)
+Out of time! (Out of time!)
+*(Crashing garage-rock riff ends abruptly on a raw basement power chord)*
+
+
+***
+### **1-07-not-your-doll.md**
+***
+
+**LORE NOTE:**
+A massive stadium production number where Cassidy hands her wraparound synthesizer rig over to touring keyboardist Claire Lindqvist, throws on a black leather jacket, and takes the stage FRONT AND CENTER with a tilted chrome stand mic. As the 120-foot LED wall shatters a neon-pink porcelain doll mask into roaring crimson flames and twin columns of gold pyrotechnics erupt across the stage lip, Cassidy unleashes a ferocious, grit-soaked 1980s hard-rock belt tearing apart Apex Records' attempt to package her as their obedient 'Stardust' pop mascot.
 
 **LYRICS:**
 
@@ -567,7 +614,976 @@ Hear my voice!
 
 
 ***
-### **1-07-static.md**
+### **1-08-another-night.md**
+***
+
+**LORE NOTE:**
+Seeded directly from the family's beloved `3:17` *Without the Leash* (*Restored Guitar Mix*)—the band's permanent live concert arrangement of **"Another Night"**. Unlike 1989's permanently retired *"If You Walked Away"*, this classic 1987 heartbreak power ballad never bothered Cassidy in the slightest; backed by Ryan's soaring chorus-drenched guitar and weeping 22-second bridge solo, 49-year-old Cassidy belts ***"FOR GOODNESS SAKE!"*** three times to the upper Ironstone catwalks to a roaring ovation.
+
+**LYRICS:**
+
+(Spoken Intro)
+[female] Back in eighty-seven, somebody wrote 'No guitar allowed' across our mixing board on this song. We always loved playing this one together—turn it all the way up, Ry!
+
+[Intro]
+*(Soaring chorus-drenched electric guitar lead entwines with shimmering 1987 analog synthesizers and punchy gated drums)*
+
+[Verse 1]
+The clock on the wall is ticking slow
+I'm watching the rain fall on the window
+I pick up the phone, but I let it go
+Just waiting for a voice I know
+
+[Chorus]
+It's just another night without you (Oh-oh)
+Another night I've got to get through
+The city's sleeping, but I'm awake
+Another night, for goodness sake
+For goodness sake!
+
+[Verse 2]
+The TV's on, but the sound is low
+I've got no other place to go
+The silence is a heavy sound
+I wish that you were here right now
+
+[Chorus]
+It's just another night without you (Oh-oh)
+Another night I've got to get through
+The city's sleeping, but I'm awake
+Another night—for goodness sake!
+For goodness sake!
+
+[Guitar & Synth Bridge]
+*(Ryan's soaring 1987 AOR electric guitar solo tears wide open across the bridge, harmonizing directly with Cassidy's shimmering analog synthesizers before dropping into a sparkling arpeggiator build)*
+
+[Chorus]
+It's just another night without you (Oh-oh)
+Another night I've got to get through
+The city's sleeping, but I'm awake
+Another night—for goodness sake!
+
+[Outro]
+Another night!
+Another night...
+*(Twin electric guitar and analog synthesizer harmony resolves cleanly on a sustained final chord)*
+
+
+***
+### **1-09-radio-silence.md**
+***
+
+**LORE NOTE:**
+First tracked onto four-track cassette by seventeen-year-old Holly O'Connell on Progress Street in 1986 and rejected by Apex A&R during *Electric Color* pre-production, **"Radio Silence"** (from *Lost Sounds* and *Draper & Progress Blueprints*) roars across the open-air bowl as a brooding synth-and-guitar showcase.
+
+**LYRICS:**
+
+(Spoken Intro)
+[male] Holly taped the four-track demo of this next one down on Progress Street in nineteen eighty-six—and Los Angeles threw it out for being 'too heavy on the synths and too light on the pop.' Sounds just right for Blacksburg!
+
+[Verse 1]
+Transmission sent, but no reply
+Just the static falling from the sky
+I've got the dials turned up to ten
+Waiting for the world to start again
+
+[Chorus]
+It's just radio silence
+Nothing on the airwaves tonight
+Radio silence
+Waiting for a spark to ignite
+I'm calling out into the dark
+Just trying to make a mark
+In the radio silence
+
+[Verse 2]
+The frequency is cold and dead
+Just the ringing echoing in my head
+We built this tower to the stars
+But nobody knows who we are
+
+[Chorus]
+It's just radio silence
+Nothing on the airwaves tonight
+Radio silence
+Waiting for a spark to ignite
+I'm calling out into the dark
+Just trying to make a mark
+In the radio silence
+
+[Bridge]
+(Heavy synthesizer arpeggio building up in tempo)
+Can anybody hear me?
+Can anybody see the light?
+I'm broadcasting on the edge of the night!
+
+[Guitar Solo]
+(A melodic, delayed guitar solo that cuts sharply against the synth backing)
+
+[Chorus]
+It's just radio silence
+Nothing on the airwaves tonight
+Radio silence
+Waiting for a spark to ignite
+I'm calling out into the dark
+Just trying to make a mark
+In the radio silence
+
+[Outro]
+Just static...
+Just silence...
+(Fades out with the sound of a radio dial turning through dead stations)
+
+
+***
+
+
+***
+### **1-10-shadow-dancing.md**
+***
+
+**LORE NOTE:**
+Performed in its full `4:37` *Without the Leash* (*Restored Guitar Mix*) glory as the May sun begins dipping toward the Blue Ridge Mountains—restoring Ryan's delay-drenched nocturnal guitar leads and 36-second crying bridge solo that Vance Sterling had muted on Side B of *Neon Hearts*.
+
+**LYRICS:**
+
+[Intro]
+*(Shimmering nocturnal analog synthesizer arpeggios entwine with Ryan's haunting stereo-delay electric guitar lead)*
+
+[Verse 1]
+The city lights are cold tonight
+I'm walking under the pale moonlight
+I see two people passing by
+Reflected in a stranger's eye
+
+[Chorus]
+We're just shadow dancing
+A pantomime, a game of chance
+Trying to make it look like romance
+We're just shadow dancing
+Afraid to stop, afraid to fall
+Just shadows on the wall
+
+[Verse 2]
+You say the words I want to hear
+You whisper "love" to hide the fear
+We're both performing in this play
+Hoping the night will turn to day
+
+[Chorus]
+We're just shadow dancing
+A pantomime, a game of chance
+Trying to make it look like romance
+We're just shadow dancing
+Afraid to stop, afraid to fall
+Just shadows on the wall
+
+[Guitar Solo & Bridge]
+*(Dramatic 36-second overdriven 1989 electric guitar solo weaves directly through Cassidy's dark analog synthesizers)*
+Is this real? I'll never know
+Just follow where the music goes
+Just keep on dancing...
+
+[Chorus]
+We're just shadow dancing
+A pantomime, a game of chance
+Trying to make it look like romance
+We're just shadow dancing
+Afraid to stop, afraid to fall
+Just shadows on the wall
+
+[Outro]
+Shadows on the wall...
+Shadow dancing...
+*(Echoing nocturnal electric guitar melody and shimmering analog arpeggiator fade into the night)*
+
+
+***
+### **1-11-break-the-walls.md**
+***
+
+**LORE NOTE:**
+Reprising the legendary Twin Cities liberation arrangement from *Live in Minneapolis*, Ryan and Cassidy tear through *Electric Color*'s Side B pressure-valve rocker (*"Smiling for the cameras on a plastic stage"*), with Cassidy stepping forward to sing *"They turned the synths up, drowned the sound!"* before locking her synthesizer lead in tight harmony with Ryan's neoclassical guitar solo.
+
+**LYRICS:**
+
+(Spoken Intro)
+Are you ready to raise the roof with us, Minnesota?! Let's break the walls!
+(Crowd roars)
+
+(Verse 1)
+Been counting the days in this neon cage
+Smiling for the cameras on a plastic stage
+They turned the synths up, drowned the sound
+But you can't keep a good thing down
+
+(Chorus)
+We're gonna break the walls tonight! (Yeah!)
+Turn up the volume, hit the light!
+No more whispers, time to shout
+The Engine's roaring, let it out!
+
+(Verse 2)
+I'm tired of the glitter, tired of the gloss
+Tired of the suits who think they're the boss
+This guitar is loaded, it's ready to scream
+Waking up from their pretty dream
+
+(Chorus)
+We're gonna break the walls tonight! (Yeah!)
+Turn up the volume, hit the light!
+No more whispers, time to shout
+The Engine's roaring, let it out!
+
+(Guitar Solo)
+(A blistering, technical live shredding electric guitar solo echoing across Northern Lakes Arena)
+
+(Bridge)
+For every kid who feels the same
+Trapped in a world, playing their game
+This one's for you, this one's for me
+Time to be free!
+
+(Chorus)
+We're gonna break the walls tonight! (Yeah!)
+Turn up the volume, hit the light!
+No more whispers, time to shout
+The Engine's roaring, let it out!
+
+(Outro)
+Let it out!
+Break the walls!
+(Spoken) Come on, Minneapolis!
+
+
+***
+### **1-12-the-contract.md**
+***
+
+**LORE NOTE:**
+Kicking off Disc 1's closing three-song tribute to younger sister, Band Manager, and General Counsel **Holly O'Connell** (*"The Contract"* -> *"Fifth Gear: The Architect's Shield"* -> *"The Iceberg: Submerged"*), the band digs into their 1992 emancipation punk-rock slam from *Lost Sounds* and *Without the Leash* while pointing straight over at Holly's Stage-Left console.
+
+**LYRICS:**
+
+[Intro]
+(Fast, aggressive, distorted punk-rock power chords)
+
+[Verse 1]
+Sign on the dotted line, sell your soul for a dime
+Smile for the camera, pretend that you're doing fine
+They dress you up, they pull the strings
+They clip your feathers and they sell your wings!
+
+[Chorus]
+Tear up the contract!
+Burn it to the ground!
+We're taking back the music!
+We're taking back the sound!
+You can keep the money, you can keep the fame
+But you're never gonna own our name!
+Tear up the contract!
+
+[Verse 2]
+Read the fine print, the devil's in the ink
+They tell you what to wear, they tell you what to think
+A manufactured dream on an assembly line
+Well you can take your plastic crown, the kingdom is mine!
+
+[Chorus]
+Tear up the contract!
+Burn it to the ground!
+We're taking back the music!
+We're taking back the sound!
+You can keep the money, you can keep the fame
+But you're never gonna own our name!
+Tear up the contract!
+
+[Bridge]
+(Driving, angry bassline with feedback swells)
+We are not your property!
+We are not your toys!
+We're bringing back the static!
+We're bringing back the noise!
+(Scream) NOISE!
+
+[Guitar Solo]
+(A frantic, blistering punk guitar solo, heavily distorted and fast)
+
+[Chorus]
+Tear up the contract!
+Burn it to the ground!
+We're taking back the music!
+We're taking back the sound!
+You can keep the money, you can keep the fame
+But you're never gonna own our name!
+Tear up the contract!
+
+[Outro]
+Tear it up!
+Burn it down!
+We are out of here!
+(Song ends abruptly on a final, crashing chord and the sound of paper ripping)
+
+
+***
+
+
+***
+### **1-13-fifth-gear-the-architects-shield.md**
+***
+
+**LORE NOTE:**
+Part 2 of Disc 1's closing three-song salute to younger sister, Band Manager, and General Counsel **Holly O'Connell** (*"The Contract"* -> *"Fifth Gear: The Architect's Shield"* -> *"The Iceberg: Submerged"*). Pointing straight over at 47-year-old Holly blushing beside her Stage-Left operations desk, Cassidy leads 65,000 fellow CPI alumni in 2004's *Progress Street* tribute to the sister who schooled corporate executives, earned her Class A CDL and heavy-vehicle mechanic certifications, and kept every wheel on the road.
+
+**LYRICS:**
+
+(Spoken Intro)
+[female] That last song was nineteen ninety-two—and the next two songs are for the sixteen-year-old CPI freshman who wrote a one-dollar contract at Aunt Martha's kitchen table, recorded every take of every song we ever wrote growing up, drives the tour bus, and still guards the door at Stage Left! We love you, Holly!
+
+[Intro]
+(Punchy, driving 1980s sequenced synthesizer bassline and crisp gated-reverb drums)
+(Bright electric guitar and keyboard hook lock in at 136 BPM)
+
+[Verse 1]
+Sixteen years old with a briefcase in her hand
+Walking through the campus with a blueprint for the band
+She never played a chord up underneath the spotlight beam
+But she was the architect who guarded every dream
+When the suits in the boardroom tried to change the rules
+She read every line of print and schooled the corporate fools!
+
+[Pre-Chorus]
+Four musicians on the stage, giving all we've got
+And the fifth member standing guard to lock the fortress plot!
+
+[Chorus]
+She's our fifth gear! Driving through the night!
+Keeping all the wheels on the road and holding tight!
+When the industry winds are blowing cold and hard
+She's the iron shield standing in the front yard!
+You never see her shadow in the spotlight's glare
+But the engine only runs because our sister's there!
+
+[Verse 2]
+When the highway turned to ice and the world came crashing down
+She held the clipboard steady in a cold hospital town
+Law books in the van while we were rolling down the state
+Building up a castle with an unbreakable gate
+When we argued over melodies and couldn't see the light
+She pulled us in a three-way hug and made the chaos right!
+
+[Pre-Chorus]
+Four musicians on the stage, giving all we've got
+And the fifth member standing guard to lock the fortress plot!
+
+[Chorus]
+She's our fifth gear! Driving through the night!
+Keeping all the wheels on the road and holding tight!
+When the industry winds are blowing cold and hard
+She's the iron shield standing in the front yard!
+You never see her shadow in the spotlight's glare
+But the engine only runs because our sister's there!
+
+[Guitar Solo]
+(Sharp, melodic 1980s AOR electric guitar solo trading rapid phrases with a bright analog synth lead)
+
+[Bridge]
+(Music drops to pulsing bass and shimmering keyboard chords)
+Every contract sealed inside the family name
+She turned a rigged casino into our own game
+Not a note on the record, but she wrote the score
+Keeping all the wolves away from our studio door!
+(Drum fill builds to final chorus)
+
+[Chorus]
+She's our fifth gear! Driving through the night!
+Keeping all the wheels on the road and holding tight!
+When the industry winds are blowing cold and hard
+She's the iron shield standing in the front yard!
+You never see her shadow in the spotlight's glare
+But the engine only runs because our sister's there!
+
+[Outro]
+She's our fifth gear!
+The architect behind the sound!
+(Punchy final synth-rock stabs and drum crash)
+
+
+***
+### **1-14-the-iceberg-submerged.md**
+***
+
+**LORE NOTE:**
+Closing Disc 1 and completing the three-song tribute to Holly O'Connell, Cassidy unleashes 2015's *Reignition* favorite celebrating Holly passing the Delaware Bar in August 2015 and executing "The Delaware Migration" (*"Like an iceberg—nine-tenths underneath the sea!"*). In the `4:12–4:46` coda—right under Cassidy's spoken *"Submerged and untouchable... Thank you, Holly"*—identical twins **Evan** and **Tyler Wright** lock into the exact **one-instrument rhythmic unison** (transient-locked sixteenth-note kick-and-bass ostinato culminating in synchronized stop-time unison punches) that they first discovered during the 2015 studio sessions for this very song, directly foreshadowing their expanded hometown showcase on Disc 2's *"Twin Frequency: The Rhythm Section"*!
+
+**LYRICS:**
+
+[Intro]
+(Sleek, pulsing 1980s sequenced analog synthesizer bassline in F# Minor)
+(Shimmering polyphonic synth chords and crisp gated-reverb snare)
+(Rhythmic chorused electric guitar riff locks in)
+
+[Verse 1]
+[female]
+Up on the surface it's a quiet street
+Five pairs of boots and a steady beat
+Just a small-town band from the mountain air
+No flashy limousines anywhere
+The suited strangers with their legal pads
+Looking for the fortune that the lottery had
+They search the registries from coast to coast
+Chasing after shadows and a paper ghost!
+
+[Pre-Chorus]
+[female]
+They only see the tip above the ocean wave
+They don't know the sanctuary our sister gave
+Deep beneath the surface where the waters gleam
+Safe inside the quiet of a vaulted dream!
+
+[Chorus]
+[female]
+Like an iceberg—nine-tenths underneath the sea!
+Submerged in the deep where the world can't see!
+On paper we're just five kids from a mountain town
+While the fortress underneath can never be torn down!
+You can't buy the master and you can't find the key
+The Iceberg is submerged and the family is free!
+
+[Verse 2]
+[female]
+Started with a notebook and a crimson pen
+Sixteen years old with a steady plan
+She crossed out the traps in the fine-print line
+And built a shelter that would outlast time
+Now the autumn wind blows across the bay
+And the whole foundation is tucked away
+From the western coast to the Blue Ridge crest
+Held inside the harbor of the family chest!
+
+[Pre-Chorus]
+[female]
+They only see the tip above the ocean wave
+They don't know the sanctuary our sister gave
+No public shareholders, no board of greed
+Just the five of us and everything we'll ever need!
+
+[Chorus]
+[female]
+Like an iceberg—nine-tenths underneath the sea!
+Submerged in the deep where the world can't see!
+On paper we're just five kids from a mountain town
+While the fortress underneath can never be torn down!
+You can't buy the master and you can't find the key
+The Iceberg is submerged and the family is free!
+
+[Bridge]
+(Atmospheric deep-ocean analog synth pad with fretless bass harmonics)
+[female]
+Let the tabloids guess, let the bankers pry
+There's nothing on the radar underneath this sky
+We play for the kids in the bleachers tonight
+Because the foundation is watertight!
+
+[Guitar & Synth Duel]
+(Sleek, melodic 1980s electric guitar solo trading rapid arpeggios with a bright analog synthesizer lead)
+
+[Final Chorus]
+[female]
+Like an iceberg—nine-tenths underneath the sea!
+Submerged in the deep where the world can't see!
+On paper we're just five kids from a mountain town
+While the fortress underneath can never be torn down!
+You can't buy the master and you can't find the key
+The Iceberg is submerged and the family is free!
+
+[Outro]
+(Sequenced analog synth bass pulses into the deep)
+[female]
+Submerged and untouchable.
+Thank you, Holly.
+(Final crisp synth chord and gated snare hit)
+
+
+***
+### **2-01-chain-reaction.md**
+***
+
+**LORE NOTE:**
+Kicking off Disc 2 and Act III using the band's canonical set-starter seed—the `5:59` *Extended Arena Mix* from *Sunset Boulevard Neon*! Across a thrilling two-minute building stadium drum, bass, and sequencer intro vamp (`0:00–1:58`), 65,000 claps echo off the Ironstone tiers of The Crucible before Ryan and Cassidy detonate the 1989 "Side B Rebellion" breakout that fifteen Midwestern FM stations broke without label permission.
+
+**LYRICS:**
+
+[Extended Stadium Arena Intro Vamp]
+*(Nearly two-minute booming 1989 stadium drum march, sixteenth-note analog keyboard sequencer pulse, and climbing electric guitar runway built to ignite an arena set)*
+Yeah-eh-eh-eh!
+
+[Verse 1]
+Another day, another line to say
+They're trying to wash the real me away
+But there's a fire, a burning sound
+You can't keep a good thing down!
+
+[Chorus]
+It's a chain reaction! *(Oh-oh!)*
+I can't be contained
+Starting up a fire that can't be explained
+A chain reaction! *(Oh-oh!)*
+It's time to break the mold!
+A story that's about to be told!
+
+[Technical Arena Electric Guitar Solo]
+*(Fifty-second blistering 1980s shredding electric guitar solo answered by soaring stadium synth-brass stabs)*
+
+[Verse 2]
+This plastic world is gonna crack
+I'm never ever looking back
+I'm turning up my guitar loud
+I'm gonna stand out from the crowd!
+
+[Chorus]
+A chain reaction! *(Oh-oh!)*
+I can't be contained
+Starting up a fire that can't be explained
+A chain reaction! *(Oh-oh!)*
+It's time to break the mold!
+A story that's about to be told!
+
+[Stadium Clap-Along Drum Breakdown & Twin Guitar/Synth Duel]
+*(Extended forty-four-second arena percussion breakdown trading twin-harmony electric guitar leads and analog polysynth runs)*
+
+[Chorus]
+A chain reaction! *(Oh-oh!)*
+I can't be contained
+Starting up a fire that can't be explained
+A chain reaction! *(Oh-oh!)*
+It's time to break the mold!
+A story that's about to be told!
+
+[Arena Finale]
+Chain reaction! *(Oh-oh!)*
+It's time to break the mold!
+*(Sustained stadium power chord and booming arena drum finale)*
+
+
+***
+### **2-02-seconds-into-forever.md**
+***
+
+**LORE NOTE:**
+**HISTORIC LIVE PREMIERE — PART I OF V (*BEFORE THE DISTANCE: THE STORY OF JOHN & ERIN*).** For the first time in band history, The Stardust Engine performs all five chapters of their Blacksburg campus narrative in chronological order—standing literally two blocks from Kincaid Hall, Keystone Bridge, Commonwealth Mall, and Progress Street NE! As *Engine Room Films* illuminates the 120-foot curved LED screen with newly shot narrative scenes starring two young college-age actors who could pass for a 1986 Ryan and Cassidy portraying fraternal twins John and Erin, Ryan sings the 85 BPM Kincaid Hall speed-dating ballad that was *supposed* to be playing when John sat down across from a stranger—right before the student organizer accidentally bumped the skip button into Track 2-03.
+
+**LYRICS:**
+
+(Spoken Intro)
+[male] Look right over the North End Zone wall toward Kincaid Hall, Commonwealth Mall, and Progress Street NE. Twelve years ago we wrote a five-song Blacksburg story about fraternal twins named John and Erin—and because Parts Four and Five sat locked in Holly's vault until Lost Sounds, we have NEVER played all five chapters in order on a live stage until tonight!
+[female] Chapter One—a three-minute Friday-night campus speed-dating mixer inside Kincaid Hall!
+
+[Intro]
+(Lush, sparkling synthesizer pads)
+(Clean electric guitar arpeggios)
+
+[Verse 1]
+The clock is ticking on the classroom wall
+But time stands still here in the hall
+I saw your face and the world went blurred
+The sweetest song that I ever heard
+No need to run and no need to hide
+I'm pulling up a chair right by your side
+
+[Pre-Chorus]
+They say that lightning strikes and then it's gone
+But we're the glow before the dawn
+Yeah, we're the light that's moving on!
+
+[Chorus]
+It only takes three minutes to believe!
+In the magic that we're starting to weave
+It's a heart-to-heart, it's a brand new start
+Tearing the shadows of the night apart
+Can you hear it? (I can hear it!)
+Can you feel it? (I can feel it!)
+It's seconds into forever!
+
+[Guitar Solo]
+(Soaring, melodic solo with heavy sustain—NOT aggressive shredding)
+
+[Outro]
+(Music swells)
+Seconds into forever...
+(Fade out on a sustained synth chord)
+
+
+***
+### **2-03-thunder-in-the-rain.md**
+***
+
+**LORE NOTE:**
+**PART II OF V (*THE STORY OF JOHN & ERIN*).** Flowing gaplessly out of *"Seconds Into Forever"* with a deceptive ten-second analog brass-synth swell before exploding at `150 BPM` in C minor, **"Thunder in the Rain"** dramatizes the skipped speed-dating track at Kincaid Hall (*"The neon signs are flashing 'Danger' in red"*) as John mistakes high-voltage manipulation for romance on the overhead cinema screen.
+
+**LYRICS:**
+
+[Intro]
+(Explosive drum fill)
+(Synthesizer stab in C Minor)
+(Fast, driving guitar riff)
+Yeah! Running out of time!
+
+[Verse 1]
+The clock on the wall is a guillotine blade
+Cutting down the promises we never made
+I see you standing there across the crowded floor
+Like a lighthouse burning on a midnight shore
+The city is sleeping but my heart is awake
+How much more silence can one man take?
+
+[Pre-Chorus]
+They say that lightning never strikes the same place twice
+But I'm rolling the dice!
+Yeah, I'm paying the price!
+
+[Chorus]
+I hear the THUNDER! (Thunder!)
+In the pouring rain!
+I'm breaking the chains and I'm killing the pain
+It's a crash collision of a lonely heart
+Tearing the shadows of the night apart
+Can you hear it? (Can you hear it?)
+Can you feel it? (Can you feel it?)
+It's Thunder in the Rain!
+
+[Verse 2]
+Don't tell me to wait, don't tell me to stop
+I'm a runaway train and I'm blowing the top
+The neon signs are flashing "Danger" in red
+But I'd rather be living than safe and dead
+Hold on tight, baby, don't let go
+We're dancing on the edge of the volcano!
+
+[Chorus]
+I hear the THUNDER! (Thunder!)
+In the pouring rain!
+I'm breaking the chains and I'm killing the pain
+It's a crash collision of a lonely heart
+Tearing the shadows of the night apart
+Can you hear it? (Can you hear it?)
+Can you feel it? (Can you feel it?)
+It's Thunder in the Rain!
+
+[Guitar Solo]
+(Fast, shredding tapping solo)
+(Orchestral hits punctuating the shredding)
+
+[Bridge]
+(Tempo slows down slightly, heavy kick drum)
+No shelter...
+No warning...
+Just the fire...
+And the morning...
+(Build up)
+WAITING FOR THE STRIKE!
+
+[Final Chorus]
+I hear the THUNDER! (Thunder!)
+In the pouring rain!
+I'm breaking the chains and I'm killing the pain
+It's a crash collision of a lonely heart
+Tearing the shadows of the night apart
+Can you hear it? (I can hear it!)
+Can you feel it? (I can feel it!)
+IT'S THUNDER IN THE RAIN! YEAH!
+
+[Outro]
+(Guitar feedback)
+(Thunder sound effect)
+(Fade out)
+
+
+***
+### **2-04-before-the-distance.md**
+***
+
+**LORE NOTE:**
+**PART III OF V (*THE STORY OF JOHN & ERIN* — EMOTIONAL CENTERPIECE).** Cassidy steps to the center microphone for the sweeping 1980s stadium power anthem from 2004's *Progress Street* (*"When the steel doors close and the platform clears..."*). On the 120-foot screen behind the band, young Erin drives her power wheelchair through the November rain along **Commonwealth Mall** under **The Keystone Bridge** to block the front wheelchair ramp of a departing bus—refusing to let her brother's abuser isolate him for the weekend (the exact song and story that later hits Jessica like a thunderbolt aboard her commuter train from Kent Station to Seattle King Street Station in November 2006).
+
+**LYRICS:**
+
+(Spoken Intro)
+[female] Out on Commonwealth Mall beneath Keystone Bridge, in the pouring November rain—when your twin brother can't see the trap closing around him, you roll your chair straight onto the bus ramp before the steel doors close!
+
+[Intro]
+(Dramatic synth pad fades in, accompanied by a slow, heavy drum heartbeat)
+
+[Verse 1]
+I saw the shadow falling across your face
+A quiet surrender in a crowded place
+You wore a mask, but the edges were frayed
+Lost in the rules of a game that we played
+I should have reached out, I should have stood tall
+But I let the silence echo down the hall
+
+[Chorus]
+When the steel doors close and the platform clears
+You can hear the truth grinding in the gears
+Heed the warning hiding in his eyes
+Before the distance leaves your soul behind
+Trust the silence when he calls your name
+'Cause once it's gone, nothing stays the same
+
+[Verse 2]
+The rain on the window is blurring the lines
+Between what is real and what we leave behind
+I traded my courage for polite little lies
+And watched as the storm gathered dark in your skies
+Now I'm riding this track to the end of the day
+Wishing to God I had pulled you away
+
+[Chorus]
+When the steel doors close and the platform clears
+You can hear the truth grinding in the gears
+Heed the warning hiding in his eyes
+Before the distance leaves your soul behind
+Trust the silence when he calls your name
+'Cause once it's gone, nothing stays the same
+
+[Bridge]
+(Heavy, driving bassline builds with dramatic synthesizers)
+Logic is a cage when the danger is real
+You can't code the panic, you can't fake what you feel
+I'm turning around, I'm breaking the track
+Whatever it costs me, I'm taking it back!
+
+[Guitar Solo]
+(Soaring, emotional 80s arena-rock guitar solo)
+
+[Chorus]
+When the steel doors close and the platform clears
+You can hear the truth grinding in the gears
+Heed the warning hiding in his eyes
+Before the distance leaves your soul behind
+Trust the silence when he calls your name
+'Cause once it's gone... nothing stays the same
+
+[Outro]
+Nothing stays the same.
+Listen to the silence.
+(Fading synth pad, slow drum beat out)
+
+
+***
+### **2-05-sanctuary-in-the-storm.md**
+***
+
+**LORE NOTE:**
+**PART IV OF V (*THE STORY OF JOHN & ERIN* — LIVE CONCERT PREMIERE).** Written in 1986 and rejected by Apex Records because an unconditional brother-and-sister healing anthem refused to masquerade as a romance song (remaining vaulted until 2007's *Lost Sounds* and 2012's *Draper & Progress Blueprints*), **"Sanctuary in the Storm"** receives its first-ever live performance right after *"Before the Distance"* as Erin brings John the two blocks home down Progress Street NE.
+
+**LYRICS:**
+
+[Intro]
+(Dramatic piano intro with atmospheric, shimmering synthesizer pads)
+
+[Male Vocal]
+(Verse 1)
+I was lost inside a silent scream
+Living out a fractured dream
+A ship without a sail, adrift at sea
+Thought the darkness was a part of me
+I never knew the sun could even shine
+Until your hand reached out for mine
+
+[Female Vocal]
+(Verse 2)
+I saw the heart you tried to hide
+The gentle soul you kept inside
+I'll be the calm inside the gale
+A love that's true and will not fail
+I'm here to stand right by your side
+With nothing left to run or hide
+
+[Duet]
+(Chorus)
+You are my sanctuary in the storm
+A fire here to keep me safe and warm
+When the thunder rolls and the cold winds blow
+I'll never let you go
+We are a sanctuary in the storm
+
+[Male Vocal]
+(Verse 3)
+You taught my broken wings to fly
+Beneath a new and hopeful sky
+You heard the words I couldn't say
+And chased the haunted ghosts away
+
+[Female Vocal]
+(Verse 4)
+And now I see you standing tall
+Prepared to risk and give your all
+My promise is forever true
+My sanctuary is here with you
+
+[Duet]
+(Chorus)
+You are my sanctuary in the storm
+A fire here to keep me safe and warm
+When the thunder rolls and the cold winds blow
+I'll never let you go
+We are a sanctuary in the storm
+
+[Instrumental Bridge]
+(Music builds dramatically, leading into the solo)
+
+[Guitar Solo]
+(A soaring, melodic, and highly emotional electric guitar solo with long, sustained notes)
+
+[Duet]
+(Chorus)
+We are the sanctuary in the storm!
+A fire here to keep us safe and warm!
+When the thunder rolls and the cold winds blow
+We'll never let this go!
+We are a sanctuary in the storm!
+
+[Outro]
+(Ad-libbing over a fade-out with piano and synth pads)
+(Male:) My sanctuary...
+(Female:) I'll never let you go...
+(Duet:) In the storm... Safe with you...
+
+
+***
+### **2-06-not-her.md**
+***
+
+**LORE NOTE:**
+**PART V OF V (*THE STORY OF JOHN & ERIN* — LIVE CONCERT PREMIERE).** Completing the five-song campus saga in unbroken sequence for the first time in history, **"Not Her"** jumps to the following spring at CPI when a slick male predator (*"that easy charm, that practiced smile"*) tries to corner Erin—and John immediately recognizes every manipulation tactic he survived, stepping between them as 65,000 Forgers roar ***"NOT HER! NOT TODAY! NOT EVER AGAIN!"***
+
+**LYRICS:**
+
+[Verse 1]
+I see you move, I see your style
+That easy charm, that practiced smile
+You think you're clever, think you're slick
+You've got your whole routine down to a trick
+You see a quiet, gentle soul
+Another prize to make you whole
+But I've seen that look in someone's eyes before
+And I won't let you walk through that door
+
+[Chorus]
+I know your game, I know your kind
+The little traps you leave behind
+You think she's weak, a fragile prey
+But you're not taking her away
+I've walked through fire, I've paid the cost
+And I won't let another light be lost
+Not her. Not today.
+
+[Bridge, Female Singer]
+Brother, listen, something's wrong
+We've been here for far too long
+His eyes are cold, his words are cheap
+A poisoned promise he can't keep
+Just take my hand, let's turn and run
+Before his wicked game is won
+
+[Chorus]
+I know your game, I know your kind
+The little traps you leave behind
+You think she's weak, a fragile prey
+But you're not taking her away
+I've walked through fire, I've paid the cost
+And I won't let another light be lost
+Not her. Not today.
+
+[Outro]
+Not her!
+Not today!
+Not ever again!
+
+
+***
+### **2-07-hard-reset.md**
+***
+
+**LORE NOTE:**
+Rewinding to the 1997 title track that launched their independent stadium era after buying out their masters in 1996, Ryan and Cassidy trade blistering verses over Evan and Tyler's pounding arena rhythm section.
+
+**LYRICS:**
+
+[Verse 1]
+The G-force fades, the shaking stops
+We're floating past the mountain tops
+The old computer's dead and gone
+We're running on the break of dawn
+
+[Verse 2]
+The screens are black, the air is still
+We're drifting on a silent hill
+Engage the manual override
+There's nowhere left for us to hide
+
+[Pre-Chorus]
+Thrusters? Ready
+Vector? Steady
+We have to jump the spark
+To light up the dark!
+
+[Chorus]
+Hard Reset!
+Flip the switch and clear the cache
+We’re rising from the static crash
+Hard Reset!
+The code is new, the core is bright
+We’re burning through the edge of night
+No ground control!
+No gravity!
+Just the Engine and the Galaxy!
+Hard Reset!
+
+[Verse 3]
+They said we'd burn, they said we'd break
+That freedom was a huge mistake
+But look at how the gauges glow
+We're generating our own flow
+
+[Pre-Chorus]
+Thrusters? Ready
+Vector? Steady
+We have to jump the spark
+To light up the dark!
+
+[Chorus]
+Hard Reset!
+Flip the switch and clear the cache
+We’re rising from the static crash
+Hard Reset!
+The code is new, the core is bright
+We’re burning through the edge of night
+No ground control!
+No gravity!
+Just the Engine and the Galaxy!
+Hard Reset!
+
+[Bridge]
+Stabilizing...
+Synchronizing...
+The hull is holding
+The view is unfolding
+SYSTEM... ONLINE!
+
+[Guitar Solo]
+*(A soaring, melodic solo that mimics the feeling of zero-gravity flight. Lots of delay and chorus.)*
+
+[Outro]
+We are online
+Course laid in
+Let's fly
+*(Final power chord rings out, followed by the hum of a stable engine)*
+
+
+***
+### **2-08-static.md**
 ***
 
 **LORE NOTE:**
@@ -617,7 +1633,201 @@ Can you hear me now?
 
 
 ***
-### **1-08-midnight-drivers.md**
+### **2-09-twin-frequency-the-rhythm-section.md**
+***
+
+**LORE NOTE:**
+**EVAN & TYLER WRIGHT'S SIGNATURE "ONE-INSTRUMENT" RHYTHMIC-UNISON HOMETOWN SHOWCASE.** After discovering their signature **kick-bass rhythmic unison & stop-time ensemble punch** during the `4:12–4:45` finale of *"The Iceberg: Submerged"* in the 2015 *Reignition* sessions—where Evan's sixteenth-note bass attacks and Tyler's kick, gated snare, and octoban chokes fuse so tightly they sound like a single composite instrument—the identical twin brothers expand **"Twin Frequency: The Rhythm Section"** into a five-minute hometown clinic! Halfway through the song, Ryan and Cassidy mute their guitar and synthesizers completely and roll back from center stage so ONLY Evan's four-string bass and Tyler's drum kit trade slap-and-octoban phrases before locking into thunderous sixteenth-note rhythmic unison and stop-time stadium punches that make the Copernicus Hall seismographs jump.
+
+**LYRICS:**
+
+(Spoken Intro)
+[male] While we were tracking The Iceberg: Submerged last year at Stardust Studios, our twin cousins hit a pocket at the end of the reel where a four-string bass and an acoustic drum kit fused into one single instrument! Blacksburg—give it up for your own Class of Eighty-Nine: Evan and Tyler Wright!
+(65,000 fans roar)
+
+[Intro: Bass and Drums Rhythmic Unison]
+(Explosive 1980s octoban drum roll by Tyler slamming directly into a tight sixteenth-note kick-drum and percussive electric bass rhythmic unison groove at 130 BPM—bass and drums sounding like one massive composite instrument!)
+(Punchy 80s analog synth-brass stabs and crisp rhythm guitar join the pocket)
+
+[Verse 1]
+[male] Born on the very same morning in the Blue Ridge air
+[male] Finishing each other's sentences before they're even there
+[male] Nineteen eighty-five when they walked into the room
+[male] Four strings and a kick drum making the basement boom!
+[male] Never needed click tracks, never needed cues
+[male] Locked into a pocket that could never lose
+[male] One brother on the low end, one behind the kit
+[male] Every single measure is a dead-center hit!
+
+[Pre-Chorus]
+[male] Look across the stage—they don't even have to speak!
+(Stadium Gang Shouts) Locked in!
+[male] Forty-five-foot Sainte-Claire rolling through the mountain peak!
+(Stadium Gang Shouts) Twin power!
+[male] When the road gets rough and the night gets long
+[male] They're the iron chassis underneath every song!
+
+[Chorus]
+[male] Twin Frequency! Hear the rhythm section roar!
+[female] Shaking every rafter from the ceiling to the floor!
+[male] Bassline and the backbeat in a telepathic lock
+[female] Steady as the gears inside an iron clock!
+[male] Two brothers, one heartbeat, driving through the night
+[female] Holding up the engine with all their might!
+[male] Turn up the low end—it's Twin Frequency!
+
+[Verse 2]
+[male] Trading off the highway shifts at three A.M.
+[male] Airbrakes and the diesel humming under them
+[male] Keeping us protected while the singers sleep
+[male] Making every promise that a brother can keep
+[male] Then the house lights drop and they take the riser stand
+[male] Tightest rhythm section anywhere in the land!
+
+[Pre-Chorus]
+[male] Look across the stage—they don't even have to speak!
+(Stadium Gang Shouts) Locked in!
+[male] Two identical grins at the rhythm's peak!
+(Stadium Gang Shouts) Twin power!
+[male] When The Crucible shakes and the bleachers sway
+[male] Listen to the brothers play!
+
+[Chorus]
+[male] Twin Frequency! Hear the rhythm section roar!
+[female] Shaking every rafter from the ceiling to the floor!
+[male] Bassline and the backbeat in a telepathic lock
+[female] Steady as the gears inside an iron clock!
+[male] Two brothers, one heartbeat, driving through the night
+[female] Holding up the engine with all their might!
+[male] Turn up the low end—it's Twin Frequency!
+
+[Spoken Cue]
+[male] Guitars off—keys off! Take it away, Evan and Tyler!
+
+[Instrumental Break: Bass and Drums Only — Tight Rhythmic Unison Showcase]
+(All guitars and synthesizers drop out completely! Only electric bass and live acoustic drum kit play!)
+(Virtuosic slap-and-fingerstyle bass trades four-bar bursts with booming octoban and double-kick drum fills, then locks transient-for-transient into a driving sixteenth-note kick-and-bass rhythmic unison ostinato and razor-sharp stop-time unison punches where bass and drums strike and mute together as one single thunderous instrument while 65,000 fans cheer!)
+
+[Guitar Solo]
+(Blazing melodic electric guitar solo rockets back in over Evan and Tyler's relentless locked bass-and-drum pocket!)
+
+[Final Chorus]
+[male] Twin Frequency! Hear the rhythm section roar!
+[female] Shaking every rafter from the ceiling to the floor!
+[male] Bassline and the backbeat in a telepathic lock
+[female] Steady as the gears inside an iron clock!
+[male] Two brothers, one heartbeat, driving through the night
+[male] Turn up the low end—it's Twin Frequency!
+
+[Outro: Stop-Time Bass & Drum Unison Finale]
+(Tight sixteenth-note kick-and-bass rhythmic unison gallop punctuated by synchronized stop-time bass-and-drum ensemble stabs!)
+[male] The heartbeat of the Engine—Evan and Tyler Wright!
+(Massive final synchronized bass-and-drum unison slam and roaring stadium ovation!)
+
+
+***
+### **2-10-no-strings-on-the-master.md**
+***
+
+**LORE NOTE:**
+Riding the adrenaline straight out of Evan and Tyler's rhythm-section clinic, Ryan kicks into the 146 BPM *Reignition* barnburner celebrating thirty years since the 1986 `$1.00` Cross-License and twenty-four years since reclaiming 100% of their masters (*"There are no strings on the master! Every single note is in the family vault!"*).
+
+**LYRICS:**
+
+[Intro]
+(Blistering 146 BPM overdriven 1980s electric guitar riff in D Minor)
+(Driving analog tonewheel organ and polyphonic synth stabs)
+(Galloping bassline and rapid-fire gated-reverb drums kick in)
+
+[Verse 1]
+[male]
+Back in eighty-seven in a glass-walled tower
+Men in tailored suits intoxicated by their power
+Pointed at my sister, called her "Stardust" on a chart
+Pointed at my wheelchair, called me "Engine" for the part!
+Turned our love of rockets and the galaxies above
+Into a cheap slogan that we never could love
+Tried to put a price tag on a family name
+Tried to lock the songbirds in a corporate frame!
+
+[Pre-Chorus]
+[male]
+They didn't know a sixteen-year-old girl with a pen
+Had already outsmarted all the king's horses and men!
+And when ninety-six hit like a lightning bolt from the sky
+We bought the whole building and we waved goodbye!
+
+[Chorus]
+[male]
+There are no strings on the master! No chains on the tape!
+No boardroom committee dictating the shape!
+Every single note is in the family vault
+Protected by the iron and the mountain basalt!
+We play what we want and we answer to none
+Underneath the fire of our own twin sun!
+Spinning every reel a little bit faster—
+There are no strings on the master!
+
+[Verse 2]
+[male]
+They said a band can't vanish for a ten-year rest
+Without a label leaning on your weary chest
+They said the catalog would go up on the block
+To pay the quarterly dividends around the clock!
+Well look inside the ledger—there's a zero owed!
+We own the studio, the bus, and the road!
+Not a single penny to a middleman's hand
+Just five kids running our own promised land!
+
+[Pre-Chorus]
+[male]
+They didn't know a sixteen-year-old girl with a pen
+Had already outsmarted all the king's horses and men!
+From eighty-six forward til the stars burn cold
+Not a single master will ever be sold!
+
+[Chorus]
+[male]
+There are no strings on the master! No chains on the tape!
+No boardroom committee dictating the shape!
+Every single note is in the family vault
+Protected by the iron and the mountain basalt!
+We play what we want and we answer to none
+Underneath the fire of our own twin sun!
+Spinning every reel a little bit faster—
+There are no strings on the master!
+
+[Bridge]
+(Half-time heavy riff with soaring synth brass)
+[male]
+Stardust is the cosmos!
+Engine is the rocket ship!
+Not a marketing gimmick on a salesman's lip!
+And every magnetic reel spinning on the shelf
+Belongs to the family that built it itself!
+
+[Guitar Solo]
+(A scorching, virtuosic 1980s hard-rock electric guitar solo with rapid two-hand tapping and soaring melodic bends)
+
+[Final Chorus]
+[male]
+There are no strings on the master! No chains on the tape!
+No boardroom committee dictating the shape!
+Every single note is in the family vault
+Protected by the iron and the mountain basalt!
+Spinning every reel a little bit faster—
+There are no strings on the master!
+
+[Outro]
+(Blazing guitar harmony and rapid drum fills)
+[male]
+One hundred percent owned!
+Engine Room Records!
+(Final ringing D-Minor power chord)
+
+
+***
+### **2-11-midnight-drivers.md**
 ***
 
 **LORE NOTE:**
@@ -676,7 +1886,7 @@ Midnight drivers, in the fading light
 
 
 ***
-### **1-09-fifty-two-to-nothing-the-norfolk-reckoning.md**
+### **2-12-fifty-two-to-nothing-the-norfolk-reckoning.md**
 ***
 
 **LORE NOTE:**
@@ -778,83 +1988,11 @@ Go Forgers!
 
 
 ***
-### **1-10-the-contract.md**
+### **2-13-steel-and-synthetics.md**
 ***
 
 **LORE NOTE:**
-Because they are playing at home for their alma mater, the band digs deep into 2007's archival vault compilation *Lost Sounds*—performing **"The Contract"** live as a tribute to younger sister and CEO **Holly O'Connell** watching from the side of the stage.
-
-**LYRICS:**
-
-[Intro]
-(Fast, aggressive, distorted punk-rock power chords)
-
-[Verse 1]
-Sign on the dotted line, sell your soul for a dime
-Smile for the camera, pretend that you're doing fine
-They dress you up, they pull the strings
-They clip your feathers and they sell your wings!
-
-[Chorus]
-Tear up the contract!
-Burn it to the ground!
-We're taking back the music!
-We're taking back the sound!
-You can keep the money, you can keep the fame
-But you're never gonna own our name!
-Tear up the contract!
-
-[Verse 2]
-Read the fine print, the devil's in the ink
-They tell you what to wear, they tell you what to think
-A manufactured dream on an assembly line
-Well you can take your plastic crown, the kingdom is mine!
-
-[Chorus]
-Tear up the contract!
-Burn it to the ground!
-We're taking back the music!
-We're taking back the sound!
-You can keep the money, you can keep the fame
-But you're never gonna own our name!
-Tear up the contract!
-
-[Bridge]
-(Driving, angry bassline with feedback swells)
-We are not your property!
-We are not your toys!
-We're bringing back the static!
-We're bringing back the noise!
-(Scream) NOISE!
-
-[Guitar Solo]
-(A frantic, blistering punk guitar solo, heavily distorted and fast)
-
-[Chorus]
-Tear up the contract!
-Burn it to the ground!
-We're taking back the music!
-We're taking back the sound!
-You can keep the money, you can keep the fame
-But you're never gonna own our name!
-Tear up the contract!
-
-[Outro]
-Tear it up!
-Burn it down!
-We are out of here!
-(Song ends abruptly on a final, crashing chord and the sound of paper ripping)
-
-
-***
-
-
-***
-### **1-11-steel-and-synthetics.md**
-***
-
-**LORE NOTE:**
-A second live rarity pulled from 2007's *Lost Sounds* vault compilation, spotlighting the high-voltage interplay between Cassidy's analog synthesizer rig and Ryan's overdriven electric guitar.
+A second live rarity pulled from 2007's *Lost Sounds* vault compilation, spotlighting the high-voltage interplay between Cassidy's analog synthesizer rig and Ryan's overdriven electric guitar right before the stadium floodlights cut to black for the cosmic centerpiece of the show.
 
 **LYRICS:**
 
@@ -911,11 +2049,106 @@ Human heat!
 
 
 ***
-### **2-01-escape-velocity-ad-astra.md**
+### **2-14-empty-arenas.md**
 ***
 
 **LORE NOTE:**
-**THE LIVE ALBUM PREMIERE — THE ONLY RECORDED LIVE CONCERT PERFORMANCE OF *"ESCAPE VELOCITY (AD ASTRA)"* IN THE BAND'S ENTIRE CATALOG.** Originally written and recorded by **Cassidy O'Connell** in 1995 during the financial struggle of the band's Wilderness Years (*The Warehouse Tapes*) and later featured as the closing magnum opus of 1997's *Hard Reset* (Disc 2: *The Twin Moons*), this monumental four-movement progressive symphonic rock suite (*Part I: The Cage*, *Part II: Ignition [Ad Astra]*, *Part III: The Cosmos*, and *Part IV: Re-entry [The New World]*) is Cassidy's autobiography and what she considers her single most important piece of work. Because it had not been written yet during 1990's *Live in Chicago* and was omitted from the tighter two-hour waterfront amphitheater setlist of 2005's *Live in Norfolk*, **2016's *Live at the Crucible* is the ONLY live album where you can experience *"Escape Velocity (Ad Astra)"* performed live**.
+**HALF 1 GRAND FINALE (`19:58 – 20:05` GOLDEN-HOUR SUNSET) — FORGER NATION'S 65,000-VOICE VOW.** Closing the two-hour First Half right before the 35-minute Sunset Halftime Intermission (`Protocol T-10` & Cassidy's sensory reset), Ryan and Cassidy perform the full-band 2004 *Progress Street* / *Without the Leash* stadium master of **"Empty Arenas"** completely free of the fear that haunted their late-1990 acoustic cassette demo. Moved by Ryan's spoken remembrance, all 65,000 Forgers turn the song into a thunderous, rafters-shaking stadium pledge—roaring every chorus word back to promise they will always have the family's back! Dramaturgically, this unforgettable crowd swell at the end of Half 1 plants the exact spark that emboldens the audience two hours later to hijack *"Neon on the Huckleberry Trail"*, sending Ryan and Cassidy down the stage-left ramp into their Halftime reset wrapped in a 65,000-person embrace.
+
+**LYRICS:**
+
+(Spoken Intro)
+[male] Look around this bowl at eight o'clock in the golden sun, Cass... Back in late nineteen ninety, when I first came home from Star City General in this chair and all the tour dates disappeared, Holly rolled a quiet tape on Progress Street while we sang about being terrified that every arena had gone dark forever.
+[female] Tonight we aren't afraid anymore—because sixty-five thousand of you are standing right here with us!
+(Deafening 65,000-person roar)
+[male] We're gonna take thirty-five minutes after this song to catch our breath for Halftime while the sun goes down—so sing this one all the way across the valley, Forger Nation!
+
+[Intro]
+(Shimmering 1980s analog synthesizer pad and echoing arpeggiated electric guitar)
+(A massive, thunderous gated-reverb acoustic drum fill by Tyler kicks in with driving eighth-note bass and overdriven rhythm guitars!)
+
+[Verse 1]
+(Ryan - clear, powerful high-tenor rock vocal over driving drums and palm-muted electric guitar)
+The spotlight's cooling, the cables coiled
+Fourteen years since the dream was nearly spoiled
+Just an echo bouncing off the concrete floor
+Road cases rolling through the backstage door
+I remember nineteen-ninety in the dark alone
+Wondering if this stage would ever be my home
+
+[Pre-Chorus]
+(Cassidy joins on soaring harmony; analog synth brass and crashing cymbals build tension)
+Twenty thousand voices ringing in my ears
+Washing out the static of the wasted years!
+
+[Chorus]
+(Full-throttle 1980s AOR stadium rock chorus, heavy gated-reverb drum kit, roaring power chords, Ryan & Cassidy harmonies)
+Empty arenas, where the echoes used to die!
+Empty arenas, underneath a painted sky!
+We came back together and we set this room on fire
+Climbed out of the ashes and we rose above the wire!
+Now the house lights hum across the floor
+In these empty arenas... we're not afraid anymore!
+
+[Verse 2]
+(Full acoustic drum groove and melodic bassline lock in with bright 80s synth stabs)
+The ticket stubs and confetti swept away
+Ghosts of ninety-eight and ghosts of yesterday
+I roll up to the edge and look at velvet seats
+Listening to the rhythm of five family heartbeats
+My sister at the keys and my cousins on the beat
+One last look around before the tour's complete!
+
+[Pre-Chorus]
+(Guitars and synthesizers swell with pounding snare rolls)
+Twenty thousand voices ringing in my ears
+Washing out the static of the wasted years!
+
+[Chorus]
+(Massive stadium rock chorus)
+Empty arenas, where the echoes used to die!
+Empty arenas, underneath a painted sky!
+We came back together and we set this room on fire
+Climbed out of the ashes and we rose above the wire!
+Now the house lights hum across the floor
+In these empty arenas... we're not afraid anymore!
+
+[Bridge]
+(Half-time heavy AOR power groove; emotional electric guitar chords and warm synth strings)
+[male]
+Back then I asked: will the lights ever come back on?
+Or is the final encore already dead and gone?
+[female]
+If I scream into the rafters of the vast unknown
+I hear my family singing back—I was never all alone!
+(Massive acoustic drum fill across all toms!)
+
+[Guitar Solo]
+(Blistering, emotional 1980s AOR electric guitar solo—soaring sustained bends, melodic dual-guitar harmonies, backed by pounding gated-reverb drums, driving bass, and lush analog synthesizer chords)
+
+[Chorus]
+(Key lift / Maximum stadium rock intensity, full drum kit crashing)
+Empty arenas, where the echoes used to die!
+Empty arenas, underneath a painted sky!
+We came back together and we set this room on fire
+Climbed out of the ashes and we rose above the wire!
+Now the house lights hum across the floor
+In these empty arenas... we're not afraid anymore!
+
+[Outro]
+(Driving AOR guitar riff trades off with soaring vocals and big drum fills)
+We set this room on fire!
+Not preaching to the wire!
+Let the rafters ring inside these empty arenas!
+(Final crashing electric guitar chord, booming drum kit crescendo, and warm analog synth sustain fading into the quiet arena floor)
+
+
+***
+### **3-01-escape-velocity-ad-astra.md**
+***
+
+**LORE NOTE:**
+**THE LIVE ALBUM PREMIERE — THE ONLY RECORDED LIVE CONCERT PERFORMANCE OF *"ESCAPE VELOCITY (AD ASTRA)"* IN THE BAND'S ENTIRE CATALOG.** Originally written and recorded by **Cassidy O'Connell** in 1995 during the financial struggle of the band's Wilderness Years (*The Warehouse Tapes*) and later featured as the closing magnum opus of 1997's *Hard Reset* (Disc 2: *The Twin Moons*), this monumental four-movement progressive symphonic rock suite (*Part I: The Cage*, *Part II: Ignition [Ad Astra]*, *Part III: The Cosmos*, and *Part IV: Re-entry [The New World]*)—commonly known to Stardust Engine fans simply as *"Ad Astra"* when referring to it informally—is Cassidy's autobiography and what she considers her single most important piece of work. Because it had not been written yet during 1990's *Live in Chicago* and was omitted from the tighter two-hour waterfront amphitheater setlist of 2005's *Live in Norfolk*, **2016's *Live at the Crucible* is the ONLY live album where you can experience *"Escape Velocity (Ad Astra)"* performed live**.
 
 To open **Act III: *Cosmic Tidal Lock*** in astrophysical launch order (achieving the `11.2 km/s` escape velocity required to break free of Earth's gravity before coasting to *Apoapsis* and locking into *Moon 1: Tidal Lock*), all four towering stadium floodlight banks inside The Crucible shut off completely, plunging 65,000 fans into the pitch-black Appalachian starfield while overhead planetarium lasers and the 120-foot curved LED screen transform the bowl into deep space. Across **13 minutes and 3 seconds** of uninterrupted live musicianship with **The Orbital Crew**, Cassidy journeys from the suffocating trauma of the 1992 *Friction* trial (*"The Shark was right, the nuke went off! / We won the battle, but at what cost?!"*), through the roaring rocket liftoff of *Ignition* (`0:00–6:30`) and the stadium-shaking **Main Engine Cutoff** applause at `6:30`, into the weightless zero-gravity sanctuary of *The Cosmos* (`6:30–10:45`, where she sings the line that defines the band's 1986 origin: *"This is the Stardust that is me! / The cosmos and the rocket's fire! / My one, my only true desire!"*), and finally into the triumphant stadium splashdown of *Part IV: Re-entry* (`10:45–13:03`), where all 65,000 Forgers roar ***"HELD BY THE SUN!"*** in unison before Cassidy whispers a breathless, deeply moved ***"Thank you so much..."*** into the microphone—bringing her 26-year journey from 1990's *"If You Walked Away"* full circle under the Blacksburg stars.
 
@@ -1075,9 +2308,8 @@ Ad astra!
 Thank you so much...
 
 
-
 ***
-### **2-02-apoapsis.md**
+### **3-02-apoapsis.md**
 ***
 
 **LORE NOTE:**
@@ -1093,9 +2325,8 @@ Having achieved escape velocity (`11.2 km/s`) to break free of Earth's gravity o
 *(Ryan utilizes a volume pedal on his electric guitar, creating swelling, atmospheric waves of sound that mimic the slow, majestic rotation of a planet viewed from high orbit.)*
 
 
-
 ***
-### **2-03-second-apoapsis.md**
+### **3-03-second-apoapsis.md**
 ***
 
 **LORE NOTE:**
@@ -1111,9 +2342,8 @@ The second movement of **The Apoapsis Suite** from Disc 2 of 1997's *Hard Reset*
 *(Ryan's volume-pedal guitar swells transform into a massive, echoing, cinematic build across the stadium PA, reaching a towering crescendo before suddenly dropping away into a quiet, ethereal outro that sets the stage for the vocals of "The Spectrum [True Color]".)*
 
 
-
 ***
-### **2-04-the-spectrum-true-color.md**
+### **3-04-the-spectrum-true-color.md**
 ***
 
 **LORE NOTE:**
@@ -1179,13 +2409,86 @@ We finally found the color.
 *(The song slowly dissolves into an atmospheric synth fade-out, trailing off like stardust into "Moon 1: Tidal Lock".)*
 
 
-
 ***
-### **2-05-moon-1-tidal-lock.md**
+### **3-05-plastic-sky.md**
 ***
 
 **LORE NOTE:**
-The stadium floodlights dim to a deep cosmic indigo as Cassidy bathes all 65,000 fans in the zero-gravity analog pads of **The Cosmic Tidal Lock Sound™** (from 1997's *Hard Reset* and 2003's *Sanctuary [Zero-G]*), turning the entire bowl of The Crucible into a glowing planetarium under the Blacksburg stars.
+Performed in its liberated 2011 *Starfield Calibration* (**The Cosmic Tidal Lock Sound™**) arrangement right between *"The Spectrum (True Color)"* and *"Moon 1: Tidal Lock"*! Four years after *From Plastic Sky to Emancipation* chronicled their escape from Sunset Boulevard's artificial studio ceiling, Cassidy gazes straight up at the real pitch-black Appalachian constellations above the open bowl of The Crucible (*"Now we're breaking through the plastic sky! / Drifting out where the real stars shine"*) and delivers a weightless keytar solo across 65,000 glowing LED wristbands.
+
+**LYRICS:**
+
+[Intro]
+(Echoing 4/4 gated drum beat and a hypnotic, sliding fretless bassline enter in the dark)
+(Shimmering analog synthesizer bells and lush spatial reverb build a zero-gravity dome of sound)
+
+[Verse 1]
+The camera's on, the smile is bright
+Another take in the fluorescent light
+They painted the ceiling a counterfeit blue
+It never felt real, it never felt true
+
+[Pre-Chorus]
+(Analog synth pads swell upward like an airlock opening to the stars)
+I'm looking past the studio glass
+Watching the constellations pass
+
+[Chorus]
+We were living under a plastic sky
+They told us to jump, we asked how high
+Just a painted stage, just a paper lie
+Now we're breaking through the plastic sky!
+Drifting out where the real stars shine
+Leaving their artificial world behind!
+
+[Verse 2]
+They wanted it safe, they wanted it thin
+Polished away every spark within
+We wanted to soar through the endless night
+So we tore down the roof and we took to flight
+
+[Pre-Chorus]
+I'm looking past the studio glass
+Watching the constellations pass
+
+[Chorus]
+We were living under a plastic sky
+They told us to jump, we asked how high
+Just a painted stage, just a paper lie
+Now we're breaking through the plastic sky!
+Drifting out where the real stars shine
+Leaving their artificial world behind!
+
+[Bridge]
+(Rhythm section pulls back; crystal-clear female vocals float in deep spatial reverb over a fretless bass pulse)
+Was that the dream we were chasing down?
+A borrowed mask in a hollow town?
+No more ceilings, no more chains
+Only the infinite sky remains!
+
+[Synthesizer Solo]
+(A soaring, zero-gravity 1980s analog lead synthesizer solo glides effortlessly over the driving 4/4 gated snare drum and melodic fretless bass)
+
+[Chorus]
+We were living under a plastic sky
+They told us to jump, we asked how high
+Just a painted stage, just a paper lie
+Now we're breaking through the plastic sky!
+Drifting out where the real stars shine
+Leaving their artificial world behind!
+
+[Outro]
+Beyond the plastic sky...
+Into the velvet blue...
+(Shimmering analog synth arpeggios drift upward and fade into space)
+
+
+***
+### **3-06-moon-1-tidal-lock.md**
+***
+
+**LORE NOTE:**
+Culminating **Act III: *Cosmic Tidal Lock*** in astrophysical sequence (Escape Velocity → Apoapsis → Stable Orbital Capture), the stadium floodlights glow a deep cosmic indigo as Cassidy bathes all 65,000 fans in the signature anthem of **The Cosmic Tidal Lock Sound™** (from 1997's *Hard Reset* and 2003's *Sanctuary [Zero-G]*), turning the entire bowl of The Crucible into a weightless planetarium under the Blacksburg stars.
 
 **LYRICS:**
 
@@ -1252,7 +2555,7 @@ Tidal lock.
 
 
 ***
-### **2-06-moon-2-roche-limit.md**
+### **3-07-moon-2-roche-limit.md**
 ***
 
 **LORE NOTE:**
@@ -1327,9 +2630,8 @@ System failure.
 *(A final, heavy guitar chord rings out into a wall of amplifier feedback that launches straight into "Impact [Mile Marker 98]".)*
 
 
-
 ***
-### **2-07-impact-mile-marker-98.md**
+### **3-08-impact-mile-marker-98.md**
 ***
 
 **LORE NOTE:**
@@ -1414,13 +2716,12 @@ Mile Marker 98.
 *(The heavy guitar riff chugs to a grinding halt as emergency warning klaxons echo across the stadium straight into "Mayday: The Intercept".)*
 
 
-
 ***
-### **2-08-mayday-the-intercept.md**
+### **3-09-mayday-the-intercept.md**
 ***
 
 **LORE NOTE:**
-Transitioning directly from *Moon 1* into the heavy, high-friction arena rock of 2003's *Moon 2: Mile Marker 98*, Ryan and Cassidy sing the story of how their family intercepted the darkness after the December 10, 1990 Interstate 81 Mile Marker 98 crash and brought everyone home alive.
+Directly answering the wreckage of *"Impact (Mile Marker 98)"*, Ryan and Cassidy unleash the high-friction arena-rock rescue anthem of 2003's *Mile Marker 98*—singing how Cassidy, Holly, Evan, and Tyler tracked his telemetry across the debris field after the December 10, 1990 Interstate 81 Mile Marker 98 crash and pulled the Engine from the atmospheric fire.
 
 **LYRICS:**
 
@@ -1499,7 +2800,7 @@ The cavalry is here.
 
 
 ***
-### **2-09-star-city-orbital-ward.md**
+### **3-10-star-city-orbital-ward.md**
 ***
 
 **LORE NOTE:**
@@ -1589,9 +2890,82 @@ Star City dock.
 *(The heavy guitar fades into the slow rhythmic beeping of the monitor before exploding into the triumphant finale of Act IV, "Twin Moons: Touchdown".)*
 
 
+***
+### **3-11-atmosphere.md**
+***
+
+**LORE NOTE:**
+**COMPLETING THE ASTROPHYSICAL FLIGHT PLAN — LITERAL ATMOSPHERIC RE-ENTRY.** While the raw 1992 warehouse demo of **"Atmosphere"** appeared on *Lost Sounds* and *Without the Leash*, the band considers their shimmering 2011 *Starfield Calibration* recording to be the definitive, finalized version of the song. Placed directly between *"Star City: Orbital Ward"* (stabilizing the damaged vessel in orbit) and *"Twin Moons: Touchdown"* (wheels down on Blacksburg ground), *"Atmosphere"* bathes the 120-foot screen and all 65,000 wristbands in a halo of solar gold and crimson re-entry plasma—reclaiming the word *"friction"* forever as pure thermal fire bringing the family home (*"Here comes the friction, feel the fire! / A halo of gold, a crimson glow / We're coming home, we're breaking through / This atmosphere with you!"*).
+
+**LYRICS:**
+
+[Intro]
+(Deep, pulsing analog synthesizer drone and shimmering starlight bells open in wide stereo)
+(A driving 4/4 gated drum beat and melodic fretless bassline lock into a tense, propulsive groove)
+
+[Verse 1]
+[female] Black velvet, a million lights
+[female] Floating silent through the endless night
+[female] The world below, a sleeping blue
+[female] I'm holding my breath, I'm thinking of you
+
+[Verse 2]
+[male] The signal's given, the turn is made
+[male] The point of no return, the course is laid
+[male] The fragile hull begins to shake
+[male] A promise that we're bound to make!
+
+[Pre-Chorus]
+[female] Telemetry rising on the glowing screen
+[male] Crossing the boundary of the unseen!
+
+[Chorus]
+[female] Here comes the friction, feel the fire!
+[male] Burning bright with our desire!
+[female] A halo of gold, a crimson glow
+[male] The only way we know to go!
+[female] We're coming home, we're breaking through
+[male] This atmosphere with you!
+
+[Verse 3]
+[female] The pressure builds, the gauges hum
+[male] This is the gravity of what we've become
+[female] A silver spark in the upper air
+[male] Guided home because you're standing there!
+
+[Chorus]
+[female] Here comes the friction, feel the fire!
+[male] Burning bright with our desire!
+[female] A halo of gold, a crimson glow
+[male] The only way we know to go!
+[female] We're coming home, we're breaking through
+[male] This atmosphere with you!
+
+[Bridge]
+(Rhythm section drops out into weightless spatial reverb; harmonized vocals float over shimmering analog synth pads)
+[female] Beyond the shadow, the edges blur
+[male] A wonder and a majesty
+[female] Shining through the clouds!
+
+[Synthesizer and Guitar Solo]
+(A soaring 1980s analog synthesizer lead trades phrases with a chorus-drenched space-rock electric guitar over a sliding fretless bassline)
+
+[Chorus]
+[female] Here comes the friction, feel the fire!
+[male] Burning bright with our desire!
+[female] A halo of gold, a crimson glow
+[male] The only way we know to go!
+[female] We're coming home, we're breaking through
+[male] This atmosphere with you!
+
+[Outro]
+[female] Breaking through the atmosphere...
+[male] Coming home to you...
+(Lush analog synthesizer pads slowly cool and fade into crystal silence)
+
 
 ***
-### **2-10-twin-moons-touchdown.md**
+### **3-12-twin-moons-touchdown.md**
 ***
 
 **LORE NOTE:**
@@ -1661,13 +3035,12 @@ The simulation is now concluded.
 Please exit safely, and welcome home.
 
 
-
 ***
-### **3-01-our-own-frequency.md**
+### **4-01-our-own-frequency.md**
 ***
 
 **LORE NOTE:**
-**Act V: *Our Own Frequency* — The Intimate Brother & Sister Acoustic Block (Part 1 of 4).** Recorded in complete secrecy in the living room of the Blacksburg house during the middle of the band's decade-long Burnout Hiatus, 2008's *Our Own Frequency* was never toured, promoted, or accompanied by press interviews—Ryan and Cassidy simply uploaded it to the Engine Room Records website on a Tuesday morning with a one-sentence note: *"We're still here, and we're okay."* At the midpoint of *Live at the Crucible*, Evan and Tyler leave the stage completely, and the towering stadium light rigs dim to two solitary warm spotlights at center stage: Ryan in his wheelchair with an acoustic guitar, Cassidy at the piano, and two microphones. For the first time in front of a live audience, brother and sister strip away the stadium walls of sound to share their most private living-room conversation with their CPI family.
+**Act VII: *Our Own Frequency* — The Intimate Brother & Sister Acoustic Block (Part 1 of 6).** Recorded in complete secrecy in the living room of the Blacksburg house during the middle of the band's decade-long Burnout Hiatus, 2008's *Our Own Frequency* was never toured, promoted, or accompanied by press interviews—Ryan and Cassidy simply uploaded it to the Engine Room Records website on a Tuesday morning with a one-sentence note: *"We're still here, and we're okay."* Following the grand cosmic touchdown of *"Twin Moons: Touchdown"*, Evan and Tyler leave the stage completely, and the towering stadium light rigs dim to two solitary warm spotlights at center stage: Ryan in his wheelchair with an acoustic guitar, Cassidy at the piano, and two microphones. For the first time in front of a live audience, brother and sister strip away the stadium walls of sound to share their most private living-room conversation with their CPI family.
 
 **LYRICS:**
 
@@ -1748,11 +3121,200 @@ Just you and me...
 
 
 ***
-### **3-02-brothers-keeper.md**
+### **4-02-upright-and-amplifier.md**
 ***
 
 **LORE NOTE:**
-**Act V Centerpiece: *"Brother's Keeper"* — The Intimate Reality of Ryan's ADLs & The End of Touring / Forger Nation Summer Festival Announcement (Part 2 of 4).** The emotional centerpiece of 2008's *Our Own Frequency* and the most private, vulnerable song Ryan and Cassidy have ever written. *"Brother's Keeper"* is an unflinchingly intimate look at the life-or-death mutual protection between brother and sister and what Cassidy and the family go through every single day taking care of Ryan's **ADLs (Activities of Daily Living)** due to his T10 paralysis from the 1990 crash—performing his daily toileting requirements and morning anti-atrophy leg stretches, pushing his wheelchair when the road is steep, and sharing a bed pushed against the wall at night with Ryan on the inside and Cassidy sleeping on the outside edge to act as a **human bed-rail** so he doesn't roll off, while Ryan serves as Cassidy's emotional anchor against the overwhelming sensory and psychological toll of the world. Before playing the song in the pin-drop silence of The Crucible, Ryan explains that twenty-six years after the 1990 crash, the daily physical toll of those ADLs on the road has gotten too hard on his body and family—revealing that tonight's *Reignition* Tour finale at The Crucible is the **last concert a touring The Stardust Engine will ever play**. When the stadium gasps, Cassidy immediately reassures the crowd that they aren't retiring: to give the Town of Blacksburg and CPI time to plan, starting in **August 2017** (the first weekend of August), The Stardust Engine will stay home in Blacksburg to headline the annual **Forger Nation Summer Festival**—combining a campus-wide CPI Open House, a massive downtown Blacksburg block party for signed and unsigned bands, and The Stardust Engine's permanent annual residency concert + fireworks inside The Crucible.
+Sitting hip-to-hip under two warm amber spotlights at center stage while Evan, Tyler, and the Orbital Crew rest backstage, Cassidy at the grand piano and Ryan on his cedar-top acoustic guitar strip 2004's *Progress Street* origin ballad **"Upright & Amplifier"** all the way down to the exact Stage-1 formation it celebrates—looking back to Draper Road, Holloway's pawn shop window, and Aunt Martha's Progress Street basement.
+
+**LYRICS:**
+
+(Spoken Intro)
+[female] Every single song Ryan and I have ever written started just like this—me at the upright piano, Ry on a six-string acoustic guitar, and our little sister Holly pressing Record on the cassette deck before we ever waved Evan and Tyler down the stairs.
+
+[Intro]
+(Warm, intimate upright piano melody in a quiet living room, joined gently by a clean electric guitar sitting right beside the bench)
+
+[Verse 1]
+Nineteen eighty-three on a Sunday afternoon
+Sunlight slanting through the curtains of the living room
+I was sitting at the upright, hands upon the keys
+You pulled up a wooden chair and rested your guitar across your knees
+No microphones, no stages, just a brother and a sister in the quiet air
+Finding out that every single note was lighter when we both were there.
+
+[Verse 2]
+(A warm, shimmering 1980s analog chorus synthesizer pad gently fades in beneath the piano)
+By eighty-five the cousins came knocking at the door
+Tyler hauled his childhood drum kit right across the basement floor
+Evan plugged the bass in and the floorboards started shaking with a brand new beat
+And in eighty-six we bought that second-hand eighty-four synth from down the street
+Six analog voices glowing blue and red in the dark
+That was the night the engine caught the spark!
+
+[Chorus]
+(Massive 80s gated-reverb stadium drums and soaring electric guitar enter in full power ballad glory)
+From an upright piano and a six-string amplifier!
+We built a sanctuary out of melody and fire!
+Before the record labels, before the stadium lights
+It was just the five of us through those Virginia nights!
+No matter how far out into the stars we fly
+I'm still sitting right beside you as the years go by!
+
+[Verse 3]
+Holly at the kitchen table with her notebooks spread around
+Drawing up battle plans for a homemade family sound
+We didn't need a fortune, we already had the gold
+Five kids in a basement with a story to be told!
+
+[Chorus]
+From an upright piano and a six-string amplifier!
+We built a sanctuary out of melody and fire!
+Before the record labels, before the stadium lights
+It was just the five of us through those Virginia nights!
+No matter how far out into the stars we fly
+I'm still sitting right beside you as the years go by!
+
+[Guitar Solo]
+(Deeply emotional, soaring 1980s arena power-ballad guitar solo harmonizing with the upright piano and lush analog synth strings)
+
+[Bridge]
+(Music strips back down to just the upright piano and clean electric guitar, just like 1983)
+Now we have every instrument that money could ever buy
+A fortress in the mountains underneath an open sky
+But when I close my eyes and let the static fade away
+We're back on that piano bench in nineteen eighty-three today.
+(Huge gated-reverb drum fill brings the full band roaring back in)
+
+[Final Chorus]
+From an upright piano and a six-string amplifier!
+We built a sanctuary out of melody and fire!
+Before the record labels, before the stadium lights
+It was just the five of us through those Virginia nights!
+No matter how far out into the stars we fly
+I'm still sitting right beside you as the years go by!
+
+[Outro]
+(Full band fades down to the gentle upright piano and a single warm guitar chord)
+Right beside you on the bench...
+Where the music began.
+(Final soft piano chord fades out)
+
+
+***
+### **4-03-ten-years-in-the-quiet.md**
+***
+
+**LORE NOTE:**
+Performed as an intimate piano-and-acoustic-guitar living-room duet right before *"Brother's Keeper"*, 2015's **"Ten Years in the Quiet"** reflects honestly on how stepping away from the stadium spotlight during the **2005–2014 Burnout Hiatus**—protecting their autistic routines, cooking family dinners on Progress Street, and swimming afternoon laps in Christiansburg—kept the five of them whole, setting up Ryan's end-of-touring announcement moments later.
+
+**LYRICS:**
+
+[Intro]
+(Gentle acoustic piano and clean chorused electric guitar arpeggios at 84 BPM)
+(Warm analog synthesizer strings swell softly underneath)
+
+[Verse 1]
+[male]
+Two thousand and four under a concrete dome
+Four albums in the rearview on the highway home
+My hands were shaking on the steering rim
+And the stage lights felt a little too bright and dim
+[female]
+Every room was spinning at a hundred degrees
+Too many voices asking us to please
+So we walked off the stage and we closed the door
+And left the suitcases on the hallway floor
+
+[Pre-Chorus]
+[male]
+The world asked where we went and why we walked away
+[female]
+When we were at the summit of the game we play
+(Duet)
+Because a trophy doesn't matter if you lose your soul
+So we chose each other just to keep us whole
+
+[Chorus]
+(Duet)
+Ten years in the quiet, ten years in the shade
+Best decision that this family ever made
+Morning coffee on the Progress Street porch
+Passing down the warmth instead of burning out the torch
+No cameras in the kitchen, no schedules to keep
+Just ten years in the quiet where the roots grow deep
+And now we know the secret that the road can't teach:
+Sometimes stepping back is how you keep the stars in reach
+
+[Verse 2]
+[female]
+Sunday dinners at a wooden table for five
+Learning what it feels like just to be alive
+Walking through the autumn leaves without a crowd
+Where the morning melody was gentle and proud
+[male]
+Evan fixing bicycles out in the drive
+Tyler laughing til the neighbors knew we were alive
+Holly with her law books and her steady grace
+Keeping peace and quiet in our favorite place
+
+[Pre-Chorus]
+(Massive gated-reverb drum fill enters)
+[female]
+They said if you step off the train you'll fade to gray
+[male]
+But love doesn't rust when you put it away!
+(Duet)
+Now the batteries are full and the spirit is clear
+And we're ready for the music that brought us here!
+
+[Chorus]
+(Duet - Full 1980s Arena Power Ballad)
+Ten years in the quiet, ten years in the shade
+Best decision that this family ever made
+Morning coffee on the Progress Street porch
+Passing down the warmth instead of burning out the torch
+No cameras in the kitchen, no schedules to keep
+Just ten years in the quiet where the roots grow deep
+And now we know the secret that the road can't teach:
+Sometimes stepping back is how you keep the stars in reach!
+
+[Guitar Solo]
+(A deeply emotional, soaring 1980s arena power-ballad guitar solo climbing into the upper register over lush synth strings)
+
+[Bridge]
+(Piano and vocals only)
+[female]
+If your heart is running on a worn-out wire
+[male]
+You don't owe the world your very last fire
+(Duet)
+Turn the switches off until the storm has passed
+That's how you build a love that's gonna last!
+
+[Final Chorus]
+(Duet - Soaring Crescendo)
+Ten years in the quiet, ten years in the shade
+Best decision that this family ever made!
+Morning coffee on the Progress Street porch
+Passing down the warmth instead of burning out the torch!
+And now we know the secret that the road can't teach:
+Stepping back together kept the stars in reach!
+
+[Outro]
+(Gentle acoustic piano and clean electric guitar fade out together)
+[female]
+Ten years stronger.
+[male]
+Ready when you are, sis.
+
+
+***
+### **4-04-brothers-keeper.md**
+***
+
+**LORE NOTE:**
+**Act VII Centerpiece: *"Brother's Keeper"* — The Intimate Reality of Ryan's ADLs & The End of Touring / Forger Nation Summer Festival Announcement (Part 4 of 6).** The emotional centerpiece of 2008's *Our Own Frequency* and the most private, vulnerable song Ryan and Cassidy have ever written. *"Brother's Keeper"* is an unflinchingly intimate look at the life-or-death mutual protection between brother and sister and what Cassidy and the family go through every single day taking care of Ryan's **ADLs (Activities of Daily Living)** due to his T10 paralysis from the 1990 crash—performing his daily toileting requirements and morning anti-atrophy leg stretches, pushing his wheelchair when the road is steep, and sharing a bed pushed against the wall at night with Ryan on the inside and Cassidy sleeping on the outside edge to act as a **human bed-rail** so he doesn't roll off, while Ryan serves as Cassidy's emotional anchor against the overwhelming sensory and psychological toll of the world. Before playing the song in the pin-drop silence of The Crucible, Ryan explains that twenty-six years after the 1990 crash, the daily physical toll of those ADLs on the road has gotten too hard on his body and family—revealing that tonight's *Reignition* Tour finale at The Crucible is the **last concert a touring The Stardust Engine will ever play**. When the stadium gasps, Cassidy immediately reassures the crowd that they aren't retiring: to give the Town of Blacksburg and CPI time to plan, starting in **August 2017** (the first weekend of August), The Stardust Engine will stay home in Blacksburg to headline the annual **Forger Nation Summer Festival**—combining a campus-wide CPI Open House, a massive downtown Blacksburg block party for signed and unsigned bands, and The Stardust Engine's permanent annual residency concert + fireworks inside The Crucible.
 
 **LYRICS:**
 
@@ -1843,11 +3405,11 @@ We keep each other grounded.
 
 
 ***
-### **3-03-safe-person.md**
+### **4-05-safe-person.md**
 ***
 
 **LORE NOTE:**
-**Act V: *Our Own Frequency* — The Intimate Brother & Sister Acoustic Block (Part 3 of 4).** Drawn from 2008's *Our Own Frequency* living-room sessions, **"Safe Person"** answers the physical devotion of *"Brother's Keeper"* by revealing the other half of their unbreakable bond: how Ryan acts as Cassidy's safe person and emotional anchor when the flashing cameras, press questions, and autistic sensory overload threaten to overwhelm her. Performed strictly by Ryan on acoustic guitar and Cassidy at the piano with zero electric amps or stadium lights, sixty-five thousand Forgers hold up quiet white phone lights across the dark bowl of The Crucible.
+**Act VII: *Our Own Frequency* — The Intimate Brother & Sister Acoustic Block (Part 5 of 6).** Drawn from 2008's *Our Own Frequency* living-room sessions, **"Safe Person"** answers the physical devotion of *"Brother's Keeper"* by revealing the other half of their unbreakable bond: how Ryan acts as Cassidy's safe person and emotional anchor when the flashing cameras, press questions, and autistic sensory overload threaten to overwhelm her. Performed strictly by Ryan on acoustic guitar and Cassidy at the piano with zero electric amps or stadium lights, sixty-five thousand Forgers hold up quiet white phone lights across the dark bowl of The Crucible.
 
 **LYRICS:**
 
@@ -1912,11 +3474,11 @@ Always.
 
 
 ***
-### **3-04-still-your-safe-person.md**
+### **4-06-still-your-safe-person.md**
 ***
 
 **LORE NOTE:**
-**Act V Finale: *Our Own Frequency* — The Intimate Brother & Sister Acoustic Block (Part 4 of 4 — Stripped Down to Acoustic Grand Piano & Acoustic Guitar).** Although originally recorded on 2015's *Reignition* as a monumental 78 BPM 1980s arena power ballad, for the May 21, 2016 homecoming concert inside **The Crucible**, **Ryan** and **Cassidy O'Connell** strip **"Still Your Safe Person"** all the way down to **just Cassidy's acoustic grand piano and Ryan's acoustic guitar**—performing it in the hushed, pin-drop quiet stadium directly after 2008's *"Safe Person"* to close **Act V: *Our Own Frequency***. Sitting hip-to-hip at the left edge of the grand-piano bench under two warm golden spotlights while 65,000 Forgers hold up quiet white lights across the stands, brother and sister bridge their 2008 living-room hiatus sanctuary directly into 2015—singing straight to every neurodivergent, overwhelmed, or healing student in the bleachers (*"When the static hits a hundred and the room begins to spin / I am still your safe person—let the quiet in"*).
+**Act VII Finale: *Our Own Frequency* — The Intimate Brother & Sister Acoustic Block (Part 6 of 6 — Stripped-Down Piano & Acoustic Guitar Rendition).** Originally recorded as a full-band 1980s AOR studio power ballad on 2015's *Reignition*, Ryan and Cassidy strip **"Still Your Safe Person"** all the way down to strictly Cassidy's acoustic grand piano and Ryan's fingerpicked acoustic guitar—matching the living-room sanctuary of 2008's *Our Own Frequency*. Flowing directly out of *"Safe Person"* with zero drums, bass, or electric amps, brother and sister sing the seven-year sequel to their 2008 living-room vow (*"When the static hits a hundred and the room begins to spin / I am still your safe person—let the quiet in! / Put your headphones on or lean against my shoulder tight / I will hold the perimeter throughout the longest night!"*) as 65,000 fans hold up quiet white lights across the dark bowl of The Crucible.
 
 **LYRICS:**
 
@@ -2027,11 +3589,66 @@ Always, Cass.
 
 
 ***
-### **3-05-echoes-in-the-wire.md**
+### **4-07-after-the-show.md**
 ***
 
 **LORE NOTE:**
-**Act VI Opener: Full-Band Electric Return (Permanently Replacing *"If You Walked Away"*).** Following the four-song *Our Own Frequency* brother-and-sister acoustic block, Evan and Tyler walk back onto the stage and strap on their electric bass and drum kit. Because 1989's *"If You Walked Away"* is permanently banned from all post-1990 Stardust Engine concerts to protect Cassidy from autistic sensory and abandonment overload, **"Echoes in the Wire"** (from 1997's *Hard Reset*) holds the emotional power-ballad spotlight—beginning at Cassidy's grand piano before Evan, Tyler, and Ryan's full electric stadium rig roars back to life.
+**THE `0:44` STAGE-1 $\rightarrow$ STAGE-2 THEATRICAL RE-ENTRY ("AFTER THE SHOW" OF BROTHER & SISTER'S ACOUSTIC ACT).** Minutes after announcing that tonight is the final touring concert The Stardust Engine will ever play, Cassidy stays at the grand piano and Ryan taps the spruce body of his acoustic guitar to begin **"After the Show"** (seeded from the `3:28` *Without the Leash* *Full Band Rehearsal*). Across the opening `44 seconds`, 65,000 fans believe it is a seventh quiet acoustic duo song—unaware that Evan, Tyler, and the Orbital Crew have quietly retaken their risers in the dark behind them. Right at **`0:44`**, Tyler's thunderous gated stadium drum fill detonates, warm golden stage floodlights bloom, and The Stardust Engine's lifelong Stage-1-into-Stage-2 songwriting architecture unfolds live before 65,000 eyes!
+
+**LYRICS:**
+
+[Intro]
+*(Intimate Stage-1 opening: warm upright piano and fingerpicked acoustic guitar)*
+
+[Verse 1]
+The stage is empty, the crowd is gone
+Another night, another dawn
+We played the part, we sang the song
+And now we have to move along
+
+[Full-Band Drum Entrance]
+*(Massive 1989 gated-reverb drum fill brings Evan's bass, Ryan's soaring electric guitar, and Cassidy's analog synth swells crashing into the room)*
+
+[Verse 2]
+The neon heart is turning low
+It's just a faded, distant glow
+Is this the dream we wanted so?
+I guess we'll never know!
+
+[Chorus]
+We're just echoes in the city
+It's not so bad, it's not so pretty
+Just echoes, turning to gray
+We'll come back and fight another day!
+
+[Guitar Solo & Bridge]
+*(Soaring, defiant arena electric guitar solo backed by pounding gated drums and shimmering synthesizers)*
+Another day...
+Another way!
+
+[Chorus]
+We're just echoes in the city
+It's not so bad, it's not so pretty
+Just echoes, turning to gray
+We'll come back and fight...
+*(Delicate upright piano waterfall interlude)*
+Another day
+Another day...
+
+[Outro]
+After the show...
+We'll fight another day
+*(Full band strips back down to intimate upright piano and warm fingerpicked acoustic guitar)*
+After the show...
+*(Resolves on a single ringing acoustic guitar arpeggio and piano chord)*
+
+
+***
+### **4-08-echoes-in-the-wire.md**
+***
+
+**LORE NOTE:**
+**Act VIII Spotlight: Full-Band Stadium Ballad (Permanently Replacing *"If You Walked Away"*).** Following the six-song *Our Own Frequency* brother-and-sister acoustic block, Evan and Tyler walk back onto the stage and strap on their electric bass and drum kit. Because 1989's *"If You Walked Away"* is permanently banned from all post-1990 Stardust Engine concerts to protect Cassidy from autistic sensory and abandonment overload, **"Echoes in the Wire"** (from 1997's *Hard Reset*) holds the emotional power-ballad spotlight—beginning at Cassidy's grand piano before Evan, Tyler, and Ryan's full electric stadium rig roars back to life.
 
 **LYRICS:**
 
@@ -2102,7 +3719,67 @@ Still burning...
 
 
 ***
-### **3-06-saturday-night-lights-the-crucible.md**
+### **4-09-worlds-apart.md**
+***
+
+**LORE NOTE:**
+Closing Disc 4 before the fourth-quarter stadium lights blaze on for Disc 5, Ryan and Cassidy harmonize across *Electric Color*'s sweeping sibling centerpiece **"Worlds Apart"**—celebrating how two thousand miles of West Coast highway and three decades of music only brought all five cousins closer home to the Blue Ridge skyline.
+
+**LYRICS:**
+
+(Verse 1)
+Another mile on a lonely road
+Just trying to get back to you
+I'm carrying this heavy load
+They're telling me what I have to do
+
+(Verse 2)
+The lights are bright, the stage is cold
+They're trying to fit me in their mold
+I see your face across the black
+I know that we can find our way back
+
+(Chorus)
+We're worlds apart, but our hearts beat the same (Oh-oh)
+I can hear you call my name
+Through the distance, through the static and the dark
+We're finding a way back to the start (Oh-oh)
+Even when we're worlds apart
+
+(Verse 3)
+They want the "Stardust," they want the "Engine"
+A different version for a different show
+But we're the ones who'll be here in the end
+We've got a fire they'll never know
+
+(Chorus)
+We're worlds apart, but our hearts beat the same (Oh-oh)
+I can hear you call my name
+Through the distance, through the static and the dark
+We're finding a way back to the start (Oh-oh)
+Even when we're worlds apart
+
+(Guitar Solo)
+
+(Bridge)
+And when the mountains fall
+And when the oceans rise
+I'll find you (I'll find you!)
+
+(Chorus)
+We're worlds apart, but our hearts beat the same (Oh-oh)
+I can hear you call my name
+Through the distance, through the static and the dark
+We're finding a way back to the start (Oh-oh)
+Even when we're worlds apart
+
+(Outro)
+Worlds apart...
+(fades)
+
+
+***
+### **5-01-saturday-night-lights-the-crucible.md**
 ***
 
 **LORE NOTE:**
@@ -2213,7 +3890,7 @@ Under the Saturday night lights!
 
 
 ***
-### **3-07-progress-street-where-the-fire-began.md**
+### **5-02-progress-street-where-the-fire-began.md**
 ***
 
 **LORE NOTE:**
@@ -2319,11 +3996,98 @@ Five hearts beating as one!
 
 
 ***
-### **3-08-neon-on-the-huckleberry-trail.md**
+### **5-03-route-1-midnight-headlights.md**
 ***
 
 **LORE NOTE:**
-Performed live in **Act VI: *Homecoming Sprint*** right after *"Progress Street: Where the Fire Began"*, **"Neon on the Huckleberry Trail"** (a deep album cut from 2015's *Reignition*, known affectionately to locals and Forgers simply as **"Huckleberry Trail"**) becomes the unexpected standout number of the entire May 21, 2016 concert inside **The Crucible**: **the night the audience decided to make the song their own**. Because concerts don't publish setlists in advance, nobody expected a hyperlocal deep cut about a local rail-trail to be played live—and Ryan and Cassidy don't even introduce it with a spoken speech. Instead, the band simply starts playing the opening 12-string chord and analog synth bells. For a split second, all 65,000 people inside **The Crucible** are in stunned disbelief that The Stardust Engine is playing something so hyperlocal (*"Wait—no way! Are they seriously playing 'Huckleberry Trail' right now?!"*) before erupting into a deafening roar of cheers. On out-of-state *Reignition* Tour stops, 99% of arena concertgoers swayed politely while scattered pockets of CPI alumni and former valley residents lost their minds. Inside **The Crucible**, the reverse happens: the 1% of out-of-towners who drove into Blacksburg for the concert look around wondering what is going on, while to the 65,000 **Forgers** and Blacksburg/Christiansburg residents in attendance, **it's HOME**. Every CPI student and young alum knows the six-mile paved rail-trail winding from the **Pendleton Library** lawn past the pastures and Price Mountain down to Christiansburg, where they jog in their CPI hoodies and wave a quiet neighbor's hello as Cassidy pushes Ryan's manual wheelchair and Holly, Evan, and Tyler walk alongside them at 5:30 PM. And for the older alumni and lifelong New River Valley locals in the stands—some of whom actually rode the historic **Huckleberry Train** before its final run in 1958, or grew up on their parents' stories of the slow branch-line train between Cambria Depot and campus—hearing *"Six miles of asphalt from the library lawn / Where the old Huckleberry train used to roll on"* triggers an emotional wave of multi-generational nostalgia. By the first chorus, 65,000 Forgers have latched onto the song so fiercely that going into the second chorus, Ryan screams *"Take it, Forger Nation! It's yours!"* into his microphone as he and Cassidy step back—letting three generations of CPI students, townies, and Old Guard alumni roar the chorus across the valley as they claim *"Huckleberry Trail"* as their own hometown anthem.
+Placed directly between *"Progress Street: Where the Fire Began"* and *"Neon on the Huckleberry Trail"* as a Valley geography triptych, **"Route 1: Midnight Headlights"** salutes the Blue Ridge Transit operators who carried the cousins between Blacksburg and Christiansburg as students—and whose zero-fare articulated *Crucible Shuttles* are parked outside the stadium arches waiting to carry everyone safely home.
+
+**LYRICS:**
+
+(Spoken Intro)
+[male] Shout-out to every single Blue Ridge Transit operator waiting out on the Crucible Bus Loop tonight—from fifteen-minute headways down Main Street and Business Four-Sixty in nineteen eighty-six to sixty-five thousand strong tonight, this is Route One!
+
+[Intro]
+(Pneumatic air-brake hiss into a pulsing 1980s synthesizer arpeggio)
+(Driving palm-muted electric guitar riff and heavy gated-reverb drums kick in at 134 BPM)
+
+[Verse 1]
+Amber letters glowing through the valley fog
+Rolling past the campus in an autumnlogue
+Midnight at the shelter with my collar turned high
+Watching silver headlights cut the Virginia sky
+Step across the threshold, feel the diesel hum
+Counting every mile of the road to come
+Out along the corridor on four-sixty west
+Put the nocturnal engine to the test!
+
+[Pre-Chorus]
+The mist is rising off the mountain ridge
+We're flying high across the overpass bridge
+Every fifteen minutes like a steady heart
+Nothing in the dark can tear this ride apart!
+
+[Chorus]
+Roll on, Route One! Through the midnight glow!
+Follow the headlights where the dreamers go!
+From the campus mall to the edge of the night
+We are chasing the horizon in the amber light!
+Hold onto the rail while the wheels spin free
+Route One is carrying my family and me!
+
+[Verse 2]
+Vinyl seats are cold against a tired back
+Rhythm of the tires on the asphalt track
+Passing by the diners with their neon signs
+Reading future stories in the highway lines
+We don't need a limousine, we don't need a throne
+Long as we are riding down this road we own!
+
+[Pre-Chorus]
+The mist is rising off the mountain ridge
+We're flying high across the overpass bridge
+Every fifteen minutes like a steady heart
+Nothing in the dark can tear this ride apart!
+
+[Chorus]
+Roll on, Route One! Through the midnight glow!
+Follow the headlights where the dreamers go!
+From the campus mall to the edge of the night
+We are chasing the horizon in the amber light!
+Hold onto the rail while the wheels spin free
+Route One is carrying my family and me!
+
+[Guitar Solo]
+(Blistering, melodic 1980s stadium-rock electric guitar solo with soaring bends and bright synth counter-melodies)
+
+[Bridge]
+(Drums strip back to a pounding floor-tom pulse and shimmering synth pad)
+Last run of the evening, clear the final bay
+Carry all the weight of the world away
+Green light flashing at the intersection line
+Everything is locked and the night is mine!
+(Explosive drum fill back to full speed)
+
+[Chorus]
+Roll on, Route One! Through the midnight glow!
+Follow the headlights where the dreamers go!
+From the campus mall to the edge of the night
+We are chasing the horizon in the amber light!
+Hold onto the rail while the wheels spin free
+Route One is carrying my family and me!
+
+[Outro]
+Roll on, Route One!
+Midnight headlights in the valley fog!
+(Soaring guitar lead over driving drums, ending on a sharp stadium hit)
+
+
+***
+### **5-04-neon-on-the-huckleberry-trail.md**
+***
+
+**LORE NOTE:**
+Right after *"Progress Street: Where the Fire Began"*, without a single word of spoken introduction, the band simply starts playing the shimmering 12-string arpeggio of **"Neon on the Huckleberry Trail"** (from 2015's *Reignition*, known affectionately to locals and Forgers simply as **"Huckleberry Trail"**)—and it becomes the unexpected standout number of the entire night inside **The Crucible**: **the moment the audience makes the decision for the band and claims the song as their own**. Because concerts do not publish their setlists in advance, nobody expected an unheralded deep cut about a six-mile local rail-trail to be played live. For the first couple of bars, all 65,000 people in the stadium are in stunned disbelief that The Stardust Engine is playing something so hyperlocal (*"Wait—no way! Are they seriously playing 'Huckleberry Trail' right now?!"*) before erupting into a massive wave of hometown cheers. Throughout the *Reignition* Tour in arenas far from Virginia, 99% of concertgoers gave it a warm, polite response while isolated pockets of CPI alumni and former New River Valley residents in the stands lost their minds. Inside **The Crucible**, however, the reverse happens: the 1% of out-of-town fans who drove into Blacksburg for the show look around in bewildered amazement wondering what is going on, while to the 65,000 **Forgers** and Blacksburg/Christiansburg residents in attendance, **it's HOME**—celebrating the six-mile paved rail-trail from the **Pendleton Library** lawn to Christiansburg where Cassidy pushes Ryan's manual chair while Holly, Evan, and Tyler walk alongside them at 5:30 PM as students in CPI hoodies jog past with a neighborly wave. Even more poignantly, older alumni and lifelong valley residents in the crowd who fondly remember riding or watching the historic **Huckleberry Train** (which ran between Christiansburg's Cambria Depot and Blacksburg until 1958) erupt with emotion at the line *"Six miles of asphalt from the library lawn / Where the old Huckleberry train used to roll on."* The band had never planned or rehearsed a crowd singalong break for the song, expecting to simply play it straight through—but going into the second chorus, the multi-generational roar drowning out the stage monitors makes the decision for them. Going right with the flow, Ryan screams, *"Take it, Forger Nation! It's yours!"* into his microphone and steps back alongside Cassidy to let 65,000 Forgers take over *"Huckleberry Trail"* as their own hometown anthem. Primed two hours earlier before Halftime when all 65,000 fans took over *"Empty Arenas"* to promise they had the family's back, Forger Nation wastes zero time claiming their hometown rail-trail anthem forever.
 
 **LYRICS:**
 
@@ -2428,7 +4192,7 @@ You're on, Cass!
 
 
 ***
-### **3-09-neon-hearts.md**
+### **5-05-neon-hearts.md**
 ***
 
 **LORE NOTE:**
@@ -2494,7 +4258,7 @@ My neon heart...
 
 
 ***
-### **3-10-my-anchor-holds.md**
+### **5-06-my-anchor-holds.md**
 ***
 
 **LORE NOTE:**
@@ -2553,7 +4317,7 @@ My anchor holds...
 
 
 ***
-### **3-11-reignition-lights-up-on-progress-street.md**
+### **5-07-reignition-lights-up-on-progress-street.md**
 ***
 
 **LORE NOTE:**
@@ -2671,9 +4435,119 @@ The fire is back!
 (Final ringing D-Major stadium power chord and gong crash)
 
 
+***
+### **5-08-where-the-stars-still-burn.md**
+***
+
+**LORE NOTE:**
+Completing the live performance of all eleven tracks from 2015's *Reignition* across the night, **"Where the Stars Still Burn"** lifts 65,000 voices toward the late-spring constellations over Montgomery County—celebrating that ending world touring isn't a sunset, it's the dawn of their permanent annual Blacksburg Summer Festival home right before *"Last Bus Home"* stages the false ending.
+
+**LYRICS:**
+
+[Intro]
+(Lush, sweeping 1980s polyphonic analog synthesizer fanfare and shimmering arpeggiated keyboards in G Major)
+(Twin harmonizing electric guitars and massive 80s gated-reverb drums enter at 134 BPM)
+
+[Verse 1]
+[male]
+Standing on the ridgeline where the mountain meets the sky
+Watching thirty autumn seasons go rolling by
+We started with a four-track and a borrowed set of keys
+Chasing down a signal through the Appalachian trees
+[female]
+The maps have all been folded and the highways changed their names
+We stepped out of the spotlight and we walked away from games
+But look up at Orion hanging steady in the blue
+The very same horizon is still waiting here for you!
+
+[Pre-Chorus]
+[male]
+Time can weather iron, time can silver-streak the hair
+[female]
+But it cannot touch a melody that's built to share!
+(Duet)
+Open up the throttle, let the final chapter start
+With a compass in the dashboard and a rocket in our heart!
+
+[Chorus]
+(Duet & Full Band Harmonies)
+Out where the stars still burn! Across the open night!
+Every mile ahead of us is bathed in golden light!
+We took the long road home, we weathered every turn
+And found the fire waiting out where the stars still burn!
+Five hearts on the frequency, steady and true
+The universe is wider than the one we knew!
+Keep the engines running til the morning sun returns—
+Meet us on the horizon where the stars still burn!
+
+[Verse 2]
+[female]
+No regrets behind us in the valley down below
+Every quiet winter only helped the timber grow
+[male]
+Four wheels on the pavement and four strings on the bass
+Ten drumsticks in the quiver and a smile on every face!
+[female]
+We don't play for yesterday or monuments of stone
+[male]
+We play because this music is the truest home we've known!
+
+[Pre-Chorus]
+[female]
+Time can weather iron, time can silver-streak the hair
+[male]
+But it cannot touch a melody that's built to share!
+(Duet)
+Open up the throttle, let the next adventure start
+With a compass in the dashboard and a rocket in our heart!
+
+[Chorus]
+(Duet & Full Band Harmonies)
+Out where the stars still burn! Across the open night!
+Every mile ahead of us is bathed in golden light!
+We took the long road home, we weathered every turn
+And found the fire waiting out where the stars still burn!
+Five hearts on the frequency, steady and true
+The universe is wider than the one we knew!
+Keep the engines running til the morning sun returns—
+Meet us on the horizon where the stars still burn!
+
+[Bridge]
+(Music softens to shimmering analog synth arpeggios and clean chorus guitar)
+[female]
+Look how far we traveled from the basement floor
+[male]
+And the best songs that we carry haven't been sung before!
+(Music swells with thunderous gated-reverb drum roll)
+(Duet)
+As long as we're together, the night is never cold
+And the story of the Engine will never grow old!
+
+[Guitar & Synthesizer Solo]
+(An epic, horizon-spanning 1980s stadium-rock twin electric guitar and analog synthesizer solo soaring over pounding gated drums)
+
+[Final Chorus]
+(Duet & Full Band Harmonies)
+Out where the stars still burn! Across the open night!
+Every mile ahead of us is bathed in golden light!
+We took the long road home, we weathered every turn
+And found the fire waiting out where the stars still burn!
+Five hearts on the frequency, steady and true
+The universe is wider than the one we knew!
+Keep the engines running til the morning sun returns—
+Meet us on the horizon where the stars still burn!
+
+[Outro]
+(Soaring twin guitar harmonies and cascading analog synthesizer bells)
+[female]
+Where the stars still burn!
+[male]
+See you out on the horizon!
+(Final triumphant, sustained G-Major stadium chord fading into starlight)
+
 
 ***
-### **3-12-last-bus-home-lights-out-on-progress-street.md**
+### **5-09-last-bus-home-lights-out-on-progress-street.md**
 ***
 
 **LORE NOTE:**
@@ -2771,13 +4645,13 @@ Goodnight, Forger Nation.
 
 
 ***
-### **3-13-electric-color.md**
+### **5-10-electric-color.md**
 ***
 
 **LORE NOTE:**
-The secret 5-minute-26-second Grand Finale Encore of the May 21, 2016 homecoming concert inside **The Crucible**—and the very first time in the band's 30-year history that **"Electric Color"** was ever performed as the blistering **1980s Album-Oriented Rock (Stadium Rock)** anthem Ryan, Cassidy, Evan, and Tyler originally heard in their heads before Apex Records forced them to release it as a glossy 1987 Dance Synth-Pop single.
+The secret 5-minute-26-second **Actual Ending** of the May 21, 2016 homecoming concert inside **The Crucible**—and the very first time in the band's 30-year history that **"Electric Color"** was ever performed as the blistering **1980s Album-Oriented Rock (Stadium Rock)** anthem Ryan, Cassidy, Evan, and Tyler originally heard in their heads before Apex Records forced them to release it as a glossy 1987 Dance Synth-Pop single.
 
-Protected prior to concert night by Holly O'Connell's **$300,000 collective student escrow ("The Forger Pot")** under Addendum No. 4 to her 1986 Cross-License—and disguised in the **CPI Marching Forgers**' rehearsal folders as *"Exercise 87-B: The Anvil Finale"* with the vocal melody stripped out—the band first staged **"Last Bus Home: Lights Out on Progress Street"** as a false ending, plunging the stadium into darkness so the audience believed the concert was over. Then, in the pitch black, all 300 members of the Marching Forgers marched back onto the stage to join the band (just as they had in the four-song opening act) for the actual ending. For the first **1 minute and 40 seconds**—through Cassidy's spoken greeting over a lone piano chord (*"Blacksburg! We've been all over the world..."*), the Kevlar snare roll-off, and a massive 77-second AOR stadium guitar and 300-horn brass overture (`0:23–1:40`)—not a single fan in the 65,000-seat stadium knew what song the band was playing, until **`1:40`** on the dot when the instruments dropped to a lone heavy kick drum and Cassidy sang the opening words of Verse 1: *"Woke up this morning, the world was gray..."*
+Right after the false ending of **"Last Bus Home: Lights Out on Progress Street"** plunged the stadium into darkness, all 300 members of the **CPI Marching Forgers** marched back out onto the stage in the pitch black (just as they had in the opening act of the show) to join the band. Protected prior to concert night by Holly O'Connell's **$300,000 collective student escrow ("The Forger Pot")** under Addendum No. 4 to her 1986 Cross-License—and disguised in the Marching Forgers' rehearsal folders as *"Exercise 87-B: The Anvil Finale"* with the vocal melody stripped out—for the first **1 minute and 40 seconds** (through Cassidy's spoken greeting over a lone piano chord, the Kevlar snare roll-off, and a massive 77-second AOR stadium guitar and 300-horn brass overture at `0:23–1:40`), not a single fan in the 65,000-seat stadium knew what song the band was playing, until **`1:40`** on the dot when the instruments dropped to a lone heavy kick drum and Cassidy sang the opening words of Verse 1: *"Woke up this morning, the world was gray..."*
 
 **LYRICS:**
 
@@ -2877,6 +4751,5 @@ AND IT ALL STARTED WITH YOU!
 (Spoken over ringing chord and brass)
 Thank you Forger Nation! Thank you Blacksburg!
 We love you! We're home! Goodnight!
-
 
 

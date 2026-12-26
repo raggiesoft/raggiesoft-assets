@@ -1,119 +1,68 @@
-# The Stardust Engine — *Live at the Crucible* (2016) Per-Song Suno Prompts Directory
+# *Live at the Crucible* — 5-Disc, 10-Act, 59-Track Master Provenance & Suno Index
 
-Each of the **34 concert tracks** in *Live at the Crucible* (`2016-live-at-the-crucible`) now has its own standalone, ready-to-paste Suno v5/v6 prompt file in this folder.
+- **Artist:** The Stardust Engine
+- **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — 5-Disc Live Album)
+- **Concert Date & Schedule:** Saturday, May 21, 2016 • `16:00` Tailgate • `17:00` Bowl Gates • `18:00–20:05` Half 1 (Discs 1–2) • `20:05–20:40` Sunset Halftime Intermission (`Protocol T-10` & Sensory Reset) • `20:40–23:10` Half 2 (Discs 3–5)
+- **Build Status:** `6` Completed WAVs • `53` Queued in [`00-BUILD-QUEUE.md`](./00-BUILD-QUEUE.md) (`59` Total Tracks)
 
-## Chronological 6-Act Concert Setlist (`suno-prompts/` Files)
-
-### Act I — The Alma Mater Opening Block
-
-- **Track 01:** [`1-01-ignition-the-forgers-call.md`](./1-01-ignition-the-forgers-call.md) — *Ignition: The Forger's Call (Live at the Crucible)*
-- **Track 02:** [`1-02-cpi-tech-triumph-the-marching-forgers.md`](./1-02-cpi-tech-triumph-the-marching-forgers.md) — *CPI Tech Triumph: The Marching Forgers (Live at the Crucible)*
-- **Track 03:** [`1-03-the-stardust-engine.md`](./1-03-the-stardust-engine.md) — *The Stardust Engine (Live at the Crucible)*
-### Act II — The Reignition & Freedom Era Rock Block
-
-- **Track 04:** [`1-04-main-engine-start.md`](./1-04-main-engine-start.md) — *Main Engine Start (Live at the Crucible)*
-- **Track 05:** [`1-05-hard-reset.md`](./1-05-hard-reset.md) — *Hard Reset (Live at the Crucible)*
-- **Track 06:** [`1-06-not-your-doll.md`](./1-06-not-your-doll.md) — *Not Your Doll (Live at the Crucible)*
-- **Track 07:** [`1-07-static.md`](./1-07-static.md) — *Static (Live at the Crucible)*
-- **Track 08:** [`1-08-midnight-drivers.md`](./1-08-midnight-drivers.md) — *Midnight Drivers (Live at the Crucible)*
-- **Track 09:** [`1-09-fifty-two-to-nothing-the-norfolk-reckoning.md`](./1-09-fifty-two-to-nothing-the-norfolk-reckoning.md) — *Fifty-Two to Nothing: The Norfolk Reckoning (Live at the Crucible)*
-### Act III — The Vault & Escape Velocity / Sanctuary Block
-
-- **Track 10:** [`1-10-the-contract.md`](./1-10-the-contract.md) — *The Contract (Live at the Crucible)*
-- **Track 11:** [`1-11-steel-and-synthetics.md`](./1-11-steel-and-synthetics.md) — *Steel and Synthetics (Live at the Crucible)*
-- **Track 12:** [`2-01-escape-velocity-ad-astra.md`](./2-01-escape-velocity-ad-astra.md) — *Escape Velocity (Ad Astra) (Live at the Crucible)*
-- **Track 13:** [`2-02-apoapsis.md`](./2-02-apoapsis.md) — *Apoapsis (Live at the Crucible)*
-- **Track 14:** [`second-2-02-apoapsis.md`](./second-2-02-apoapsis.md) — *Second Apoapsis (Live at the Crucible)*
-- **Track 15:** [`2-04-the-spectrum-true-color.md`](./2-04-the-spectrum-true-color.md) — *The Spectrum (True Color) (Live at the Crucible)*
-- **Track 16:** [`2-05-moon-1-tidal-lock.md`](./2-05-moon-1-tidal-lock.md) — *Moon 1: Tidal Lock (Live at the Crucible)*
-### Act IV — Roche Limit & Mile Marker 98 (Moon 2)
-
-- **Track 17:** [`2-06-moon-2-roche-limit.md`](./2-06-moon-2-roche-limit.md) — *Moon 2: Roche Limit (Live at the Crucible)*
-- **Track 18:** [`2-07-impact-mile-marker-98.md`](./2-07-impact-mile-marker-98.md) — *Impact (Mile Marker 98) (Live at the Crucible)*
-- **Track 19:** [`2-08-mayday-the-intercept.md`](./2-08-mayday-the-intercept.md) — *Mayday: The Intercept (Live at the Crucible)*
-- **Track 20:** [`2-09-star-city-orbital-ward.md`](./2-09-star-city-orbital-ward.md) — *Star City: Orbital Ward (Live at the Crucible)*
-- **Track 21:** [`2-10-twin-moons-touchdown.md`](./2-10-twin-moons-touchdown.md) — *Twin Moons (Touchdown) (Live at the Crucible)*
-### Act V — Our Own Frequency: Intimate Acoustic Block
-
-- **Track 22:** [`3-01-our-own-frequency.md`](./3-01-our-own-frequency.md) — *Our Own Frequency (Live at the Crucible)*
-- **Track 23:** [`3-02-brothers-keeper.md`](./3-02-brothers-keeper.md) — *Brother's Keeper (Live at the Crucible)*
-- **Track 24:** [`3-03-safe-person.md`](./3-03-safe-person.md) — *Safe Person (Live at the Crucible)*
-- **Track 25:** [`3-04-still-your-safe-person.md`](./3-04-still-your-safe-person.md) — *Still Your Safe Person (Live at the Crucible)*
-### Act VI — Full-Band Electric Return & Homecoming Finale
-
-- **Track 26:** [`3-05-echoes-in-the-wire.md`](./3-05-echoes-in-the-wire.md) — *Echoes in the Wire (Live at the Crucible)*
-- **Track 27:** [`3-06-saturday-night-lights-the-crucible.md`](./3-06-saturday-night-lights-the-crucible.md) — *Saturday Night Lights: The Crucible (Live at the Crucible)*
-- **Track 28:** [`3-07-progress-street-where-the-fire-began.md`](./3-07-progress-street-where-the-fire-began.md) — *Progress Street: Where the Fire Began (Live at the Crucible)*
-- **Track 29:** [`3-08-neon-on-the-huckleberry-trail.md`](./3-08-neon-on-the-huckleberry-trail.md) — *Neon on the Huckleberry Trail (Live at the Crucible)*
-- **Track 30:** [`3-09-neon-hearts.md`](./3-09-neon-hearts.md) — *Neon Hearts (Live at the Crucible)*
-- **Track 31:** [`3-10-my-anchor-holds.md`](./3-10-my-anchor-holds.md) — *My Anchor Holds (Live at the Crucible)*
-- **Track 32:** [`3-11-reignition-lights-up-on-progress-street.md`](./3-11-reignition-lights-up-on-progress-street.md) — *Reignition: Lights Up on Progress Street (Live at the Crucible)*
-- **Track 33:** [`3-12-last-bus-home-lights-out-on-progress-street.md`](./3-12-last-bus-home-lights-out-on-progress-street.md) — *Last Bus Home: Lights Out on Progress Street (Live at the Crucible)*
-### Act VI — The True Ending (with the 300-Piece CPI Marching Forgers)
-
-- **Track 34:** [`3-13-electric-color.md`](./3-13-electric-color.md) — *Electric Color (Live at the Crucible)*
-
-
----
-
-# The Stardust Engine — *Live at the Crucible* (2016) Complete 24-Track Suno Production & Lore Sheet
-
-* **Artist:** The Stardust Engine (featuring the 300-piece **CPI Marching Forgers** on Tracks 01–03 and Track 24)
-* **Album:** *Live at the Crucible* (`2016-live-at-the-crucible`)
-  * **Concert Announced:** Mid-February 2016 (Spring Semester — with the Poly Pass-locked **Forger Nation Presale** reserving the entire Field Level and Lower Bowl for CPI students & alumni, plus the `$5.00` gold-foil *Ceremonial Ticket Stub* and `$15.00` *Soundboard Direct* raw archival CD-R add-ons)
-  * **Concert Recorded Live:** **Saturday, May 21, 2016** (End of the Spring 2016 semester; *The Reignition World Tour Finale & 30th Anniversary Homecoming* celebrating the 30th Anniversary of 1986's *Ignition: The Forger's Call* — **No Opening Act; 2-Hour, 24-Track Career Retrospective**)
-  * **Commercial Album & 3-LP Deluxe Splatter Vinyl Box Set Released:** **`2016-10-15`** (Midnight release at The Foundry during **CPI Homecoming Weekend, Fall 2016**, followed on Friday afternoon by the band's free *"LUNCH IS ON THE ENGINE ROOM. EAT UP, FORGERS."* acoustic/electric mini-concert on the steps of Kincaid Hall)
-* **Venue:** **The Crucible** (Blacksburg, Virginia — CPI's 65,000+ seat open-air concrete-and-Ironstone football stadium; *"the LOUDEST house in ALL of College Football"*, protected by Jeremiah "Ironhead" Vance's 1995 $100M Acoustic Mandate Covenant)
-* **Genre:** Live Stadium Rock / 1980s AOR / Collegiate Marching Band Rock
-* **Raw Master WAV Destination Directory:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/`
-
----
-
-## I. Canonical Lore & 6-Act Show Architecture for *Live at the Crucible* (Recorded May 21, 2016 • Released October 15, 2016)
-
-1. **No Opening Act — CPI Alumni (*Class of 1989*) Coming Home for Their Final Touring Concert & Launching the Annual *Forger Nation Summer Festival* Residency (August 2017):**
-   - There is **no opening act** on May 21, 2016—just CPI Alumni (*Class of 1989*) coming home to Blacksburg to play a full **two-hour, 24-track concert** for their alma mater.
-   - **The Final Concert of a Touring Band:** During Act IV's intimate acoustic block on the front lip of the stage, Ryan O'Connell speaks honestly to the 65,000 fans: twenty-six years after the 1990 crash that left him with T10 paraplegia, navigating international airports, freight elevators, and foreign arenas on global tours has gotten too hard on his body and his family—and tonight's *Reignition* Tour finale at The Crucible is the **last concert a touring The Stardust Engine will ever play**.
-   - **Birth of the Annual *Forger Nation Summer Festival* (Launching August 2017):** Rather than retiring from live performance, Ryan and Cassidy announce that to give the Town of Blacksburg and CPI a full year to plan, starting in **August 2017** (the first weekend of August), they are launching the annual **Forger Nation Summer Festival**—combining a campus-wide CPI Open House for incoming and prospective freshmen, the Town of Blacksburg's biggest downtown summer block party featuring stages for signed and unsigned bands, and The Stardust Engine's permanent annual residency concert + fireworks finale inside **The Crucible**!
-
-2. **For Forgers, By Forgers — The Intentional "Loss Leader" & Zero-Knowledge `Poly Pass` Lockout (`Addendum No. 3`):**
-   - While the **$2.4 Billion** figure is the estimated annuitized jackpot of the **1996 *American Dream* lottery** that Cassidy won twenty years earlier, by **2016** the family's diversified corporate web under **The O'Connell Family Revocable Trust** and **The O'Connell Family, LLC** (`corporate-structure.json`: **Engine Room Records, LLC**, **Artists First Management, LLC**, **Stardust Properties, LLC** / **Pacific Rim Properties, LLC** in Century City / **Stardust Blacksburg, LLC**, and **Aethelgard Holdings, LLC**) generates massive, self-sustaining institutional cash flow.
-   - **Holly O'Connell paid for the entire Field Level and Lower Bowl (~35,000 prime seats) upfront**, walking away from $12M–$15M+ in dynamic-pricing stadium gross and selling every **Forger Nation Presale** seat **strictly AT COST** (~$20–$25 flat, zero junk fees, plus free **Blue Ridge Transit** `CRUCIBLE SHUTTLE` articulated bus loops).
-   - Under *Addendum No. 3 to the 1986 Cross-License*, tickets were authenticated via CPI's internal **Shibboleth / SAML 2.0 Zero-Knowledge SSO** and written directly into **`Ticket Cell Alpha`** on each student's physical **`Poly Pass`**—protecting students with strict **FERPA Confidentiality Holds** (like sophomore **Jordan Shawn Kelly** in Accessible Field **Section 104, Row A**) while locking **TicketSphere** and **SphereHub** scalper botnets completely out of the lower bowl.
-
-3. **Complete 6-Act, 24-Track (~2-Hour) Setlist Architecture:**
-   - **Act I — The Alma Mater Opening Block (Tracks 01–03, with the 300-Piece CPI Marching Forgers):**
-     1. **`1-01-ignition-the-forgers-call` — `Ignition: The Forger's Call`** *(First time EVER heard on a recorded live concert! Before May 21, 2016, you had to attend a CPI Home Football Game inside The Crucible to hear it played)*
-     2. **`1-02-cpi-tech-triumph-the-marching-forgers` — `CPI Tech Triumph: The Marching Forgers`** *(Official CPI Fight Song)*
-     3. **`1-03-the-stardust-engine` — `The Stardust Engine`** *(Featuring the 300-piece CPI Marching Forgers before they exit the field tunnel—seemingly for the night!)*
-   - **Act II — The Reignition & Freedom Era Rock Block (Tracks 04–09):**
-     4. **`1-04-main-engine-start` — `Main Engine Start`** *(from 2015's *Reignition*)*
-     5. **`1-05-hard-reset` — `Hard Reset`** *(from 1997's *Hard Reset*)*
-     6. **`1-06-not-your-doll` — `Not Your Doll`** *(from 1989's *Neon Hearts*)*
-     7. **`1-07-static` — `Static`** *(from 1995's *The Warehouse Tapes*)*
-     8. **`1-08-midnight-drivers` — `Midnight Drivers`** *(from 2001's *Midnight Drivers*)*
-     9. **`1-09-fifty-two-to-nothing-the-norfolk-reckoning` — `Fifty-Two to Nothing: The Norfolk Reckoning`** *(from 2015's *Reignition* — Permanently overwriting the 2014 `38–0` VDU Homecoming scoreboard inside The Crucible!)*
-   - **Act III — The Vault (*Lost Sounds*) & Twin Moons Cosmic Block (Tracks 10–13):**
-     10. **`1-10-the-contract` — `The Contract`** *(from 2007's *Lost Sounds*)*
-     11. **`1-11-steel-and-synthetics` — `Steel and Synthetics`** *(from 2007's *Lost Sounds*)*
-     12. **`2-05-moon-1-tidal-lock` — `Moon 1: Tidal Lock`** *(from 1997's *Hard Reset* / 2003's *Sanctuary [Zero-G]*)*
-     13. **`2-08-mayday-the-intercept` — `Mayday: The Intercept`** *(from 2003's *Mile Marker 98*)*
-   - **Act V — *Our Own Frequency*: The Intimate Brother & Sister Acoustic Block & Residency Announcement (Disc 3, Tracks 01–04):**
-     14. **`3-01-our-own-frequency` — `Our Own Frequency`** *(from 2008's *Our Own Frequency* — Evan and Tyler leave the stage so Ryan and Cassidy can perform their secret 2008 Burnout Hiatus living-room songs live for the very first time on acoustic guitar and piano)*
-     15. **`3-02-brothers-keeper` — `Brother's Keeper`** *(from 2008's *Our Own Frequency* — **THE CENTERPIECE OF OUR OWN FREQUENCY**: an unflinchingly intimate look at what Cassidy and the family go through every day taking care of Ryan's ADLs due to his T10 paralysis, where Ryan announces that tonight is the final concert of a touring The Stardust Engine and Cassidy unveils the annual **Forger Nation Summer Festival** launching in August 2017)*
-     16. **`3-03-safe-person` — `Safe Person`** *(from 2008's *Our Own Frequency* — Ryan and Cassidy's intimate acoustic guitar and piano duet about Ryan acting as Cassidy's safe person and emotional anchor)*
-     16B. **`3-04-still-your-safe-person` — `Still Your Safe Person (Live at the Crucible)`** *(from 2015's *Reignition* — Stripped all the way down from the studio AOR power ballad to strictly Cassidy's acoustic grand piano and Ryan's fingerpicked acoustic guitar to close the *Our Own Frequency* living-room block as the seven-year sequel to *"Safe Person"*)*
-   - **Act VI — Full-Band Electric Return, Saturday Night Lights & The Homecoming Sprint to the False Ending (Disc 3, Tracks 05–12):**
-     17. **`3-05-echoes-in-the-wire` — `Echoes in the Wire`** *(from 1997's *Hard Reset* — Starts at the grand piano before Evan and Tyler's full electric stadium band roars back in; permanently replacing the banned *"If You Walked Away"*)*
-     18. **`3-06-saturday-night-lights-the-crucible` — `Saturday Night Lights: The Crucible`** *(from 2004's *Progress Street* — **LIVE CONCERT DEBUT!** By sacred vow, this song will ONLY ever be played live at The Crucible)*
-     19. **`3-07-progress-street-where-the-fire-began` — `Progress Street: Where the Fire Began`** *(from 2004's *Progress Street*)*
-     19B. **`3-08-neon-on-the-huckleberry-trail` — `Neon on the Huckleberry Trail (Live at the Crucible)`** *(from 2015's *Reignition* — Hometown singalong for 65,000 fellow Forgers celebrating twilight walks and rides along the Huckleberry Trail while the stadium lights of The Crucible glow over the valley)*
-     20. **`3-09-neon-hearts` — `Neon Hearts`** *(from 1989's *Neon Hearts*)*
-     21. **`3-10-my-anchor-holds` — `My Anchor Holds`** *(from 1987's *Electric Color*)*
-     22. **`3-11-reignition-lights-up-on-progress-street` — `Reignition: Lights Up on Progress Street`** *(from 2015's *Reignition*)*
-     23. **`3-12-last-bus-home-lights-out-on-progress-street` — `Last Bus Home: Lights Out on Progress Street`** *(from 2004's *Progress Street* — **THE FALSE ENDING!** The band powers down the switches and the stadium goes pitch black)*
-   - **Act VI — The True Ending (Track 24 — DOWNLOADED, HARPER-PACKAGED & LIVE, `ISRC: QTAHP2600023`):**
-     24. **`3-13-electric-color` — `Electric Color (Live at the Crucible)`** *(Massive `5:26` 1980s AOR / Stadium Rock Reclamation Version with the 300-piece **CPI Marching Forgers** marching back onto the stage in the dark!)*
-
----
+| Disc-Track | File Name | Title | Act / Suite | Runtime | Status |
+| :---: | :--- | :--- | :--- | :---: | :---: |
+| `1-01` | `1-01-ignition-the-forgers-call` | **Ignition: The Forger's Call** | Act I: The Alma Mater Opening | 4:55 | ✅ `QTAHP2600043` |
+| `1-02` | `1-02-cpi-tech-triumph-the-marching-forgers` | **CPI Tech Triumph: The Marching Forgers** | Act I: The Alma Mater Opening | 2:30 | 🎙️ Queued |
+| `1-03` | `1-03-the-stardust-engine` | **The Stardust Engine** | Act I: The Alma Mater Opening | 4:55 | ✅ `QTAHP2600059` |
+| `1-04` | `1-04-main-engine-start` | **Main Engine Start** | Act II: Without the Leash & The Architect's Shield | 4:15 | 🎙️ Queued |
+| `1-05` | `1-05-same-old-song` | **Same Old Song** | Act II: Without the Leash & The Architect's Shield | 4:07 | 🎙️ Queued |
+| `1-06` | `1-06-out-of-time` | **Out of Time** | Act II: Without the Leash & The Architect's Shield | 2:56 | 🎙️ Queued |
+| `1-07` | `1-07-not-your-doll` | **Not Your Doll** | Act II: Without the Leash & The Architect's Shield | 3:21 | 🎙️ Queued |
+| `1-08` | `1-08-another-night` | **Another Night** | Act II: Without the Leash & The Architect's Shield | 3:17 | 🎙️ Queued |
+| `1-09` | `1-09-radio-silence` | **Radio Silence** | Act II: Without the Leash & The Architect's Shield | 4:29 | 🎙️ Queued |
+| `1-10` | `1-10-shadow-dancing` | **Shadow Dancing** | Act II: Without the Leash & The Architect's Shield | 4:37 | 🎙️ Queued |
+| `1-11` | `1-11-break-the-walls` | **Break the Walls** | Act II: Without the Leash & The Architect's Shield | 5:30 | 🎙️ Queued |
+| `1-12` | `1-12-the-contract` | **The Contract** | Act II: Without the Leash & The Architect's Shield | 3:18 | 🎙️ Queued |
+| `1-13` | `1-13-fifth-gear-the-architects-shield` | **Fifth Gear: The Architect's Shield** | Act II: Without the Leash & The Architect's Shield | 4:39 | 🎙️ Queued |
+| `1-14` | `1-14-the-iceberg-submerged` | **The Iceberg: Submerged** | Act II: Without the Leash & The Architect's Shield | 4:46 | 🎙️ Queued |
+| `2-01` | `2-01-chain-reaction` | **Chain Reaction** | Act III: Chain Reaction & The Story of John & Erin | 5:59 | 🎙️ Queued |
+| `2-02` | `2-02-seconds-into-forever` | **Seconds Into Forever** | Act III: Chain Reaction & The Story of John & Erin | 2:32 | 🎙️ Queued |
+| `2-03` | `2-03-thunder-in-the-rain` | **Thunder in the Rain** | Act III: Chain Reaction & The Story of John & Erin | 4:34 | 🎙️ Queued |
+| `2-04` | `2-04-before-the-distance` | **Before the Distance** | Act III: Chain Reaction & The Story of John & Erin | 5:01 | 🎙️ Queued |
+| `2-05` | `2-05-sanctuary-in-the-storm` | **Sanctuary in the Storm** | Act III: Chain Reaction & The Story of John & Erin | 5:19 | 🎙️ Queued |
+| `2-06` | `2-06-not-her` | **Not Her** | Act III: Chain Reaction & The Story of John & Erin | 4:24 | 🎙️ Queued |
+| `2-07` | `2-07-hard-reset` | **Hard Reset** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 3:44 | 🎙️ Queued |
+| `2-08` | `2-08-static` | **Static** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 3:56 | 🎙️ Queued |
+| `2-09` | `2-09-twin-frequency-the-rhythm-section` | **Twin Frequency: The Rhythm Section** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 5:15 | 🎙️ Queued |
+| `2-10` | `2-10-no-strings-on-the-master` | **No Strings on the Master** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 5:31 | 🎙️ Queued |
+| `2-11` | `2-11-midnight-drivers` | **Midnight Drivers** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 4:26 | 🎙️ Queued |
+| `2-12` | `2-12-fifty-two-to-nothing-the-norfolk-reckoning` | **Fifty-Two to Nothing: The Norfolk Reckoning** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 4:15 | 🎙️ Queued |
+| `2-13` | `2-13-steel-and-synthetics` | **Steel and Synthetics** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 4:36 | 🎙️ Queued |
+| `2-14` | `2-14-empty-arenas` | **Empty Arenas** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 5:33 | 🎙️ Queued |
+| `3-01` | `3-01-escape-velocity-ad-astra` | **Escape Velocity (Ad Astra)** | Act V: Cosmic Tidal Lock (Moon 1) | 13:03 | ✅ `QTAHP2600042` |
+| `3-02` | `3-02-apoapsis` | **Apoapsis** | Act V: Cosmic Tidal Lock (Moon 1) | 5:21 | 🎙️ Queued |
+| `3-03` | `3-03-second-apoapsis` | **Second Apoapsis** | Act V: Cosmic Tidal Lock (Moon 1) | 3:41 | 🎙️ Queued |
+| `3-04` | `3-04-the-spectrum-true-color` | **The Spectrum (True Color)** | Act V: Cosmic Tidal Lock (Moon 1) | 7:54 | 🎙️ Queued |
+| `3-05` | `3-05-plastic-sky` | **Plastic Sky** | Act V: Cosmic Tidal Lock (Moon 1) | 4:47 | 🎙️ Queued |
+| `3-06` | `3-06-moon-1-tidal-lock` | **Moon 1: Tidal Lock** | Act V: Cosmic Tidal Lock (Moon 1) | 5:34 | ✅ `QTAHP2600058` |
+| `3-07` | `3-07-moon-2-roche-limit` | **Moon 2: Roche Limit** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 4:15 | 🎙️ Queued |
+| `3-08` | `3-08-impact-mile-marker-98` | **Impact (Mile Marker 98)** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 4:49 | 🎙️ Queued |
+| `3-09` | `3-09-mayday-the-intercept` | **Mayday: The Intercept** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:03 | 🎙️ Queued |
+| `3-10` | `3-10-star-city-orbital-ward` | **Star City: Orbital Ward** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:59 | 🎙️ Queued |
+| `3-11` | `3-11-atmosphere` | **Atmosphere** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 4:22 | 🎙️ Queued |
+| `3-12` | `3-12-twin-moons-touchdown` | **Twin Moons: Touchdown** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:25 | 🎙️ Queued |
+| `4-01` | `4-01-our-own-frequency` | **Our Own Frequency** | Act VII: Our Own Frequency (Acoustic Sanctuary) | 3:24 | 🎙️ Queued |
+| `4-02` | `4-02-upright-and-amplifier` | **Upright & Amplifier** | Act VII: Our Own Frequency (Acoustic Sanctuary) | 6:07 | 🎙️ Queued |
+| `4-03` | `4-03-ten-years-in-the-quiet` | **Ten Years in the Quiet** | Act VII: Our Own Frequency (Acoustic Sanctuary) | 6:00 | 🎙️ Queued |
+| `4-04` | `4-04-brothers-keeper` | **Brother's Keeper** | Act VII: Our Own Frequency (Acoustic Sanctuary) | 4:29 | 🎙️ Queued |
+| `4-05` | `4-05-safe-person` | **Safe Person** | Act VII: Our Own Frequency (Acoustic Sanctuary) | 3:07 | 🎙️ Queued |
+| `4-06` | `4-06-still-your-safe-person` | **Still Your Safe Person** | Act VII: Our Own Frequency (Acoustic Sanctuary) | 4:15 | 🎙️ Queued |
+| `4-07` | `4-07-after-the-show` | **After the Show** | Act VIII: After the Show (The 0:44 Full-Band Re-Entry) | 3:28 | 🎙️ Queued |
+| `4-08` | `4-08-echoes-in-the-wire` | **Echoes in the Wire** | Act VIII: After the Show (The 0:44 Full-Band Re-Entry) | 4:41 | 🎙️ Queued |
+| `4-09` | `4-09-worlds-apart` | **Worlds Apart** | Act VIII: After the Show (The 0:44 Full-Band Re-Entry) | 4:35 | 🎙️ Queued |
+| `5-01` | `5-01-saturday-night-lights-the-crucible` | **Saturday Night Lights: The Crucible** | Act IX: Saturday Night Lights (Homecoming Sprint) | 4:37 | 🎙️ Queued |
+| `5-02` | `5-02-progress-street-where-the-fire-began` | **Progress Street: Where the Fire Began** | Act IX: Saturday Night Lights (Homecoming Sprint) | 4:31 | 🎙️ Queued |
+| `5-03` | `5-03-route-1-midnight-headlights` | **Route 1: Midnight Headlights** | Act IX: Saturday Night Lights (Homecoming Sprint) | 5:09 | 🎙️ Queued |
+| `5-04` | `5-04-neon-on-the-huckleberry-trail` | **Neon on the Huckleberry Trail** | Act IX: Saturday Night Lights (Homecoming Sprint) | 5:31 | ✅ `QTAHP2600057` |
+| `5-05` | `5-05-neon-hearts` | **Neon Hearts** | Act IX: Saturday Night Lights (Homecoming Sprint) | 3:57 | 🎙️ Queued |
+| `5-06` | `5-06-my-anchor-holds` | **My Anchor Holds** | Act IX: Saturday Night Lights (Homecoming Sprint) | 5:02 | 🎙️ Queued |
+| `5-07` | `5-07-reignition-lights-up-on-progress-street` | **Reignition: Lights Up on Progress Street** | Act IX: Saturday Night Lights (Homecoming Sprint) | 4:20 | 🎙️ Queued |
+| `5-08` | `5-08-where-the-stars-still-burn` | **Where the Stars Still Burn** | Act IX: Saturday Night Lights (Homecoming Sprint) | 6:32 | 🎙️ Queued |
+| `5-09` | `5-09-last-bus-home-lights-out-on-progress-street` | **Last Bus Home: Lights Out on Progress Street** | Act IX: Saturday Night Lights (Homecoming Sprint) | 5:24 | 🎙️ Queued |
+| `5-10` | `5-10-electric-color` | **Electric Color** | Act X: Operation Anvil (The True Ending) | 5:26 | ✅ `QTAHP2600023` |

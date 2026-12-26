@@ -1,5 +1,5 @@
 **LORE NOTE:**
-A high-energy, groove-driven 130 BPM 1980s arena rocker spotlighting Ryan, Cassidy, and Holly's maternal cousins, identical twin brothers **Evan** (bass guitar) and **Tyler Wright** (drums)—the unshakeable rhythmic engine of The Stardust Engine since 1986. Built around a syncopated slap-and-fingerstyle bass groove locked to Tyler's booming octoban fills and gated-reverb snare, the track celebrates the twins' telepathic connection both on stage and behind the wheel of *The Iron Horse*.
+A high-energy, groove-driven 130 BPM 1980s arena rocker spotlighting Ryan, Cassidy, and Holly's maternal cousins, identical twin brothers **Evan** (bass guitar) and **Tyler Wright** (drums)—the unshakeable rhythmic engine of The Stardust Engine since 1986. Built around the signature **one-instrument rhythmic unison** (transient-locked sixteenth-note kick-and-bass attacks and synchronized stop-time ensemble punches where four-string bass and acoustic drums fuse into one single massive instrument) that the twins discovered during the `4:12–4:45` finale of Track 3 (*"The Iceberg: Submerged"*), the track celebrates their telepathic connection both on stage and behind the wheel of *The Iron Horse*.
 
 **LYRICS:**
 
