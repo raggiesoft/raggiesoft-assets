@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Live at the Crucible: Our Own Frequency",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "LiveAlbum",
+  "albumCategory": "live",
+  "albumReleaseType": "AlbumRelease",
+  "albumFamilyId": "live-at-the-crucible",
+  "editionLabel": "Disc 4: Our Own Frequency",
+  "loreUrl": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-4-our-own-frequency-after-the-show",
+  "genre": "Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock",
+  "temporalCoverage": "2016-10-15",
+  "datePublished": "2026-12-26",
+  "description": "Disc 4 of The Stardust Engine's May 21, 2016 Blacksburg homecoming concert inside The Crucible, presented as its own 9-track standalone live album. Under two solitary warm amber spotlights with Ryan's manual wheelchair locked hip-to-hip beside Cassidy's black acoustic grand piano, brother and sister hush 65,000 fans into a quiet Blacksburg living room for six bare piano-and-six-string songs ('Our Own Frequency', 'Upright & Amplifier', 'Ten Years in the Quiet', 'Brother's Keeper' with the August 2017 Blacksburg Summer Festival announcement, 'Safe Person', and 'Still Your Safe Person')—before 'After the Show' plays 44 seconds acoustic and crashes on Tyler's gated drum fill into the full band's electric return on 'Echoes in the Wire' and 'Worlds Apart'.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Engine Room Records"
+  },
+  "dspExempt": true,
+  "dspNotice": "Standalone Disc 4 live concert volume of May 21, 2016's Live at the Crucible (9 tracks). Stream in The Listening Room or bounce across all 5 individual concert discs and the complete 59-song Live at the Crucible album via Other Versions.",
+  "albumRelease": {
+    "@type": "MusicRelease",
+    "datePublished": "2026-12-26"
+  },
+  "subtitle": "Acts VII & VIII • Living-Room Acoustic Sanctuary & Electric Bridge (May 21, 2016)",
+  "linerNotes": [
+    "At 9:50 PM, as Evan, Tyler, and the Orbital Crew hug Ryan and Cassidy and step backstage, every towering amplifier stack inside The Crucible goes dark until only two warm golden living-room spotlights shine down on Cassidy's black acoustic grand piano and Ryan's manual wheelchair parked flush beside the left end of her piano bench.",
+    "Returning to the private Stage-1 piano-and-acoustic-guitar formation where every Stardust Engine song began on Draper Road in 1979, brother and sister perform 'Our Own Frequency', 'Upright & Amplifier', and stripped-down acoustic 'Ten Years in the Quiet' before Ryan speaks honestly about T10 daily care, ending global bus-and-hotel touring after tonight, and launching the annual free Blacksburg Summer Festival starting August 2017—leading into 65,000 white phone lights across 'Brother's Keeper', 'Safe Person', and 'Still Your Safe Person'.",
+    "Staying seated in their two amber spotlights right 'after the show' of their six-song acoustic duo set, Ryan and Cassidy open Track 7 ('After the Show') on bare piano and acoustic guitar for forty-four seconds—until 0:44, when Tyler Wright's thunderous gated drum fill crashes out of the dark with the full Without the Leash slower stadium-rocker arrangement, soaring straight into 'Echoes in the Wire' and 'Worlds Apart'."
+  ],
+  "loreLinks": [
+    {
+      "label": "Open Disc 4 Concert Dossier (Our Own Frequency)",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-4-our-own-frequency-after-the-show",
+      "description": "Explore the dedicated stage-by-stage and track-by-track dossier for Live at the Crucible: Our Own Frequency."
+    },
+    {
+      "label": "Open Complete 5-Disc Live at the Crucible Master Dossier",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible",
+      "description": "View all 5 discs, 10 acts, the 8:05 PM Sunset Halftime Intermission, and all 59 songs together."
+    }
+  ]
+}

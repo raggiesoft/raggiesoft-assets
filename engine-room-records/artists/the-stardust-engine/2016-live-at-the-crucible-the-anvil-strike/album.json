@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Live at the Crucible: The Anvil Strike",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "LiveAlbum",
+  "albumCategory": "live",
+  "albumReleaseType": "AlbumRelease",
+  "albumFamilyId": "live-at-the-crucible",
+  "editionLabel": "Disc 1: The Anvil Strike",
+  "loreUrl": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-1-alma-mater-without-the-leash",
+  "genre": "Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock",
+  "temporalCoverage": "2016-10-15",
+  "datePublished": "2026-12-26",
+  "description": "Disc 1 of The Stardust Engine's May 21, 2016 Blacksburg homecoming concert inside The Crucible, presented as its own 14-track standalone live album. Opening at 6:00 PM in warm late-afternoon Appalachian sunlight, all 300 uniformed members of the CPI Marching Forgers join Ryan, Cassidy, Evan, and Tyler for 'Ignition: The Forger's Call', 'CPI Tech Triumph', and 300 brass horns answering Cassidy's chorus call on 'The Stardust Engine'—before unleashing the uncensored Without the Leash rock restorations ('Same Old Song', Cassidy's fierce 'Out of Time' straight into 'Not Your Doll', 'Another Night', 'Shadow Dancing'), 'Radio Silence', 'Break the Walls', and a three-song tribute to younger sister Holly O'Connell ('The Contract', 'Fifth Gear', and 'The Iceberg: Submerged').",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Engine Room Records"
+  },
+  "dspExempt": true,
+  "dspNotice": "Standalone Disc 1 live concert volume of May 21, 2016's Live at the Crucible (14 tracks). Stream in The Listening Room or bounce across all 5 individual concert discs and the complete 59-song Live at the Crucible album via Other Versions.",
+  "albumRelease": {
+    "@type": "MusicRelease",
+    "datePublished": "2026-12-26"
+  },
+  "subtitle": "Acts I & II • Recorded Live Inside The Crucible at 6:00 PM (May 21, 2016)",
+  "linerNotes": [
+    "Promptly at 6:00 PM on Saturday, May 21, 2016—after two hours of $5.00 hickory-smoked pulled pork plates in the Forger Nation Tailgate Plaza and zero-fare Blue Ridge Transit Crucible Shuttles rolling nonstop across Montgomery County—the field-level tunnel gates of The Crucible swung wide for all 300 uniformed members of the CPI Marching Forgers.",
+    "Across Act I ('Ignition: The Forger's Call', 'CPI Tech Triumph', and 'The Stardust Engine'), thirty years of hometown loyalty come full circle as three hundred un-mutable collegiate brass horns blast Cassidy O'Connell's 1985 chorus synthesizer response back to her so no mixing board could ever leave her call unanswered again. Act II brings the uncensored 2012 Without the Leash rock restorations roaring to life on home turf ('Same Old Song', Cassidy's fiery 'Out of Time' straight into 'Not Your Doll', 'Another Night' with Cassidy belting 'FOR GOODNESS SAKE!' three times, and 'Shadow Dancing') alongside 1986's 'Radio Silence' and 'Break the Walls'.",
+    "Closing Disc 1, Cassidy points straight over at forty-seven-year-old Holly O'Connell beside her Stage-Left operations console to lead 65,000 fellow alumni through a three-song tribute to the sister who recorded every take of their childhood songs and wrote their 1986 $1.00 Cross-License: 'The Contract', 'Fifth Gear: The Architect's Shield', and 'The Iceberg: Submerged'—ending on twins Evan and Tyler Wright's newly discovered one-instrument kick-and-bass rhythmic unison."
+  ],
+  "loreLinks": [
+    {
+      "label": "Open Disc 1 Concert Dossier (The Anvil Strike)",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-1-alma-mater-without-the-leash",
+      "description": "Explore the dedicated stage-by-stage and track-by-track dossier for Live at the Crucible: The Anvil Strike."
+    },
+    {
+      "label": "Open Complete 5-Disc Live at the Crucible Master Dossier",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible",
+      "description": "View all 5 discs, 10 acts, the 8:05 PM Sunset Halftime Intermission, and all 59 songs together."
+    }
+  ]
+}

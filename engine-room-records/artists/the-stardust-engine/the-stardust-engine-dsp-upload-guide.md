@@ -2472,6 +2472,380 @@
 * ISRC: QTAHP2600056
 
 ---
+## Live at the Crucible: Commonwealth Mall (2016) — Live Album
+* **Album Folder:** `2016-live-at-the-crucible-commonwealth-mall` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
+
+1. Chain Reaction
+* Name: Chain Reaction
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Chain Reaction (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+2. Seconds Into Forever
+* Name: Seconds Into Forever
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Seconds Into Forever (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+3. Thunder in the Rain
+* Name: Thunder in the Rain
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Thunder in the Rain (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+4. Before the Distance
+* Name: Before the Distance
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Before the Distance (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+5. Sanctuary in the Storm
+* Name: Sanctuary in the Storm
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Sanctuary in the Storm (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+6. Not Her
+* Name: Not Her
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Not Her (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+7. Hard Reset
+* Name: Hard Reset
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Hard Reset (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+8. Static
+* Name: Static
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Static (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+9. Twin Frequency: The Rhythm Section
+* Name: Twin Frequency: The Rhythm Section
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Twin Frequency: The Rhythm Section (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+10. No Strings on the Master
+* Name: No Strings on the Master
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: No Strings on the Master (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+11. Midnight Drivers
+* Name: Midnight Drivers
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Midnight Drivers (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+12. Fifty-Two to Nothing: The Norfolk Reckoning
+* Name: Fifty-Two to Nothing: The Norfolk Reckoning
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Fifty-Two to Nothing: The Norfolk Reckoning (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+13. Steel and Synthetics
+* Name: Steel and Synthetics
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Steel and Synthetics (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+14. Empty Arenas
+* Name: Empty Arenas
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Empty Arenas (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+---
+## Live at the Crucible: Operation Anvil (2016) — Live Album
+* **Album Folder:** `2016-live-at-the-crucible-operation-anvil` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
+
+1. Saturday Night Lights: The Crucible
+* Name: Saturday Night Lights: The Crucible
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Saturday Night Lights: The Crucible (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+2. Progress Street: Where the Fire Began
+* Name: Progress Street: Where the Fire Began
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Progress Street: Where the Fire Began (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+3. Route 1: Midnight Headlights
+* Name: Route 1: Midnight Headlights
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Route 1: Midnight Headlights (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+4. Neon on the Huckleberry Trail
+* Name: Neon on the Huckleberry Trail
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Neon on the Huckleberry Trail (Live at the Crucible)
+* ISRC: QTAHP2600057
+
+5. Neon Hearts
+* Name: Neon Hearts
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Neon Hearts (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+6. My Anchor Holds
+* Name: My Anchor Holds
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: My Anchor Holds (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+7. Reignition: Lights Up on Progress Street
+* Name: Reignition: Lights Up on Progress Street
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Reignition: Lights Up on Progress Street (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+8. Where the Stars Still Burn
+* Name: Where the Stars Still Burn
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Where the Stars Still Burn (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+9. Last Bus Home: Lights Out on Progress Street
+* Name: Last Bus Home: Lights Out on Progress Street
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Last Bus Home: Lights Out on Progress Street (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+10. Electric Color
+* Name: Electric Color
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Electric Color (Live at the Crucible)
+* ISRC: QTAHP2600023
+
+---
+## Live at the Crucible: Our Own Frequency (2016) — Live Album
+* **Album Folder:** `2016-live-at-the-crucible-our-own-frequency` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
+
+1. Our Own Frequency
+* Name: Our Own Frequency
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Our Own Frequency (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+2. Upright & Amplifier
+* Name: Upright & Amplifier
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Upright & Amplifier (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+3. Ten Years in the Quiet
+* Name: Ten Years in the Quiet
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Ten Years in the Quiet (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+4. Brother's Keeper
+* Name: Brother's Keeper
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Brother's Keeper (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+5. Safe Person
+* Name: Safe Person
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Safe Person (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+6. Still Your Safe Person
+* Name: Still Your Safe Person
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Still Your Safe Person (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+7. After the Show
+* Name: After the Show
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: After the Show (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+8. Echoes in the Wire
+* Name: Echoes in the Wire
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Echoes in the Wire (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+9. Worlds Apart
+* Name: Worlds Apart
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Worlds Apart (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+---
+## Live at the Crucible: The Anvil Strike (2016) — Live Album
+* **Album Folder:** `2016-live-at-the-crucible-the-anvil-strike` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
+
+1. Ignition: The Forger's Call
+* Name: Ignition: The Forger's Call
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Ignition: The Forger's Call (Live at the Crucible)
+* ISRC: QTAHP2600043
+
+2. CPI Tech Triumph: The Marching Forgers
+* Name: CPI Tech Triumph: The Marching Forgers
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: CPI Tech Triumph: The Marching Forgers (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+3. The Stardust Engine
+* Name: The Stardust Engine
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Stardust Engine (Live at the Crucible)
+* ISRC: QTAHP2600059
+
+4. Main Engine Start
+* Name: Main Engine Start
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Main Engine Start (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+5. Same Old Song
+* Name: Same Old Song
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Same Old Song (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+6. Out of Time
+* Name: Out of Time
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Out of Time (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+7. Not Your Doll
+* Name: Not Your Doll
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Not Your Doll (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+8. Another Night
+* Name: Another Night
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Another Night (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+9. Radio Silence
+* Name: Radio Silence
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Radio Silence (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+10. Shadow Dancing
+* Name: Shadow Dancing
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Shadow Dancing (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+11. Break the Walls
+* Name: Break the Walls
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Break the Walls (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+12. The Contract
+* Name: The Contract
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Contract (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+13. Fifth Gear: The Architect's Shield
+* Name: Fifth Gear: The Architect's Shield
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Fifth Gear: The Architect's Shield (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+14. The Iceberg: Submerged
+* Name: The Iceberg: Submerged
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Iceberg: Submerged (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+---
+## Live at the Crucible: Twin Moons (2016) — Live Album
+* **Album Folder:** `2016-live-at-the-crucible-twin-moons` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
+
+1. Escape Velocity (Ad Astra)
+* Name: Escape Velocity (Ad Astra)
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Escape Velocity (Ad Astra) (Live at the Crucible)
+* ISRC: QTAHP2600042
+
+2. Apoapsis
+* Name: Apoapsis
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Apoapsis (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+3. Second Apoapsis
+* Name: Second Apoapsis
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Second Apoapsis (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+4. The Spectrum (True Color)
+* Name: The Spectrum (True Color)
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Spectrum (True Color) (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+5. Plastic Sky
+* Name: Plastic Sky
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Plastic Sky (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+6. Moon 1: Tidal Lock
+* Name: Moon 1: Tidal Lock
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Moon 1: Tidal Lock (Live at the Crucible)
+* ISRC: QTAHP2600058
+
+7. Moon 2: Roche Limit
+* Name: Moon 2: Roche Limit
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Moon 2: Roche Limit (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+8. Impact (Mile Marker 98)
+* Name: Impact (Mile Marker 98)
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Impact (Mile Marker 98) (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+9. Mayday: The Intercept
+* Name: Mayday: The Intercept
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Mayday: The Intercept (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+10. Star City: Orbital Ward
+* Name: Star City: Orbital Ward
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Star City: Orbital Ward (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+11. Atmosphere
+* Name: Atmosphere
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Atmosphere (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+12. Twin Moons: Touchdown
+* Name: Twin Moons: Touchdown
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Twin Moons: Touchdown (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+---
 ## Live at the Crucible (2016) — Live Album
 * **Album Folder:** `2016-live-at-the-crucible` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock`
 

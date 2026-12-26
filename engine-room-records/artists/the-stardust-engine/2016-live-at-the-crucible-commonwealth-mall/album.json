@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Live at the Crucible: Commonwealth Mall",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "LiveAlbum",
+  "albumCategory": "live",
+  "albumReleaseType": "AlbumRelease",
+  "albumFamilyId": "live-at-the-crucible",
+  "editionLabel": "Disc 2: Commonwealth Mall",
+  "loreUrl": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-2-john-and-erin-empty-arenas",
+  "genre": "Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock",
+  "temporalCoverage": "2016-10-15",
+  "datePublished": "2026-12-26",
+  "description": "Disc 2 of The Stardust Engine's May 21, 2016 Blacksburg homecoming concert inside The Crucible, presented as its own 14-track standalone live album capturing the golden-hour second hour of Half 1 into sunset. Kicks off with the massive two-minute Arena Mix stadium vamp of 'Chain Reaction' before presenting the first-ever complete, chronological five-song live performance of Before the Distance: The Story of John & Erin two blocks south of Kincaid Hall and Keystone Bridge ('Seconds Into Forever', 'Thunder in the Rain', 'Before the Distance', 'Sanctuary in the Storm', and 'Not Her'), charging through 'Hard Reset', 'Static', Evan and Tyler Wright's unaccompanied bass-and-drums rhythmic-unison clinic on 'Twin Frequency', 'Fifty-Two to Nothing', and Half 1 closer 'Empty Arenas'—where 65,000 Forgers hijack the chorus to promise they have the family's back forever.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Engine Room Records"
+  },
+  "dspExempt": true,
+  "dspNotice": "Standalone Disc 2 live concert volume of May 21, 2016's Live at the Crucible (14 tracks). Stream in The Listening Room or bounce across all 5 individual concert discs and the complete 59-song Live at the Crucible album via Other Versions.",
+  "albumRelease": {
+    "@type": "MusicRelease",
+    "datePublished": "2026-12-26"
+  },
+  "subtitle": "Acts III & IV • Recorded Live Inside The Crucible at Sunset (May 21, 2016)",
+  "linerNotes": [
+    "As golden-hour Appalachian sunlight slants low toward a blazing crimson sunset behind the West Stands, Disc 2 opens Act III with the band's canonical set-starter seed: the six-minute Extended Arena Mix arrangement of 'Chain Reaction', building across a thrilling two-minute drum, bass, and sequencer vamp while 65,000 Forgers clap in unbroken unison.",
+    "Pointing two blocks north beyond the stadium rim toward Kincaid Hall, Keystone Bridge, Commonwealth Mall, and Progress Street NE, Ryan and Cassidy premiere all five chapters of Before the Distance: The Story of John & Erin in chronological order on a live stage for the very first time—backed on the 120-foot curved screen by newly filmed narrative scenes starring two young college-age actors resembling a 1986 Ryan and Cassidy across 'Seconds Into Forever', 'Thunder in the Rain', Cassidy's rafters-shaking 'Before the Distance', and the live debuts of 'Sanctuary in the Storm' and 'Not Her'.",
+    "Act IV unleashes 'Hard Reset', 'Static', identical twins Evan and Tyler Wright's unaccompanied one-instrument bass-and-drum rhythmic-unison clinic on 'Twin Frequency: The Rhythm Section', 'No Strings on the Master', 'Midnight Drivers', the blazing 'CPI 52 — VDU 0' scoreboard roar of 'Fifty-Two to Nothing', 'Steel and Synthetics', and Half 1 closer 'Empty Arenas' right before the 8:05 PM Sunset Halftime Intermission."
+  ],
+  "loreLinks": [
+    {
+      "label": "Open Disc 2 Concert Dossier (Commonwealth Mall)",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-2-john-and-erin-empty-arenas",
+      "description": "Explore the dedicated stage-by-stage and track-by-track dossier for Live at the Crucible: Commonwealth Mall."
+    },
+    {
+      "label": "Open Complete 5-Disc Live at the Crucible Master Dossier",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible",
+      "description": "View all 5 discs, 10 acts, the 8:05 PM Sunset Halftime Intermission, and all 59 songs together."
+    }
+  ]
+}

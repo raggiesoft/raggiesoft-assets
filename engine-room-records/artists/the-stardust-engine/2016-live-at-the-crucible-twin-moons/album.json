@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Live at the Crucible: Twin Moons",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "LiveAlbum",
+  "albumCategory": "live",
+  "albumReleaseType": "AlbumRelease",
+  "albumFamilyId": "live-at-the-crucible",
+  "editionLabel": "Disc 3: Twin Moons",
+  "loreUrl": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-3-ad-astra-twin-moons-suite",
+  "genre": "Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock",
+  "temporalCoverage": "2016-10-15",
+  "datePublished": "2026-12-26",
+  "description": "Disc 3 of The Stardust Engine's May 21, 2016 Blacksburg homecoming concert inside The Crucible, presented as its own unbroken 12-track, 70-minute standalone live planetarium album. Launching at 8:40 PM in pitch-black mountain nightfall right after the 35-minute Sunset Halftime reset with all four stadium floodlight towers dark and 65,000 LED wristbands glowing as a deep-space nebula, it pairs Cassidy O'Connell's six-song Zero-G orbit ('Escape Velocity [Ad Astra]', 'Apoapsis', 'Second Apoapsis', 'The Spectrum [True Color]', Starfield Calibration's 'Plastic Sky', and 'Moon 1: Tidal Lock') with Ryan O'Connell's six-song Heavy-Friction orbit ('Moon 2: Roche Limit', 'Impact [Mile Marker 98]', 'Mayday: The Intercept', 'Star City: Orbital Ward', Starfield Calibration's finalized 'Atmosphere' re-entry burn, and 'Twin Moons: Touchdown').",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Engine Room Records"
+  },
+  "dspExempt": true,
+  "dspNotice": "Standalone Disc 3 live concert volume of May 21, 2016's Live at the Crucible (12 tracks). Stream in The Listening Room or bounce across all 5 individual concert discs and the complete 59-song Live at the Crucible album via Other Versions.",
+  "albumRelease": {
+    "@type": "MusicRelease",
+    "datePublished": "2026-12-26"
+  },
+  "subtitle": "Acts V & VI • Complete 12-Song Twin Moons Planetarium Suite (May 21, 2016)",
+  "linerNotes": [
+    "Returning from Holly O'Connell's 35-minute Sunset Halftime Intermission at 8:40 PM—fresh off Ryan's two-hour Protocol T-10 check and twenty-five minutes of dim sensory quiet while Blacksburg's 8:28 PM sunset deepened into pitch-black Appalachian night—all four stadium floodlight towers stayed completely dark, turning The Crucible into a 65,000-seat open-air planetarium under real mountain stars.",
+    "Across Cassidy's six-song Moon 1 orbit, forty-nine-year-old Cassidy steps alone to the dark stage edge for the first-ever live concert performance of her 15:33 progressive rock autobiography 'Escape Velocity (Ad Astra)'—culminating in 65,000 glowing wristbands and 65,000 voices roaring 'HELD BY THE SUN!'—before gliding seamlessly through 'Apoapsis', 'Second Apoapsis', 'The Spectrum (True Color)', Starfield Calibration's luminous 'Plastic Sky', and 'Moon 1: Tidal Lock'.",
+    "Flashing emergency crimson lasers overhead, Ryan steers the symmetrical six-song Moon 2 counterbalance across 'Moon 2: Roche Limit', 'Impact (Mile Marker 98)', 'Mayday: The Intercept', and 'Star City: Orbital Ward' before igniting the band's finalized Starfield Calibration arrangement of 1992's 'Atmosphere' as literal atmospheric re-entry fire straight into the sibling touchdown duet 'Twin Moons: Touchdown'."
+  ],
+  "loreLinks": [
+    {
+      "label": "Open Disc 3 Concert Dossier (Twin Moons)",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-3-ad-astra-twin-moons-suite",
+      "description": "Explore the dedicated stage-by-stage and track-by-track dossier for Live at the Crucible: Twin Moons."
+    },
+    {
+      "label": "Open Complete 5-Disc Live at the Crucible Master Dossier",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible",
+      "description": "View all 5 discs, 10 acts, the 8:05 PM Sunset Halftime Intermission, and all 59 songs together."
+    }
+  ]
+}
