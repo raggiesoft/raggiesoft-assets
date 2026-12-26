@@ -3,7 +3,7 @@
 * **Artist:** The Stardust Engine
 * **Album:** *From Plastic Sky to Emancipation* (`2012-from-plastic-sky-to-emancipation`)
 * **Disc / Track:** Disc 5 (*Draper Road & Progress Street Blueprints: Early Worktapes & Rejected Songs (1979–1989)*), Track 02
-* **Build Status:** **NEEDS SUNO GENERATION (Build Queue #22 of 24)**
+* **Build Status:** **READY — VAULTED MASTER**
 * **DSP Track Title:** `The Stardust Engine` • **DSP Version:** `Upright Piano Take 4`
 * **Save Downloaded WAV As:** `master-wav/demos/the-stardust-engine-upright-piano-take-4.wav`
 * **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**)
@@ -39,7 +39,7 @@ drum kit, cymbals, electric guitar, analog synthesizer, electric bass, stadium c
 
 ## IV. Narrative & Studio Lore
 
-Cut onto cassette on Draper Road in May 1979 halfway through their six-month savings push toward Cassidy's pawn-shop synthesizer—still strictly brother and sister on upright piano and strummed acoustic guitar with zero bass or drums. By Take 4, fifteen-year-old Ryan and twelve-year-old Cassidy had written Verse 3 ('They tried to ground us, keep us small') and the 'We are the cosmos, we are the fire' bridge, pushing the tempo upward as the song began outgrowing the living room.
+Cut onto cassette by ten-year-old Holly on Draper Road in May 1979 halfway through their six-month savings push toward Cassidy's pawn-shop synthesizer—still strictly brother and sister on upright piano and strummed acoustic guitar with zero bass or drums. By Take 4, fifteen-year-old Ryan and twelve-year-old Cassidy had written Verse 3 ('They tried to ground us, keep us small') and the 'We are the cosmos, we are the fire' bridge, pushing the tempo upward as the song began outgrowing the living room.
 
 ---
 

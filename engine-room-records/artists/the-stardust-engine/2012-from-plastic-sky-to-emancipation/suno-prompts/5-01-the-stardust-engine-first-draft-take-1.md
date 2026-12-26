@@ -3,7 +3,7 @@
 * **Artist:** The Stardust Engine
 * **Album:** *From Plastic Sky to Emancipation* (`2012-from-plastic-sky-to-emancipation`)
 * **Disc / Track:** Disc 5 (*Draper Road & Progress Street Blueprints: Early Worktapes & Rejected Songs (1979–1989)*), Track 01
-* **Build Status:** **NEEDS SUNO GENERATION (Build Queue #21 of 24)**
+* **Build Status:** **READY — VAULTED MASTER**
 * **DSP Track Title:** `The Stardust Engine` • **DSP Version:** `First Draft Take 1`
 * **Save Downloaded WAV As:** `master-wav/demos/the-stardust-engine-first-draft-take-1.wav`
 * **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**)
@@ -39,7 +39,7 @@ drums, percussion, electric guitar, synthesizer, bass guitar, stadium rock, aren
 
 ## IV. Narrative & Studio Lore
 
-'The Stardust Engine' was the very first song Ryan and Cassidy O'Connell ever created together—spanning six full years between their earliest brother-and-sister sketch and cousins Evan and Tyler Wright joining on bass and drums in late 1985. Recorded onto a portable living-room cassette deck on Draper Road in February 1979 right after twelve-year-old Cassidy touched the $150 Vektron Z-1 in Holloway's pawn shop window (months before the kids saved enough bottle-deposit nickels and lawn-mowing money to buy her first synth), Take 1 captures an unfinished, slow-tempo draft on bare upright piano and fingerpicked acoustic guitar—before Verse 3 or the bridge even existed.
+'The Stardust Engine' was the very first song Ryan and Cassidy O'Connell ever created together—spanning six full years between their earliest brother-and-sister sketch and cousins Evan and Tyler Wright joining on bass and drums in late 1985. Because youngest sister Holly O'Connell was officially in charge of recording every take of every song throughout the early years on Draper Road (1979–1985 shoebox cassette recorder) and Progress Street NE (1985–1990 four-track cassette deck), ten-year-old Holly set up the living-room shoebox recorder on Draper Road in February 1979 right after twelve-year-old Cassidy touched the $150 Vektron Z-1 in Holloway's pawn shop window (months before the kids saved enough bottle-deposit nickels and lawn-mowing money to buy her first synth), capturing this unfinished, slow-tempo draft on bare upright piano and fingerpicked acoustic guitar—before Verse 3 or the bridge even existed.
 
 ---
 

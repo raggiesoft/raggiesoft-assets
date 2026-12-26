@@ -3,7 +3,7 @@
 * **Artist:** The Stardust Engine
 * **Album:** *From Plastic Sky to Emancipation* (`2012-from-plastic-sky-to-emancipation`)
 * **Disc / Track:** Disc 5 (*Draper Road & Progress Street Blueprints: Early Worktapes & Rejected Songs (1979–1989)*), Track 03
-* **Build Status:** **NEEDS SUNO GENERATION (Build Queue #23 of 27)**
+* **Build Status:** **READY — VAULTED MASTER**
 * **DSP Track Title:** `The Stardust Engine` • **DSP Version:** `Acoustic Duo Take 9`
 * **Save Downloaded WAV As:** `master-wav/demos/the-stardust-engine-acoustic-duo-take-9.wav`
 * **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**)
@@ -39,7 +39,7 @@ drum kit, electric guitar distortion, electronic synthesizer, bass guitar, arena
 
 ## IV. Narrative & Studio Lore
 
-Recorded in July 1979 right before the family brought Cassidy's `$150.00` Vektron Z-1 synthesizer home from Holloway's Music & Pawn—and famous inside the family as the **very first time Ryan and Cassidy's parents** (Daniel and Sarah O'Connell, alongside Uncle Jack and Aunt Martha Wright) ever heard their kids' original music. Unaware that the grown-ups had arrived home early from Saturday errands, caught the screen door spring so it wouldn't slam, and stood silently in the Draper Road foyer holding their paper grocery sacks in stunned awe, Ryan drove full-speed percussive steel-string strumming and wooden body-taps while Cassidy hammered bright upper-register upright piano octaves—moving Daniel to lay a folded `$10.00` overtime bill beside Holly's `$141.85` savings pouch the instant Ryan clicked stop and tell them to go bring Cassidy's keyboard home before five.
+Recorded onto the shoebox cassette deck by ten-year-old Holly in July 1979 right before the family brought Cassidy's `$150.00` Vektron Z-1 synthesizer home from Holloway's Music & Pawn—and famous inside the family as the **very first time Ryan and Cassidy's parents, Daniel and Sarah O'Connell**, ever heard their kids' original music. Unaware that Mom and Dad had arrived home early from Saturday errands, caught the screen door spring so it wouldn't slam, and stood silently in the Draper Road foyer holding their paper grocery sacks in stunned awe, Ryan drove full-speed percussive steel-string strumming and wooden body-taps while Cassidy hammered bright upper-register upright piano octaves—moving Daniel to lay a folded `$10.00` overtime bill beside Holly's `$141.85` savings pouch the instant Holly clicked stop, right before Sarah invited Aunt Martha and Uncle Jack Wright inside to hear Take 10 alongside them.
 
 ---
 

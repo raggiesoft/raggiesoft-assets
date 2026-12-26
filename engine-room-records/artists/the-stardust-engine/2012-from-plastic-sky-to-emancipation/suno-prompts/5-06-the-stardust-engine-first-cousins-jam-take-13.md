@@ -3,7 +3,7 @@
 * **Artist:** The Stardust Engine
 * **Album:** *From Plastic Sky to Emancipation* (`2012-from-plastic-sky-to-emancipation`)
 * **Disc / Track:** Disc 5 (*Draper Road & Progress Street Blueprints: Early Worktapes & Rejected Songs (1979–1989)*), Track 06
-* **Build Status:** **NEEDS SUNO GENERATION (Build Queue #25 of 27)**
+* **Build Status:** **READY — VAULTED MASTER**
 * **DSP Track Title:** `The Stardust Engine` • **DSP Version:** `First Cousins Jam Take 13`
 * **Save Downloaded WAV As:** `master-wav/demos/the-stardust-engine-first-cousins-jam-take-13.wav`
 * **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**)
@@ -39,7 +39,7 @@ heavy electric guitar distortion, glossy studio gated reverb, stadium crowd, ele
 
 ## IV. Narrative & Studio Lore
 
-Tracked twenty minutes after Take 12 in August 1985, capturing the very first moment Evan and Tyler Wright ever stepped inside Ryan and Cassidy's six-year-old anthem. Ryan remains on strummed steel-string acoustic guitar and Cassidy layers warm upright piano with soft Vektron Z-1 sawtooth chords while Tyler keeps light hi-hat and rim-click time across Verse 1, Evan slides in on warm fingerstyle electric bass on Verse 2, and the raw basement drum kit lifts off at the first chorus—preserving the exact instant a sibling duo became a four-cousin band.
+Tracked onto four-track cassette by sixteen-year-old Holly twenty minutes after Take 12 in August 1985, capturing the very first moment Evan and Tyler Wright ever stepped inside Ryan and Cassidy's six-year-old anthem. Ryan remains on strummed steel-string acoustic guitar and Cassidy layers warm upright piano with soft Vektron Z-1 sawtooth chords while Tyler keeps light hi-hat and rim-click time across Verse 1, Evan slides in on warm fingerstyle electric bass on Verse 2, and the raw basement drum kit lifts off at the first chorus—preserving the exact instant a sibling duo became a four-cousin band.
 
 ---
 

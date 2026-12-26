@@ -3,7 +3,7 @@
 * **Artist:** The Stardust Engine
 * **Album:** *From Plastic Sky to Emancipation* (`2012-from-plastic-sky-to-emancipation`)
 * **Disc / Track:** Disc 5 (*Draper Road & Progress Street Blueprints: Early Worktapes & Rejected Songs (1979–1989)*), Track 05
-* **Build Status:** **NEEDS SUNO GENERATION (Build Queue #24 of 27)**
+* **Build Status:** **READY — VAULTED MASTER**
 * **DSP Track Title:** `The Stardust Engine` • **DSP Version:** `Sibling Showcase Take 12`
 * **Save Downloaded WAV As:** `master-wav/demos/the-stardust-engine-sibling-showcase-take-12.wav`
 * **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**)
@@ -39,7 +39,7 @@ drum kit, percussion, cymbals, electric bass, electric guitar distortion, stadiu
 
 ## IV. Narrative & Studio Lore
 
-Recorded onto cassette in Aunt Martha's Progress Street NE basement during August 1985 move-in weekend—six years after Ryan and Cassidy's 1979 Draper Road upright-piano sketches. Before eighteen-year-old twin cousins Evan and Tyler Wright picked up their bass or drumsticks, twenty-one-year-old Ryan and eighteen-year-old Cassidy played one final pure brother-and-sister duo run-through so the twins sitting on the basement stairs could hear what the song had grown into with Cassidy's pawn-shop Vektron Z-1 analog synthesizer pads alongside Ryan's steel-string acoustic guitar.
+Recorded onto four-track cassette by sixteen-year-old Holly in Aunt Martha's Progress Street NE basement during August 1985 move-in weekend—six years after Ryan and Cassidy's 1979 Draper Road upright-piano sketches. Before eighteen-year-old twin cousins Evan and Tyler Wright picked up their bass or drumsticks, twenty-one-year-old Ryan and eighteen-year-old Cassidy played one final pure brother-and-sister duo run-through so the twins sitting on the basement stairs could hear what the song had grown into with Cassidy's pawn-shop Vektron Z-1 analog synthesizer pads alongside Ryan's steel-string acoustic guitar.
 
 ---
 

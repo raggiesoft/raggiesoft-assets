@@ -3,7 +3,7 @@
 * **Artist:** The Stardust Engine
 * **Album:** *From Plastic Sky to Emancipation* (`2012-from-plastic-sky-to-emancipation`)
 * **Disc / Track:** Disc 5 (*Draper Road & Progress Street Blueprints: Early Worktapes & Rejected Songs (1979–1989)*), Track 07
-* **Build Status:** **NEEDS SUNO GENERATION (Build Queue #26 of 27)**
+* **Build Status:** **READY — VAULTED MASTER**
 * **DSP Track Title:** `The Stardust Engine` • **DSP Version:** `Progress Street Basement Take 16`
 * **Save Downloaded WAV As:** `master-wav/demos/the-stardust-engine-progress-street-basement-take-16.wav`
 * **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**)
@@ -39,7 +39,7 @@ bubblegum synth-pop, electronic drum machine, octave synth bass, soft polite gui
 
 ## IV. Narrative & Studio Lore
 
-Captured on four-track cassette at 1:15 AM during CPI finals week in December 1985 under the bare lightbulb of Aunt Martha's concrete basement on Progress Street NE. Trading acoustic guitar for a cranked tube-amp electric rig over Evan's driving rock bass and Tyler's hammering basement rock drums, Ryan opens a four-second pocket in the chorus as Cassidy flips her pawn-shop Vektron Z-1 to `Chime_EP_Lead_04`—firing the gleaming chime-bell synthesizer call-and-response that gave The Stardust Engine its permanent sonic signature and band name.
+Captured on four-track cassette by sixteen-year-old Holly at 1:15 AM during CPI finals week in December 1985 under the bare lightbulb of Aunt Martha's concrete basement on Progress Street NE. Trading acoustic guitar for a cranked tube-amp electric rig over Evan's driving rock bass and Tyler's hammering basement rock drums, Ryan opens a four-second pocket in the chorus as Cassidy flips her pawn-shop Vektron Z-1 to `Chime_EP_Lead_04`—firing the gleaming chime-bell synthesizer call-and-response that gave The Stardust Engine its permanent sonic signature and band name.
 
 ---
 
