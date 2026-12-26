@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "17.3 MB",
-        "pdf": "17 MB",
-        "text_epub": "111 KB",
-        "text_pdf": "317 KB",
-        "package_7z": "97 KB",
-        "epub_bytes": 18097333,
-        "pdf_bytes": 17837032,
-        "text_epub_bytes": 113933,
-        "text_pdf_bytes": 324826,
-        "package_7z_bytes": 99060
+        "epub": "24.1 MB",
+        "pdf": "27.8 MB",
+        "text_epub": "132 KB",
+        "text_pdf": "375 KB",
+        "package_7z": "114 KB",
+        "epub_bytes": 25255659,
+        "pdf_bytes": 29186804,
+        "text_epub_bytes": 135632,
+        "text_pdf_bytes": 384098,
+        "package_7z_bytes": 117148
     },
-    "illustration_count": 49,
+    "illustration_count": 57,
     "word_stats": {
-        "story_word_count": 41834,
+        "story_word_count": 50397,
         "lore_word_count": 192,
-        "combined_word_count": 42026,
-        "story_page_count": 152,
-        "combined_page_count": 153,
-        "reading_hours": 2.8,
-        "reading_minutes": 167,
-        "novel_equivalent": 0.5,
+        "combined_word_count": 50589,
+        "story_page_count": 183,
+        "combined_page_count": 184,
+        "reading_hours": 3.4,
+        "reading_minutes": 202,
+        "novel_equivalent": 0.6,
         "scale_category": "Compact Novel",
         "scale_badge": "Compact Novel",
         "benchmark_note": "Compact single-volume trade paperback length (40,000\u201370,000 words)",
         "era_count": 1,
         "chapter_count": 10,
-        "part_count": 21,
-        "illustration_count": 49,
+        "part_count": 29,
+        "illustration_count": 57,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -3362,8 +3362,8 @@
             "era_num": 1,
             "era_title": "Book 1: Sanctuary in the Clouds",
             "era_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds",
-            "illustration_count": 49,
-            "word_count": 41834,
+            "illustration_count": 57,
+            "word_count": 50397,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -3413,16 +3413,16 @@
                 },
                 {
                     "chap_num": 2,
-                    "chap_title": "Chapter 2: Lab Partners",
-                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners",
-                    "illustration_count": 4,
-                    "word_count": 3905,
+                    "chap_title": "Chapter 2: Lab Partners to Graduation",
+                    "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation",
+                    "illustration_count": 12,
+                    "word_count": 12259,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: Front Table by the Aisle",
                             "file_path": "e001/c002/p001.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-1-front-table-by-the-aisle",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-1-front-table-by-the-aisle",
                             "word_count": 1799,
                             "reading_minutes": 8,
                             "date": "2020-10-15",
@@ -3445,9 +3445,93 @@
                         },
                         {
                             "part_num": 2,
-                            "part_title": "Part 2: Tomato Stakes and Two Taps",
+                            "part_title": "Part 2: Four Counts in the Prep Alcove",
                             "file_path": "e001/c002/p002.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-2-tomato-stakes-and-two-taps",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-2-four-counts-in-the-prep-alcove",
+                            "word_count": 1052,
+                            "reading_minutes": 5,
+                            "date": "2021-01-22",
+                            "start_time": "14:05",
+                            "location": "Eldridge High School Gymnasium & Biology Prep Alcove, Eldridge County, Washington",
+                            "excerpt": "Three snare drums cracked off the cinderblock gymnasium walls at the exact same instant the scoreboard horn blared. Eight hundred teenagers stomped their wet sneakers in thunderous unison across hollow wooden\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p002-tenth-grade-prep-alcove-sensory-grounding.jpg",
+                            "image_alt": "Inside Eldridge High School's quiet, softly lit biology prep alcove lined with glowing glass fern terrariums and specimen shelves while January rain streaks the window, fifteen-year-old Kendra Sloane in jeans and a soft heather-plum sweater sits calmly on a low lab stool at eye level beside fifteen-year-old Preston Fletcher in his chrome hospital folding manual wheelchair, holding up four steady fingers in a gentle breathing count as Preston's shoulders relax.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p002-tenth-grade-prep-alcove-sensory-grounding.jpg",
+                                    "alt": "Inside Eldridge High School's quiet, softly lit biology prep alcove lined with glowing glass fern terrariums and specimen shelves while January rain streaks the window, fifteen-year-old Kendra Sloane in jeans and a soft heather-plum sweater sits calmly on a low lab stool at eye level beside fifteen-year-old Preston Fletcher in his chrome hospital folding manual wheelchair, holding up four steady fingers in a gentle breathing count as Preston's shoulders relax."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 3,
+                            "part_title": "Part 3: Route 310 to Eldridge Valley Mall",
+                            "file_path": "e001/c002/p003.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-3-route-310-to-eldridge-valley-mall",
+                            "word_count": 1104,
+                            "reading_minutes": 5,
+                            "date": "2021-04-10",
+                            "start_time": "13:15",
+                            "location": "EMTA Route 310 & Eldridge Valley Mall Concourse, Eldridge County, Washington",
+                            "excerpt": "Air brakes hissed softly along Cedarhurst Way Northeast as a sixty-foot articulated green-and-silver Eldridge-Meridian Transit Authority coach\u2014its brushed-stainless three-bike rack folded flat below the\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p003-tenth-grade-eldridge-valley-mall-outing.jpg",
+                            "image_alt": "Inside the sunlit skylit atrium concourse of Eldridge Valley Mall outside an independent Pacific Northwest bookstore, fifteen-year-old Preston Fletcher sits happily in his chrome hospital folding manual wheelchair at a wide wheelchair-accessible round caf\u00e9 table sharing warm cinnamon-sugar pretzels, hot chocolates, and an open Pacific Northwest wildflower and bird guide angled toward their eyes with smiling fifteen-year-old Kendra Sloane in jeans and a spring cardigan.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p003-tenth-grade-eldridge-valley-mall-outing.jpg",
+                                    "alt": "Inside the sunlit skylit atrium concourse of Eldridge Valley Mall outside an independent Pacific Northwest bookstore, fifteen-year-old Preston Fletcher sits happily in his chrome hospital folding manual wheelchair at a wide wheelchair-accessible round caf\u00e9 table sharing warm cinnamon-sugar pretzels, hot chocolates, and an open Pacific Northwest wildflower and bird guide angled toward their eyes with smiling fifteen-year-old Kendra Sloane in jeans and a spring cardigan."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 4,
+                            "part_title": "Part 4: Rooting Lavender in the School Greenhouse",
+                            "file_path": "e001/c002/p004.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-4-rooting-lavender-in-the-school-greenhouse",
+                            "word_count": 926,
+                            "reading_minutes": 4,
+                            "date": "2021-11-04",
+                            "start_time": "11:10",
+                            "location": "Eldridge High School Polycarbonate Teaching Greenhouse, Eldridge County, Washington",
+                            "excerpt": "Cold November rain drummed hard across the curved twin-wall polycarbonate roof of the Eldridge High School teaching greenhouse, turning the world beyond the misted panels into blurry silver-green cedar shapes\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p004-eleventh-grade-school-greenhouse-lavender.jpg",
+                            "image_alt": "Inside Eldridge High School's rain-misted twin-wall polycarbonate teaching greenhouse lined with cedar propagation benches, sixteen-year-old Preston Fletcher sits in his chrome hospital folding manual wheelchair beside a chair-free roll-under potting bench beaming as he holds a freshly trimmed English lavender cutting ahead of a wooden propagation tray while sixteen-year-old Kendra Sloane in a soil-dusted green canvas shop apron leans in with genuine admiration taking notes in her angled spiral lab notebook.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p004-eleventh-grade-school-greenhouse-lavender.jpg",
+                                    "alt": "Inside Eldridge High School's rain-misted twin-wall polycarbonate teaching greenhouse lined with cedar propagation benches, sixteen-year-old Preston Fletcher sits in his chrome hospital folding manual wheelchair beside a chair-free roll-under potting bench beaming as he holds a freshly trimmed English lavender cutting ahead of a wooden propagation tray while sixteen-year-old Kendra Sloane in a soil-dusted green canvas shop apron leans in with genuine admiration taking notes in her angled spiral lab notebook."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 5,
+                            "part_title": "Part 5: Rainy Friday in the Sibling Office",
+                            "file_path": "e001/c002/p005.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-5-rainy-friday-in-the-sibling-office",
+                            "word_count": 1020,
+                            "reading_minutes": 5,
+                            "date": "2022-02-11",
+                            "start_time": "16:50",
+                            "location": "Fletcher Residence Converted Sibling Computer Office & Living Room, Eldridge County, Washington",
+                            "excerpt": "Rainy February twilight swept across the wet backyard flagstones outside the terrace window, making the warm honey-oak walls of the converted playroom feel twice as cozy when twenty-year-old Rebecca carried\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p005-eleventh-grade-fletcher-office-rainy-friday.jpg",
+                            "image_alt": "Inside the Fletchers' warm honey-oak converted Playroom and Sibling Computer Office on a rainy winter Friday evening, sixteen-year-old Preston Fletcher sits in his chrome hospital folding manual wheelchair at his chair-free roll-under computer desk beside sixteen-year-old Kendra Sloane examining a pressed Pacific Northwest fern binder angled toward their eyes and a glowing green breadboard moisture sensor LED while twenty-year-old Rebecca in her maroon flannel shirt and black rectangular glasses smiles fondly with ceramic mugs of cinnamon hot chocolate.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p005-eleventh-grade-fletcher-office-rainy-friday.jpg",
+                                    "alt": "Inside the Fletchers' warm honey-oak converted Playroom and Sibling Computer Office on a rainy winter Friday evening, sixteen-year-old Preston Fletcher sits in his chrome hospital folding manual wheelchair at his chair-free roll-under computer desk beside sixteen-year-old Kendra Sloane examining a pressed Pacific Northwest fern binder angled toward their eyes and a glowing green breadboard moisture sensor LED while twenty-year-old Rebecca in her maroon flannel shirt and black rectangular glasses smiles fondly with ceramic mugs of cinnamon hot chocolate."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 6,
+                            "part_title": "Part 6: Tomato Stakes and Two Taps",
+                            "file_path": "e001/c002/p006.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-6-tomato-stakes-and-two-taps",
                             "word_count": 1358,
                             "reading_minutes": 6,
                             "date": "2022-05-13",
@@ -3465,10 +3549,94 @@
                             "image_count": 1
                         },
                         {
-                            "part_num": 3,
-                            "part_title": "Part 3: Caps on the Backyard Terrace",
-                            "file_path": "e001/c002/p003.md",
-                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners/part-3-caps-on-the-backyard-terrace",
+                            "part_num": 7,
+                            "part_title": "Part 7: Six Steps at Her Porch, Zero Steps on the Sofa",
+                            "file_path": "e001/c002/p007.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-7-six-steps-at-her-porch-zero-steps-on-the-sofa",
+                            "word_count": 1417,
+                            "reading_minutes": 6,
+                            "date": "2022-06-18",
+                            "start_time": "15:40",
+                            "location": "Sloane Driveway & Fletcher Residence Craftsman Living Room, Eldridge County, Washington",
+                            "excerpt": "Summer drizzle beaded across the passenger window of Martin Fletcher's silver sedan as he pulled smoothly against the curb in front of Kendra's mom's older split-level house on Maple Street so Kendra could run\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p007-eleventh-grade-living-room-sofa-cuddle-kiss.jpg",
+                            "image_alt": "Inside the Fletchers' warm sage-and-honey-oak craftsman living room with a wide front window overlooking the flower garden and an open sightline toward the kitchen island in the background, sixteen-year-old Preston Fletcher sits comfortably on the plush cream sofa under a knit throw with his chrome folding manual wheelchair parked within easy reach beside the sofa arm, cuddling close with sixteen-year-old Kendra Sloane in modest jeans and a soft sweater as they wrap their arms affectionately around each other and share a sweet, tender teenage kiss.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p007-eleventh-grade-living-room-sofa-cuddle-kiss.jpg",
+                                    "alt": "Inside the Fletchers' warm sage-and-honey-oak craftsman living room with a wide front window overlooking the flower garden and an open sightline toward the kitchen island in the background, sixteen-year-old Preston Fletcher sits comfortably on the plush cream sofa under a knit throw with his chrome folding manual wheelchair parked within easy reach beside the sofa arm, cuddling close with sixteen-year-old Kendra Sloane in modest jeans and a soft sweater as they wrap their arms affectionately around each other and share a sweet, tender teenage kiss."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 8,
+                            "part_title": "Part 8: Ditching the Gym Bass for Backyard String Lights",
+                            "file_path": "e001/c002/p008.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-8-ditching-the-gym-bass-for-backyard-string-lights",
+                            "word_count": 1114,
+                            "reading_minutes": 5,
+                            "date": "2022-10-21",
+                            "start_time": "18:30",
+                            "location": "Fletcher Residence Front Porch, Eldridge High School & Fletcher Backyard Terrace, Eldridge County, Washington",
+                            "excerpt": "\"Hold your chin up half an inch so this Windsor stays dead center, handsome,\" twenty-one-year-old Rebecca smiled, standing in front of Preston's wheelchair in the Fletchers' front foyer as she snuggled the\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p007-twelfth-grade-homecoming-terrace-string-lights.jpg",
+                            "image_alt": "Out on the Fletchers' cozy zero-step flagstone backyard terrace beneath warm amber caf\u00e9 string lights on a crisp October autumn night beside the raised cedar garden beds, seventeen-year-old Preston Fletcher sits in his chrome hospital folding manual wheelchair wearing a sharp navy dress shirt, silver-striped tie, and plaid flannel lap blanket, clinking a frosted milkshake glass happily with seventeen-year-old Kendra Sloane wearing a modest deep-plum wrap dress, cream cardigan, and white backyard rose wrist corsage beside a plate of warm brownies.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p007-twelfth-grade-homecoming-terrace-string-lights.jpg",
+                                    "alt": "Out on the Fletchers' cozy zero-step flagstone backyard terrace beneath warm amber caf\u00e9 string lights on a crisp October autumn night beside the raised cedar garden beds, seventeen-year-old Preston Fletcher sits in his chrome hospital folding manual wheelchair wearing a sharp navy dress shirt, silver-striped tie, and plaid flannel lap blanket, clinking a frosted milkshake glass happily with seventeen-year-old Kendra Sloane wearing a modest deep-plum wrap dress, cream cardigan, and white backyard rose wrist corsage beside a plate of warm brownies."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 9,
+                            "part_title": "Part 9: Winter Vows and Sparkling Cider",
+                            "file_path": "e001/c002/p009.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-9-winter-vows-and-sparkling-cider",
+                            "word_count": 856,
+                            "reading_minutes": 4,
+                            "date": "2023-02-18",
+                            "start_time": "14:45",
+                            "location": "Cedar Ridge Garden Pavilion, Meridian City, Eldridge County, Washington",
+                            "excerpt": "Crisp mid-February sunshine slanted through tall timber-framed glass gables above Cedar Ridge Garden Pavilion on the eastern edge of Meridian City, turning the white winter roses, Douglas-fir boughs, and satin\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p008-twelfth-grade-february-wedding-cider-toast.jpg",
+                            "image_alt": "Inside a warm, sunlit Pacific Northwest cedar-beam garden reception pavilion decorated with white winter roses and evergreen garlands, radiant twenty-two-year-old bride Rebecca in a modest ivory lace wedding gown and black rectangular glasses stands beaming beside groom Matt Caldwell in a charcoal tuxedo while at the accessible head family table seventeen-year-old Preston Fletcher in his chrome folding wheelchair and charcoal suit clinks sparkling apple-cider flutes happily with smiling seventeen-year-old Kendra Sloane alongside proud parents Evelyn and Martin Fletcher.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p008-twelfth-grade-february-wedding-cider-toast.jpg",
+                                    "alt": "Inside a warm, sunlit Pacific Northwest cedar-beam garden reception pavilion decorated with white winter roses and evergreen garlands, radiant twenty-two-year-old bride Rebecca in a modest ivory lace wedding gown and black rectangular glasses stands beaming beside groom Matt Caldwell in a charcoal tuxedo while at the accessible head family table seventeen-year-old Preston Fletcher in his chrome folding wheelchair and charcoal suit clinks sparkling apple-cider flutes happily with smiling seventeen-year-old Kendra Sloane alongside proud parents Evelyn and Martin Fletcher."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 10,
+                            "part_title": "Part 10: Orange Line Downtown and Sunset by the Lavender",
+                            "file_path": "e001/c002/p010.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-10-orange-line-downtown-and-sunset-by-the-lavender",
+                            "word_count": 865,
+                            "reading_minutes": 4,
+                            "date": "2023-04-22",
+                            "start_time": "17:45",
+                            "location": "EMTA Orange Line Metro & Fletcher Residence Front Flower Garden, Eldridge County, Washington",
+                            "excerpt": "Smooth third-rail electric traction hummed beneath the polished floor of Car Three as the eastbound stainless-steel Eldridge-Meridian Transit Authority Orange Line train climbed out of the downtown subway portal\u2026",
+                            "image": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p010-twelfth-grade-front-garden-sunset-hug-kiss.jpg",
+                            "image_alt": "Along the zero-step flagstone front walkway between the blooming purple English lavender and pink echinacea flower borders of the Fletchers' sage-green craftsman ranch house in golden April sunset light, seventeen-year-old Kendra Sloane in a modest soft cardigan and blue jeans leans in affectionately beside seventeen-year-old Preston Fletcher in his chrome hospital folding manual wheelchair, wrapping both arms warmly around his shoulders as Preston hugs her tightly back and they share a sweet, loving goodbye kiss while warm foyer light glows behind the craftsman porch.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c002-p010-twelfth-grade-front-garden-sunset-hug-kiss.jpg",
+                                    "alt": "Along the zero-step flagstone front walkway between the blooming purple English lavender and pink echinacea flower borders of the Fletchers' sage-green craftsman ranch house in golden April sunset light, seventeen-year-old Kendra Sloane in a modest soft cardigan and blue jeans leans in affectionately beside seventeen-year-old Preston Fletcher in his chrome hospital folding manual wheelchair, wrapping both arms warmly around his shoulders as Preston hugs her tightly back and they share a sweet, loving goodbye kiss while warm foyer light glows behind the craftsman porch."
+                                }
+                            ],
+                            "image_count": 1
+                        },
+                        {
+                            "part_num": 11,
+                            "part_title": "Part 11: Caps on the Backyard Terrace",
+                            "file_path": "e001/c002/p011.md",
+                            "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-2-lab-partners-to-graduation/part-11-caps-on-the-backyard-terrace",
                             "word_count": 748,
                             "reading_minutes": 3,
                             "date": "2023-06-10",
@@ -3551,7 +3719,7 @@
                     "chap_title": "Chapter 4: Plastic Daisies and Brass Keys",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys",
                     "illustration_count": 8,
-                    "word_count": 7207,
+                    "word_count": 7201,
                     "parts": [
                         {
                             "part_num": 1,
@@ -3583,7 +3751,7 @@
                             "part_title": "Part 2: Plastic Daisies Under Fluorescent Cans",
                             "file_path": "e001/c004/p002.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-2-plastic-daisies-under-fluorescent-cans",
-                            "word_count": 2116,
+                            "word_count": 2110,
                             "reading_minutes": 9,
                             "date": "2024-02-18",
                             "start_time": "11:10",
@@ -3646,14 +3814,14 @@
                     "chap_title": "Chapter 5: Star Recall",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall",
                     "illustration_count": 5,
-                    "word_count": 3029,
+                    "word_count": 3043,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The First of the High Honors",
                             "file_path": "e001/c005/p001.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-1-the-first-of-the-high-honors",
-                            "word_count": 1582,
+                            "word_count": 1596,
                             "reading_minutes": 7,
                             "date": "2024-09-28",
                             "start_time": "15:10",
@@ -3668,7 +3836,7 @@
                                 },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-vanity-mirror-caldwell-note-discovery.jpg",
-                                    "alt": "Inside the windowless light-grey painted cinderblock basement room between the imitation-gold plastic bed and the glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston sits in his chrome folding wheelchair holding Matt Caldwell's cream staff memo card angled toward his eyes in stunned realization while the church dormitory clinic sheet and closed black clamshell flip phone rest on the lavender laminate desk beside him."
+                                    "alt": "Inside the windowless light-grey painted cinderblock basement room between the imitation-gold plastic bed and the glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston sits in his chrome folding wheelchair holding Matt Caldwell's cream staff memo card angled toward his eyes in stunned realization while a closed black clamshell flip phone rests on the lavender laminate desk beside him."
                                 }
                             ],
                             "image_count": 2
@@ -3709,14 +3877,14 @@
                     "chap_title": "Chapter 6: Two Thousand Eight Hundred Fifty Feet",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet",
                     "illustration_count": 5,
-                    "word_count": 4079,
+                    "word_count": 4102,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Rebecca to the Rescue",
                             "file_path": "e001/c006/p001.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue",
-                            "word_count": 4079,
+                            "word_count": 4102,
                             "reading_minutes": 17,
                             "date": "2024-09-28",
                             "start_time": "18:45",
@@ -3854,15 +4022,15 @@
                     "chap_title": "Chapter 8: The Subpoenaed Ledger and the Maiden Name",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name",
                     "illustration_count": 4,
-                    "word_count": 5435,
+                    "word_count": 5613,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: Seven Names Below Level B2",
                             "file_path": "e001/c008/p001.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/part-1-seven-names-below-level-b2",
-                            "word_count": 1695,
-                            "reading_minutes": 7,
+                            "word_count": 1873,
+                            "reading_minutes": 8,
                             "date": "2024-11-12",
                             "start_time": "10:30",
                             "location": "Lindqvist & Associates, P.S., Downtown Meridian City, Eldridge County, Washington",
@@ -4076,5 +4244,5 @@
             ]
         }
     ],
-    "content_revision": "69e490611f37"
+    "content_revision": "248c6df07050"
 }

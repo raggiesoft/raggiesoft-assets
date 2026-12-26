@@ -36,7 +36,7 @@
 * **Engine Room ID:** ERR-001-2015-107
 * **ISRC:** QTAHP2600052
 * **US ISRC Agency Registrant:** Michael Ragsdale (Registrant ID: 185611 • Prefix: QTAHP • dsp.operations@engineroom-records.com)
-* **Album UPC / GTIN-12:** None
+* **Album UPC / GTIN-12:** 700224184417
 * **Track Length:** 4:52
 * **Fictional Narrative Release Date:** 2015-10-16
 * **Master File Located At:** ../../vault/wav/1-07-twin-frequency-the-rhythm-section.wav
