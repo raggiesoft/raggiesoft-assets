@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Draper & Progress Blueprints",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "CompilationAlbum",
+  "albumReleaseType": "AlbumRelease",
+  "loreUrl": "https://stardust.raggiesoft.com/emancipation-box-set/disc-5-draper-progress-blueprints",
+  "genre": "80s Synth-Rock",
+  "datePublished": "2026-12-26",
+  "temporalCoverage": "2012-09-19",
+  "publisher": {
+    "@type": "Organization",
+    "name": "DistroKid"
+  },
+  "conditionsOfAccess": "Cleared for Distribution",
+  "creativeWorkStatus": "Active Release",
+  "subtitle": "Draper Road & Progress Street Early Worktapes & Rejected Songs (20th-Anniversary Emancipation Release)",
+  "description": "Released on September 19, 2012 during The Stardust Engine's Burnout Hiatus for the 20th Anniversary of Master Reclamation Day (both as a standalone album and as Disc 5 of From Plastic Sky to Emancipation), Draper & Progress Blueprints opens Holly O'Connell's complete 1979–1989 home cassette ledger—tracing seven evolutionary Draper Road and Progress Street takes of 'The Stardust Engine' straight into 1986's Sunset Strip glam-rock misfire ('The Rejected Mix'), rejected Blacksburg rock demos, both brother-and-sister upright-piano vocal duet blueprints of 'Electric Color', and the February 1989 'The Promise' reels.",
+  "linerNotes": [
+    "Every single song in The Stardust Engine's catalog begins privately in Stage 1 with Cassidy O'Connell at the scarred walnut upright piano and Ryan O'Connell on steel-string acoustic guitar—and every single home worktape across these seventeen tracks survived for one reason: from age ten on Draper Road (1979–1985) through the Progress Street NE basement years (1985–1990), youngest sister Holly O'Connell was officially in charge of recording every take of every song, setting microphone levels, pressing Record and Stop, and hand-lettering every cassette J-card.",
+    "Because 'The Stardust Engine' was the very first song Ryan and Cassidy ever created—and carried a six-year span before twin cousins Evan and Tyler Wright joined the band—Tracks 1 through 7 let listeners hear their namesake anthem grow up take by take: slow 78 BPM First Draft Take 1 after visiting Holloway's pawn shop; Take 4 sketching an early seed of Cassidy's Pride and Joy; full-speed Take 9 when parents Daniel and Sarah O'Connell came home early and stood silently in the foyer in awe; Take 10 played minutes later for all four parents once Aunt Martha and Uncle Jack Wright joined Mom and Dad in the parlor (prompting Martha and Jack to insist Evan and Tyler hear it next!); August 1985's Sibling Showcase Take 12 for the twins on the basement stairs; First Cousins Jam Take 13 twenty minutes later; and December 12, 1985's 1:15 AM electric rock breakthrough on Take 16.",
+    "Track 8 ('The Stardust Engine [The Rejected Mix]') immediately reveals what happened in late 1986 when Apex's rock desk threw the newly signed band into a West Hollywood Sunset Strip glam-rock test booth that erased Cassidy's four-second chorus chime pocket—before Tracks 9 through 17 open the rest of Holly's 1986–1989 Progress Street vault, including 'Radio Silence', the John-and-Erin duets 'Sanctuary in the Storm' and 'Not Her', Takes 1 and 2 of 'Electric Color' as a brother-and-sister upright-piano vocal duet (before Los Angeles decreed 'Cassidy only'), 1987's 'Midnight Drivers (Basement Demo)', both February 1989 reels of 'The Promise', and the Stage-1 acoustic sketch of 'Neon Hearts'."
+  ],
+  "studioArchives": [
+    {
+      "title": "Holly O'Connell's Early-Years Recording Authority (1979–1990)",
+      "icon": "fa-cassette-tape",
+      "variant": "info",
+      "content": "Nobody in the family touched the Draper Road shoebox recorder or the Progress Street four-track cassette deck unless Holly was running the session. Even the audible button click at the end of Takes 9 and 10 is ten-year-old Holly's thumb stopping the tape right before Dad placed a $10 overtime bill beside her $141.85 keyboard jar."
+    },
+    {
+      "title": "Two Parents -> Four Parents -> Twins on the Basement Stairs",
+      "icon": "fa-music",
+      "variant": "info",
+      "content": "Tracks 3 through 7 preserve the exact family chain reaction that built the band: Mom and Dad discovering Ryan and Cassidy on Take 9, all four parents listening together on Take 10 so Aunt Martha and Uncle Jack send Evan and Tyler over, Take 12 showcasing the rough-draft Pride and Joy melody for the twins, Take 13's first four-cousin jam, and Take 16's electric chime-bell chorus pocket."
+    }
+  ],
+  "loreLinks": [
+    {
+      "label": "Open Disc 5 Historical Dossier (stardust.raggiesoft.com)",
+      "url": "https://stardust.raggiesoft.com/emancipation-box-set/disc-5-draper-progress-blueprints",
+      "description": "Explore the full story behind all 17 Draper Road and Progress Street recordings."
+    },
+    {
+      "label": "Read Book 1, Chapter 2: Draper Road, Holloway's & Take 16",
+      "url": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-2-the-analog-years-the-sonic-signature-1979-1985/the-analog-years-the-sonic-signature-1979-1985",
+      "description": "Experience the 1979–1985 Draper Road and Progress Street NE chapters in The Stardust Engine novel."
+    }
+  ]
+}

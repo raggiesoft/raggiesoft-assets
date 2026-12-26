@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Sunset Boulevard Neon",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "CompilationAlbum",
+  "albumReleaseType": "AlbumRelease",
+  "loreUrl": "https://stardust.raggiesoft.com/emancipation-box-set/disc-4-sunset-boulevard-neon",
+  "genre": "80s Synth-Pop",
+  "datePublished": "2026-12-26",
+  "temporalCoverage": "2012-09-19",
+  "publisher": {
+    "@type": "Organization",
+    "name": "DistroKid"
+  },
+  "conditionsOfAccess": "Cleared for Distribution",
+  "creativeWorkStatus": "Active Release",
+  "subtitle": "Singles, Radio Edits & Extended Mixes (20th-Anniversary Emancipation Release)",
+  "description": "Released on September 19, 2012 during The Stardust Engine's Burnout Hiatus to mark the 20th Anniversary of reclaiming 100% of their major-label masters from Apex Records (both as a standalone album and as Disc 4 of From Plastic Sky to Emancipation), Sunset Boulevard Neon gathers eight 1987–1989 twelve-inch nightclub remixes, B-side tape-delay dubs, promotional FM radio edits, and the six-minute Extended Arena Mix of 'Chain Reaction'.",
+  "linerNotes": [
+    "Between August 1987 and November 1989, Apex Records' Sunset Boulevard promotion desks commissioned a steady stream of twelve-inch 45 RPM nightclub remixes and razor-spliced seven-inch radio promo reels designed to market The Stardust Engine to urban dancefloors and daytime Top-40 programmers—almost always stripping Ryan O'Connell's guitar and co-lead vocals down to keep Cassidy O'Connell framed solo out front.",
+    "Released on September 19, 2012—twenty years to the day after Band Manager and General Counsel Holly O'Connell walked out of Apex Records with signed transfer deeds handing every 12-inch dub master and promotional broadcast cart over to Engine Room Records—Sunset Boulevard Neon presents Disc 4 of From Plastic Sky to Emancipation as its own eight-track standalone album.",
+    "Opening with Los Angeles's Cassidy-only 4:20 Extended Club Mix of 'Electric Color' and the coastal nightclub expansion of 'Dancing in the Neon', the collection pairs Apex National Promotion's costly cold-open Promo Radio Edit of 'Light Up the Night' directly beside Cassidy's beloved B-side 'Neon Dub Mix', visits the Adult Contemporary Radio Edit of 'My Anchor Holds' and spring 1989's 'Neon Hearts (Extended Club Mix)', unseals junior A&R's confiscated 3:08 razor-blade chop of Ryan's protest song 'Hollow Sound', and closes on the roaring 5:59 'Chain Reaction (Extended Arena Mix)' whose two-minute stadium intro vamp became a permanent concert opener."
+  ],
+  "studioArchives": [
+    {
+      "title": "Club Mixes, Dance Mixes & Why Cassidy Loved the 'Neon Dub Mix'",
+      "icon": "fa-compact-disc",
+      "variant": "info",
+      "content": "Apex poured six figures into Track 3's beat-one Promo Radio Edit of 'Light Up the Night' convinced it would be their #1 money maker. Radio listeners shrugged—yet Cassidy genuinely loved its twelve-inch B-side 'Neon Dub Mix' (Track 4) because stripping away the plastic verses let the single word 'stars' bounce across spacious multi-tap tape delay while her 2:17 analog arpeggiator solo took center stage."
+    },
+    {
+      "title": "The Confiscated 'Hollow Sound' Splice & The 'Chain Reaction' Arena Vamp",
+      "icon": "fa-radio",
+      "variant": "warning",
+      "content": "Track 7 unseals a gray Sunset Boulevard tape box marked 'VERSE 3 EXCISED PER BIZ AFFAIRS'—proving junior A&R secretly razor-spliced out Ryan's burning-cross third verse to cut his 5:31 protest down to 3:08. Five months later, after the Midwest Fifteen broke 'Chain Reaction' on FM rock radio without label permission, Rock Promotion rushed out Track 8's 5:59 Extended Arena Mix with a massive two-minute intro vamp that the band adopted for future live concerts."
+    }
+  ],
+  "loreLinks": [
+    {
+      "label": "Open Disc 4 Historical Dossier (stardust.raggiesoft.com)",
+      "url": "https://stardust.raggiesoft.com/emancipation-box-set/disc-4-sunset-boulevard-neon",
+      "description": "Read the full track-by-track Sunset Boulevard Neon liner notes and compare all 7 discs of From Plastic Sky to Emancipation."
+    },
+    {
+      "label": "Explore the Complete 7-Disc Emancipation Box Set",
+      "url": "https://stardust.raggiesoft.com/emancipation-box-set",
+      "description": "Browse all 72 recordings across From Plastic Sky to Emancipation."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 
 # The Stardust Engine - Master Discography & Lore
-Compiled on: 12-26-2026 09:45:21 AM
+Compiled on: 12-26-2026 10:00:05 AM
 
 # Electric Color (1987)
 * **Narrative Era:** 1987
@@ -14357,6 +14357,1082 @@ First recorded in 1991 for the ill-fated *Friction* sessions and later rescued f
 [female] Fade to dawn...
 (The massive wall of shimmering analog synthesizers and fretless bass harmonics washes outward into warm, eternal morning light)
 
+# Draper & Progress Blueprints (2012) [CompilationAlbum]
+* **Narrative Era:** 2012
+* **Real-World DSP Release:** 2026-12-26
+
+## The Stardust Engine (First Draft Take 1)
+[Intro]
+*(Quiet 1979 Draper Road living-room cassette tone: fingerpicked steel-string acoustic guitar and delicate upright piano notes—no drums, no bass, no synthesizer)*
+
+[Verse 1]
+We were looking for a signal
+A light in the endless black
+A single voice in the universe
+To tell us we're on the right track
+
+[Verse 2]
+We found the fire in the wires
+We found the heart in the machine
+Building a dream from nothing
+A sound the world has never seen
+
+[Chorus]
+We are the Stardust Engine...
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine...
+Yeah, we're taking flight
+Turning our future on, shining so bright...
+
+[Upright Piano & Acoustic Guitar Interlude]
+*(Intimate high-register upright piano melody weaving slowly around soft fingerpicked acoustic guitar arpeggios—recorded before Verse 3 or the bridge existed)*
+
+[Chorus]
+We are the Stardust Engine...
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine...
+Yeah, we're taking flight
+Turning our future on, shining so bright...
+
+[Outro]
+Shining so bright...
+Shining so bright...
+*(Gentle fingerpicked acoustic guitar chord rings out quietly in the room)*
+
+## The Stardust Engine (Upright Piano Take 4)
+[Intro]
+*(Warm 1979 fingerpicked steel-string acoustic guitar sketching an early acoustic seed of the chorus turnaround motif)*
+*(Spoken)* "Take four—let's try the new third verse and the bridge on the upright."
+*(Mid-tempo strummed steel-string acoustic guitar locks in with rolling two-handed walnut upright piano chords—no drums or bass)*
+
+[Verse 1]
+We were looking for a signal
+A light in the endless black
+A single voice in the universe
+To tell us we're on the right track
+
+[Verse 2]
+We found the fire in the wires
+We found the heart in the machine
+Building a dream from nothing
+A sound the world has never seen
+
+[Chorus]
+We are the Stardust Engine
+Racing through the night
+We're burning on the fuel of a brand new light
+*(Ryan's steel-string acoustic guitar and Cassidy's upright piano sketch an early melodic seed of the chorus turnaround)*
+We are the Stardust Engine
+Yeah, we're taking flight
+Turning our future on, shining so bright
+
+[Verse 3]
+They tried to ground us, keep us small
+Tell us that we were gonna fall
+But they don't know the things we know
+They haven't seen the places we'll go
+
+[Chorus]
+We are the Stardust Engine
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine
+Yeah, we're taking flight
+Turning our future on, shining so bright
+
+[Upright Piano & Acoustic Guitar Solo]
+*(Lyrical two-handed walnut upright piano solo answered by rapid flatpicked steel-string acoustic guitar runs)*
+
+[Bridge]
+We are the cosmos
+We are the fire
+We're taking this one
+Higher and higher!
+We are the Stardust!
+*(We are the Engine!)*
+We are the Stardust Engine!
+
+[Chorus]
+We are the Stardust Engine
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine
+Yeah, we're taking flight
+Turning our future on, shining so bright
+
+[Outro]
+Shining so bright...
+Taking flight...
+Taking flight...
+*(Fingerpicked steel-string acoustic guitar motif resolves quietly in the room)*
+
+## The Stardust Engine (Acoustic Duo Take 9)
+[Intro]
+*(Driving full-speed steel-string acoustic guitar strumming with crisp wooden body-taps as bright, ringing upper-octave upright piano hammers play the opening hook)*
+
+[Verse 1]
+We were looking for a signal
+A light in the endless black
+A single voice in the universe
+To tell us we're on the right track
+
+[Verse 2]
+We found the fire in the wires
+We found the heart in the machine
+Building a dream from nothing
+A sound the world has never seen
+
+[Chorus]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+*(Bright upper-octave upright piano bell turnaround answers)*
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+*(Rapid flatpicked steel-string acoustic guitar and upper-register upright piano turnaround)*
+
+[Verse 3]
+They tried to ground us, keep us small
+Tell us that we were gonna fall
+They don't know the things we know
+They haven't seen the places we'll go!
+
+[Chorus]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+*(Upper-octave upright piano bell turnaround)*
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+[Acoustic Guitar & Upright Piano Duel]
+*(Percussive steel-string acoustic guitar trading joyful call-and-response runs with dazzling upper-register upright piano octaves)*
+
+[Bridge]
+We are the cosmos
+We are the fire
+We're taking this one
+Higher and higher!
+We are the Stardust!
+*(We are the Engine!)*
+We are the Stardust Engine!
+
+[Chorus]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+[Outro]
+Shining so bright!
+We're taking flight!
+Shining so bright!
+*(Spoken)* "Wait 'til we hear that on a real synthesizer!"
+*(Final vigorous acoustic guitar and upright piano flourish ending with a physical shoebox cassette stop-button click)*
+
+## The Stardust Engine (Acoustic Duo Take 10)
+[Intro]
+*(Spirited Blue Ridge flatpicked steel-string acoustic guitar bounce, wooden guitar-body taps, and bright upright piano octaves played for all four parents—Mom, Dad, Aunt Martha, and Uncle Jack)*
+
+[Verse 1]
+We were looking for a signal
+A light in the endless black
+A single voice in the universe
+To tell us we're on the right track
+
+[Verse 2]
+We found the fire in the wires
+We found the heart in the machine
+Building a dream from nothing
+A sound the world has never seen
+
+[Chorus]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+*(Fast Blue Ridge flatpicked steel-string acoustic guitar turnaround lick)*
+
+[Verse 3]
+They tried to ground us, keep us small
+Tell us that we were gonna fall
+But they don't know the things we know
+They haven't seen the places we'll go!
+
+[Chorus]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+[Blue Ridge Flatpicked Acoustic & Upright Piano Duel]
+*(Blistering Southwest Virginia flatpicked steel-string acoustic guitar solo answered by cascading high-register upright piano triplets)*
+
+[Bridge]
+We are the cosmos
+We are the fire
+We're taking this one
+Higher and higher!
+We are the Stardust!
+*(We are the Engine!)*
+We are the Engine!
+We are the Stardust Engine!
+
+[Chorus]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+[Outro]
+Shining so bright!
+We're taking flight!
+*(Spoken)* "Wait 'til we hear that on a real synthesizer!"
+*(Joyful fifteen-second double-time flatpicked acoustic guitar and upright piano parlor encore flourish ending with a physical shoebox cassette stop-button click)*
+
+## The Stardust Engine (Sibling Showcase Take 12)
+[Intro]
+*(Spoken)* "Alright Ev, Ty—sit tight on the steps and listen through once so you hear how Cass and I run it with the synth."
+*(Ryan's steel-string acoustic guitar locks in a rough-draft melody of the Pride and Joy hook over Cassidy's warm Vektron Z-1 analog sawtooth pads—strictly no drums and no bass)*
+
+[Verse 1]
+We were looking for a signal
+A light in the endless black
+A single voice in the universe
+To tell us we're on the right track
+
+[Verse 2]
+We found the fire in the wires
+We found the heart in the machine
+Building a dream from nothing
+A sound the world has never seen
+
+[Chorus]
+We are the Stardust Engine
+Racing through the night
+We're burning on the fuel of a brand new light
+*(Acoustic guitar rough-draft turnaround over warm sawtooth synthesizer pad)*
+We are the Stardust Engine
+Yeah, we're taking flight
+Turning our future on, shining so bright
+
+[Verse 3]
+They tried to ground us, keep us small
+Tell us that we were gonna fall
+But they don't know the things we know
+They haven't seen the places we'll go
+
+[Chorus]
+We are the Stardust Engine
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine
+Yeah, we're taking flight
+Turning our future on, shining so bright
+
+[Acoustic Guitar & Analog Sawtooth Synth Duo Solo]
+*(Expressive flatpicked steel-string acoustic guitar weaving the rough-draft Pride and Joy motif across Cassidy's warm analog synthesizer chords)*
+
+[Bridge]
+We are the cosmos
+We are the fire
+We're taking this one
+Higher and higher!
+We are the Stardust!
+*(We are the Engine!)*
+We are the Stardust Engine!
+
+[Chorus]
+We are the Stardust Engine
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine
+Yeah, we're taking flight
+Turning our future on, shining so bright
+
+[Outro]
+Shining so bright...
+Taking flight...
+Ooh... taking flight...
+*(Spoken)* "Alright cousins—plug in the bass and grab the sticks!"
+*(Warm steel-string acoustic guitar and analog synthesizer chord rings out in the basement)*
+
+## The Stardust Engine (First Cousins Jam Take 13)
+[Intro]
+*(Spoken)* "Take thirteen—ease in on the second verse, Ev, and Ty—bring the kit in on the chorus!"
+*(Strummed steel-string acoustic guitar, warm analog sawtooth synthesizer chords, and spirited live basement drums warm up in Aunt Martha's concrete basement)*
+
+[Verse 1]
+*(Drops down to closed hi-hat, wooden snare rim-click, and strummed acoustic guitar)*
+We were looking for a signal
+A light in the endless black
+A single voice in the universe
+To tell us we're on the right track
+
+[Verse 2 — Electric Bass Enters]
+*(Evan slides in on warm fingerstyle four-string electric bass underneath Ryan's acoustic guitar and Cassidy's keyboards)*
+We found the fire in the wires
+We found the heart in the machine
+Building a dream from nothing
+A sound the world has never seen!
+
+[Chorus — Full Acoustic Basement Drum Kit Kicks In]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+[Verse 3]
+They tried to ground us, keep us small
+Tell us that we were gonna fall
+But they don't know the things we know
+They haven't seen the places we'll go
+
+[Chorus]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+[Basement Acoustic Guitar, Bass & Rim-Click Jam]
+*(Syncopated flatpicked steel-string acoustic guitar, rolling melodic electric bass, and crisp snare rim-clicks)*
+
+[Bridge]
+We are the cosmos
+We are the fire
+We're taking this one
+Higher and higher!
+We are the Stardust!
+*(We are the Engine!)*
+We are the Stardust Engine!
+*(Four-cousin basement drum and handclap build)*
+
+[Chorus]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+[Outro]
+Shining so bright...
+Taking flight...
+Ooh...
+Taking flight...
+*(Loose, joyful basement drum cymbal crash and ringing acoustic guitar, bass, and synthesizer chord)*
+
+## The Stardust Engine (Progress Street Basement Take 16)
+[Intro]
+*(Spoken)* "Ty! Give me four-on-the-floor on the kick—and leave that pocket wide open for Cass!"
+*(Explosive forty-two-second tube-amp electric guitar riff, hammering Progress Street basement rock drums, and gleaming chime-bell synthesizer intro)*
+
+[Verse 1]
+We were looking for a signal
+A light in the endless black
+A single voice in the universe
+To tell us we're on the right track
+
+[Verse 2]
+We found the fire in the wires
+We found the heart in the machine
+Building a dream from nothing
+A sound the world has never seen!
+
+[Chorus]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light!
+*(Gleaming Vektron Z-1 chime-bell synthesizer response rings out across the open four-second pocket)*
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+*(Sparkling chime-bell synthesizer turnaround and soaring tube-amp guitar lead)*
+
+[Verse 3]
+They tried to ground us, keep us small
+Tell us that we were gonna fall
+But they don't know the things we know
+They haven't seen the places we'll go!
+
+[Chorus]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light!
+*(Gleaming Vektron Z-1 chime-bell synthesizer response punches through the rock mix)*
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+[Tube-Amp Electric Guitar & Chime Synthesizer Duel]
+*(Crunchy tube-amp electric guitar solo trading rapid call-and-response runs with Cassidy's gleaming chime-bell synthesizer)*
+
+[Bridge]
+We are the cosmos
+We are the fire
+We're taking this one
+Higher and higher!
+We are the Stardust!
+*(We are the Engine!)*
+We are the Stardust Engine!
+
+[Chorus]
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light!
+*(Full-volume Vektron Z-1 chime-bell synthesizer response)*
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+[Outro]
+Shining so bright!
+We're taking flight!
+Shining so bright!
+*(Spoken)* "Systems nominal, Cass!"
+*(Crushing basement tube-amp E-major power chord and final rock drum slam)*
+
+## The Stardust Engine (The Rejected Mix)
+
+### Lore
+When Apex Records first signed The Stardust Engine out of Blacksburg in late 1986, Sunset Boulevard had no idea how to package a cosmic-synth-and-rock-guitar family band—because 1986 corporate Los Angeles only understood two extreme boxes: Sunset Strip glam rock or mall synth-pop. Before Vance Sterling's pop division took over, Apex's rock desk threw the band into a West Hollywood test session with a Sunset Strip glam-rock engineer who spliced out Cassidy's four-second Pride and Joy chorus pocket as "dead air," muted Ryan's sibling vocal trade-offs, and piled on pinch-harmonic chugs, double-kick drums, and a 35-second shred marathon. Apex's executive board rejected their own rock desk's playback and swung 180 degrees to "No guitar allowed" plastic synth-pop on 1987's *Electric Color*—while the band hated the glam-rock test reel even more for erasing Cassidy's chorus response, fighting to restore their true Blacksburg call-and-response arrangement at Track 13 and later releasing this notorious LA misfire under the dry subtitle "(The Rejected Mix)" instead of naming Apex Records directly.
+
+### Lyrics
+
+(Verse 1)
+We were looking for a signal
+A light in the endless black
+A single voice in the universe
+To tell us we're on the right track
+
+(Verse 2)
+We found the fire in the wires
+We found the heart in the machine
+Building a dream from nothing
+A sound the world has never seen
+
+(Chorus)
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+(Verse 3)
+They tried to ground us, keep us small
+Tell us that we were gonna fall
+But they don't know the things we know
+They haven't seen the places we'll go
+
+(Chorus)
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+(Guitar Solo)
+(A soaring, melodic solo that trades licks with a bright synthesizer hook)
+
+(Bridge)
+We are the cosmos, we are the fire
+We're taking this one, higher and higher
+We are the Stardust!
+(We are the Engine!)
+We are the Stardust Engine!
+
+(Chorus)
+We are the Stardust Engine!
+Racing through the night
+We're burning on the fuel of a brand new light
+We are the Stardust Engine!
+Yeah, we're taking flight
+Turning our future on, shining so bright!
+
+(Outro)
+Shining so bright...
+We're taking flight...
+(fades out on an epic, sustained guitar chord)
+
+
+***
+
+## Radio Silence
+
+### Lore
+A 1986 deep cut demo that Apex Records threw out during the *Electric Color* selection process because it was deemed "too heavy on the synths and too light on the pop". It remained a fan-favorite myth among diehards who traded bootleg cassette tapes, finally getting an official release on this vault compilation.
+
+### Lyrics
+
+[Verse 1]
+Transmission sent, but no reply
+Just the static falling from the sky
+I've got the dials turned up to ten
+Waiting for the world to start again
+
+[Chorus]
+It's just radio silence
+Nothing on the airwaves tonight
+Radio silence
+Waiting for a spark to ignite
+I'm calling out into the dark
+Just trying to make a mark
+In the radio silence
+
+[Verse 2]
+The frequency is cold and dead
+Just the ringing echoing in my head
+We built this tower to the stars
+But nobody knows who we are
+
+[Chorus]
+It's just radio silence
+Nothing on the airwaves tonight
+Radio silence
+Waiting for a spark to ignite
+I'm calling out into the dark
+Just trying to make a mark
+In the radio silence
+
+[Bridge]
+(Heavy synthesizer arpeggio building up in tempo)
+Can anybody hear me?
+Can anybody see the light?
+I'm broadcasting on the edge of the night!
+
+[Guitar Solo]
+(A melodic, delayed guitar solo that cuts sharply against the synth backing)
+
+[Chorus]
+It's just radio silence
+Nothing on the airwaves tonight
+Radio silence
+Waiting for a spark to ignite
+I'm calling out into the dark
+Just trying to make a mark
+In the radio silence
+
+[Outro]
+Just static...
+Just silence...
+(Fades out with the sound of a radio dial turning through dead stations)
+
+
+***
+
+## Sanctuary in the Storm
+### Lore
+
+An epic 80s power ballad duet about finding unconditional safety and healing after surviving an abusive relationship. Features Ryan and Cassidy O'Connell on male and female lead vocals, a powerful piano intro, massive drums with gated reverb, and a soaring electric guitar solo. Written in 1986 as Part IV of The Stardust Engine's published narrative arc of fraternal twins John and Erin (and originally rejected by Apex Records before being unearthed for Lost Sounds), the song takes place after Erin rescues John from his abuser on the Commonwealth Mall sidewalk in "Before the Distance" and brings him the two blocks home to Progress Street NE—capturing John finding his safe harbor and "Sanctuary in the Storm" with his twin sister Erin.
+
+### Lyrics
+
+[Intro]
+(Dramatic piano intro with atmospheric, shimmering synthesizer pads)
+
+[Male Vocal]
+(Verse 1)
+I was lost inside a silent scream
+Living out a fractured dream
+A ship without a sail, adrift at sea
+Thought the darkness was a part of me
+I never knew the sun could even shine
+Until your hand reached out for mine
+
+[Female Vocal]
+(Verse 2)
+I saw the heart you tried to hide
+The gentle soul you kept inside
+I'll be the calm inside the gale
+A love that's true and will not fail
+I'm here to stand right by your side
+With nothing left to run or hide
+
+[Duet]
+(Chorus)
+You are my sanctuary in the storm
+A fire here to keep me safe and warm
+When the thunder rolls and the cold winds blow
+I'll never let you go
+We are a sanctuary in the storm
+
+[Male Vocal]
+(Verse 3)
+You taught my broken wings to fly
+Beneath a new and hopeful sky
+You heard the words I couldn't say
+And chased the haunted ghosts away
+
+[Female Vocal]
+(Verse 4)
+And now I see you standing tall
+Prepared to risk and give your all
+My promise is forever true
+My sanctuary is here with you
+
+[Duet]
+(Chorus)
+You are my sanctuary in the storm
+A fire here to keep me safe and warm
+When the thunder rolls and the cold winds blow
+I'll never let you go
+We are a sanctuary in the storm
+
+[Instrumental Bridge]
+(Music builds dramatically, leading into the solo)
+
+[Guitar Solo]
+(A soaring, melodic, and highly emotional electric guitar solo with long, sustained notes)
+
+[Duet]
+(Chorus)
+We are the sanctuary in the storm!
+A fire here to keep us safe and warm!
+When the thunder rolls and the cold winds blow
+We'll never let this go!
+We are a sanctuary in the storm!
+
+[Outro]
+(Ad-libbing over a fade-out with piano and synth pads)
+(Male:) My sanctuary...
+(Female:) I'll never let you go...
+(Duet:) In the storm... Safe with you...
+
+
+## Not Her
+### Lore
+
+A powerful, defiant 80s rock anthem and duet serving as the fifth and final chapter of The Stardust Engine's published narrative arc of fraternal twins John and Erin. After Erin rescued John from his abuser along the Commonwealth Mall bus line ("Before the Distance") and brought him the two blocks home to Progress Street NE ("Sanctuary in the Storm"), a slick male predator ("that easy charm, that practiced smile") corners Erin and tries to isolate her ("Brother, listen, something's wrong... Just take my hand, let's turn and run"). Because John survived his own abuser, he immediately recognizes the predator's manipulative tactics and unleashes his analytical fury—declaring "Not her. Not today. Not ever again!" and rescuing Erin just as she rescued him.
+
+### Lyrics
+
+[Verse 1]
+I see you move, I see your style
+That easy charm, that practiced smile
+You think you're clever, think you're slick
+You've got your whole routine down to a trick
+You see a quiet, gentle soul
+Another prize to make you whole
+But I've seen that look in someone's eyes before
+And I won't let you walk through that door
+
+[Chorus]
+I know your game, I know your kind
+The little traps you leave behind
+You think she's weak, a fragile prey
+But you're not taking her away
+I've walked through fire, I've paid the cost
+And I won't let another light be lost
+Not her. Not today.
+
+[Bridge, Female Singer]
+Brother, listen, something's wrong
+We've been here for far too long
+His eyes are cold, his words are cheap
+A poisoned promise he can't keep
+Just take my hand, let's turn and run
+Before his wicked game is won
+
+[Chorus]
+I know your game, I know your kind
+The little traps you leave behind
+You think she's weak, a fragile prey
+But you're not taking her away
+I've walked through fire, I've paid the cost
+And I won't let another light be lost
+Not her. Not today.
+
+[Outro]
+Not her!
+Not today!
+Not ever again!
+
+
+## Electric Color (Upright Piano Blueprint Take 1)
+[Intro]
+*(Delicate walnut upright piano melody entwining with fingerpicked steel-string acoustic guitar in Aunt Martha's quiet Progress Street basement—taped onto cassette by Holly)*
+
+[Verse 1]
+Woke up this morning, the world was gray
+Didn't know the colors had all faded away
+Been living in a room with the curtains drawn tight
+Then you flipped a switch and turned on the light, ooh
+
+[Chorus]
+I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you
+
+[Upright Piano & Fingerpicked Acoustic Interlude]
+*(Cascading upright piano arpeggios, fingerpicked steel-string acoustic guitar, and gentle wooden guitar-body taps)*
+
+[Verse 2]
+The city sounds were just a buzz in my ear
+A static station I could never quite hear
+But now the noise is turning into a song
+And I finally feel like I belong
+
+[Chorus]
+I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you
+
+[Bridge]
+The beat is getting stronger
+I can't hide it any longer
+My heart is playing catch-up
+To the music turning way up!
+
+[Chorus]
+I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you
+
+[Outro]
+Electric color...
+Bright and new...
+Mmm...
+Bright and new...
+*(Soft final upright piano and acoustic guitar chord decays quietly)*
+
+## Electric Color (Upright Piano Blueprint Take 2)
+[Intro]
+*(Luminous walnut upright piano melody and fingerpicked steel-string acoustic guitar in Aunt Martha's quiet Progress Street basement—taped onto cassette by Holly)*
+
+[Verse 1]
+Woke up this morning, the world was gray
+Didn't know the colors had all faded away
+Been living in a room with the curtains drawn tight
+Then you flipped a switch and turned on the light, ooh
+
+[Chorus]
+I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you
+
+[Fingerpicked Acoustic & Upright Piano Interlude]
+*(Expressive fingerpicked steel-string acoustic guitar weaving around warm upright piano chords)*
+
+[Verse 2]
+The city sounds were just a buzz in my ear
+A static station I could never quite hear
+But now the noise is turning into a song
+And I finally feel like I belong
+
+[Chorus]
+I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you
+
+[Bridge]
+The beat is getting stronger
+I can't hide it any longer
+My heart is playing catch-up
+To the music turning way up!
+
+[Upright Piano & Acoustic Guitar Duet Solo]
+*(Sixteen-second cascading walnut upright piano and fingerpicked steel-string acoustic guitar duet solo)*
+
+[Chorus]
+Ooh-ooh, I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you
+
+[Outro]
+Electric color...
+Bright and new...
+Mmm...
+*(Quiet fingerpicked steel-string acoustic guitar and upright piano coda rings out softly)*
+
+## Midnight Drivers (Basement Demo)
+
+### Lore
+This is an early, raw basement recording of what would eventually become the title track of their 2001 retro-engineered album. Recorded in 1987 before the track was polished in the studio (which Apex Records ultimately deemed too dark and shelved), this gritty demo captures the isolating, moody energy the band originally envisioned before the label interference.
+
+### Lyrics
+
+[Intro]
+*(Instrumental - A deep, pulsing synthesizer bassline cuts through the silence, anchored by a sparse, echoing drum machine that mimics the hypnotic rhythm of windshield wipers.)*
+
+[Verse 1]
+Headlights cut across the rain
+Wipers keep the beat on the window pane
+Static on the radio, fading in and out
+We're just shadows in the dashboard lights
+
+[Chorus]
+Driving in the dark, running on neon fumes
+Leaving all the ghosts in their empty rooms
+This city's just a map of glowing, faded lines
+But I'm safe right here, between your eyes and mine
+Midnight drivers, in the fading light
+
+[Verse 2]
+The skyline's a promise, cold and blue
+I don't know this road, but I'm with you
+The analog display is a steady green glow
+Got no destination, just a place to go
+
+[Chorus]
+Driving in the dark, running on neon fumes
+Leaving all the ghosts in their empty rooms
+This city's just a map of glowing, faded lines
+But I'm safe right here, between your eyes and mine
+Midnight drivers, in the fading light
+
+[Bridge]
+*(The beat drops out, leaving only an ethereal, sweeping synth pad. The vocals become intimate and quiet.)*
+Don't have to talk
+Don't have to say a thing
+The engine hums a rhythm
+The future's what we bring
+
+[Synth Solo]
+*(Instrumental - Cassidy delivers a moody, atmospheric synthesizer solo that weaves through the heavy reverb of the drum track.)*
+
+[Chorus]
+Driving in the dark, running on neon fumes
+Leaving all the ghosts in their empty rooms
+This city's just a map of glowing, faded lines
+But I'm safe right here, between your eyes and mine
+Midnight drivers, in the fading light
+
+[Outro]
+*(Instrumental fade-out with a heavy, distinct echo on the snare drum, trailing off into the dark)*
+
+
+***
+
+## The Promise (Corporate Demo)
+### Lore
+The exact sound Apex Records wanted in February 1989: safe, sterile, and calibrated for a Sunday televangelist broadcast. Hearing rumors of pop megastar Cydele's upcoming gospel-pop project *"Worship,"* Apex tried to cash in fast—assigning *"The Promise"* to The Stardust Engine solely because every other act on Apex's roster was already in the middle of a project, even though the five Blacksburg cousins aren't religious at all and never wanted to make a gospel-pop song in the first place. On this *Corporate Demo*, the family reluctantly toes the line down to Ryan's tiny, painfully restrained clean guitar solo. Apex felt completely vindicated on March 2, 1989 when Cydele's wholesome Cobalt Cola television commercial (*"Count Your Blessings"*) aired—then slammed on the brakes in panic the very next day when Cydele's actual *"Worship"* broadcast clip dropped with burning crosses on national music television. Relieved to have the song scrapped, the band had to build *Neon Hearts* from scratch in six rushed weeks to meet the release deadline, later including both vault demos strictly for completeness on Holly O'Connell's 1999 10th-Anniversary Engine Room Records reissue.
+
+### Lyrics
+
+(Verse 1)
+I was walking in the dark
+I was looking for a sign
+I heard a whisper, a distant sound
+Calling me to higher ground
+
+(Pre-Chorus)
+I felt a hand reach out for me
+And suddenly, I could see
+The world was bright and new
+
+(Chorus)
+I can feel The Promise! (Oh-oh-oh)
+Shining down on me
+I can hear The Call! (Oh-oh-oh)
+It's setting me free
+It's a beautiful light for the whole world to see
+I can feel The Promise, inside of me!
+
+(Verse 2)
+No more shadows, no more doubt
+I know what my life's about
+I'm rising up, I'm strong and new
+It's all because I'm following through
+
+(Pre-Chorus)
+I felt a hand reach out for me
+And suddenly, I could see
+The world was bright and new
+
+(Chorus)
+I can feel The Promise! (Oh-oh-oh)
+Shining down on me
+I can hear The Call! (Oh-oh-oh)
+It's setting me free
+It's a beautiful light for the whole world to see
+I can feel The Promise, inside of me!
+
+(Bridge)
+(Music swells)
+Lift your hands up to the sky!
+Let the feeling take you high!
+Just let the feeling take you high!
+
+(Guitar Solo)
+(A small, restrained, and clean guitar solo that feels like it belongs in a televangelist church broadcast)
+
+(Chorus)
+I can feel The Promise! (Oh-oh-oh)
+Shining down on me
+I can hear The Call! (Oh-oh-oh)
+It's setting me free
+It's a beautiful light for the whole world to see
+I can feel The Promise, inside of me!
+
+(Outro)
+Feel The Promise! (Oh-oh-oh)
+Hear The Call!
+(The Promise... inside of me)
+(fades out)
+## The Promise (Sabotage Demo)
+### Lore
+Ryan's protest take caught on two-inch tape. Forced into a manufactured gospel-pop single solely because no other artist on Apex's whiteboard had an open schedule—despite The Stardust Engine not being religious at all and wanting nothing to do with *"The Promise"*—Ryan played the label's game right up until the bridge. Growing up in Virginia during the 1980s televangelist anti-rock moral panic, Ryan knew every rule of what TV preachers condemned as *"the Devil's music"* (distorted high-gain guitars and flattened-fifth *diabolus in musica* blues tritones)—a superstition his engineer's brain found hilariously silly, since it was literally just waveforms created by a vibrating piece of metal over magnetic pickup coils alongside Cassidy's analog synths, Evan's bass, and Tyler's drums. Knowing those exact clipped waveforms would horrify TV-ministry censors and A&R suits alike, Ryan stomped on his overdrive at the bridge and unleashed a longer, blistering "evil rock & roll" guitar solo straight through Apex's squeaky-clean religious hit. Less than twenty-four hours after Cobalt Cola's *"Count Your Blessings"* commercial briefly made Apex gloat, Cydele's burning-cross *"Worship"* clip exploded on national music television and terrified executives slammed on the brakes—before the band included both unreleased takes strictly for completeness on the 1999 10th-Anniversary Engine Room Records reissue of *Neon Hearts*.
+
+### Lyrics
+
+(Verse 1)
+I was walking in the dark
+I was looking for a sign
+I heard a whisper, a distant sound
+Calling me to higher ground
+
+(Pre-Chorus)
+I felt a hand reach out for me
+And suddenly, I could see
+The world was bright and new
+
+(Chorus)
+I can feel The Promise! (Oh-oh-oh)
+Shining down on me
+I can hear The Call! (Oh-oh-oh)
+It's setting me free
+It's a beautiful light for the whole world to see
+I can feel The Promise, inside of me!
+
+(Verse 2)
+No more shadows, no more doubt
+I know what my life's about
+I'm rising up, I'm strong and new
+It's all because I'm following through
+
+(Pre-Chorus)
+I felt a hand reach out for me
+And suddenly, I could see
+The world was bright and new
+
+(Chorus)
+I can feel The Promise! (Oh-oh-oh)
+Shining down on me
+I can hear The Call! (Oh-oh-oh)
+It's setting me free
+It's a beautiful light for the whole world to see
+I can feel The Promise, inside of me!
+
+(Bridge)
+(Music swells)
+Lift your hands up to the sky!
+Let the feeling take you high!
+Just let the feeling take you high!
+
+(Guitar Solo)
+(A blistering, face-melting, unholy rock guitar solo that completely shatters the sterile gospel atmosphere)
+
+(Chorus)
+I can feel The Promise! (Oh-oh-oh)
+Shining down on me
+I can hear The Call! (Oh-oh-oh)
+It's setting me free
+It's a beautiful light for the whole world to see
+I can feel The Promise, inside of me!
+
+(Outro)
+Feel The Promise! (Oh-oh-oh)
+Hear The Call!
+(The Promise... inside of me)
+(track cuts out abruptly)
+## Neon Hearts (Acoustic Sketch)
+### Lore
+This is the raw, acoustic sketch of what would become their heavily manufactured 1989 hit, "Neon Hearts." Without the glossy, heavy studio synths imposed by Apex Records, this early draft reveals the song to be a surprisingly tender, intimate ballad rather than a club-ready pop anthem.
+
+### Lyrics
+
+[Verse 1]
+The city's humming, the lights are low
+I'm waiting for you, I'm ready to go
+The rain is tapping on the glass
+I knew this feeling was built to last
+
+[Pre-Chorus]
+I hear your footsteps in the hall
+I'm not afraid to fall
+This is the only thing I know is true
+
+[Chorus]
+You've got my neon heart
+Shining for you in the dark
+A love so bright, it's off the charts
+You've got my neon heart
+It's an electric-colored feeling
+And it all starts with you
+
+[Verse 2]
+We're walking fast on the wet concrete
+The rhythm matches when our eyes meet
+Don't need a promise, don't need a vow
+My only moment is right here, right now
+
+[Pre-Chorus]
+I hear your footsteps in the hall
+I'm not afraid to fall
+This is the only thing I know is true
+
+[Chorus]
+You've got my neon heart
+Shining for you in the dark
+A love so bright, it's off the charts
+You've got my neon heart
+It's an electric-colored feeling
+And it all starts with you
+
+[Bridge]
+(A soft, melodic acoustic guitar solo)
+Let the city sleep, we're wide awake
+A chance that we're both gonna take!
+
+[Chorus]
+You've got my neon heart
+Shining for you in the dark
+A love so bright, it's off the charts
+You've got my neon heart
+It's an electric-colored feeling
+And it all starts with you
+
+[Outro]
+My neon heart... (Shining for you)
+My neon heart...
+(fades out on a gentle acoustic strum)
+
 # Electric Color (Deluxe Edition) (2012)
 * **Narrative Era:** 2012
 * **Real-World DSP Release:** 2026-12-25
@@ -21989,6 +23065,997 @@ And it all starts with you
 My neon heart... (Shining for you)
 My neon heart...
 (fades out on a gentle acoustic strum)
+
+## Empty Arenas (Early Demo)
+### Lore
+Recorded in late 1990 shortly after Ryan's life-altering bus accident, this solemn, stripped-down acoustic demo (`Empty Arenas (Early Demo)`) reflects the band's raw fear that they would never be able to play live again. Deemed too bleak for the *Friction* sessions, the tape remained locked in the vault until *Lost Sounds* (2007)—though fourteen years after cutting this sketch, the band resurrected the song during the 2004 *Progress Street* sessions and transformed it into a thunderous, full-band 1980s Album-Oriented Rock (AOR) stadium anthem with polished lyrics and a full drum kit.
+
+### Lyrics
+
+[Verse 1]
+The spotlight's dead, the cables coiled
+The magic trick has been completely spoiled
+Just an echo bouncing off the concrete floor
+No one's knocking at the backstage door
+
+[Chorus]
+Empty arenas, where the echoes go to die
+Empty arenas, beneath a painted sky
+We used to set this room on fire
+Now we're just preaching to the wire
+In these empty arenas
+
+[Verse 2]
+The ticket stubs are swept away
+Just ghosts remembering yesterday
+I look out at the velvet seats
+And listen to my own heartbeat
+
+[Chorus]
+Empty arenas, where the echoes go to die
+Empty arenas, beneath a painted sky
+We used to set this room on fire
+Now we're just preaching to the wire
+In these empty arenas
+
+[Bridge]
+(A slow, mournful acoustic guitar progression)
+Will the lights ever come back on?
+Or is the final encore already gone?
+If I scream into the vast unknown
+Will I realize I'm all alone?
+
+[Guitar Solo]
+(A slow, bluesy, emotionally charged acoustic solo)
+
+[Chorus]
+Empty arenas, where the echoes go to die
+Empty arenas, beneath a painted sky
+We used to set this room on fire
+Now we're just preaching to the wire
+In these empty arenas
+
+[Outro]
+Just preaching to the wire...
+Empty...
+(Fades out with the ambient reverb of a large, empty hall)
+
+## Empty Arenas
+### Lore
+Originally tracked as a stripped-down, heartbroken acoustic sketch in late 1990 right after The Crash (*"Empty Arenas (Early Demo)"*, later released on 2007's *Lost Sounds*), the band resurrected the song in 2004 for *Progress Street* and transformed it into a massive, full-band 1980s Album-Oriented Rock (AOR) stadium anthem. Driven by Tyler's thunderous gated-reverb acoustic drum kit, Evan's locked-in bass, Cassidy's 1984 analog synth swells and backing harmonies, and Ryan's crying overdriven electric guitar, the polished 2004 lyrics reframe the empty arena: what began in 1990 as a young man's terror that the lights had gone out forever becomes a triumphant post-encore reflection after filling stadiums across North America, bridging the high-speed exhaustion of *"Running on Redline"* directly into the farewell of *"Last Bus Home (Lights Out on Progress Street)"*.
+
+### Lyrics
+
+[Intro]
+(Shimmering 1980s analog synthesizer pad and echoing arpeggiated electric guitar)
+(A massive, thunderous gated-reverb acoustic drum fill by Tyler kicks in with driving eighth-note bass and overdriven rhythm guitars!)
+
+[Verse 1]
+(Ryan - clear, powerful high-tenor rock vocal over driving drums and palm-muted electric guitar)
+The spotlight's cooling, the cables coiled
+Fourteen years since the dream was nearly spoiled
+Just an echo bouncing off the concrete floor
+Road cases rolling through the backstage door
+I remember nineteen-ninety in the dark alone
+Wondering if this stage would ever be my home
+
+[Pre-Chorus]
+(Cassidy joins on soaring harmony; analog synth brass and crashing cymbals build tension)
+Twenty thousand voices ringing in my ears
+Washing out the static of the wasted years!
+
+[Chorus]
+(Full-throttle 1980s AOR stadium rock chorus, heavy gated-reverb drum kit, roaring power chords, Ryan & Cassidy harmonies)
+Empty arenas, where the echoes used to die!
+Empty arenas, underneath a painted sky!
+We came back together and we set this room on fire
+Climbed out of the ashes and we rose above the wire!
+Now the house lights hum across the floor
+In these empty arenas... we're not afraid anymore!
+
+[Verse 2]
+(Full acoustic drum groove and melodic bassline lock in with bright 80s synth stabs)
+The ticket stubs and confetti swept away
+Ghosts of ninety-eight and ghosts of yesterday
+I roll up to the edge and look at velvet seats
+Listening to the rhythm of five family heartbeats
+My sister at the keys and my cousins on the beat
+One last look around before the tour's complete!
+
+[Pre-Chorus]
+(Guitars and synthesizers swell with pounding snare rolls)
+Twenty thousand voices ringing in my ears
+Washing out the static of the wasted years!
+
+[Chorus]
+(Massive stadium rock chorus)
+Empty arenas, where the echoes used to die!
+Empty arenas, underneath a painted sky!
+We came back together and we set this room on fire
+Climbed out of the ashes and we rose above the wire!
+Now the house lights hum across the floor
+In these empty arenas... we're not afraid anymore!
+
+[Bridge]
+(Half-time heavy AOR power groove; emotional electric guitar chords and warm synth strings)
+(Ryan)
+Back then I asked: will the lights ever come back on?
+Or is the final encore already dead and gone?
+(Cassidy & Ryan Duet - building to a roar)
+If I scream into the rafters of the vast unknown
+I hear my family singing back—I was never all alone!
+(Massive acoustic drum fill across all toms!)
+
+[Guitar Solo]
+(Blistering, emotional 1980s AOR electric guitar solo—soaring sustained bends, melodic dual-guitar harmonies, backed by pounding gated-reverb drums, driving bass, and lush analog synthesizer chords)
+
+[Chorus]
+(Key lift / Maximum stadium rock intensity, full drum kit crashing)
+Empty arenas, where the echoes used to die!
+Empty arenas, underneath a painted sky!
+We came back together and we set this room on fire
+Climbed out of the ashes and we rose above the wire!
+Now the house lights hum across the floor
+In these empty arenas... we're not afraid anymore!
+
+[Outro]
+(Driving AOR guitar riff trades off with soaring vocals and big drum fills)
+We set this room on fire!
+Not preaching to the wire!
+Let the rafters ring inside these empty arenas!
+(Final crashing electric guitar chord, booming drum kit crescendo, and warm analog synth sustain fading into the quiet arena floor)
+
+
+## Atmosphere (Warehouse Demo)
+### Lore
+The "Lost Gem" from the canceled 1992 *Friction* sessions. When newly assigned Apex executive Julian Vance came up with the album title *Friction* (secretly chasing Sunset Boulevard rumors that pop star Cydele was working on an explicit project called *Sanctuary*—rumors the band knew nothing about), the band thought the studio was finally going to let them explore their love of the cosmos. Writing about the literal thermal friction of an orbital space shuttle re-entering Earth's atmosphere ("Here comes the friction / Feel the fire"), The Stardust Engine had no idea the label planned to promote sexual friction until "Shot 12"—where Vance, unaware Ryan and Cassidy were siblings, destroyed the contract. This is the original 1992 demo, released here for the first time.
+
+### Lyrics
+
+(Verse 1)
+Black velvet, a million lights
+Floating silent through the endless night
+The world below, a sleeping blue
+I'm holding my breath, I'm thinking of you
+
+(Verse 2)
+The signal's given, the turn is made
+The point of no return, the price is paid
+The fragile hull begins to shake
+A promise that we're bound to make
+
+(Chorus)
+Here comes the friction, feel the fire
+Burning up with our desire
+A sheet of flame, a crimson glow
+The only way we know to go
+We're coming home, we're breaking through
+This atmosphere... with you
+
+(Verse 3)
+The pressure builds, the gauges scream
+This is the violence of the dream
+A single tear in the metal skin
+Is all it takes to let the outside in
+
+(Chorus)
+Here comes the friction, feel the fire
+Burning up with our desire
+A sheet of flame, a crimson glow
+The only way we know to go
+We're coming home, we're breaking through
+This atmosphere... with you
+
+(Bridge)
+We're losing control, the edges blur
+A terror and a beauty...
+Burning up!
+
+(Guitar Solo)
+
+(Chorus)
+Here comes the friction, feel the fire
+Burning up with our desire
+A sheet of flame, a crimson glow
+The only way we know to go
+We're coming home, we're breaking through
+This atmosphere... with you
+
+(Outro)
+Burning up...
+Friction...
+Coming home...
+(fades)
+## The Contract
+
+### Lore
+The legendary 1992 punk-rock vent track. Recorded entirely in secret during their bitter legal dispute with Apex Records, the band absolutely shreds their former label for their suffocating creative control. The sheer anger in Ryan's guitar work makes this a standout deep cut. It was never intended for public release, serving strictly as a therapeutic middle finger to the studio executives.
+
+### Lyrics
+
+[Intro]
+(Fast, aggressive, distorted punk-rock power chords)
+
+[Verse 1]
+Sign on the dotted line, sell your soul for a dime
+Smile for the camera, pretend that you're doing fine
+They dress you up, they pull the strings
+They clip your feathers and they sell your wings!
+
+[Chorus]
+Tear up the contract!
+Burn it to the ground!
+We're taking back the music!
+We're taking back the sound!
+You can keep the money, you can keep the fame
+But you're never gonna own our name!
+Tear up the contract!
+
+[Verse 2]
+Read the fine print, the devil's in the ink
+They tell you what to wear, they tell you what to think
+A manufactured dream on an assembly line
+Well you can take your plastic crown, the kingdom is mine!
+
+[Chorus]
+Tear up the contract!
+Burn it to the ground!
+We're taking back the music!
+We're taking back the sound!
+You can keep the money, you can keep the fame
+But you're never gonna own our name!
+Tear up the contract!
+
+[Bridge]
+(Driving, angry bassline with feedback swells)
+We are not your property!
+We are not your toys!
+We're bringing back the static!
+We're bringing back the noise!
+(Scream) NOISE!
+
+[Guitar Solo]
+(A frantic, blistering punk guitar solo, heavily distorted and fast)
+
+[Chorus]
+Tear up the contract!
+Burn it to the ground!
+We're taking back the music!
+We're taking back the sound!
+You can keep the money, you can keep the fame
+But you're never gonna own our name!
+Tear up the contract!
+
+[Outro]
+Tear it up!
+Burn it down!
+We are out of here!
+(Song ends abruptly on a final, crashing chord and the sound of paper ripping)
+
+
+***
+
+# Sunset Boulevard Neon (2012) [CompilationAlbum]
+* **Narrative Era:** 2012
+* **Real-World DSP Release:** 2026-12-26
+
+## Electric Color (Extended Club Mix)
+[Extended 12-Inch Percussion & Sequencer Intro]
+*(Thirty-two bars of driving 1987 drum-machine kick, gated handclaps, pulsing octave synth bass, and sampled club vocal echoes)*
+It's all because of you!
+
+[Verse 1]
+Woke up this morning, the world was gray
+Didn't know the colors had all faded away
+Been living in a room with the curtains drawn tight
+Then you flipped a switch and turned on the light
+
+[Chorus]
+Oh, I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you!
+
+[Club Percussion Breakdown]
+*(Electronic percussion and echoing vocal phrasing isolate over the four-on-the-floor pulse)*
+
+[Verse 2]
+The city sounds were just a buzz in my ear
+A static station I could never quite hear
+But now the noise is turning into a song
+And I finally feel like I belong!
+
+[Chorus]
+Oh, I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you!
+
+[Extended Dancefloor Synth Breakdown]
+*(Sequenced arpeggiators and syncopated synth-brass stabs ride the dancefloor beat)*
+
+[Bridge]
+The beat is getting stronger
+I can't hide it any longer
+My heart is playing catch-up
+To the music turning way up!
+
+[Chorus]
+Oh, I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you!
+
+[Extended DJ Mix Outro]
+Electric color!
+Feeling so new!
+It's all because of you!
+*(Sixteen-bar drum machine and sequenced synth-bass DJ mix-out ending on a crisp gated snare hit)*
+
+## Dancing in the Neon (Extended Dance Mix)
+[Extended Neon Club Intro]
+*(Pulsing 1987 freestyle synth bassline, crisp electronic hi-hats, and echoing vocal hooks build over a dancefloor beat)*
+Dancing in the neon...
+Dancing in the neon... tonight
+
+[Verse 1]
+The city's quiet, the sun is down
+We're in the glow of the other side of town
+The beat is calling from a place I know
+Just follow the sound, and let it go!
+
+[Chorus]
+We're dancing in the neon (Oh-oh, oh-oh)
+We're moving 'til the night is gone (Oh-oh, oh-oh)
+Forget about tomorrow
+We're shining like a light
+Dancing in the neon tonight!
+Dancing in the neon tonight
+
+[Instrumental Dub Break]
+*(Stripped-down drum machine and bouncing synth-bass groove with bright keyboard flourishes)*
+
+[Verse 2]
+The rhythm's heavy, a flashing bright
+Reflected colors in your eyes
+I don't care what the real world wants
+This moment's all that I could ever want
+
+[Chorus]
+We're dancing in the neon (Oh-oh, oh-oh)
+We're moving 'til the night is gone (Oh-oh, oh-oh)
+Forget about tomorrow
+We're shining like a light
+Dancing in the neon tonight!
+
+[Extended Midnight Club Bridge & Keyboard Solo]
+Don't stop, don't stop the feeling
+This music's got me reeling
+Don't stop, don't stop the beat!
+Don't stop! (Don't stop!)
+*(Dazzling 1987 polyphonic synthesizer solo over driving electronic percussion and octave bass)*
+
+[Chorus]
+We're dancing in the neon (Oh-oh, oh-oh)
+We're moving 'til the night is gone (Oh-oh, oh-oh)
+Forget about tomorrow
+We're shining like a light
+Dancing in the neon tonight!
+
+[Extended Club Outro]
+Dancing in the neon (Oh-oh, oh-oh)
+'Til the night is gone...
+Don't stop the beat!
+*(Clean percussive 12-inch dance mix-out)*
+
+## Light Up the Night (Promo Radio Edit)
+[Cold-Open FM Radio Hook Intro]
+*(Punchy 1987 synth-brass fanfare hits straight on beat one)*
+We're gonna light up the night! (Oh-oh, oh-oh!)
+
+[Verse 1]
+I was walking in the shadows
+I was living in the gray
+Waiting for a signal
+To help me find my way
+
+[Pre-Chorus]
+I can feel a new connection
+Like a spark inside the dark
+You're my one true direction
+You're the fire, you're the spark!
+
+[Chorus]
+We're gonna light up the night! (Oh-oh, oh-oh!)
+Chasing the stars 'til the morning light
+We're gonna make it all right (Oh-oh, oh-oh!)
+Turning our color on, shining so bright
+We're gonna light up the night!
+
+[Verse 2]
+This city sleeps, but we're awake
+A promise that we'll never break
+The future's ours, I see the sign
+Just put your hand in mine
+
+[Pre-Chorus]
+I can feel a new connection
+Like a spark inside the dark
+You're my one true direction
+You're the fire, you're the spark!
+
+[Chorus]
+We're gonna light up the night! (Oh-oh, oh-oh!)
+Chasing the stars 'til the morning light
+We're gonna make it all right (Oh-oh, oh-oh!)
+Turning our color on, shining so bright
+We're gonna light up the night!
+
+[Tight 8-Bar Hit-Single Bridge]
+No more shadows, no more gray!
+No more shadows, no more gray!
+No more shadows, no more gray!
+
+[Chorus]
+We're gonna light up the night! (Oh-oh, oh-oh!)
+Chasing the stars 'til the morning light
+We're gonna make it all right (Oh-oh, oh-oh!)
+Turning our color on, shining so bright
+We're gonna light up the night!
+
+[Cold FM Radio Ending]
+Light up the night! (Oh-oh, oh-oh!)
+Light up the night!
+We're gonna light up the night!
+*(Crisp cold final synth-brass and gated-snare hit)*
+
+## Light Up the Night (Neon Dub Mix)
+[Intro: Isolated Drum Machine & Tape Delay]
+*(Crisp 1987 electronic drum beat, pulsing analog synth bass, and shimmering bell arpeggiators echo across stereo tape delay)*
+
+[Dub Vocal Hook]
+Light up the night...
+Turning our color on...
+Shining so bright!
+
+[Extended Instrumental Dub Groove]
+*(Spacious four-on-the-floor dub bassline and gated snare echoes)*
+
+[Chorus Echo Hook]
+We're gonna light up the night (Oh-oh, oh-oh)
+Chasing the stars...
+'Til the morning light!
+We're gonna light up the night
+
+[Analog Synthesizer Solo & Atmospheric Break]
+*(Hypnotic late-1980s analog synthesizer lead floats over the deep dancefloor pulse before drums drop out to an ethereal synth suspension)*
+
+[Climax Dub Hook]
+We're gonna light up the night (Oh-oh, oh-oh)
+Chasing the stars...
+'Til the morning light!
+
+[Outro: Percussion & Arpeggio Fade]
+*(Sequenced synth arpeggio and gated electronic percussion echo cleanly into silence)*
+
+## My Anchor Holds (Radio Edit)
+[Short Electric Piano Radio Intro]
+*(Warm, shimmering 1987 digital electric piano chords and lush synth strings open directly into the vocal)*
+
+[Verse 1]
+The lights are bright, but the room is cold
+Another story that's bought and sold
+I'm trying to find a reason why
+Beneath this plastic, empty sky
+
+[Chorus]
+But when the world is spinning out of my control
+You're the one true thing that I can hold
+Through the static and the driving rain
+You're the one who keeps me sane
+You are the shelter, you are the truth
+My anchor in this crazy youth
+
+[Verse 2]
+They pull us under, they push us high
+They build us up just to watch us die
+It's hard to know who you can trust
+When all the promises turn to dust
+
+[Chorus]
+But when the world is spinning out of my control
+You're the one true thing that I can hold
+Through the static and the driving rain
+You're the one who keeps me sane
+You are the shelter, you are the truth
+My anchor in this crazy youth
+
+[Bridge]
+So let them talk, let them stare
+As long as you are standing there
+I'm not afraid of what's to come
+I know where I belong...
+
+[Chorus]
+'Cause when the world is spinning out of my control
+You're the one true thing that I can hold
+Through the static and the driving rain
+You're the one who keeps me sane
+You are the shelter, you are the truth
+My anchor in this crazy youth
+
+[Outro]
+My anchor holds...
+*(Crystalline digital electric piano arpeggio resolution)*
+
+## Neon Hearts (Extended Club Mix)
+[Extended 12-Inch Club Intro]
+*(Thirty-two bars of 1989 sixteenth-note sequenced synth bass, crisp club percussion, shimmering bell arpeggios, and brassy synthesizer leads)*
+My neon heart...
+
+[Verse 1]
+The city's humming, the lights are low
+I'm waiting for you, I'm ready to go
+The rain is tapping on the glass
+I knew this feeling was built to last
+
+[Pre-Chorus]
+I hear your footsteps in the hall
+I'm not afraid to fall
+This is the only thing I know is true
+
+[Chorus]
+You've got my neon heart
+Shining for you in the dark
+A love so bright, it's off the charts
+You've got my neon heart
+It's an electric-colored feeling
+And it all starts with you!
+
+[Dancefloor Percussion & Synth-Brass Breakdown]
+*(Electronic club drums, vocal chops, and sequenced synth-brass chord stabs ride the four-on-the-floor pulse)*
+
+[Verse 2]
+We're walking fast on the wet concrete
+The rhythm matches when our eyes meet
+Don't need a promise, don't need a vow
+My only moment is right here, right now
+
+[Pre-Chorus]
+I hear your footsteps in the hall
+I'm not afraid to fall
+This is the only thing I know is true
+
+[Chorus]
+You've got my neon heart
+Shining for you in the dark
+A love so bright, it's off the charts
+You've got my neon heart
+It's an electric-colored feeling
+And it all starts with you!
+
+[Extended Synthesizer Solo & Bridge]
+*(Extended 1989 analog-and-digital polyphonic synthesizer solo soaring over the driving club rhythm)*
+Let the city sleep, we're wide awake
+A chance that we're both gonna take!
+
+[Chorus]
+You've got my neon heart
+Shining for you in the dark
+A love so bright, it's off the charts
+You've got my neon heart
+It's an electric-colored feeling
+And it all starts with you!
+
+[Extended DJ Club Mix Outro]
+My neon heart... (Shining for you)
+My neon heart...
+*(Sixteen-bar electronic drum and sixteenth-note synth-bass DJ club mix-out)*
+
+## Hollow Sound (Promo Radio Edit)
+[Tight 1989 Synth Hook Radio Intro]
+*(Brisk 1989 sequenced keyboard hook and compressed gated drum beat trimming the album's forty-five-second atmospheric intro)*
+
+[Verse 1]
+The red light's on, the tape is rolling
+They're telling me what words to say
+I'm trying to find the man I was
+But he gets farther every day
+
+[Verse 2]
+They want the polish *(They want the polish)*
+They want the gleam *(They want the gleam)*
+The "safer" version of the dream
+But all I hear *(But all I hear)*
+Is a thin machine *(A thin machine)*
+Another part of their big scene
+
+[Chorus]
+It's just a hollow sound *(A hollow sound...)*
+My voice is in the mix
+But the words are not my own
+It's just a hollow sound *(Oh-oh-oh...)*
+Another plastic fix
+I'm singing all alone
+
+[Spliced Bridge & Short 8-Bar Keyboard Solo]
+*(Apex junior A&R razor-splice bypasses Verse 3 completely)*
+It's just a hollow sound... *(Oh-oh-oh-oh...)*
+A hollow sound... *(Oh-oh-oh-oh...)*
+*(Clean, bright eight-bar 1989 studio keyboard solo)*
+
+[Chorus]
+It's just a hollow sound *(A hollow sound...)*
+My voice is in the mix
+But the words are not my own
+It's just a hollow sound *(Oh-oh-oh...)*
+Another plastic fix
+I'm singing all alone
+
+[Quick Radio Fade Outro]
+A hollow sound...
+*(Crisp early Top-40 radio fade)*
+
+## Chain Reaction (Extended Arena Mix)
+[Extended Stadium Arena Intro Vamp]
+*(Nearly two-minute booming 1989 stadium drum march, sixteenth-note analog keyboard sequencer pulse, and climbing electric guitar runway built to ignite an arena set)*
+Yeah-eh-eh-eh!
+
+[Verse 1]
+Another day, another line to say
+They're trying to wash the real me away
+But there's a fire, a burning sound
+You can't keep a good thing down!
+
+[Chorus]
+It's a chain reaction! *(Oh-oh!)*
+I can't be contained
+Starting up a fire that can't be explained
+A chain reaction! *(Oh-oh!)*
+It's time to break the mold!
+A story that's about to be told!
+
+[Technical Arena Electric Guitar Solo]
+*(Fifty-second blistering 1980s shredding electric guitar solo answered by soaring stadium synth-brass stabs)*
+
+[Verse 2]
+This plastic world is gonna crack
+I'm never ever looking back
+I'm turning up my guitar loud
+I'm gonna stand out from the crowd!
+
+[Chorus]
+A chain reaction! *(Oh-oh!)*
+I can't be contained
+Starting up a fire that can't be explained
+A chain reaction! *(Oh-oh!)*
+It's time to break the mold!
+A story that's about to be told!
+
+[Stadium Clap-Along Drum Breakdown & Twin Guitar/Synth Duel]
+*(Extended forty-four-second arena percussion breakdown trading twin-harmony electric guitar leads and analog polysynth runs)*
+
+[Chorus]
+A chain reaction! *(Oh-oh!)*
+I can't be contained
+Starting up a fire that can't be explained
+A chain reaction! *(Oh-oh!)*
+It's time to break the mold!
+A story that's about to be told!
+
+[Arena Finale]
+Chain reaction! *(Oh-oh!)*
+It's time to break the mold!
+*(Sustained stadium power chord and booming arena drum finale)*
+
+# Without the Leash (2012) [CompilationAlbum]
+* **Narrative Era:** 2012
+* **Real-World DSP Release:** 2026-12-26
+
+## Another Night (Restored Guitar Mix)
+[Intro]
+*(Soaring chorus-drenched electric guitar lead entwines with shimmering 1987 analog synthesizers and punchy gated drums)*
+
+[Verse 1]
+The clock on the wall is ticking slow
+I'm watching the rain fall on the window
+I pick up the phone, but I let it go
+Just waiting for a voice I know
+
+[Chorus]
+It's just another night without you (Oh-oh)
+Another night I've got to get through
+The city's sleeping, but I'm awake
+Another night, for goodness sake
+For goodness sake!
+
+[Verse 2]
+The TV's on, but the sound is low
+I've got no other place to go
+The silence is a heavy sound
+I wish that you were here right now
+
+[Chorus]
+It's just another night without you (Oh-oh)
+Another night I've got to get through
+The city's sleeping, but I'm awake
+Another night—for goodness sake!
+For goodness sake!
+
+[Guitar & Synth Bridge]
+*(Ryan's soaring 1987 AOR electric guitar solo tears wide open across the bridge, harmonizing directly with Cassidy's shimmering analog synthesizers before dropping into a sparkling arpeggiator build)*
+
+[Chorus]
+It's just another night without you (Oh-oh)
+Another night I've got to get through
+The city's sleeping, but I'm awake
+Another night—for goodness sake!
+
+[Outro]
+Another night!
+Another night...
+*(Twin electric guitar and analog synthesizer harmony resolves cleanly on a sustained final chord)*
+
+## Out of Time (Uncut Garage Take)
+[Intro]
+*(High-speed analog synth-punk hook locks in with overdriven basement guitar)*
+One! Two! One, two, three, four!
+
+[Verse 1]
+Tick-tock goes the plastic clock
+Another meeting on another block
+They're selling me a future that I don't want
+It's just the same old tired font!
+
+[Chorus]
+I'm out of patience!
+I'm out of time!
+This ain't your product, this life is mine!
+Out of patience!
+Out of time!
+Gonna break free—gonna cross the line!
+
+[Verse 2]
+You want another ballad, soft and slow
+Another song for the radio
+But I've got a fire burning in my hands
+You'll never, ever understand!
+
+[Chorus]
+I'm out of patience!
+I'm out of time!
+This ain't your product, this life is mine!
+Out of patience!
+Out of time!
+Gonna break free—gonna cross the line!
+
+[Extended Basement Guitar & Synth Jam]
+*(Thirty-five seconds of chaotic, exhilarating Progress Street garage-rock electric guitar shredding trading rapid-fire riffs with Cassidy's driving analog synthesizer and Tyler's thunderous tom rolls)*
+
+[Bridge]
+No suits in the basement!
+No clock on the wall!
+Turn the amps to ten before the breakers fall!
+
+[Chorus]
+I'm out of patience!
+I'm out of time!
+This ain't your product, this life is mine!
+Out of patience!
+Out of time!
+Gonna break free—gonna cross the line!
+
+[Outro]
+Out of time! (Out of time!)
+Out of time! (Out of time!)
+*(Crashing garage-rock riff ends abruptly on a raw basement power chord)*
+
+## Same Old Song (Raw Guitar Mix)
+[Intro]
+*(Soaring electric guitar harmonic feedback swell erupts into hammering 1989 stadium rock drums and a 46-second high-gain guitar overture)*
+
+[Verse 1]
+They hand me the chords, they're all the same
+A different title for the same old game
+Turn on the keyboard, keep the guitar low
+Just another track for the radio
+
+[Chorus]
+It's just the same old song (Oh-oh)
+Another right to make a wrong
+I'm singing words I don't believe
+It's getting harder and harder to breathe
+It's just the same old song!
+
+[Verse 2]
+I'm dreaming of a feedback wail!
+A drum kit hit like a hammer on a nail!
+*(Thunderous acoustic drum fill and roaring guitar power chords answer the line)*
+Instead of all this polished sheen
+The safest sound you've ever seen
+
+[Chorus]
+It's just the same old song (Oh-oh)
+Another right to make a wrong
+I'm singing words I don't believe
+It's getting harder and harder to breathe
+It's just the same old song!
+
+[Guitar Solo & Bridge]
+*(Heavy palm-muted stadium rhythm chug explodes into a fiery high-gain 1989 electric guitar shred solo)*
+Is anybody listening?
+Is anybody real?
+Or do you just like the way it feels?!
+
+[Chorus]
+It's just the same old song (Oh-oh)
+Another right to make a wrong
+I'm singing words I don't believe
+It's getting harder and harder to breathe
+It's just the same old song!
+
+[Outro]
+Not singing their same old song!
+*(Anthemic stadium guitar and analog synth finale resolves cleanly on a sustained overdriven chord)*
+
+## Shadow Dancing (Restored Guitar Mix)
+[Intro]
+*(Shimmering nocturnal analog synthesizer arpeggios entwine with Ryan's haunting stereo-delay electric guitar lead)*
+
+[Verse 1]
+The city lights are cold tonight
+I'm walking under the pale moonlight
+I see two people passing by
+Reflected in a stranger's eye
+
+[Chorus]
+We're just shadow dancing
+A pantomime, a game of chance
+Trying to make it look like romance
+We're just shadow dancing
+Afraid to stop, afraid to fall
+Just shadows on the wall
+
+[Verse 2]
+You say the words I want to hear
+You whisper "love" to hide the fear
+We're both performing in this play
+Hoping the night will turn to day
+
+[Chorus]
+We're just shadow dancing
+A pantomime, a game of chance
+Trying to make it look like romance
+We're just shadow dancing
+Afraid to stop, afraid to fall
+Just shadows on the wall
+
+[Guitar Solo & Bridge]
+*(Dramatic 36-second overdriven 1989 electric guitar solo weaves directly through Cassidy's dark analog synthesizers)*
+Is this real? I'll never know
+Just follow where the music goes
+Just keep on dancing...
+
+[Chorus]
+We're just shadow dancing
+A pantomime, a game of chance
+Trying to make it look like romance
+We're just shadow dancing
+Afraid to stop, afraid to fall
+Just shadows on the wall
+
+[Outro]
+Shadows on the wall...
+Shadow dancing...
+*(Echoing nocturnal electric guitar melody and shimmering analog arpeggiator fade into the night)*
+
+## After the Show (Full Band Rehearsal)
+[Intro]
+*(Intimate Stage-1 opening: warm upright piano and fingerpicked acoustic guitar)*
+
+[Verse 1]
+The stage is empty, the crowd is gone
+Another night, another dawn
+We played the part, we sang the song
+And now we have to move along
+
+[Full-Band Drum Entrance]
+*(Massive 1989 gated-reverb drum fill brings Evan's bass, Ryan's soaring electric guitar, and Cassidy's analog synth swells crashing into the room)*
+
+[Verse 2]
+The neon heart is turning low
+It's just a faded, distant glow
+Is this the dream we wanted so?
+I guess we'll never know!
+
+[Chorus]
+We're just echoes in the city
+It's not so bad, it's not so pretty
+Just echoes, turning to gray
+We'll come back and fight another day!
+
+[Guitar Solo & Bridge]
+*(Soaring, defiant arena electric guitar solo backed by pounding gated drums and shimmering synthesizers)*
+Another day...
+Another way!
+
+[Chorus]
+We're just echoes in the city
+It's not so bad, it's not so pretty
+Just echoes, turning to gray
+We'll come back and fight...
+*(Delicate upright piano waterfall interlude)*
+Another day
+Another day...
+
+[Outro]
+After the show...
+We'll fight another day
+*(Full band strips back down to intimate upright piano and warm fingerpicked acoustic guitar)*
+After the show...
+*(Resolves on a single ringing acoustic guitar arpeggio and piano chord)*
+
+## Electric Color (Original Band Club Mix)
+[Extended 12-Inch Sequencer Intro]
+*(Thirty-two bars of 1987 four-on-the-floor electronic kick, gated handclaps, pulsing octave synth bass, and Cassidy's cascading bell arpeggios)*
+
+[Verse 1]
+Woke up this morning, the world was gray
+Didn't know the colors had all faded away
+Been living in a room with the curtains drawn tight
+Then you flipped a switch and turned on the light
+
+[Chorus]
+Oh, I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you!
+It's all because of you!
+
+[Verse 2]
+The city sounds were just a buzz in my ear
+A static station I could never quite hear
+But now the noise is turning into a song
+And I finally feel like I belong!
+
+[Chorus]
+Oh, I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you!
+
+[Extended Dancefloor Breakdown]
+*(Rhythmic 1987 vocal-chop echoes, sequenced arpeggiators, and syncopated synth-brass hits over the driving club groove)*
+
+[Bridge]
+The beat is getting stronger
+I can't hide it any longer
+My heart is playing catch-up
+To the music turning way up!
+
+[Chorus]
+I'm seeing in electric color
+Finding a rhythm I never knew
+Dancing in a brand new summer
+My whole world feels bright and new
+It's an electric-colored feeling
+And it all started with you!
+
+[Extended DJ Mix Outro]
+Electric color!
+Feeling so new!
+It's all because of you!
+*(Crisp 12-inch sequencer and gated-snare DJ mix-out)*
 
 ## Empty Arenas (Early Demo)
 ### Lore

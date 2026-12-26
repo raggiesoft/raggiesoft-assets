@@ -1342,6 +1342,112 @@
 * ISRC: QTAEZ2618252
 
 ---
+## Draper & Progress Blueprints (2012) — Compilation / Anthology
+* **Album Folder:** `2012-draper-and-progress-blueprints` • **UPC:** `None` • **Genre:** `80s Synth-Rock`
+
+1. The Stardust Engine
+* Name: The Stardust Engine
+* Version: First Draft Take 1
+* ID3 / Vorbis Tag: The Stardust Engine (First Draft Take 1)
+* ISRC: QTAHP2600077
+
+2. The Stardust Engine
+* Name: The Stardust Engine
+* Version: Upright Piano Take 4
+* ID3 / Vorbis Tag: The Stardust Engine (Upright Piano Take 4)
+* ISRC: QTAHP2600078
+
+3. The Stardust Engine
+* Name: The Stardust Engine
+* Version: Acoustic Duo Take 9
+* ID3 / Vorbis Tag: The Stardust Engine (Acoustic Duo Take 9)
+* ISRC: QTAHP2600079
+
+4. The Stardust Engine
+* Name: The Stardust Engine
+* Version: Acoustic Duo Take 10
+* ID3 / Vorbis Tag: The Stardust Engine (Acoustic Duo Take 10)
+* ISRC: QTAHP2600080
+
+5. The Stardust Engine
+* Name: The Stardust Engine
+* Version: Sibling Showcase Take 12
+* ID3 / Vorbis Tag: The Stardust Engine (Sibling Showcase Take 12)
+* ISRC: QTAHP2600081
+
+6. The Stardust Engine
+* Name: The Stardust Engine
+* Version: First Cousins Jam Take 13
+* ID3 / Vorbis Tag: The Stardust Engine (First Cousins Jam Take 13)
+* ISRC: QTAHP2600082
+
+7. The Stardust Engine
+* Name: The Stardust Engine
+* Version: Progress Street Basement Take 16
+* ID3 / Vorbis Tag: The Stardust Engine (Progress Street Basement Take 16)
+* ISRC: QTAHP2600083
+
+8. The Stardust Engine
+* Name: The Stardust Engine
+* Version: The Rejected Mix
+* ID3 / Vorbis Tag: The Stardust Engine (The Rejected Mix)
+* ISRC: QTA7V2642601
+
+9. Radio Silence
+* Name: Radio Silence
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Radio Silence
+* ISRC: QTA7V2642602
+
+10. Sanctuary in the Storm
+* Name: Sanctuary in the Storm
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Sanctuary in the Storm
+* ISRC: QTA7V2642610
+
+11. Not Her
+* Name: Not Her
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Not Her
+* ISRC: QTA7V2642611
+
+12. Electric Color
+* Name: Electric Color
+* Version: Upright Piano Blueprint Take 1
+* ID3 / Vorbis Tag: Electric Color (Upright Piano Blueprint Take 1)
+* ISRC: QTAHP2600084
+
+13. Electric Color
+* Name: Electric Color
+* Version: Upright Piano Blueprint Take 2
+* ID3 / Vorbis Tag: Electric Color (Upright Piano Blueprint Take 2)
+* ISRC: QTAHP2600085
+
+14. Midnight Drivers
+* Name: Midnight Drivers
+* Version: Basement Demo
+* ID3 / Vorbis Tag: Midnight Drivers (Basement Demo)
+* ISRC: QZWFW2601366
+
+15. The Promise
+* Name: The Promise
+* Version: Corporate Demo
+* ID3 / Vorbis Tag: The Promise (Corporate Demo)
+* ISRC: QZTBA2678359
+
+16. The Promise
+* Name: The Promise
+* Version: Sabotage Demo
+* ID3 / Vorbis Tag: The Promise (Sabotage Demo)
+* ISRC: QZTBA2678360
+
+17. Neon Hearts
+* Name: Neon Hearts
+* Version: Acoustic Sketch
+* ID3 / Vorbis Tag: Neon Hearts (Acoustic Sketch)
+* ISRC: QTA7V2642606
+
+---
 ## Electric Color (Deluxe Edition) (2012) — Studio Album
 * **Album Folder:** `2012-electric-color-deluxe-edition` • **UPC:** `None` • **Genre:** `80s Synth-Rock`
 
@@ -2174,6 +2280,122 @@
 * ISRC: QZTB62697618
 
 23 (D2-T13). The Contract
+* Name: The Contract
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: The Contract
+* ISRC: QTA7V2642605
+
+---
+## Sunset Boulevard Neon (2012) — Compilation / Anthology
+* **Album Folder:** `2012-sunset-boulevard-neon` • **UPC:** `None` • **Genre:** `80s Synth-Pop`
+
+1. Electric Color
+* Name: Electric Color
+* Version: Extended Club Mix
+* ID3 / Vorbis Tag: Electric Color (Extended Club Mix)
+* ISRC: QTAHP2600071
+
+2. Dancing in the Neon
+* Name: Dancing in the Neon
+* Version: Extended Dance Mix
+* ID3 / Vorbis Tag: Dancing in the Neon (Extended Dance Mix)
+* ISRC: QTAHP2600073
+
+3. Light Up the Night
+* Name: Light Up the Night
+* Version: Promo Radio Edit
+* ID3 / Vorbis Tag: Light Up the Night (Promo Radio Edit)
+* ISRC: QTAHP2600074
+
+4. Light Up the Night
+* Name: Light Up the Night
+* Version: Neon Dub Mix
+* ID3 / Vorbis Tag: Light Up the Night (Neon Dub Mix)
+* ISRC: QTAHP2600075
+
+5. My Anchor Holds
+* Name: My Anchor Holds
+* Version: Radio Edit
+* ID3 / Vorbis Tag: My Anchor Holds (Radio Edit)
+* ISRC: QTAHP2600076
+
+6. Neon Hearts
+* Name: Neon Hearts
+* Version: Extended Club Mix
+* ID3 / Vorbis Tag: Neon Hearts (Extended Club Mix)
+* ISRC: QTAHP2600086
+
+7. Hollow Sound
+* Name: Hollow Sound
+* Version: Promo Radio Edit
+* ID3 / Vorbis Tag: Hollow Sound (Promo Radio Edit)
+* ISRC: QTAHP2600087
+
+8. Chain Reaction
+* Name: Chain Reaction
+* Version: Extended Arena Mix
+* ID3 / Vorbis Tag: Chain Reaction (Extended Arena Mix)
+* ISRC: QTAHP2600088
+
+---
+## Without the Leash (2012) — Compilation / Anthology
+* **Album Folder:** `2012-without-the-leash` • **UPC:** `None` • **Genre:** `80s Arena Rock`
+
+1. Another Night
+* Name: Another Night
+* Version: Restored Guitar Mix
+* ID3 / Vorbis Tag: Another Night (Restored Guitar Mix)
+* ISRC: QTAHP2600069
+
+2. Out of Time
+* Name: Out of Time
+* Version: Uncut Garage Take
+* ID3 / Vorbis Tag: Out of Time (Uncut Garage Take)
+* ISRC: QTAHP2600070
+
+3. Same Old Song
+* Name: Same Old Song
+* Version: Raw Guitar Mix
+* ID3 / Vorbis Tag: Same Old Song (Raw Guitar Mix)
+* ISRC: QTAHP2600089
+
+4. Shadow Dancing
+* Name: Shadow Dancing
+* Version: Restored Guitar Mix
+* ID3 / Vorbis Tag: Shadow Dancing (Restored Guitar Mix)
+* ISRC: QTAHP2600090
+
+5. After the Show
+* Name: After the Show
+* Version: Full Band Rehearsal
+* ID3 / Vorbis Tag: After the Show (Full Band Rehearsal)
+* ISRC: QTAHP2600091
+
+6. Electric Color
+* Name: Electric Color
+* Version: Original Band Club Mix
+* ID3 / Vorbis Tag: Electric Color (Original Band Club Mix)
+* ISRC: QTAHP2600072
+
+7. Empty Arenas
+* Name: Empty Arenas
+* Version: Early Demo
+* ID3 / Vorbis Tag: Empty Arenas (Early Demo)
+* ISRC: QTA7V2642604
+
+8. Empty Arenas
+* Name: Empty Arenas
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Empty Arenas
+* ISRC: QTA7X2646243
+
+9. Atmosphere
+* Name: Atmosphere
+* Version: Warehouse Demo
+* ID3 / Vorbis Tag: Atmosphere (Warehouse Demo)
+* ISRC: QZTB62697618
+
+10. The Contract
 * Name: The Contract
 * Version: None (Leave Blank on DSP)
 * ID3 / Vorbis Tag: The Contract

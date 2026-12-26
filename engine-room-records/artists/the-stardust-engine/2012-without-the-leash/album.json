@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Without the Leash",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "CompilationAlbum",
+  "albumReleaseType": "AlbumRelease",
+  "loreUrl": "https://stardust.raggiesoft.com/emancipation-box-set/disc-6-without-the-leash",
+  "genre": "80s Arena Rock",
+  "datePublished": "2026-12-26",
+  "temporalCoverage": "2012-09-19",
+  "publisher": {
+    "@type": "Organization",
+    "name": "DistroKid"
+  },
+  "conditionsOfAccess": "Cleared for Distribution",
+  "creativeWorkStatus": "Active Release",
+  "subtitle": "Uncensored Mixes & The Emancipation Vault (20th-Anniversary Emancipation Release)",
+  "description": "Released on September 19, 2012 during The Stardust Engine's Burnout Hiatus for the 20th Anniversary of Master Reclamation Day (both as a standalone album and as Disc 6 of From Plastic Sky to Emancipation), Without the Leash un-mutes every guitar amplifier, drum kit, fierce Cassidy rock vocal, and sibling duet Sunset Boulevard suppressed between 1987 and 1992—from the band's beloved 3:17 rock ballad master of 'Another Night' and Cassidy's uncut 2:56 'Out of Time' to the stadium-shaking 1989 guitar restorations, the shelved Band Club Mix of 'Electric Color', both 1990 and 2004 halves of 'Empty Arenas' back-to-back, and the 1992 walkout demos.",
+  "linerNotes": [
+    "Across six contentious years on Sunset Boulevard, producer Vance Sterling and Apex Records A&R tried every console trick imaginable to keep an eighties Blacksburg arena-rock band tucked neatly inside a synth-pop box: scrawling 'NO GUITAR ALLOWED' across the mixing console on 'Another Night', pulling nineteen-year-old Cassidy off the microphone after her ferocious punk-rock pass on 'Out of Time', muting Ryan's nocturnal electric guitar channels on 'Shadow Dancing', banning pounding drums from 'After the Show', and shelving the siblings' self-produced 12-inch club mix of 'Electric Color' because Ryan sang Verse 2.",
+    "Released on September 19, 2012—twenty years to the day after Holly O'Connell reclaimed every multitrack safety reel from Apex Records—Without the Leash presents Disc 6 of From Plastic Sky to Emancipation as its own ten-track standalone rock album, reversing every studio ban one by one. Track 1 restores the soaring 3:17 full-band master of 'Another Night' that the family genuinely loved (and made their permanent live version), complete with Ryan's weeping bridge solo and Cassidy belting 'FOR GOODNESS SAKE!' three times. Track 2 unleashes Cassidy's uncut 2:56 garage-rock blitz on 'Out of Time', followed by the April 6, 1989 after-hours rock masters of 'Same Old Song', 'Shadow Dancing', and the slower stadium anthem 'After the Show', plus Cassidy and Ryan's 4:23 'Electric Color (Original Band Club Mix)'.",
+    "At Cassidy's personal request, Track 7's fragile late-1990 acoustic-and-piano 'Empty Arenas (Early Demo)'—recorded quietly by Holly on Progress Street when tour venues went dark—is answered immediately on Track 8 by 2004's thunderous full-band Progress Street stadium master ('reaching back through the tape and telling our younger selves that everything turned out okay'), leading straight into summer 1992's innocent orbital-shuttle demo 'Atmosphere' and the three-minute emancipation punk slam of 'The Contract'."
+  ],
+  "studioArchives": [
+    {
+      "title": "'For Goodness Sake!' & Reversing Sunset Boulevard's Guitar Bans",
+      "icon": "fa-guitar",
+      "variant": "info",
+      "content": "Unlike 1989's 'If You Walked Away', the 1980s breakup lyrics of 'Another Night' never bothered Cassidy at all—she only hated the 1987 album cut because Apex muted Ryan's guitar. Restoring their original 3:17 master alongside Cassidy's fierce 2:56 'Out of Time' and the uncensored 1989 rock mixes of 'Same Old Song', 'Shadow Dancing', and 'After the Show' reveals the stadium rock band that was inside Studio A the entire time."
+    },
+    {
+      "title": "Pairing Both Halves of 'Empty Arenas' Fourteen Years Apart",
+      "icon": "fa-sliders",
+      "variant": "info",
+      "content": "Sequencing late 1990's haunted acoustic 'Early Demo' directly ahead of 2004's soaring AOR stadium master turns fourteen years of survival and recovery into a single ten-and-a-half-minute emotional arc before 'Atmosphere' and 'The Contract' slam the door on Apex Records forever."
+    }
+  ],
+  "loreLinks": [
+    {
+      "label": "Open Disc 6 Historical Dossier (stardust.raggiesoft.com)",
+      "url": "https://stardust.raggiesoft.com/emancipation-box-set/disc-6-without-the-leash",
+      "description": "Read the full track-by-track historical dossier for Without the Leash."
+    },
+    {
+      "label": "Read Book 3: The Walkout & Master Reclamation Day",
+      "url": "https://books.raggiesoft.com/stardust-engine/book-3-emancipation-the-warehouse-years-1991-1995/chapter-1-beverly-hills-the-friction-ambush-september-1992/part-2-shot-12-she-s-my-sister-the-september-18-walkout",
+      "description": "Follow the September 18–19, 1992 emancipation chapters in The Stardust Engine novel."
+    }
+  ]
+}

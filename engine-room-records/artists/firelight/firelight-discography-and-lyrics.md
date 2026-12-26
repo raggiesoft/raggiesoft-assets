@@ -1,6 +1,6 @@
 
 # Firelight - Master Discography & Lore
-Compiled on: 12-26-2026 09:45:21 AM
+Compiled on: 12-26-2026 10:00:04 AM
 
 # The Silver Gauntlet of Aethel (1987)
 * **Narrative Era:** 1987
