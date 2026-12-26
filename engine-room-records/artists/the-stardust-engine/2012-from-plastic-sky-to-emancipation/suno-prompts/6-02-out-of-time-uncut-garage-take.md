@@ -14,7 +14,7 @@
 
 * **Generation Mode:** **Suno Cover Mode**
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/out-of-time.wav`
-* **Audio Influence:** **`75%`**
+* **Audio Influence:** **`75%`** *(drop to **`65%–68%`** if the `1:35` seed tries to cut the jam short)*
 * **Style Influence:** **`90%`**
 * **Weirdness:** **`0%`**
 * **Vocal Gender UI Setting:** **Male**
@@ -39,7 +39,7 @@ glossy pop ballad, slow tempo, hip hop, rap, country, modern edm
 
 ## IV. Narrative & Studio Lore
 
-Before Apex cut Ryan's 1:35 punk-inspired protest off the 1987 twelve-track vinyl pressing to save groove space, the four cousins tore through this extended basement rehearsal take complete with a stick count-in and a fiery guitar-and-synth jam.
+Originally fronted by twenty-year-old Cassidy with full punk-rock ferocity ('This ain't your product, this life is mine!'), this 2:56 uncut Progress Street garage take terrified Sunset Boulevard—who feared hearing their pastel-marketed pop sweetheart snarl like a rock insurgent on Album One. Apex banned Cassidy from the Track 11 mic, forced a rushed male vocal pass from Ryan, cranked the tape varispeed up with Venice Beach spring-reverb slapback so he didn't even sound like himself, buried Verse 2 ('You want another ballad, soft and slow') under surf-guitar wash, chopped out the entire bridge and jam down to a 1:35 surfer-band novelty throwaway, and dropped it off the 12-track vinyl LP altogether.
 
 ---
 
@@ -47,7 +47,8 @@ Before Apex cut Ryan's 1:35 punk-inspired protest off the 1987 twelve-track viny
 
 ```text
 [Intro]
-(Raw basement stick count-in: "One, two, one-two-three-four!" followed by a fast, furious overdriven guitar riff and driving analog synth chords)
+(Spoken) One, two, one-two-three-four!
+(Fast, furious overdriven basement guitar riff and driving analog synth chords)
 
 (Verse 1)
 Tick-tock goes the plastic clock

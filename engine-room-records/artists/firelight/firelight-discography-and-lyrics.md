@@ -1,8 +1,8 @@
 
 # Firelight - Master Discography & Lore
-Compiled on: 12-14-2026 02:20:06 PM
+Compiled on: 12-25-2026 11:36:25 PM
 
-# The Silver Gauntlet of Aethel (Theatrical Soundtrack) (1987) [SoundtrackAlbum]
+# The Silver Gauntlet of Aethel (1987)
 * **Narrative Era:** 1987
 * **Real-World DSP Release:** 2026-04-02
 
@@ -36,7 +36,7 @@ Compiled on: 12-14-2026 02:20:06 PM
 ## Starlight Love (End Credits)
 *(Instrumental / Structure-Only Track)*
 
-# The Silver Gauntlet of Aethel, Book I: The Unwinding Path (Original Motion Picture Soundtrack) (2017) [SoundtrackAlbum]
+# The Silver Gauntlet of Aethel, Book I: The Unwinding Path (2017)
 * **Narrative Era:** 2017
 * **Real-World DSP Release:** 2026-04-24
 
@@ -192,7 +192,7 @@ One step at a time!
 ## The Whispering Woods
 *(Instrumental / Structure-Only Track)*
 
-# The Silver Gauntlet of Aethel, Book II: The Shadow's Heart (Original Motion Picture Soundtrack) (2017) [SoundtrackAlbum]
+# The Silver Gauntlet of Aethel, Book II: The Shadow's Heart (2017)
 * **Narrative Era:** 2017
 * **Real-World DSP Release:** 2026-04-24
 
@@ -295,7 +295,7 @@ Born of unending dark...
 ## A Path of Light
 *(Instrumental / Structure-Only Track)*
 
-# The Silver Gauntlet of Aethel, Book III: The Dawn of the Twins (Original Motion Picture Soundtrack) (2017) [SoundtrackAlbum]
+# The Silver Gauntlet of Aethel, Book III: The Dawn of the Twins (2017)
 * **Narrative Era:** 2017
 * **Real-World DSP Release:** 2026-05-08
 
@@ -329,7 +329,7 @@ Born of unending dark...
 ## The Twin Suns' Hearth (Epilogue)
 *(Instrumental / Structure-Only Track)*
 
-# The Silver Gauntlet of Aethel (Original Motion Picture Soundtrack) (2017) [SoundtrackAlbum]
+# The Silver Gauntlet of Aethel (2017)
 * **Narrative Era:** 2017
 * **Real-World DSP Release:** 2026-04-09
 
@@ -614,7 +614,7 @@ Born of unending dark...
 ## The Twin Suns' Hearth (Epilogue)
 *(Instrumental / Structure-Only Track)*
 
-# The Silver Gauntlet of Aethel (Original Motion Picture Soundtrack) (2025) [SoundtrackAlbum]
+# The Silver Gauntlet of Aethel (2025)
 * **Narrative Era:** 2025
 * **Real-World DSP Release:** 2026-04-09
 

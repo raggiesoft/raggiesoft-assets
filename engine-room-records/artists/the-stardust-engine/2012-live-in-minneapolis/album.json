@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Live in Minneapolis",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "LiveAlbum",
+  "albumReleaseType": "AlbumRelease",
+  "genre": "Live Arena Rock / 1980s Synth-Rock / AOR",
+  "datePublished": "2026-12-25",
+  "temporalCoverage": "2012-09-19",
+  "description": "Recorded live on Tuesday, October 17, 1989 at Northern Lakes Arena in Minneapolis—seventy-two hours after Live in Chicago—and syndicated across Midwestern FM radio via David Gideon's 1989 promotional broadcast clearance (making it the most bootlegged concert in The Stardust Engine's history) while bruised Apex Records executives refused to release it commercially. Officially unlocked from the family's legal vault on September 19, 2012 during the middle of the band's 2004–2014 Burnout Hiatus—both as this standalone 36-minute concert album and as Disc 7 of 'From Plastic Sky to Emancipation'—to mark the 20th Anniversary of reclaiming 100% of their masters.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Engine Room Records"
+  },
+  "dspExempt": true,
+  "dspNotice": "Recorded live on October 17, 1989 at Northern Lakes Arena in Minneapolis and released from the Engine Room Records archival vault on September 19, 2012 during the band's 2004–2014 Burnout Hiatus (both as a standalone concert album and as Disc 7 of 'From Plastic Sky to Emancipation'). Available for streaming in The Listening Room.",
+  "albumRelease": {
+    "@type": "MusicRelease",
+    "datePublished": "2026-12-25"
+  },
+  "subtitle": "October 17, 1989 — Northern Lakes Arena (20th-Anniversary Emancipation Hiatus Release)",
+  "linerNotes": [
+    "For twenty-three years, October 17, 1989 at Northern Lakes Arena in Minneapolis was the single most bootlegged concert in The Stardust Engine's history—traded on worn chrome C-90 cassettes taped straight off late-night Midwestern FM radio while Apex Records' inferior, sabotaged 1990 album Live in Chicago sat in retail bins. Recorded on Saturday, October 14, 1989 under hostile label supervision, Chicago had cost Sunset Boulevard $45,000 for a hired 24-track mobile truck only to capture the night an Apex engineer muted Cassidy O'Connell's upper keyboard channels on 'The Stardust Engine' and forced her through a devastating live performance of 'If You Walked Away' before twenty-five-year-old Ryan O'Connell blew up two years of fake husband-and-wife marketing at an open arena microphone.",
+    "Seventy-two hours later in Minneapolis, everything inverted. Over the weekend between Illinois and the Twin Cities, fifteen Midwestern FM radio program directors led by Lou Kowalczyk had thrown Apex's embossed pink newlywed press kits into the trash and flooded seven states of airwaves with 'The Stardust Engine', 'Not Your Doll', and 'Chain Reaction'. Determined to protect the five Virginia kids he had babysat on Draper Road in the 1970s, headliner Ray Dalton paid out of his own pocket for heavy Twin Cities radio and print advertisements urging fans into their seats before 7:30 PM, flew Century City entertainment attorney David Gideon in from Los Angeles in person to stand beside twenty-year-old Holly O'Connell at the Front-of-House barricade, and assigned Iron Ridge's veteran sound engineer Gordy to the house console.",
+    "Walking onstage in their eyeglasses and maroon Commonwealth Polytechnic sweatshirts before a roaring Twin Cities bowl, standing twenty-five-year-old Ryan, twenty-two-year-old Cassidy, and twenty-one-year-old twin cousins Evan and Tyler Wright tore up Arthur Pembrook's clipboard and stretched seven uncompromised songs across thirty-six minutes and twenty-two seconds—blowing right past Chicago's thirty-minute stopwatch cage as Uncle Ray cheerfully absorbed the stagehand overtime and changeover cushion. With Channels 9 through 14 wide open, Cassidy's gleaming chime-synthesizer chorus answer finally rang across an indoor arena at full volume, 'Not Your Doll' reclaimed the permanently retired #4 ballad slot with a three-part sibling solo pact, and an unburdened Cassidy even improvised playful synthesizer pitch-sweep flourishes on the dance-floor intro of 'Electric Color' before a massive thirty-five-second instrumental curtain-call victory lap.",
+    "Why did Apex Records release Chicago in May 1990 while burying Minneapolis? Pure bruised Sunset Boulevard ego—and physical custody. Gordy rolled Minneapolis on Iron Ridge's own Front-of-House deck and handed the reels straight into David Gideon's briefcase. Releasing Minneapolis would have forced Arthur Pembrook and Apex A&R to confess that Iron Ridge's road engineer mixed a better-sounding concert off the house board for free than Apex's $45,000 mobile truck, that their future #1 trophy ('If You Walked Away') wasn't even on the tape, and that a capacity arena cheered songs openly roasting the label's suits. Instead, Apex retaliated by pressing Chicago inside a pastel husband-and-wife cartoon sleeve to pitch an aborted 1991 shopping-mall tour—while David Gideon used the non-commercial promotional broadcast clause in Paragraph 19(c) to legally clear Gordy's Minneapolis tape for FM radio airplay across the 'Midwest Fifteen', spawning a generation of prized off-air cassette bootlegs.",
+    "When Holly O'Connell reclaimed 100% of the band's rights on September 19, 1992, Gideon shipped the first-generation Minneapolis master reels home to Blacksburg—yet through the post-Crash recovery years and the all-forward 1995–2004 studio run, the family kept the canisters sealed. Finally, on September 19, 2012—quietly resting in Blacksburg during the middle of their ten-year Burnout Hiatus (2004–2014) with zero new studio material being recorded—the five cousins unlocked Gordy's untouched master tape for the exact 20th Anniversary of Emancipation Day, releasing Live in Minneapolis both on its own and as Disc 7 of From Plastic Sky to Emancipation."
+  ],
+  "studioArchives": [
+    {
+      "title": "Why Apex Released Chicago Instead: Bruised Egos & The $45,000 Truck",
+      "icon": "fa-building-shield",
+      "variant": "danger",
+      "content": "Apex A&R spent $45,000 hiring a 24-track mobile recording truck in Chicago specifically to capture their engineered setlist and future #1 ballad 'If You Walked Away'. Admitting Minneapolis existed would have meant confessing to Sunset Boulevard's board that Iron Ridge's engineer Gordy captured a vastly superior concert off the Front-of-House board at zero label cost—and that 15,000 fans went wild for Side B songs ('Chain Reaction', 'Not Your Doll', 'Break the Walls') openly mocking the suits. Stung by the humiliation, Apex refused to license the tape from David Gideon's briefcase and retaliated in May 1990 by releasing Chicago in its despised pastel mall-pop cover."
+    },
+    {
+      "title": "David Gideon's Broadcast Loophole & The Most Bootlegged Tape in Band History",
+      "icon": "fa-radio",
+      "variant": "info",
+      "content": "While Apex's recording exclusivity barred a commercial retail album without Sunset Boulevard's signature, David Gideon spotted a gleaming opening in Iron Ridge's Paragraph 19(c) promotional tour-syndication rider: non-commercial FM radio broadcasts were 100% legally clearable. Within days of October 17, 1989, legally cleared broadcast dubs of Live in Minneapolis hit the 'Midwest Fifteen' FM stations and aired repeatedly from the Twin Cities and Chicago to Detroit and St. Louis—inspiring thousands of fans to hit 'Record' on home cassette decks and making Northern Lakes Arena the band's most traded bootleg for twenty-three years."
+    },
+    {
+      "title": "Channels 9–14 Wide Open, Breaking the 30-Minute Cage & Cassidy's Synth Playfulness",
+      "icon": "fa-sliders",
+      "variant": "success",
+      "content": "With Uncle Ray Dalton buying out-of-pocket Twin Cities ads to pack the bowl by 7:30 PM, paying arena stagehand overtime so the band could stretch seven songs to 36:22, and stationing Gordy at Front-of-House beside Holly and David Gideon, the sensory survival panic of Chicago vanished overnight. Listen to 0:45–0:51 on 'Electric Color': feeling completely safe in her stage monitors at last, Cassidy playfully shows off spontaneous synthesizer pitch-sweep flourishes before the band closes with a 35-second instrumental curtain-call victory lap."
+    },
+    {
+      "title": "Why Released on September 19, 2012 During the Burnout Hiatus (2004–2014)",
+      "icon": "fa-box-archive",
+      "variant": "warning",
+      "content": "After switching off the Progress Street studio lights at the end of 2004 to recover from a decade of nonstop touring, The Stardust Engine recorded zero new material during their ten-year Burnout Hiatus. Opening Gideon's sealed 1989 master canisters on September 19, 2012—twenty years to the day after Holly walked out of Apex Records with 100% of their catalog—allowed the family to celebrate Emancipation Day with Forger Nation from home without breaking their creative rest."
+    }
+  ],
+  "loreLinks": [
+    {
+      "label": "Read Book 2: Live in Minneapolis — Fifteen Thousand Voices Waiting & Breaking the Thirty-Minute Cage",
+      "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-6-live-in-minneapolis-fifteen-thousand-voices-waiting-breaking-the-thirty-minute-cage",
+      "description": "Walk past the black velour wing curtain of Northern Lakes Arena on October 17, 1989 as Uncle Ray Dalton, Gordy, and David Gideon spring their packed-bowl surprise on Ryan, Cassidy, Evan, and Tyler."
+    }
+  ]
+}

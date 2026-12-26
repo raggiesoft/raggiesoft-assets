@@ -12,7 +12,7 @@
 
 ## I. Suno Generation Settings
 
-* **Generation Mode:** **Standard Suno Generation** *(or **Cover Mode at `75%` Audio Influence** when creating a remix, live arrangement, or alternate take from `studio/another-night.wav`)*
+* **Generation Mode:** **Standard Suno Generation** *(NOTE: For ALL future live arrangements or full-band remasters of "Another Night", ALWAYS upload `alternate-takes/another-night-restored-guitar-mix.wav`—NOT this guitar-banned `2:42` `studio/another-night.wav` cut—in **Cover Mode at `75%` Audio Influence**)*
 * **Style Influence:** **`90%`**
 * **Weirdness:** **`0%`**
 
@@ -36,7 +36,7 @@ grunge, heavy metal screaming, hip hop, rap, country, acoustic folk, lo-fi
 
 ## IV. Narrative & Studio Lore
 
-A "safe" filler track demanded by Apex to pad out the album with radio-friendly pop. Ryan was explicitly banned from playing on this track ("No guitar allowed" was written on the session sheet), leaving Cassidy isolated with just a synthesizer backing track. Her vocal performance is genuinely upset, but not because of a breakup—she was miserable recording without her brother in the studio.
+The breakup ballad from *Electric Color*. The family originally presented Apex Records with a soaring `3:17` full-band AOR rock arrangement featuring Ryan's chorus-drenched electric guitar, male harmonies, and a 22-second bridge guitar solo—a song the band genuinely loved, since singing a 1980s heartbreak ballad was simply standard eighties album grammar to Cassidy and never bothered her in the slightest. Instead, Apex ordered the family to get rid of the guitar, writing *"No guitar allowed"* across the session sheet and isolating Cassidy alone over this truncated `2:42` keyboard track (their original `3:17` full-band master finally surfaced as *"Another Night [Restored Guitar Mix]"* on Disc 6 of *From Plastic Sky to Emancipation* and serves as the baseline for all future live performances).
 
 ---
 

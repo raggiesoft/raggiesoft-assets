@@ -1,16 +1,16 @@
 # Firelight
-## The Silver Gauntlet of Aethel, Book III: The Dawn of the Twins (Original Motion Picture Soundtrack)
+## The Silver Gauntlet of Aethel, Book III: The Dawn of the Twins
 
 > **DSP Upload Quick-Reference Sheet (DistroKid)**
 > Designed for side-by-side use on the distributor upload screen. All version, live venue, demo, mix, and edit suffixes have been stripped from `Name` and placed into `Version` to satisfy strict DSP title validation.
 
 ### Album-Level Upload Settings
 * **Artist / Band Name:** `Firelight`
-* **Album Title:** `The Silver Gauntlet of Aethel, Book III: The Dawn of the Twins (Original Motion Picture Soundtrack)`
-* **Release Type:** `Soundtrack Album` (`SoundtrackAlbum`)
+* **Album Title:** `The Silver Gauntlet of Aethel, Book III: The Dawn of the Twins`
+* **Release Type:** `Studio Album` (`StudioAlbum`)
 * **Total Tracks:** `10` (`0` WAV Masters Ready / `10` In Studio)
 * **Record Label:** `Engine Room Records`
-* **Primary Genre:** `Soundtrack / 80s Rock / Orchestral`
+* **Primary Genre:** `80s Rock / Orchestral`
 * **In-Universe Release Date:** `2017-11-21`
 * **Real-World DSP Release Date:** `2026-05-08`
 * **Album UPC / GTIN-12:** `None (Use Distributor-Assigned UPC)`

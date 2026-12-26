@@ -12,7 +12,7 @@
 
 ## I. Suno Generation Settings
 
-* **Generation Mode:** **Standard Suno Generation** *(or **Cover Mode at `75%` Audio Influence** when creating a remix, live arrangement, or alternate take from `studio/chain-reaction.wav`)*
+* **Generation Mode:** **Standard Suno Generation** *(or **Cover Mode at `75%` Audio Influence** when creating a mid-set live arrangement or alternate take from `studio/chain-reaction.wav`; **NOTE:** whenever "Chain Reaction" **starts a live set**, seed the `75%` live Cover from **`alternate-takes/chain-reaction-extended-arena-mix.wav`** instead so it inherits the massive `5:59` Extended Arena Mix intro vamp!)*
 * **Style Influence:** **`90%`**
 * **Weirdness:** **`0%`**
 

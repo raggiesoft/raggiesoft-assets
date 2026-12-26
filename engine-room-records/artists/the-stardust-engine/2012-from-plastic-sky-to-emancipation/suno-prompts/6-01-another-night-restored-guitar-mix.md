@@ -3,7 +3,8 @@
 * **Artist:** The Stardust Engine
 * **Album:** *From Plastic Sky to Emancipation* (`2012-from-plastic-sky-to-emancipation`)
 * **Disc / Track:** Disc 6 (*Without the Leash: Uncensored Mixes & The Emancipation Vault (1987–1992)*), Track 01
-* **Build Status:** **NEEDS SUNO GENERATION (Build Queue #08 of 20)**
+* **Build Status:** **NEEDS SUNO GENERATION (Build Queue #08 of 24)**
+* **Canonical Live Seed Rule:** **`master-wav/alternate-takes/another-night-restored-guitar-mix.wav` is the official full-band baseline master to upload as the source WAV for ALL future live performances of *"Another Night"***.
 * **DSP Track Title:** `Another Night` • **DSP Version:** `Restored Guitar Mix`
 * **Save Downloaded WAV As:** `master-wav/alternate-takes/another-night-restored-guitar-mix.wav`
 * **License:** Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**)
@@ -39,7 +40,7 @@ minimalist solo keyboard, isolated vocal, grunge, hip hop, rap, country, lo-fi
 
 ## IV. Narrative & Studio Lore
 
-During the 1987 Electric Color sessions, Apex wrote 'No guitar allowed' across the Track 10 session sheet, banning Ryan from the booth and isolating Cassidy behind a bare keyboard backing track. Reconstructed from Holly's private Progress Street safety reels, this mix restores Ryan's warm chorus-drenched rhythm guitar, harmony vocals, and bridge solo right beside his sister.
+This is the original full-band version of 'Another Night' that the family presented to Apex Records during the 1987 Electric Color sessions—before Sunset Boulevard ordered them to get rid of the guitar and wrote 'No guitar allowed' across the Track 10 call sheet, forcing Cassidy to re-cut the vocal alone over a bare 2:42 keyboard track. Unlike 1989's 'If You Walked Away' (which Apex later poisoned with fake tabloid breakup rumors), the 1980s heartbreak lyrics of 'Another Night' never bothered Cassidy in the slightest; with Ryan's soaring chorus-drenched guitar, harmony vocals, and 22-second bridge solo right beside her, this original band master is the version the family genuinely loved, what should have been on Electric Color all along, and the canonical arrangement used for every future live performance.
 
 ---
 

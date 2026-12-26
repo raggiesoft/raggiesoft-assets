@@ -14,7 +14,7 @@
 
 * **Generation Mode:** **Suno Cover Mode**
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/electric-color.wav`
-* **Audio Influence:** **`74%`**
+* **Audio Influence:** **`75%`**
 * **Style Influence:** **`90%`**
 * **Weirdness:** **`0%`**
 * **Vocal Gender UI Setting:** **Leave Unselected / Blank (Male & Female Duet)**
@@ -24,7 +24,7 @@
 ## II. Styles to Include (`Style of Music`)
 
 ```text
-late 1980s live indoor arena upbeat synth-rock concert finale, bright analog synth brass and bell arpeggios, energetic live electric guitar, punchy 80s gated reverb drums, joyful powerhouse female and male duet vocals, massive Minneapolis crowd singalong and standing ovation
+late 1980s live indoor arena 80s synth-pop and upbeat dance-rock concert finale, extended live concert closer arrangement, sparkling analog synth brass and bell arpeggios, funky rhythm guitar scratches and soaring arena electric guitar solo, driving dance-pop bass groove, punchy 80s gated reverb drums, joyful powerhouse female and male sibling duet vocals, massive Minneapolis crowd clap-along singalong and thunderous standing ovation
 ```
 
 ---
@@ -39,25 +39,34 @@ marching band, brass band, studio flat mix, dry vocals, hip hop, rap, country, l
 
 ## IV. Narrative & Studio Lore
 
-Even a feared attorney like David Gideon has his limits: because Apex Records' exclusive recording and side-artist clauses barred unapproved cross-artist guest appearances and locked the band to 'Seven songs, thirty minutes, seven-thirty to eight o'clock sharp,' The Stardust Engine still couldn't return during Iron Ridge's encore for the joint family jam session Uncle Ray wanted. Instead, they pour pure, unburdened joy into their permanent concert closer—clicking off on Holly's chrome stopwatch at 29:25 to a roaring Minneapolis standing ovation with zero technical breach for Sunset Boulevard to cite.
+Even with feared Century City attorney David Gideon standing beside Holly at Front-of-House, Apex's side-artist exclusivity clause still barred an unauthorized cross-artist recording during Iron Ridge's encore—so there could be no joint encore jam. What Uncle Ray Dalton *could* grant, however, was all the stage time the five cousins needed: cheerfully absorbing the extra changeover minutes and union stagehand overtime out of his own pocket while Gideon stood guard behind the console so nobody dared pull a breaker at `8:00 PM`. Preserving the infectious 1980s synth-pop / dance-rock groove that later defined *Live in Norfolk* (rather than Chicago's breathless `3:27` sprint), the band stretches their signature closer into a joyous, full-arena Twin Cities dance-floor celebration and family curtain call.
 
 ---
 
 ## V. Lyrics & Structural Cues (Copy-Paste into Suno)
 
 ```text
-(Spoken Intro)
-[female] Thank you, Minneapolis! You've been unforgettable tonight!
-[male] Stick around next for Uncle Ray Dalton and Iron Ridge—this is our last song!
-(Crowd cheers)
+[Live Arena Crowd Roar]
 
-(Verse 1)
+[Extended Dance-Pop Synth Vamp]
+(A pulsing, infectious 1980s analog synthesizer pad, sparkling bell arpeggios, funky rhythm guitar scratches, and a driving gated-reverb four-on-the-floor drum groove turn Northern Lakes Arena into a giant dance floor)
+
+[Spoken Intro]
+[female] Minneapolis, you have made this a night our family will remember for the rest of our lives!
+[male] Uncle Ray told us nobody's pulling the plug on our clock tonight—and stick around right after us for Ray Dalton and Iron Ridge!
+[female] Before we turn the stage over, let's turn this whole arena into a dance floor! Let me see you move, Twin Cities—this is Electric Color!
+(Crowd roars)
+
+[Instrumental Hook]
+(The main catchy 1980s dance-pop synthesizer hook and upbeat rhythm guitar slam in at full arena volume)
+
+[Verse 1]
 [female] Woke up this morning, the world was gray
 [female] Didn't know the colors had all faded away
 [male] Been living in a room with the curtains drawn tight
 [female] Then you flipped a switch and turned on the light
 
-(Chorus)
+[Chorus]
 Oh, I'm seeing in electric color
 Finding a rhythm I never knew
 Dancing in a brand new summer
@@ -65,13 +74,14 @@ My whole world feels bright and new
 It's an electric-colored feeling
 And it all started with you!
 
-(Verse 2)
+[Verse 2]
+(Funky rhythm guitar scratches lock in with shimmering synthesizer swells and a bouncy live bassline)
 [male] The city sounds were just a buzz in my ear
 [male] A static station I could never quite hear
 [female] But now the noise is turning into a song
 [female] And I finally feel like I belong
 
-(Chorus)
+[Chorus]
 Oh, I'm seeing in electric color
 Finding a rhythm I never knew
 Dancing in a brand new summer
@@ -79,16 +89,28 @@ My whole world feels bright and new
 It's an electric-colored feeling
 And it all started with you!
 
-(Bridge)
+[Bridge]
 [female] The beat is getting stronger
 [male] I can't hide it any longer
 [female] My heart is playing catch-up
 [male] To the music turning way up!
+[female] (Spoken, shouting joyfully) Show them what you got, Ryan!
 
-(Guitar Solo)
-(Joyful, high-energy live electric guitar solo trading hooks with bright analog synth bells)
+[Guitar Solo]
+(A joyful, blistering arena rock guitar solo cuts through the upbeat 80s dance-pop groove)
+[male] (Spoken, shouting) Light up those keys, Cass!
 
-(Chorus)
+[Synthesizer Solo]
+(Sparkling 1980s analog synth brass and bell lead solo trading hooks over pounding four-on-the-floor drums and roaring crowd handclaps)
+
+[Crowd Singalong Breakdown]
+(Guitars drop out to pulsing synth pads, bass, and 15,000 clapping hands)
+[female] Sing it with us, Minneapolis!
+Oh, I'm seeing in electric color
+Finding a rhythm I never knew!
+
+[Chorus]
+(Full band explodes back in at maximum celebratory dance-pop energy)
 Oh, I'm seeing in electric color
 Finding a rhythm I never knew
 Dancing in a brand new summer
@@ -96,9 +118,14 @@ My whole world feels bright and new
 It's an electric-colored feeling
 And it all started with you!
 
-(Outro)
-Electric color
-Feeling so new
-It's all because of you
-(Spoken) [male] Thank you! Goodnight, everybody! We're The Stardust Engine!
+[Grand Finale Outro]
+(The main sparkling synth-pop hook returns at full throttle over a roaring arena)
+Electric color!
+Feeling so new!
+Dancing in a brand new summer!
+It's all because of you!
+[male] (Spoken) Twin cousins Evan and Tyler Wright on bass and drums! Our sister Holly out at the soundboard! My sister Cassidy O'Connell!
+[female] (Spoken) We love you, Minneapolis!
+[male] (Spoken) Thank you! Goodnight, everybody! We're The Stardust Engine!
+(Music ends on a triumphant dance-synth and live rock hit into a thunderous arena standing ovation)
 ```

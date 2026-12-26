@@ -36,7 +36,7 @@ modern pop, hip hop, rap, country, edm
 
 ## IV. Narrative & Studio Lore
 
-This alternate version of "The Stardust Engine" was one of the original demos shopped around to record companies when the band formed in 1986. Apex Records signed them but rejected this version, burying the final studio version as track 13 on 1987's *Electric Color*. The band famously despises Apex for what happened to them during the 1992 label dispute. For this vault release, they officially retitled this early cut "(The Rejected Mix)" instead of naming Apex Records directly, serving as a quiet nod to their lingering resentment.
+When Apex Records first signed The Stardust Engine out of Blacksburg in late 1986, Sunset Boulevard had no idea how to package a cosmic-synth-and-rock-guitar family band—because 1986 corporate Los Angeles only understood two extreme boxes: Sunset Strip glam rock or mall synth-pop. Before Vance Sterling's pop division took over, Apex's rock desk threw the band into a West Hollywood test session with a Sunset Strip glam-rock engineer who spliced out Cassidy's four-second Pride and Joy chorus pocket as "dead air," muted Ryan's sibling vocal trade-offs, and piled on pinch-harmonic chugs, double-kick drums, and a 35-second shred marathon. Apex's executive board rejected their own rock desk's playback and swung 180 degrees to "No guitar allowed" plastic synth-pop on 1987's *Electric Color*—while the band hated the glam-rock test reel even more for erasing Cassidy's chorus response, later issuing this LA misfire under the dry subtitle "(The Rejected Mix)" instead of naming Apex Records directly.
 
 ---
 

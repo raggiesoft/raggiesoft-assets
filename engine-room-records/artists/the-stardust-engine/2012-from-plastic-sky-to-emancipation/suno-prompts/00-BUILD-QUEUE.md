@@ -1,12 +1,12 @@
 # *From Plastic Sky to Emancipation* — Master Build-Sorted Suno Workbook
 
-> **Sorted Strictly by Build Status:**
-> - **Part 1 (`#01`–`#20` — NEEDS TO BE BUILT IN SUNO):** All 20 brand-new recordings across **Disc 7 (*Live in Minneapolis*)**, **Disc 6 (*Without the Leash*)**, and **Disc 4 (*Sunset Boulevard Neon*)**, ready to copy-paste straight into Suno **Cover Mode**.
-> - **Part 2 (`42` Songs — ALREADY BUILT & PRE-WIRED):** All 42 canonical tracks on Discs 1, 2, 3, 5, and 6 that already stream directly from their original albums with zero Suno downloads needed.
+> **Sorted Strictly by Build Status (`72` Songs Total Across 7 Discs):**
+> - **Part 1 (`#01`–`#27` — NEW SUNO RECORDINGS FOR THIS BOX SET; `#01`–`#25` ✅ COMPLETED [incl. both Studio & Family `4-01`/`6-06` Club Mixes + both `5-03`/`5-04` Takes 9 & 10], `#26`–`#27` REMAINING):** All brand-new recordings across **Disc 7 (*Live in Minneapolis* — ✅ Done)**, **Disc 6 (*Without the Leash* — ✅ Done)**, **Disc 4 (*Sunset Boulevard Neon* — ✅ Done)**, and **Disc 5 (*Draper Road & Progress Street Blueprints*)**, ready to copy-paste straight into Suno **Cover Mode**.
+> - **Part 2 (`43` Songs — ALREADY BUILT & PRE-WIRED):** All 43 canonical tracks on Discs 1, 2, 3, 5, and 6 that already stream directly from their original albums with zero Suno downloads needed.
 
 ---
 
-## Part 1 — Songs to Build in Suno (`20` Tracks Total)
+## Part 1 — Songs to Build in Suno (`#01`–`#25` ✅ Done • `#26`–`#27` Remaining)
 
 | Queue # | Disc-Track | DSP Title & `(Version)` | Source WAV (`master-wav/studio/`) | Audio Inf. | Vocal Gender UI | Prompt File |
 | :---: | :---: | :--- | :--- | :---: | :--- | :--- |
@@ -24,12 +24,19 @@
 | **#12** | `6-05` | **After the Show** (`Full Band Rehearsal`) | `studio/after-the-show.wav` | `75%` | Leave Unselected / Blank (Male Lead Building Into Sibling Duet) | [`6-05-after-the-show-full-band-rehearsal.md`](./6-05-after-the-show-full-band-rehearsal.md) |
 | **#13** | `4-01` | **Electric Color** (`Extended Club Mix`) | `studio/electric-color.wav` | `68%` | Leave Unselected / Blank (Male & Female Duet) | [`4-01-electric-color-extended-club-mix.md`](./4-01-electric-color-extended-club-mix.md) |
 | **#14** | `4-02` | **Dancing in the Neon** (`Extended Dance Mix`) | `studio/dancing-in-the-neon.wav` | `68%` | Leave Unselected / Blank (or Female) | [`4-02-dancing-in-the-neon-extended-dance-mix.md`](./4-02-dancing-in-the-neon-extended-dance-mix.md) |
-| **#15** | `4-03` | **Light Up the Night** (`Promo Radio Edit`) | `studio/light-up-the-night.wav` | `75%` | Leave Unselected / Blank | [`4-03-light-up-the-night-promo-radio-edit.md`](./4-03-light-up-the-night-promo-radio-edit.md) |
+| **#15** | `4-03` | **Light Up the Night** (`Promo Radio Edit`) | `studio/light-up-the-night.wav` | `68%` | Female | [`4-03-light-up-the-night-promo-radio-edit.md`](./4-03-light-up-the-night-promo-radio-edit.md) |
 | **#16** | `4-04` | **Light Up the Night** (`Neon Dub Mix`) | `studio/light-up-the-night.wav` | `65%` | Leave Unselected / Blank | [`4-04-light-up-the-night-neon-dub-mix.md`](./4-04-light-up-the-night-neon-dub-mix.md) |
 | **#17** | `4-05` | **My Anchor Holds** (`Radio Edit`) | `studio/my-anchor-holds.wav` | `75%` | Leave Unselected / Blank | [`4-05-my-anchor-holds-radio-edit.md`](./4-05-my-anchor-holds-radio-edit.md) |
 | **#18** | `4-06` | **Neon Hearts** (`Extended Club Mix`) | `studio/neon-hearts.wav` | `68%` | Leave Unselected / Blank | [`4-06-neon-hearts-extended-club-mix.md`](./4-06-neon-hearts-extended-club-mix.md) |
 | **#19** | `4-07` | **Hollow Sound** (`Promo Radio Edit`) | `studio/hollow-sound.wav` | `75%` | Male | [`4-07-hollow-sound-promo-radio-edit.md`](./4-07-hollow-sound-promo-radio-edit.md) |
 | **#20** | `4-08` | **Chain Reaction** (`Extended Arena Mix`) | `studio/chain-reaction.wav` | `70%` | Male | [`4-08-chain-reaction-extended-arena-mix.md`](./4-08-chain-reaction-extended-arena-mix.md) |
+| **#21** | `5-01` | **The Stardust Engine** (`First Draft Take 1`) | `studio/the-stardust-engine.wav` | `65%` | Leave Unselected / Blank (Intimate Sibling Duet) | [`5-01-the-stardust-engine-first-draft-take-1.md`](./5-01-the-stardust-engine-first-draft-take-1.md) |
+| **#22** | `5-02` | **The Stardust Engine** (`Upright Piano Take 4`) | `studio/the-stardust-engine.wav` | `68%` | Leave Unselected / Blank (Male & Female Duet) | [`5-02-the-stardust-engine-upright-piano-take-4.md`](./5-02-the-stardust-engine-upright-piano-take-4.md) |
+| **#23** | `5-03` & `5-04` | **The Stardust Engine** (`Acoustic Duo Take 9` & `Take 10`) | `studio/the-stardust-engine.wav` | `70%` | Leave Unselected / Blank (Energetic Sibling Duet) | [`5-03-the-stardust-engine-acoustic-duo-take-9.md`](./5-03-the-stardust-engine-acoustic-duo-take-9.md) |
+| **#24** | `5-05` | **The Stardust Engine** (`Sibling Showcase Take 12`) | `studio/the-stardust-engine.wav` | `68%` | Leave Unselected / Blank (Male & Female Duet) | [`5-05-the-stardust-engine-sibling-showcase-take-12.md`](./5-05-the-stardust-engine-sibling-showcase-take-12.md) |
+| **#25** | `5-06` | **The Stardust Engine** (`First Cousins Jam Take 13`) | `studio/the-stardust-engine.wav` | `70%` | Leave Unselected / Blank (Male & Female Duet) | [`5-06-the-stardust-engine-first-cousins-jam-take-13.md`](./5-06-the-stardust-engine-first-cousins-jam-take-13.md) |
+| **#26** | `5-07` | **The Stardust Engine** (`Progress Street Basement Take 16`) | `studio/the-stardust-engine.wav` | `65%` | Leave Unselected / Blank (Male & Female Rock Duet) | [`5-07-the-stardust-engine-progress-street-basement-take-16.md`](./5-07-the-stardust-engine-progress-street-basement-take-16.md) |
+| **#27** | `5-13` | **Electric Color** (`Upright Piano Blueprint`) | `studio/electric-color.wav` | `68%` | Leave Unselected / Blank (Male & Female Duet) | [`5-13-electric-color-upright-piano-blueprint.md`](./5-13-electric-color-upright-piano-blueprint.md) |
 
 ---
 
@@ -484,11 +491,11 @@ Break the walls!
 #### Build #07 • `7-07-electric-color-live-in-minneapolis` — *Electric Color (Live in Minneapolis)*
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/electric-color.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/1989-minneapolis/7-07-electric-color-live-in-minneapolis.wav`
-* **Sliders:** Audio Influence **`74%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank (Male & Female Duet)**
+* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank (Male & Female Duet)**
 
 **Styles to Include:**
 ```text
-late 1980s live indoor arena upbeat synth-rock concert finale, bright analog synth brass and bell arpeggios, energetic live electric guitar, punchy 80s gated reverb drums, joyful powerhouse female and male duet vocals, massive Minneapolis crowd singalong and standing ovation
+late 1980s live indoor arena 80s synth-pop and upbeat dance-rock concert finale, extended live concert closer arrangement, sparkling analog synth brass and bell arpeggios, funky rhythm guitar scratches and soaring arena electric guitar solo, driving dance-pop bass groove, punchy 80s gated reverb drums, joyful powerhouse female and male sibling duet vocals, massive Minneapolis crowd clap-along singalong and thunderous standing ovation
 ```
 
 **Styles to Exclude:**
@@ -498,18 +505,27 @@ marching band, brass band, studio flat mix, dry vocals, hip hop, rap, country, l
 
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
-(Spoken Intro)
-[female] Thank you, Minneapolis! You've been unforgettable tonight!
-[male] Stick around next for Uncle Ray Dalton and Iron Ridge—this is our last song!
-(Crowd cheers)
+[Live Arena Crowd Roar]
 
-(Verse 1)
+[Extended Dance-Pop Synth Vamp]
+(A pulsing, infectious 1980s analog synthesizer pad, sparkling bell arpeggios, funky rhythm guitar scratches, and a driving gated-reverb four-on-the-floor drum groove turn Northern Lakes Arena into a giant dance floor)
+
+[Spoken Intro]
+[female] Minneapolis, you have made this a night our family will remember for the rest of our lives!
+[male] Uncle Ray told us nobody's pulling the plug on our clock tonight—and stick around right after us for Ray Dalton and Iron Ridge!
+[female] Before we turn the stage over, let's turn this whole arena into a dance floor! Let me see you move, Twin Cities—this is Electric Color!
+(Crowd roars)
+
+[Instrumental Hook]
+(The main catchy 1980s dance-pop synthesizer hook and upbeat rhythm guitar slam in at full arena volume)
+
+[Verse 1]
 [female] Woke up this morning, the world was gray
 [female] Didn't know the colors had all faded away
 [male] Been living in a room with the curtains drawn tight
 [female] Then you flipped a switch and turned on the light
 
-(Chorus)
+[Chorus]
 Oh, I'm seeing in electric color
 Finding a rhythm I never knew
 Dancing in a brand new summer
@@ -517,13 +533,14 @@ My whole world feels bright and new
 It's an electric-colored feeling
 And it all started with you!
 
-(Verse 2)
+[Verse 2]
+(Funky rhythm guitar scratches lock in with shimmering synthesizer swells and a bouncy live bassline)
 [male] The city sounds were just a buzz in my ear
 [male] A static station I could never quite hear
 [female] But now the noise is turning into a song
 [female] And I finally feel like I belong
 
-(Chorus)
+[Chorus]
 Oh, I'm seeing in electric color
 Finding a rhythm I never knew
 Dancing in a brand new summer
@@ -531,16 +548,28 @@ My whole world feels bright and new
 It's an electric-colored feeling
 And it all started with you!
 
-(Bridge)
+[Bridge]
 [female] The beat is getting stronger
 [male] I can't hide it any longer
 [female] My heart is playing catch-up
 [male] To the music turning way up!
+[female] (Spoken, shouting joyfully) Show them what you got, Ryan!
 
-(Guitar Solo)
-(Joyful, high-energy live electric guitar solo trading hooks with bright analog synth bells)
+[Guitar Solo]
+(A joyful, blistering arena rock guitar solo cuts through the upbeat 80s dance-pop groove)
+[male] (Spoken, shouting) Light up those keys, Cass!
 
-(Chorus)
+[Synthesizer Solo]
+(Sparkling 1980s analog synth brass and bell lead solo trading hooks over pounding four-on-the-floor drums and roaring crowd handclaps)
+
+[Crowd Singalong Breakdown]
+(Guitars drop out to pulsing synth pads, bass, and 15,000 clapping hands)
+[female] Sing it with us, Minneapolis!
+Oh, I'm seeing in electric color
+Finding a rhythm I never knew!
+
+[Chorus]
+(Full band explodes back in at maximum celebratory dance-pop energy)
 Oh, I'm seeing in electric color
 Finding a rhythm I never knew
 Dancing in a brand new summer
@@ -548,11 +577,16 @@ My whole world feels bright and new
 It's an electric-colored feeling
 And it all started with you!
 
-(Outro)
-Electric color
-Feeling so new
-It's all because of you
-(Spoken) [male] Thank you! Goodnight, everybody! We're The Stardust Engine!
+[Grand Finale Outro]
+(The main sparkling synth-pop hook returns at full throttle over a roaring arena)
+Electric color!
+Feeling so new!
+Dancing in a brand new summer!
+It's all because of you!
+[male] (Spoken) Twin cousins Evan and Tyler Wright on bass and drums! Our sister Holly out at the soundboard! My sister Cassidy O'Connell!
+[female] (Spoken) We love you, Minneapolis!
+[male] (Spoken) Thank you! Goodnight, everybody! We're The Stardust Engine!
+(Music ends on a triumphant dance-synth and live rock hit into a thunderous arena standing ovation)
 ```
 
 
@@ -625,7 +659,7 @@ minimalist solo keyboard, isolated vocal, grunge, hip hop, rap, country, lo-fi
 #### Build #09 • `6-02-out-of-time-uncut-garage-take` — *Out of Time (Uncut Garage Take)*
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/out-of-time.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/alternate-takes/out-of-time-uncut-garage-take.wav`
-* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Male**
+* **Sliders:** Audio Influence **`75%`** *(drop to **`65%–68%`** if the `1:35` seed tries to cut the jam short)* • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Male**
 
 **Styles to Include:**
 ```text
@@ -640,7 +674,8 @@ glossy pop ballad, slow tempo, hip hop, rap, country, modern edm
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
 [Intro]
-(Raw basement stick count-in: "One, two, one-two-three-four!" followed by a fast, furious overdriven guitar riff and driving analog synth chords)
+(Spoken) One, two, one-two-three-four!
+(Fast, furious overdriven basement guitar riff and driving analog synth chords)
 
 (Verse 1)
 Tick-tock goes the plastic clock
@@ -728,7 +763,7 @@ It's just the same old song!
 (Verse 2)
 I'm dreaming of a feedback wail
 A drum kit hit like a hammer on a nail!
-(Thunderous drum fill and roaring guitar power chords answer the line!)
+[Thunderous drum fill and roaring guitar power chords]
 Instead of all this polished sheen
 The safest sound you've ever seen
 
@@ -832,7 +867,7 @@ bright bubblegum pop, guitarless synth-pop, hip hop, rap, country, lo-fi
 
 **Styles to Include:**
 ```text
-1989 epic dynamic 80s AOR rock anthem build, starts with intimate percussive acoustic guitar then explodes with massive booming 80s gated reverb snare drum fill, soaring electric guitars, warm analog synth swells, heartfelt male lead vocals joined by soaring female harmony
+1989 epic dynamic 80s AOR rock anthem build, starts with intimate warm upright piano and percussive acoustic guitar only then explodes with massive booming 80s gated reverb snare drum fill, soaring electric guitars, warm analog synth swells, heartfelt male lead vocals joined by soaring female harmony
 ```
 
 **Styles to Exclude:**
@@ -843,7 +878,7 @@ quiet drumless acoustic track throughout, hip hop, rap, country, lo-fi
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
 [Intro]
-(Intimate acoustic guitar with rhythmic percussive body-slaps keeping the beat in a quiet studio room)
+(Intimate Stage-1 duet: warm upright piano chords and acoustic guitar with rhythmic wooden body-slaps keeping the beat in a quiet rehearsal room—no drums or bass yet)
 
 (Verse 1)
 [male] The stage is empty, the crowd is gone
@@ -880,7 +915,7 @@ We'll come back and fight another day!
 (Outro)
 [male] After the show...
 [female] We'll fight another day...
-(Sustained full-band chord resolves gently back to a single ringing acoustic guitar chord)
+(Sustained full-band chord resolves gently back to a single ringing acoustic guitar and warm upright piano chord)
 ```
 
 
@@ -1038,22 +1073,23 @@ Don't stop the beat!
 #### Build #15 • `4-03-light-up-the-night-promo-radio-edit` — *Light Up the Night (Promo Radio Edit)*
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/light-up-the-night.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/alternate-takes/light-up-the-night-promo-radio-edit.wav`
-* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank**
+* **Sliders:** Audio Influence **`68%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Female**
 
 **Styles to Include:**
 ```text
-1987 punchy Top-40 FM radio single mix, ultra-bright glossy 80s synth-pop, immediate brassy synth hook intro, tight compressed gated snare, clean chorus guitar, polished upbeat female and male radio vocals, crisp 3-minute single arrangement
+1987 blockbuster Top-40 FM hit-radio single mix, ultra-bright high-budget Sunset Boulevard 80s synth-pop sheen, immediate beat-one cold-open chorus hook tease into explosive synth-brass fanfare, punchy radio-compressed gated snare and handclaps, solo powerhouse young female pop-superstar lead vocals with big glossy gang backing hooks, crisp cold FM radio ending
 ```
 
 **Styles to Exclude:**
 ```text
-long extended intro, dark industrial, grunge, hip hop, rap, country, lo-fi
+long instrumental intro, trailing slow fade-out, male lead vocal, dark industrial, grunge, hip hop, rap, country, lo-fi
 ```
 
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
-[Punchy 4-Bar Radio Hook Intro]
-(Immediate bright 1987 synth-brass fanfare hits straight on beat one!)
+[Cold-Open FM Radio Chorus Hook Tease]
+We're gonna light up the night! (Oh-oh, oh-oh!)
+[Explosive 4-bar 1987 synth-brass fanfare and punchy gated drums slam in!]
 
 (Verse 1)
 I was walking in the shadows
@@ -1065,12 +1101,12 @@ To help me find my way
 I can feel a new connection
 Like a spark inside the dark
 You're my one true direction
-You're the fire, you're the spark
+You're the fire, you're the spark!
 
 (Chorus)
-We're gonna light up the night! (Oh-oh, oh-oh)
+We're gonna light up the night! (Oh-oh, oh-oh!)
 Chasing the stars 'til the morning light
-We're gonna make it all right (Oh-oh, oh-oh)
+We're gonna make it all right (Oh-oh, oh-oh!)
 Turning our color on, shining so bright
 We're gonna light up the night!
 
@@ -1084,29 +1120,31 @@ Just put your hand in mine
 I can feel a new connection
 Like a spark inside the dark
 You're my one true direction
-You're the fire, you're the spark
+You're the fire, you're the spark!
 
 (Chorus)
-We're gonna light up the night! (Oh-oh, oh-oh)
+We're gonna light up the night! (Oh-oh, oh-oh!)
 Chasing the stars 'til the morning light
-We're gonna make it all right (Oh-oh, oh-oh)
+We're gonna make it all right (Oh-oh, oh-oh!)
 Turning our color on, shining so bright
 We're gonna light up the night!
 
-[Tight 8-Bar Bridge]
+[Tight 8-Bar Hit-Single Bridge]
 No more shadows, no more gray!
-(Crisp 4-bar bright keyboard lead bursts straight into the final chorus)
+No more shadows, no more gray!
+[Glittering 4-bar brassy synthesizer hook bursts straight into a huge final chorus!]
 
 (Chorus)
-We're gonna light up the night! (Oh-oh, oh-oh)
+We're gonna light up the night! (Oh-oh, oh-oh!)
 Chasing the stars 'til the morning light
-We're gonna make it all right (Oh-oh, oh-oh)
+We're gonna make it all right (Oh-oh, oh-oh!)
 Turning our color on, shining so bright
 We're gonna light up the night!
 
-[Tight Cold Radio Ending]
+[Tight Cold FM Radio Ending]
+Light up the night! (Oh-oh, oh-oh!)
 We're gonna light up the night!
-(Crisp final synth-brass hit for FM radio DJs)
+(Crisp cold final synth-brass and gated-snare hit—no fade-out!)
 ```
 
 #### Build #16 • `4-04-light-up-the-night-neon-dub-mix` — *Light Up the Night (Neon Dub Mix)*
@@ -1301,11 +1339,11 @@ My neon heart...
 #### Build #19 • `4-07-hollow-sound-promo-radio-edit` — *Hollow Sound (Promo Radio Edit)*
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/hollow-sound.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/alternate-takes/hollow-sound-promo-radio-edit.wav`
-* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Male**
+* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank** *(Mandatory per Suno v6 Duet Protocol so Ryan `[male]` sings all lead verses & choruses while Cassidy `[female]` sings the chorus/bridge counter-echoes)*
 
 **Styles to Include:**
 ```text
-1989 tightly edited Top-40 glossy 80s synth-pop promo single, brisk upbeat sequenced synth bass, bright keyboard hook, clean compressed gated drums, smooth male pop-rock lead vocal, concise 3-minute radio edit
+1989 tightly edited Top-40 glossy 80s synth-pop promo single, male and female duet, smooth male lead vocal on verses and chorus with soaring female backing vocal counter-echoes, brisk upbeat sequenced synth bass, bright keyboard hook, clean compressed gated drums, concise 3-minute radio edit
 ```
 
 **Styles to Exclude:**
@@ -1319,51 +1357,58 @@ long 5-minute atmospheric stretch, heavy metal, grunge, hip hop, rap, country, l
 (Immediate bright 1989 keyboard hook and crisp drum beat)
 
 (Verse 1)
-The red light's on, the tape is rolling
-They're telling me what words to say
-I'm trying to find the man I was
-But he gets farther every day
+[male] The red light's on, the tape is rolling
+[male] They're telling me what words to say
+[male] I'm trying to find the man I was
+[male] But he gets farther every day
 
 (Verse 2)
-They want the polish, they want the gleam
-The "safer" version of the dream
-But all I hear is a thin machine
-Another part of their big scene
+[male] They want the polish, they want the gleam
+[male] The "safer" version of the dream
+[male] But all I hear is a thin machine
+[male] Another part of their big scene
 
 (Chorus)
-It's just a hollow sound
-My voice is in the mix
-But the words are not my own
-It's just a hollow sound
-Another plastic fix
-I'm singing all alone
+[male] It's just a hollow sound
+[female] (A hollow sound...)
+[male] My voice is in the mix
+[male] But the words are not my own
+[male] It's just a hollow sound
+[female] (Oh-oh-oh...)
+[male] Another plastic fix
+[male] I'm singing all alone
 
 [Short 8-Bar Keyboard Bridge]
-(Clean, bright studio keyboard solo—Verse 3 completely excised by the label's razor blade!)
-A hollow sound...
-Just a hollow sound...
+(Clean, bright 8-bar 1989 studio keyboard solo)
+[male] It's just a hollow sound...
+[female] Oh-oh-oh-oh...
+[male] A hollow sound...
+[female] Oh-oh-oh-oh...
 
 (Chorus)
-It's just a hollow sound
-My voice is in the mix
-But the words are not my own
-It's just a hollow sound
-Another plastic fix
-I'm singing all alone
+[male] It's just a hollow sound
+[female] (A hollow sound...)
+[male] My voice is in the mix
+[male] But the words are not my own
+[male] It's just a hollow sound
+[female] (Oh-oh-oh...)
+[male] Another plastic fix
+[male] I'm singing all alone
 
 [Quick Radio Fade Outro]
-It's just a hollow sound...
+[male] A hollow sound...
+[female] Oh-oh-oh...
 (Crisp early radio fade)
 ```
 
 #### Build #20 • `4-08-chain-reaction-extended-arena-mix` — *Chain Reaction (Extended Arena Mix)*
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/chain-reaction.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/alternate-takes/chain-reaction-extended-arena-mix.wav`
-* **Sliders:** Audio Influence **`70%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Male**
+* **Sliders:** Audio Influence **`70%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank** *(Mandatory per Suno v6 Duet Protocol so Ryan `[male]` fronts all rock verses and choruses while Cassidy `[female]` fires the `(Oh-oh!)` chorus counter-echoes)*
 
 **Styles to Include:**
 ```text
-1989 extended 12-inch AOR stadium synth-rock remix, massive booming gated reverb drum-and-bass intro breakdown, twin overdriven arena electric guitar solos, punchy sequenced synth-brass accents, powerhouse male rock vocals, high-gloss 1989 rock club master
+1989 extended 12-inch AOR stadium synth-rock remix, male and female duet, powerhouse male rock lead vocal with soaring female chorus backing shouts, massive booming gated reverb drum-and-bass intro breakdown, twin overdriven arena electric guitar solos, punchy sequenced synth-brass accents, high-gloss 1989 rock club master
 ```
 
 **Styles to Exclude:**
@@ -1377,56 +1422,606 @@ soft ballad, acoustic folk, hip hop, rap, country, lo-fi
 (Pounding 1989 gated-reverb arena drum beat and pulsing synth bass build for sixteen bars before a massive overdriven electric guitar riff crashes in)
 
 (Verse 1)
-Another day, another line to say
-They're trying to wash the real me away
-But there's a fire, a burning sound
-You can't keep a good thing down
+[male] Another day, another line to say
+[male] They're trying to wash the real me away
+[male] But there's a fire, a burning sound
+[male] You can't keep a good thing down
 
 (Chorus)
-It's a chain reaction! (Oh-oh)
-I can't be contained
-Starting up a fire that can't be explained
-A chain reaction!
-It's time to break the mold
-A story that's about to be told!
+[male] It's a chain reaction!
+[female] (Oh-oh!)
+[male] I can't be contained
+[male] Starting up a fire that can't be explained
+[male] A chain reaction!
+[female] (Oh-oh!)
+[male] It's time to break the mold
+[male] A story that's about to be told!
 
 (Guitar Solo 1)
 (Blistering, technical shredding 1980s electric guitar solo)
 
 (Verse 2)
-This plastic world is gonna crack
-I'm never ever looking back
-I'm turning up my guitar loud
-I'm gonna stand out from the crowd
+[male] This plastic world is gonna crack
+[male] I'm never ever looking back
+[male] I'm turning up my guitar loud
+[male] I'm gonna stand out from the crowd
 
 (Chorus)
-A chain reaction!
-I can't be contained
-Starting up a fire that can't be explained
-A chain reaction!
-It's time to break the mold
-A story that's about to be told!
+[male] A chain reaction!
+[female] (Oh-oh!)
+[male] I can't be contained
+[male] Starting up a fire that can't be explained
+[male] A chain reaction!
+[female] (Oh-oh!)
+[male] It's time to break the mold
+[male] A story that's about to be told!
 
 [Extended Arena Breakdown & Twin Guitar Solo 2]
 (Drums and bass isolate in a pounding stadium clap-along groove before exploding into an extended twin-harmony electric guitar and analog synth duel!)
 
 (Chorus)
-A chain reaction!
-I can't be contained
-Starting up a fire that can't be explained
-A chain reaction!
-It's time to break the mold
-A story that's about to be told!
+[male] A chain reaction!
+[female] (Oh-oh!)
+[male] I can't be contained
+[male] Starting up a fire that can't be explained
+[male] A chain reaction!
+[female] (Oh-oh!)
+[male] It's time to break the mold
+[male] A story that's about to be told!
 
 (Outro)
-Chain reaction!
-It's time to break the mold!
+[male] Chain reaction!
+[female] (Oh-oh!)
+[male] It's time to break the mold!
 (Big sustained arena power chord ending)
 ```
 
 ---
 
-## Part 2 — Already Built & Pre-Wired (`42` Existing Mastered Tracks — `0` Suno Downloads Needed)
+### Group 4 — Disc 5: Draper Road & Progress Street Blueprints (From Sibling Duo to Four-Cousin Band)
+
+> **Canonical Two-Stage Songwriting Context:** Every Stardust Engine song begins in private with Cassidy on upright piano and Ryan on acoustic guitar—long before cousins Evan and Tyler Wright step in on electric bass and drums once the siblings decide they like what they are producing. Because *"The Stardust Engine"* was the very first song Ryan and Cassidy ever created together (beginning in February 1979 on Draper Road right after twelve-year-old Cassidy spotted the `$150` Vektron Z-1 synthesizer in Holloway's Music & Pawn window), it had the longest gestation of any song in their catalog: months of upright-piano and acoustic-guitar takes (`5-01` → `5-02` → `5-03`) ahead of saving up to buy Cassidy's first synth keyboard, one final August 1985 brother-and-sister showcase (`5-04`) played for Evan and Tyler on Progress Street NE move-in weekend, and the cousins' very first half-acoustic jam (`5-05`) and December 1985 concrete-basement electric breakthrough (`5-06`) leading directly into 1986's `5-07` (*The Rejected Mix*), while Track `5-12` captures the 1986 Stage-1 blueprint of *Electric Color*.
+
+#### Build #21 • `5-01-the-stardust-engine-first-draft-take-1` — *The Stardust Engine (First Draft Take 1)*
+* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/the-stardust-engine.wav`
+* **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/demos/the-stardust-engine-first-draft-take-1.wav`
+* **Sliders:** Audio Influence **`65%`** *(lowered so Suno slows down to 78 BPM and strips away 100% of the 1987 drums, bass, electric guitar, and synths)* • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank (Intimate Young Brother & Sister Duet)**
+
+**Styles to Include:**
+```text
+intimate 1979 living-room cassette songwriting first draft, slow gentle 78 BPM tempo, quiet fingerpicked steel-string acoustic guitar and soft warm upright piano only, strictly no drums, no bass, no synthesizer, no electric guitar, tender hesitant young female and male duet vocals discovering the melody for the first time
+```
+
+**Styles to Exclude:**
+```text
+drums, percussion, electric guitar, synthesizer, bass guitar, stadium rock, arena reverb, fast tempo, glossy production
+```
+
+**Lyrics & Stage Banter (Copy-Paste into Suno):**
+```text
+[Intro]
+(Quiet living-room cassette tape tone: soft C-major seventh upright piano chords and gentle fingerpicked acoustic guitar—no drums, no bass, no synthesizer)
+
+(Verse 1)
+[female] We were looking for a signal
+[female] A light in the endless black
+[male] A single voice in the universe
+[male] To tell us we're on the right track
+
+(Verse 2)
+[female] We found the fire in the wires
+[female] We found the heart in the machine
+[male] Building a dream from nothing
+[male] A sound the world has never seen
+
+(Chorus)
+[female] We are the Stardust Engine...
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+(Delicate, hesitant single-note high-register upright piano melody answers softly in the pause)
+[female] We are the Stardust Engine...
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright...
+
+[Quiet Upright Piano & Fingerpicked Acoustic Guitar Interlude]
+(Gentle, reflective upright piano melody weaving slowly around soft acoustic guitar arpeggios—Verse 3 and the bridge do not exist yet)
+
+(Chorus)
+[female] We are the Stardust Engine...
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[female] We are the Stardust Engine...
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright...
+
+(Outro)
+[female] Shining so bright...
+(Soft upright piano C-major seventh chord and fingerpicked acoustic harmonic ring out quietly in the room)
+```
+
+#### Build #22 • `5-02-the-stardust-engine-upright-piano-take-4` — *The Stardust Engine (Upright Piano Take 4)*
+* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/the-stardust-engine.wav`
+* **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/demos/the-stardust-engine-upright-piano-take-4.wav`
+* **Sliders:** Audio Influence **`68%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank (Male & Female Duet)**
+
+**Styles to Include:**
+```text
+1979 home cassette songwriting worktape, mid-tempo 106 BPM acoustic duo, rhythmic strummed steel-string acoustic guitar and expressive two-handed walnut upright piano only, no drum kit, no bass guitar, no synthesizer, no electric guitar, warm earnest young female and male vocals harmonizing closely
+```
+
+**Styles to Exclude:**
+```text
+drum kit, cymbals, electric guitar, analog synthesizer, electric bass, stadium crowd, modern pop
+```
+
+**Lyrics & Stage Banter (Copy-Paste into Suno):**
+```text
+[Intro]
+(Spoken) [male] Take four—let's try the new third verse and the bridge on the upright.
+(Warm mid-tempo strummed steel-string acoustic guitar locks in with rolling two-handed upright piano chords—no drums or bass)
+
+(Verse 1)
+[female] We were looking for a signal
+[female] A light in the endless black
+[male] A single voice in the universe
+[male] To tell us we're on the right track
+
+(Verse 2)
+[female] We found the fire in the wires
+[female] We found the heart in the machine
+[male] Building a dream from nothing
+[male] A sound the world has never seen
+
+(Chorus)
+[female] We are the Stardust Engine
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[female] We are the Stardust Engine
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright
+
+(Verse 3)
+[male] They tried to ground us, keep us small
+[male] Tell us that we were gonna fall
+[female] But they don't know the things we know
+[female] They haven't seen the places we'll go
+
+(Chorus)
+[female] We are the Stardust Engine
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[female] We are the Stardust Engine
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright
+
+[Upright Piano & Acoustic Guitar Solo]
+(Lyrical two-handed upright piano solo answered by bright melodic steel-string acoustic guitar picking)
+
+(Bridge)
+[female] We are the cosmos, we are the fire
+[male] We're taking this one, higher and higher
+[female] We are the Stardust!
+[male] (We are the Engine!)
+[female] We are the Stardust Engine!
+
+(Chorus)
+[female] We are the Stardust Engine
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[female] We are the Stardust Engine
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright
+
+(Outro)
+[female] Shining so bright...
+[male] Taking flight...
+(Warm sustained upright piano and acoustic guitar chord resolves cleanly)
+```
+
+#### Build #23 • `5-03-the-stardust-engine-acoustic-duo-take-9` — *The Stardust Engine (Acoustic Duo Take 9)*
+* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/the-stardust-engine.wav`
+* **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/demos/the-stardust-engine-acoustic-duo-take-9.wav`
+* **Sliders:** Audio Influence **`70%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank (Energetic Male & Female Duet)**
+
+**Styles to Include:**
+```text
+spirited 1979 full-speed acoustic songwriting run-through, driving 124 BPM acoustic rock-folk duo, vigorous percussive steel-string acoustic guitar strumming with wooden guitar-body taps and bright ringing upper-register upright piano octaves only, no drum kit, no electric bass, no synthesizer, soaring joyful young female and male duet vocals
+```
+
+**Styles to Exclude:**
+```text
+drum kit, electric guitar distortion, electronic synthesizer, bass guitar, arena crowd, hip hop, country
+```
+
+**Lyrics & Stage Banter (Copy-Paste into Suno):**
+```text
+[Intro]
+(Driving full-speed steel-string acoustic guitar strumming with crisp wooden body-taps as bright, ringing upper-octave upright piano hammers play the opening hook!)
+
+(Verse 1)
+[female] We were looking for a signal
+[female] A light in the endless black
+[male] A single voice in the universe
+[male] To tell us we're on the right track
+
+(Verse 2)
+[female] We found the fire in the wires
+[female] We found the heart in the machine
+[male] Building a dream from nothing
+[male] A sound the world has never seen
+
+(Chorus)
+[female] We are the Stardust Engine!
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[Bright upper-octave upright piano bell turnaround answers the vocal call loud and clear!]
+[female] We are the Stardust Engine!
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright!
+[Sparkling high-register upright piano turnaround rings out!]
+
+(Verse 3)
+[male] They tried to ground us, keep us small
+[male] Tell us that we were gonna fall
+[female] But they don't know the things we know
+[female] They haven't seen the places we'll go
+
+(Chorus)
+[female] We are the Stardust Engine!
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[Bright upper-octave upright piano bell turnaround answers!]
+[female] We are the Stardust Engine!
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright!
+
+[Acoustic Guitar & Upright Piano Duel]
+(Fast flatpicked steel-string acoustic guitar lead trading joyful call-and-response phrases with dazzling upper-register upright piano runs—no drums or electric instruments!)
+
+(Bridge)
+[female] We are the cosmos, we are the fire
+[male] We're taking this one, higher and higher
+[female] We are the Stardust!
+[male] (We are the Engine!)
+[female] We are the Stardust Engine!
+
+(Chorus)
+[female] We are the Stardust Engine!
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[Bright upper-octave upright piano bell turnaround!]
+[female] We are the Stardust Engine!
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright!
+
+(Outro)
+[female] Shining so bright!
+[male] We're taking flight!
+(Final ringing acoustic guitar and upright piano chord)
+(Spoken) [male] Wait 'til we hear that on a real synthesizer!
+```
+
+#### Build #24 • `5-05-the-stardust-engine-sibling-showcase-take-12` — *The Stardust Engine (Sibling Showcase Take 12)*
+* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/the-stardust-engine.wav`
+* **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/demos/the-stardust-engine-sibling-showcase-take-12.wav`
+* **Sliders:** Audio Influence **`68%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank (Male & Female Duet)**
+
+**Styles to Include:**
+```text
+intimate 1985 basement cassette sibling duo showcase, mid-fast 118 BPM tempo, warm shimmering vintage analog sawtooth synthesizer pads and crisp strummed steel-string acoustic guitar only, strictly no drum kit, no percussion, no electric bass, no electric guitar, warm confident male and female duet vocals demonstrating their finished two-person song
+```
+
+**Styles to Exclude:**
+```text
+drum kit, percussion, cymbals, electric bass, electric guitar distortion, stadium crowd, arena reverb, modern pop, hip hop
+```
+
+**Lyrics & Stage Banter (Copy-Paste into Suno):**
+```text
+[Intro]
+(Spoken) [male] Alright Ev, Ty—sit tight on the steps and listen through once so you hear how Cass and I run it with the synth.
+(Warm, shimmering vintage analog sawtooth synthesizer chords swell gently alongside crisp, driving steel-string acoustic guitar strumming—strictly no drums and no bass guitar)
+
+(Verse 1)
+[female] We were looking for a signal
+[female] A light in the endless black
+[male] A single voice in the universe
+[male] To tell us we're on the right track
+
+(Verse 2)
+[female] We found the fire in the wires
+[female] We found the heart in the machine
+[male] Building a dream from nothing
+[male] A sound the world has never seen
+
+(Chorus)
+[female] We are the Stardust Engine
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+(Warm analog sawtooth synthesizer chord sustains over ringing acoustic guitar strumming—before the chime-bell response existed)
+[female] We are the Stardust Engine
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright
+
+(Verse 3)
+[male] They tried to ground us, keep us small
+[male] Tell us that we were gonna fall
+[female] But they don't know the things we know
+[female] They haven't seen the places we'll go
+
+(Chorus)
+[female] We are the Stardust Engine
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[female] We are the Stardust Engine
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright
+
+[Analog Sawtooth Synth & Acoustic Guitar Duo Solo]
+(Warm, expressive single-oscillator analog synthesizer lead trading melodic lines with bright flatpicked steel-string acoustic guitar—no drums or bass)
+
+(Bridge)
+[female] We are the cosmos, we are the fire
+[male] We're taking this one, higher and higher
+[female] We are the Stardust!
+[male] (We are the Engine!)
+[female] We are the Stardust Engine!
+
+(Chorus)
+[female] We are the Stardust Engine
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[female] We are the Stardust Engine
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright
+
+(Outro)
+[female] Shining so bright...
+[male] Taking flight...
+(Warm analog synthesizer pad and ringing steel-string acoustic guitar chord fade gently into basement room tone)
+(Spoken) [male] Alright cousins—plug in the bass and grab the sticks!
+```
+
+#### Build #25 • `5-06-the-stardust-engine-first-cousins-jam-take-13` — *The Stardust Engine (First Cousins Jam Take 13)*
+* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/the-stardust-engine.wav`
+* **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/demos/the-stardust-engine-first-cousins-jam-take-13.wav`
+* **Sliders:** Audio Influence **`70%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank (Male & Female Duet)**
+
+**Styles to Include:**
+```text
+raw 1985 college basement four-track cassette first full-band jam, organic 120 BPM acoustic-and-synth garage band transition, strummed steel-string acoustic guitar and warm walnut upright piano layered with vintage analog sawtooth synth pad, melodic fingerstyle four-string electric bass entering on second verse, natural unpolished dry basement acoustic drum kit building from light hi-hat rim-click into joyful live groove, male and female duet vocals
+```
+
+**Styles to Exclude:**
+```text
+heavy electric guitar distortion, glossy studio gated reverb, stadium crowd, electronic drum machine, modern pop, hip hop, country
+```
+
+**Lyrics & Stage Banter (Copy-Paste into Suno):**
+```text
+[Intro]
+(Spoken) [male] Take thirteen—ease in on the second verse, Ev, and Ty, bring the kit in on the chorus!
+(Strummed steel-string acoustic guitar and warm analog sawtooth synthesizer chords begin with light closed hi-hat ticks and wooden snare rim-click in a concrete basement)
+
+(Verse 1)
+[female] We were looking for a signal
+[female] A light in the endless black
+[male] A single voice in the universe
+[male] To tell us we're on the right track
+
+(Verse 2 — Warm Fingerstyle Electric Bass Enters!)
+(Melodic four-string electric bass slides warmly underneath the acoustic guitar, upright piano, and steady hi-hat pulse)
+[female] We found the fire in the wires
+[female] We found the heart in the machine
+[male] Building a dream from nothing
+[male] A sound the world has never seen
+
+(Chorus — Full Acoustic Basement Drum Kit Kicks In!)
+(Crisp basement tom fill launches a joyful, natural acoustic drum groove alongside warm electric bass, strummed acoustic guitar, and sawtooth synth chords!)
+[female] We are the Stardust Engine!
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[female] We are the Stardust Engine!
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright!
+
+(Verse 3)
+[male] They tried to ground us, keep us small
+[male] Tell us that we were gonna fall
+[female] But they don't know the things we know
+[female] They haven't seen the places we'll go
+
+(Chorus)
+[female] We are the Stardust Engine!
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[female] We are the Stardust Engine!
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright!
+
+[Basement Acoustic Guitar, Bass & Analog Synth Jam]
+(Lively interplay between bright flatpicked acoustic guitar, rolling melodic electric bass runs, warm analog synth lead, and spirited basement drums—no heavy distorted electric guitar yet!)
+
+(Bridge)
+[female] We are the cosmos, we are the fire
+[male] We're taking this one, higher and higher
+[female] We are the Stardust!
+[male] (We are the Engine!)
+[female] We are the Stardust Engine!
+
+(Chorus)
+[female] We are the Stardust Engine!
+[male] Racing through the night
+[female] We're burning on the fuel of a brand new light
+[female] We are the Stardust Engine!
+[male] Yeah, we're taking flight
+[female] Turning our future on, shining so bright!
+
+(Outro)
+[female] Shining so bright!
+[male] Taking flight!
+(Loose, joyful basement drum cymbal crash and ringing acoustic guitar, bass, and synth chord)
+```
+
+#### Build #26 • `5-07-the-stardust-engine-progress-street-basement-take-16` — *The Stardust Engine (Progress Street Basement Take 16)*
+* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/the-stardust-engine.wav`
+* **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/demos/the-stardust-engine-progress-street-basement-take-16.wav`
+* **Sliders:** Audio Influence **`65%`** *(crucial: lowering to `65%` breaks free of the 1987 studio master's octave synth-bass dance pulse so Suno builds a true heavy rock rhythm section!)* • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank (Male & Female Rock Duet)**
+
+**Styles to Include:**
+```text
+1985 hard-charging AOR guitar rock and raw basement arena rock, ringing electric guitar feedback swell intro, thunderous heavy acoustic rock drums hitting like a hammer, crunchy distorted rhythm guitars, heavy four-string electric rock bass, bright chime analog synth chorus call-and-response hook, defiant passionate female and male rock duet vocals
+```
+
+**Styles to Exclude:**
+```text
+bubblegum synth-pop, electronic drum machine, octave synth bass, soft polite guitars, hip hop, rap, country, edm
+```
+
+**Lyrics & Stage Banter (Copy-Paste into Suno):**
+```text
+[Intro]
+(Spoken) [male] Turn the guitar amp up—let's hear this thing really rock!
+(A soaring electric guitar harmonic feedback swell erupts into a heavy, hammering 1980s acoustic rock drum groove and crunchy distorted electric guitar riff!)
+
+(Verse 1)
+[female] We were looking for a signal
+[female] A light in the endless black
+[female] A single voice in the universe
+[female] To tell us we're on the right track
+
+(Verse 2)
+[male] We found the fire in the wires
+[male] We found the heart in the machine!
+[Thunderous rock drum tom fill and roaring distorted guitar power chords]
+[male] Building a dream from nothing
+[male] A sound the world has never seen!
+
+(Chorus)
+[female] We are the Stardust Engine!
+[female] Racing through the night
+[female] We're burning on the fuel of a brand new light!
+[Bright chime analog synthesizer hook rings out over crunching rock guitars]
+[female] We are the Stardust Engine!
+[female] Yeah, we're taking flight
+[female] Turning our future on, shining so bright!
+[Roaring distorted guitar riff and bright chime synth turnaround]
+
+(Verse 3)
+[male] They tried to ground us, keep us small
+[male] Tell us that we were gonna fall
+[female] But they don't know the things we know
+[female] They haven't seen the places we'll go!
+
+(Chorus)
+[female] We are the Stardust Engine!
+[female] Racing through the night
+[female] We're burning on the fuel of a brand new light!
+[Bright chime analog synthesizer hook answers loud and clear]
+[female] We are the Stardust Engine!
+[female] Yeah, we're taking flight
+[female] Turning our future on, shining so bright!
+
+(Guitar Solo)
+(Unapologetic, fiery, high-gain 1980s AOR electric guitar solo tearing wide open and trading licks with the bright chime synthesizer over hammering rock drums!)
+
+(Bridge)
+[female] We are the cosmos, we are the fire
+[male] We're taking this one, higher and higher!
+[female] We are the Stardust!
+[male] (We are the Engine!)
+[female] We are the Stardust Engine!
+
+(Chorus)
+[female] We are the Stardust Engine!
+[female] Racing through the night
+[female] We're burning on the fuel of a brand new light!
+[Bright chime analog synthesizer hook answers at full rock volume]
+[female] We are the Stardust Engine!
+[female] Yeah, we're taking flight
+[female] Turning our future on, shining so bright!
+
+(Outro)
+[female] Shining so bright!
+[male] We're taking flight!
+(Sustained overdriven tube-amp guitar power chord and crashing rock cymbals ring out cleanly)
+(Spoken) [male] Systems nominal, Cass!
+```
+
+#### Build #27 • `5-13-electric-color-upright-piano-blueprint` — *Electric Color (Upright Piano Blueprint)*
+* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/electric-color.wav`
+* **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/demos/electric-color-upright-piano-blueprint.wav`
+* **Sliders:** Audio Influence **`68%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank (Male & Female Duet)**
+
+**Styles to Include:**
+```text
+intimate 1986 basement songwriting blueprint, warm walnut upright piano and crisp fingerpicked-and-strummed steel-string acoustic guitar with gentle wooden body taps only, no drum machine, no drum kit, no synthesizer, no electric bass, bright heartfelt young female and male sibling duet vocals, warm analog four-track room tone
+```
+
+**Styles to Exclude:**
+```text
+drum machine, electronic beats, drum kit, analog synthesizer, electric guitar, club remix, crowd noise
+```
+
+**Lyrics & Stage Banter (Copy-Paste into Suno):**
+```text
+[Intro]
+(Sparkling warm walnut upright piano arpeggios entwine with crisp steel-string acoustic guitar strumming in a quiet basement room—no drums, no bass, no synthesizer)
+
+(Verse 1)
+[female] Woke up this morning, the world was gray
+[female] Didn't know the colors had all faded away
+[male] Been living in a room with the curtains drawn tight
+[female] Then you flipped a switch and turned on the light
+
+(Chorus)
+[female] Oh, I'm seeing in electric color
+[male] Finding a rhythm I never knew
+[female] Dancing in a brand new summer
+[male] My whole world feels bright and new
+[female] It's an electric-colored feeling
+[male] And it all started with you!
+
+(Verse 2)
+[male] The city sounds were just a buzz in my ear
+[male] A static station I could never quite hear
+[female] But now the noise is turning into a song
+[female] And I finally feel like I belong
+
+(Chorus)
+[female] Oh, I'm seeing in electric color
+[male] Finding a rhythm I never knew
+[female] Dancing in a brand new summer
+[male] My whole world feels bright and new
+[female] It's an electric-colored feeling
+[male] And it all started with you!
+
+[Upright Piano & Acoustic Guitar Interlude]
+(Joyful, cascading upright piano melody trading off with bright rhythmic acoustic guitar chords and gentle wooden guitar-body taps)
+
+(Bridge)
+[female] The beat is getting stronger
+[male] I can't hide it any longer
+[female] My heart is playing catch-up
+[male] To the music turning way up!
+
+(Chorus)
+[female] Oh, I'm seeing in electric color
+[male] Finding a rhythm I never knew
+[female] Dancing in a brand new summer
+[male] My whole world feels bright and new
+[female] It's an electric-colored feeling
+[male] And it all started with you!
+
+(Outro)
+[female] Electric color...
+[male] Bright and new...
+(Gentle final upright piano arpeggio and ringing acoustic guitar chord decay into quiet basement room tone)
+```
+
+---
+
+## Part 2 — Already Built & Pre-Wired (`43` Existing Mastered Tracks — `0` Suno Downloads Needed)
 
 | Disc-Track | Title & Version | Duration | Existing ISRC | Canonical Source Album |
 | :---: | :--- | :---: | :---: | :--- |
@@ -1460,15 +2055,16 @@ It's time to break the mold!
 | `3-05` | **Light Up the Night** (`Live in Chicago`) | `3:19` | `QTAHP2600012` | `1990-live-in-chicago` / `1-05-light-up-the-night-live-in-chicago` |
 | `3-06` | **My Anchor Holds** (`Live in Chicago`) | `4:18` | `QTAHP2600013` | `1990-live-in-chicago` / `1-06-my-anchor-holds-live-in-chicago` |
 | `3-07` | **Electric Color** (`Live in Chicago`) | `3:27` | `QTAHP2600060` | `1990-live-in-chicago` / `1-07-electric-color-live-in-chicago` |
-| `5-01` | **The Stardust Engine** (`The Rejected Mix`) | `4:14` | `QTA7V2642601` | `2007-lost-sounds` / `1-01-the-stardust-engine-alternate` |
-| `5-02` | **Ignition: The Forger's Call** (`Demo Take 3`) | `4:31` | `QTAHP2600045` | `2016-the-forgers-call` / `1-16-ignition-the-forgers-call-demo-take-3` |
-| `5-03` | **Radio Silence** | `4:29` | `QTA7V2642602` | `2007-lost-sounds` / `1-03-radio-silence` |
-| `5-04` | **Sanctuary in the Storm** | `5:19` | `QTA7V2642610` | `2007-lost-sounds` / `1-13-sanctuary-in-the-storm` |
-| `5-05` | **Not Her** | `4:24` | `QTA7V2642611` | `2007-lost-sounds` / `1-14-not-her` |
-| `5-06` | **Midnight Drivers** (`Basement Demo`) | `3:10` | `QZWFW2601366` | `2007-lost-sounds` / `1-02-midnight-drivers-demo` |
-| `5-07` | **The Promise** (`Corporate Demo`) | `3:48` | `QZTBA2678359` | `1989-neon-hearts` / `1-11-the-promise-corporate-demo` |
-| `5-08` | **The Promise** (`Sabotage Demo`) | `3:38` | `QZTBA2678360` | `1989-neon-hearts` / `1-12-the-promise-sabotage-demo` |
-| `5-09` | **Neon Hearts** (`Acoustic Sketch`) | `3:22` | `QTA7V2642606` | `2007-lost-sounds` / `1-06-neon-hearts-acoustic` |
-| `6-06` | **Empty Arenas** (`Early Demo`) | `4:57` | `QTA7V2642604` | `2007-lost-sounds` / `1-04-empty-arenas` |
-| `6-07` | **Atmosphere** (`Warehouse Demo`) | `5:01` | `QZTB62697618` | `2007-lost-sounds` / `1-12-atmosphere-warehouse-demo` |
-| `6-08` | **The Contract** | `3:18` | `QTA7V2642605` | `2007-lost-sounds` / `1-05-the-contract` |
+| `5-08` | **The Stardust Engine** (`The Rejected Mix`) | `4:14` | `QTA7V2642601` | `2007-lost-sounds` / `1-01-the-stardust-engine-alternate` |
+| `5-09` | **Ignition: The Forger's Call** (`Demo Take 3`) | `4:31` | `QTAHP2600045` | `2016-the-forgers-call` / `1-16-ignition-the-forgers-call-demo-take-3` |
+| `5-10` | **Radio Silence** | `4:29` | `QTA7V2642602` | `2007-lost-sounds` / `1-03-radio-silence` |
+| `5-11` | **Sanctuary in the Storm** | `5:19` | `QTA7V2642610` | `2007-lost-sounds` / `1-13-sanctuary-in-the-storm` |
+| `5-12` | **Not Her** | `4:24` | `QTA7V2642611` | `2007-lost-sounds` / `1-14-not-her` |
+| `5-14` | **Midnight Drivers** (`Basement Demo`) | `3:10` | `QZWFW2601366` | `2007-lost-sounds` / `1-02-midnight-drivers-demo` |
+| `5-15` | **The Promise** (`Corporate Demo`) | `3:48` | `QZTBA2678359` | `1989-neon-hearts` / `1-11-the-promise-corporate-demo` |
+| `5-16` | **The Promise** (`Sabotage Demo`) | `3:38` | `QZTBA2678360` | `1989-neon-hearts` / `1-12-the-promise-sabotage-demo` |
+| `5-17` | **Neon Hearts** (`Acoustic Sketch`) | `3:22` | `QTA7V2642606` | `2007-lost-sounds` / `1-06-neon-hearts-acoustic` |
+| `6-07` | **Empty Arenas** (`Early Demo`) | `4:57` | `QTA7V2642604` | `2007-lost-sounds` / `1-04-empty-arenas` |
+| `6-08` | **Empty Arenas** | `5:33` | `QTA7X2646243` | `2004-progress-street` / `1-10-empty-arenas` |
+| `6-09` | **Atmosphere** (`Warehouse Demo`) | `5:01` | `QZTB62697618` | `2007-lost-sounds` / `1-12-atmosphere-warehouse-demo` |
+| `6-10` | **The Contract** | `3:18` | `QTA7V2642605` | `2007-lost-sounds` / `1-05-the-contract` |

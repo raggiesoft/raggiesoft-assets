@@ -1342,6 +1342,856 @@
 * ISRC: QTAEZ2618252
 
 ---
+## Electric Color (Deluxe Edition) (2012) — Studio Album
+* **Album Folder:** `2012-electric-color-deluxe-edition` • **UPC:** `None` • **Genre:** `80s Synth-Rock`
+
+1 (D1-T1). Electric Color
+* Name: Electric Color
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Electric Color
+* ISRC: QZTB52600719
+
+2 (D1-T2). Plastic Sky
+* Name: Plastic Sky
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Plastic Sky
+* ISRC: QZTB52600720
+
+3 (D1-T3). My Anchor Holds
+* Name: My Anchor Holds
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: My Anchor Holds
+* ISRC: QZTB52600721
+
+4 (D1-T4). Dancing in the Neon
+* Name: Dancing in the Neon
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Dancing in the Neon
+* ISRC: QZTB52600722
+
+5 (D1-T5). Running on the Edge
+* Name: Running on the Edge
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Running on the Edge
+* ISRC: QZTB52600723
+
+6 (D1-T6). Just a Girl
+* Name: Just a Girl
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Just a Girl
+* ISRC: QZTB52600724
+
+7 (D1-T7). Light Up the Night
+* Name: Light Up the Night
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Light Up the Night
+* ISRC: QZTB52600725
+
+8 (D1-T8). Break the Walls
+* Name: Break the Walls
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Break the Walls
+* ISRC: QZTB52600726
+
+9 (D1-T9). Worlds Apart
+* Name: Worlds Apart
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Worlds Apart
+* ISRC: QZTB52600727
+
+10 (D1-T10). Another Night
+* Name: Another Night
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Another Night
+* ISRC: QZTB52600728
+
+11 (D1-T11). Out of Time
+* Name: Out of Time
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Out of Time
+* ISRC: QZTB52600729
+
+12 (D1-T12). Rearview Mirror
+* Name: Rearview Mirror
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Rearview Mirror
+* ISRC: QZTB52600730
+
+13 (D1-T13). The Stardust Engine
+* Name: The Stardust Engine
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: The Stardust Engine
+* ISRC: QZTB52600731
+
+14 (D2-T1). Another Night
+* Name: Another Night
+* Version: Restored Guitar Mix
+* ID3 / Vorbis Tag: Another Night (Restored Guitar Mix)
+* ISRC: QTAHP2600069
+
+15 (D2-T2). Out of Time
+* Name: Out of Time
+* Version: Uncut Garage Take
+* ID3 / Vorbis Tag: Out of Time (Uncut Garage Take)
+* ISRC: QTAHP2600070
+
+16 (D2-T3). Electric Color
+* Name: Electric Color
+* Version: Extended Club Mix
+* ID3 / Vorbis Tag: Electric Color (Extended Club Mix)
+* ISRC: QTAHP2600071
+
+17 (D2-T4). Electric Color
+* Name: Electric Color
+* Version: Original Band Club Mix
+* ID3 / Vorbis Tag: Electric Color (Original Band Club Mix)
+* ISRC: QTAHP2600072
+
+18 (D2-T5). Dancing in the Neon
+* Name: Dancing in the Neon
+* Version: Extended Dance Mix
+* ID3 / Vorbis Tag: Dancing in the Neon (Extended Dance Mix)
+* ISRC: QTAHP2600073
+
+19 (D2-T6). Light Up the Night
+* Name: Light Up the Night
+* Version: Promo Radio Edit
+* ID3 / Vorbis Tag: Light Up the Night (Promo Radio Edit)
+* ISRC: QTAHP2600074
+
+20 (D2-T7). Light Up the Night
+* Name: Light Up the Night
+* Version: Neon Dub Mix
+* ID3 / Vorbis Tag: Light Up the Night (Neon Dub Mix)
+* ISRC: QTAHP2600075
+
+21 (D2-T8). My Anchor Holds
+* Name: My Anchor Holds
+* Version: Radio Edit
+* ID3 / Vorbis Tag: My Anchor Holds (Radio Edit)
+* ISRC: QTAHP2600076
+
+22 (D2-T9). The Stardust Engine
+* Name: The Stardust Engine
+* Version: First Draft Take 1
+* ID3 / Vorbis Tag: The Stardust Engine (First Draft Take 1)
+* ISRC: QTAHP2600077
+
+23 (D2-T10). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Upright Piano Take 4
+* ID3 / Vorbis Tag: The Stardust Engine (Upright Piano Take 4)
+* ISRC: QTAHP2600078
+
+24 (D2-T11). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Acoustic Duo Take 9
+* ID3 / Vorbis Tag: The Stardust Engine (Acoustic Duo Take 9)
+* ISRC: QTAHP2600079
+
+25 (D2-T12). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Acoustic Duo Take 10
+* ID3 / Vorbis Tag: The Stardust Engine (Acoustic Duo Take 10)
+* ISRC: QTAHP2600080
+
+26 (D2-T13). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Sibling Showcase Take 12
+* ID3 / Vorbis Tag: The Stardust Engine (Sibling Showcase Take 12)
+* ISRC: QTAHP2600081
+
+27 (D2-T14). The Stardust Engine
+* Name: The Stardust Engine
+* Version: First Cousins Jam Take 13
+* ID3 / Vorbis Tag: The Stardust Engine (First Cousins Jam Take 13)
+* ISRC: QTAHP2600082
+
+28 (D2-T15). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Progress Street Basement Take 16
+* ID3 / Vorbis Tag: The Stardust Engine (Progress Street Basement Take 16)
+* ISRC: QTAHP2600083
+
+29 (D2-T16). The Stardust Engine
+* Name: The Stardust Engine
+* Version: The Rejected Mix
+* ID3 / Vorbis Tag: The Stardust Engine (The Rejected Mix)
+* ISRC: QTA7V2642601
+
+30 (D2-T17). Ignition: The Forger's Call
+* Name: Ignition: The Forger's Call
+* Version: Demo Take 3
+* ID3 / Vorbis Tag: Ignition: The Forger's Call (Demo Take 3)
+* ISRC: QTAHP2600045
+
+31 (D2-T18). Radio Silence
+* Name: Radio Silence
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Radio Silence
+* ISRC: QTA7V2642602
+
+32 (D2-T19). Sanctuary in the Storm
+* Name: Sanctuary in the Storm
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Sanctuary in the Storm
+* ISRC: QTA7V2642610
+
+33 (D2-T20). Not Her
+* Name: Not Her
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Not Her
+* ISRC: QTA7V2642611
+
+34 (D2-T21). Midnight Drivers
+* Name: Midnight Drivers
+* Version: Basement Demo
+* ID3 / Vorbis Tag: Midnight Drivers (Basement Demo)
+* ISRC: QZWFW2601366
+
+35 (D2-T22). Electric Color
+* Name: Electric Color
+* Version: Upright Piano Blueprint Take 1
+* ID3 / Vorbis Tag: Electric Color (Upright Piano Blueprint Take 1)
+* ISRC: QTAHP2600084
+
+36 (D2-T23). Electric Color
+* Name: Electric Color
+* Version: Upright Piano Blueprint Take 2
+* ID3 / Vorbis Tag: Electric Color (Upright Piano Blueprint Take 2)
+* ISRC: QTAHP2600085
+
+---
+## From Plastic Sky to Emancipation (2012) — Compilation / Anthology
+* **Album Folder:** `2012-from-plastic-sky-to-emancipation` • **UPC:** `None` • **Genre:** `80s Synth-Rock, AOR, Live Arena Rock, Archival Box Set`
+
+1 (D1-T1). Electric Color
+* Name: Electric Color
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Electric Color
+* ISRC: QZTB52600719
+
+2 (D1-T2). Plastic Sky
+* Name: Plastic Sky
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Plastic Sky
+* ISRC: QZTB52600720
+
+3 (D1-T3). My Anchor Holds
+* Name: My Anchor Holds
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: My Anchor Holds
+* ISRC: QZTB52600721
+
+4 (D1-T4). Dancing in the Neon
+* Name: Dancing in the Neon
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Dancing in the Neon
+* ISRC: QZTB52600722
+
+5 (D1-T5). Running on the Edge
+* Name: Running on the Edge
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Running on the Edge
+* ISRC: QZTB52600723
+
+6 (D1-T6). Just a Girl
+* Name: Just a Girl
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Just a Girl
+* ISRC: QZTB52600724
+
+7 (D1-T7). Light Up the Night
+* Name: Light Up the Night
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Light Up the Night
+* ISRC: QZTB52600725
+
+8 (D1-T8). Break the Walls
+* Name: Break the Walls
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Break the Walls
+* ISRC: QZTB52600726
+
+9 (D1-T9). Worlds Apart
+* Name: Worlds Apart
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Worlds Apart
+* ISRC: QZTB52600727
+
+10 (D1-T10). Another Night
+* Name: Another Night
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Another Night
+* ISRC: QZTB52600728
+
+11 (D1-T11). Out of Time
+* Name: Out of Time
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Out of Time
+* ISRC: QZTB52600729
+
+12 (D1-T12). Rearview Mirror
+* Name: Rearview Mirror
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Rearview Mirror
+* ISRC: QZTB52600730
+
+13 (D1-T13). The Stardust Engine
+* Name: The Stardust Engine
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: The Stardust Engine
+* ISRC: QZTB52600731
+
+14 (D2-T1). Neon Hearts
+* Name: Neon Hearts
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Neon Hearts
+* ISRC: QZTB92611792
+
+15 (D2-T2). Hollow Sound
+* Name: Hollow Sound
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Hollow Sound
+* ISRC: QZTBA2678351
+
+16 (D2-T3). Side by Side
+* Name: Side by Side
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Side by Side
+* ISRC: QZTBA2678352
+
+17 (D2-T4). If You Walked Away
+* Name: If You Walked Away
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: If You Walked Away
+* ISRC: QZTBA2678353
+
+18 (D2-T5). Same Old Song
+* Name: Same Old Song
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Same Old Song
+* ISRC: QZTBA2678354
+
+19 (D2-T6). Chain Reaction
+* Name: Chain Reaction
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Chain Reaction
+* ISRC: QZTBA2678355
+
+20 (D2-T7). Not Your Doll
+* Name: Not Your Doll
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Not Your Doll
+* ISRC: QZTB92611793
+
+21 (D2-T8). Quiet on the Set
+* Name: Quiet on the Set
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Quiet on the Set
+* ISRC: QZTBA2678356
+
+22 (D2-T9). Shadow Dancing
+* Name: Shadow Dancing
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Shadow Dancing
+* ISRC: QZTBA2678357
+
+23 (D2-T10). After the Show
+* Name: After the Show
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: After the Show
+* ISRC: QZTBA2678358
+
+24 (D3-T1). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Live in Chicago
+* ID3 / Vorbis Tag: The Stardust Engine (Live in Chicago)
+* ISRC: QTAHP2600008
+
+25 (D3-T2). Neon Hearts
+* Name: Neon Hearts
+* Version: Live in Chicago
+* ID3 / Vorbis Tag: Neon Hearts (Live in Chicago)
+* ISRC: QTAHP2600009
+
+26 (D3-T3). Dancing in the Neon
+* Name: Dancing in the Neon
+* Version: Live in Chicago
+* ID3 / Vorbis Tag: Dancing in the Neon (Live in Chicago)
+* ISRC: QTAHP2600010
+
+27 (D3-T4). If You Walked Away
+* Name: If You Walked Away
+* Version: Live in Chicago
+* ID3 / Vorbis Tag: If You Walked Away (Live in Chicago)
+* ISRC: QTAHP2600011
+
+28 (D3-T5). Light Up the Night
+* Name: Light Up the Night
+* Version: Live in Chicago
+* ID3 / Vorbis Tag: Light Up the Night (Live in Chicago)
+* ISRC: QTAHP2600012
+
+29 (D3-T6). My Anchor Holds
+* Name: My Anchor Holds
+* Version: Live in Chicago
+* ID3 / Vorbis Tag: My Anchor Holds (Live in Chicago)
+* ISRC: QTAHP2600013
+
+30 (D3-T7). Electric Color
+* Name: Electric Color
+* Version: Live in Chicago
+* ID3 / Vorbis Tag: Electric Color (Live in Chicago)
+* ISRC: QTAHP2600060
+
+31 (D4-T1). Electric Color
+* Name: Electric Color
+* Version: Extended Club Mix
+* ID3 / Vorbis Tag: Electric Color (Extended Club Mix)
+* ISRC: QTAHP2600071
+
+32 (D4-T2). Dancing in the Neon
+* Name: Dancing in the Neon
+* Version: Extended Dance Mix
+* ID3 / Vorbis Tag: Dancing in the Neon (Extended Dance Mix)
+* ISRC: QTAHP2600073
+
+33 (D4-T3). Light Up the Night
+* Name: Light Up the Night
+* Version: Promo Radio Edit
+* ID3 / Vorbis Tag: Light Up the Night (Promo Radio Edit)
+* ISRC: QTAHP2600074
+
+34 (D4-T4). Light Up the Night
+* Name: Light Up the Night
+* Version: Neon Dub Mix
+* ID3 / Vorbis Tag: Light Up the Night (Neon Dub Mix)
+* ISRC: QTAHP2600075
+
+35 (D4-T5). My Anchor Holds
+* Name: My Anchor Holds
+* Version: Radio Edit
+* ID3 / Vorbis Tag: My Anchor Holds (Radio Edit)
+* ISRC: QTAHP2600076
+
+36 (D4-T6). Neon Hearts
+* Name: Neon Hearts
+* Version: Extended Club Mix
+* ID3 / Vorbis Tag: Neon Hearts (Extended Club Mix)
+* ISRC: QTAHP2600086
+
+37 (D4-T7). Hollow Sound
+* Name: Hollow Sound
+* Version: Promo Radio Edit
+* ID3 / Vorbis Tag: Hollow Sound (Promo Radio Edit)
+* ISRC: QTAHP2600087
+
+38 (D4-T8). Chain Reaction
+* Name: Chain Reaction
+* Version: Extended Arena Mix
+* ID3 / Vorbis Tag: Chain Reaction (Extended Arena Mix)
+* ISRC: QTAHP2600088
+
+39 (D5-T1). The Stardust Engine
+* Name: The Stardust Engine
+* Version: First Draft Take 1
+* ID3 / Vorbis Tag: The Stardust Engine (First Draft Take 1)
+* ISRC: QTAHP2600077
+
+40 (D5-T2). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Upright Piano Take 4
+* ID3 / Vorbis Tag: The Stardust Engine (Upright Piano Take 4)
+* ISRC: QTAHP2600078
+
+41 (D5-T3). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Acoustic Duo Take 9
+* ID3 / Vorbis Tag: The Stardust Engine (Acoustic Duo Take 9)
+* ISRC: QTAHP2600079
+
+42 (D5-T4). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Acoustic Duo Take 10
+* ID3 / Vorbis Tag: The Stardust Engine (Acoustic Duo Take 10)
+* ISRC: QTAHP2600080
+
+43 (D5-T5). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Sibling Showcase Take 12
+* ID3 / Vorbis Tag: The Stardust Engine (Sibling Showcase Take 12)
+* ISRC: QTAHP2600081
+
+44 (D5-T6). The Stardust Engine
+* Name: The Stardust Engine
+* Version: First Cousins Jam Take 13
+* ID3 / Vorbis Tag: The Stardust Engine (First Cousins Jam Take 13)
+* ISRC: QTAHP2600082
+
+45 (D5-T7). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Progress Street Basement Take 16
+* ID3 / Vorbis Tag: The Stardust Engine (Progress Street Basement Take 16)
+* ISRC: QTAHP2600083
+
+46 (D5-T8). The Stardust Engine
+* Name: The Stardust Engine
+* Version: The Rejected Mix
+* ID3 / Vorbis Tag: The Stardust Engine (The Rejected Mix)
+* ISRC: QTA7V2642601
+
+47 (D5-T9). Ignition: The Forger's Call
+* Name: Ignition: The Forger's Call
+* Version: Demo Take 3
+* ID3 / Vorbis Tag: Ignition: The Forger's Call (Demo Take 3)
+* ISRC: QTAHP2600045
+
+48 (D5-T10). Radio Silence
+* Name: Radio Silence
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Radio Silence
+* ISRC: QTA7V2642602
+
+49 (D5-T11). Sanctuary in the Storm
+* Name: Sanctuary in the Storm
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Sanctuary in the Storm
+* ISRC: QTA7V2642610
+
+50 (D5-T12). Not Her
+* Name: Not Her
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Not Her
+* ISRC: QTA7V2642611
+
+51 (D5-T13). Electric Color
+* Name: Electric Color
+* Version: Upright Piano Blueprint Take 1
+* ID3 / Vorbis Tag: Electric Color (Upright Piano Blueprint Take 1)
+* ISRC: QTAHP2600084
+
+52 (D5-T14). Electric Color
+* Name: Electric Color
+* Version: Upright Piano Blueprint Take 2
+* ID3 / Vorbis Tag: Electric Color (Upright Piano Blueprint Take 2)
+* ISRC: QTAHP2600085
+
+53 (D5-T15). Midnight Drivers
+* Name: Midnight Drivers
+* Version: Basement Demo
+* ID3 / Vorbis Tag: Midnight Drivers (Basement Demo)
+* ISRC: QZWFW2601366
+
+54 (D5-T16). The Promise
+* Name: The Promise
+* Version: Corporate Demo
+* ID3 / Vorbis Tag: The Promise (Corporate Demo)
+* ISRC: QZTBA2678359
+
+55 (D5-T17). The Promise
+* Name: The Promise
+* Version: Sabotage Demo
+* ID3 / Vorbis Tag: The Promise (Sabotage Demo)
+* ISRC: QZTBA2678360
+
+56 (D5-T18). Neon Hearts
+* Name: Neon Hearts
+* Version: Acoustic Sketch
+* ID3 / Vorbis Tag: Neon Hearts (Acoustic Sketch)
+* ISRC: QTA7V2642606
+
+57 (D6-T1). Another Night
+* Name: Another Night
+* Version: Restored Guitar Mix
+* ID3 / Vorbis Tag: Another Night (Restored Guitar Mix)
+* ISRC: QTAHP2600069
+
+58 (D6-T2). Out of Time
+* Name: Out of Time
+* Version: Uncut Garage Take
+* ID3 / Vorbis Tag: Out of Time (Uncut Garage Take)
+* ISRC: QTAHP2600070
+
+59 (D6-T3). Same Old Song
+* Name: Same Old Song
+* Version: Raw Guitar Mix
+* ID3 / Vorbis Tag: Same Old Song (Raw Guitar Mix)
+* ISRC: QTAHP2600089
+
+60 (D6-T4). Shadow Dancing
+* Name: Shadow Dancing
+* Version: Restored Guitar Mix
+* ID3 / Vorbis Tag: Shadow Dancing (Restored Guitar Mix)
+* ISRC: QTAHP2600090
+
+61 (D6-T5). After the Show
+* Name: After the Show
+* Version: Full Band Rehearsal
+* ID3 / Vorbis Tag: After the Show (Full Band Rehearsal)
+* ISRC: QTAHP2600091
+
+62 (D6-T6). Electric Color
+* Name: Electric Color
+* Version: Original Band Club Mix
+* ID3 / Vorbis Tag: Electric Color (Original Band Club Mix)
+* ISRC: QTAHP2600072
+
+63 (D6-T7). Empty Arenas
+* Name: Empty Arenas
+* Version: Early Demo
+* ID3 / Vorbis Tag: Empty Arenas (Early Demo)
+* ISRC: QTA7V2642604
+
+64 (D6-T8). Empty Arenas
+* Name: Empty Arenas
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Empty Arenas
+* ISRC: QTA7X2646243
+
+65 (D6-T9). Atmosphere
+* Name: Atmosphere
+* Version: Warehouse Demo
+* ID3 / Vorbis Tag: Atmosphere (Warehouse Demo)
+* ISRC: QZTB62697618
+
+66 (D6-T10). The Contract
+* Name: The Contract
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: The Contract
+* ISRC: QTA7V2642605
+
+67 (D7-T1). The Stardust Engine
+* Name: The Stardust Engine
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: The Stardust Engine (Live in Minneapolis)
+* ISRC: QTAHP2600062
+
+68 (D7-T2). Neon Hearts
+* Name: Neon Hearts
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: Neon Hearts (Live in Minneapolis)
+* ISRC: QTAHP2600063
+
+69 (D7-T3). Chain Reaction
+* Name: Chain Reaction
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: Chain Reaction (Live in Minneapolis)
+* ISRC: QTAHP2600064
+
+70 (D7-T4). Not Your Doll
+* Name: Not Your Doll
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: Not Your Doll (Live in Minneapolis)
+* ISRC: QTAHP2600065
+
+71 (D7-T5). My Anchor Holds
+* Name: My Anchor Holds
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: My Anchor Holds (Live in Minneapolis)
+* ISRC: QTAHP2600066
+
+72 (D7-T6). Break the Walls
+* Name: Break the Walls
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: Break the Walls (Live in Minneapolis)
+* ISRC: QTAHP2600067
+
+73 (D7-T7). Electric Color
+* Name: Electric Color
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: Electric Color (Live in Minneapolis)
+* ISRC: QTAHP2600068
+
+---
+## Live in Minneapolis (2012) — Live Album
+* **Album Folder:** `2012-live-in-minneapolis` • **UPC:** `None` • **Genre:** `Live Arena Rock / 1980s Synth-Rock / AOR`
+
+1. The Stardust Engine
+* Name: The Stardust Engine
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: The Stardust Engine (Live in Minneapolis)
+* ISRC: QTAHP2600062
+
+2. Neon Hearts
+* Name: Neon Hearts
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: Neon Hearts (Live in Minneapolis)
+* ISRC: QTAHP2600063
+
+3. Chain Reaction
+* Name: Chain Reaction
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: Chain Reaction (Live in Minneapolis)
+* ISRC: QTAHP2600064
+
+4. Not Your Doll
+* Name: Not Your Doll
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: Not Your Doll (Live in Minneapolis)
+* ISRC: QTAHP2600065
+
+5. My Anchor Holds
+* Name: My Anchor Holds
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: My Anchor Holds (Live in Minneapolis)
+* ISRC: QTAHP2600066
+
+6. Break the Walls
+* Name: Break the Walls
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: Break the Walls (Live in Minneapolis)
+* ISRC: QTAHP2600067
+
+7. Electric Color
+* Name: Electric Color
+* Version: Live in Minneapolis
+* ID3 / Vorbis Tag: Electric Color (Live in Minneapolis)
+* ISRC: QTAHP2600068
+
+---
+## Neon Hearts (Deluxe Edition) (2012) — Studio Album
+* **Album Folder:** `2012-neon-hearts-deluxe-edition` • **UPC:** `None` • **Genre:** `80s Synth-Pop`
+
+1 (D1-T1). Neon Hearts
+* Name: Neon Hearts
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Neon Hearts
+* ISRC: QZTB92611792
+
+2 (D1-T2). Hollow Sound
+* Name: Hollow Sound
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Hollow Sound
+* ISRC: QZTBA2678351
+
+3 (D1-T3). Side by Side
+* Name: Side by Side
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Side by Side
+* ISRC: QZTBA2678352
+
+4 (D1-T4). If You Walked Away
+* Name: If You Walked Away
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: If You Walked Away
+* ISRC: QZTBA2678353
+
+5 (D1-T5). Same Old Song
+* Name: Same Old Song
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Same Old Song
+* ISRC: QZTBA2678354
+
+6 (D1-T6). Chain Reaction
+* Name: Chain Reaction
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Chain Reaction
+* ISRC: QZTBA2678355
+
+7 (D1-T7). Not Your Doll
+* Name: Not Your Doll
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Not Your Doll
+* ISRC: QZTB92611793
+
+8 (D1-T8). Quiet on the Set
+* Name: Quiet on the Set
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Quiet on the Set
+* ISRC: QZTBA2678356
+
+9 (D1-T9). Shadow Dancing
+* Name: Shadow Dancing
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Shadow Dancing
+* ISRC: QZTBA2678357
+
+10 (D1-T10). After the Show
+* Name: After the Show
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: After the Show
+* ISRC: QZTBA2678358
+
+11 (D2-T1). Same Old Song
+* Name: Same Old Song
+* Version: Raw Guitar Mix
+* ID3 / Vorbis Tag: Same Old Song (Raw Guitar Mix)
+* ISRC: QTAHP2600089
+
+12 (D2-T2). Shadow Dancing
+* Name: Shadow Dancing
+* Version: Restored Guitar Mix
+* ID3 / Vorbis Tag: Shadow Dancing (Restored Guitar Mix)
+* ISRC: QTAHP2600090
+
+13 (D2-T3). After the Show
+* Name: After the Show
+* Version: Full Band Rehearsal
+* ID3 / Vorbis Tag: After the Show (Full Band Rehearsal)
+* ISRC: QTAHP2600091
+
+14 (D2-T4). Neon Hearts
+* Name: Neon Hearts
+* Version: Extended Club Mix
+* ID3 / Vorbis Tag: Neon Hearts (Extended Club Mix)
+* ISRC: QTAHP2600086
+
+15 (D2-T5). Hollow Sound
+* Name: Hollow Sound
+* Version: Promo Radio Edit
+* ID3 / Vorbis Tag: Hollow Sound (Promo Radio Edit)
+* ISRC: QTAHP2600087
+
+16 (D2-T6). Chain Reaction
+* Name: Chain Reaction
+* Version: Extended Arena Mix
+* ID3 / Vorbis Tag: Chain Reaction (Extended Arena Mix)
+* ISRC: QTAHP2600088
+
+17 (D2-T7). The Promise
+* Name: The Promise
+* Version: Corporate Demo
+* ID3 / Vorbis Tag: The Promise (Corporate Demo)
+* ISRC: QZTBA2678359
+
+18 (D2-T8). The Promise
+* Name: The Promise
+* Version: Sabotage Demo
+* ID3 / Vorbis Tag: The Promise (Sabotage Demo)
+* ISRC: QZTBA2678360
+
+19 (D2-T9). Neon Hearts
+* Name: Neon Hearts
+* Version: Acoustic Sketch
+* ID3 / Vorbis Tag: Neon Hearts (Acoustic Sketch)
+* ISRC: QTA7V2642606
+
+20 (D2-T10). Empty Arenas
+* Name: Empty Arenas
+* Version: Early Demo
+* ID3 / Vorbis Tag: Empty Arenas (Early Demo)
+* ISRC: QTA7V2642604
+
+21 (D2-T11). Empty Arenas
+* Name: Empty Arenas
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: Empty Arenas
+* ISRC: QTA7X2646243
+
+22 (D2-T12). Atmosphere
+* Name: Atmosphere
+* Version: Warehouse Demo
+* ID3 / Vorbis Tag: Atmosphere (Warehouse Demo)
+* ISRC: QZTB62697618
+
+23 (D2-T13). The Contract
+* Name: The Contract
+* Version: None (Leave Blank on DSP)
+* ID3 / Vorbis Tag: The Contract
+* ISRC: QTA7V2642605
+
+---
 ## Reignition (2015) — Studio Album
 * **Album Folder:** `2015-reignition` • **UPC:** `700224184417` • **Genre:** `1980s AOR / Melodic Stadium Rock / 80s Cosmic Pop`
 

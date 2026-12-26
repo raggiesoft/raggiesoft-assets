@@ -1,0 +1,52 @@
+**LORE NOTE:**
+Electric Color's Side B pure-rock fan favorite ('Been counting the days in this neon cage / Smiling for the cameras on a plastic stage') brings a packed Northern Lakes Arena to its feet for the penultimate sprint into the closer.
+
+**LYRICS:**
+
+(Spoken Intro)
+Are you ready to raise the roof with us, Minnesota?! Let's break the walls!
+(Crowd roars)
+
+(Verse 1)
+Been counting the days in this neon cage
+Smiling for the cameras on a plastic stage
+They turned the synths up, drowned the sound
+But you can't keep a good thing down
+
+(Chorus)
+We're gonna break the walls tonight! (Yeah!)
+Turn up the volume, hit the light!
+No more whispers, time to shout
+The Engine's roaring, let it out!
+
+(Verse 2)
+I'm tired of the glitter, tired of the gloss
+Tired of the suits who think they're the boss
+This guitar is loaded, it's ready to scream
+Waking up from their pretty dream
+
+(Chorus)
+We're gonna break the walls tonight! (Yeah!)
+Turn up the volume, hit the light!
+No more whispers, time to shout
+The Engine's roaring, let it out!
+
+(Guitar Solo)
+(A blistering, technical live shredding electric guitar solo echoing across Northern Lakes Arena)
+
+(Bridge)
+For every kid who feels the same
+Trapped in a world, playing their game
+This one's for you, this one's for me
+Time to be free!
+
+(Chorus)
+We're gonna break the walls tonight! (Yeah!)
+Turn up the volume, hit the light!
+No more whispers, time to shout
+The Engine's roaring, let it out!
+
+(Outro)
+Let it out!
+Break the walls!
+(Spoken) Come on, Minneapolis!

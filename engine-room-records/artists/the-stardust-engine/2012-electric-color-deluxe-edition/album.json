@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Electric Color (Deluxe Edition)",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "StudioAlbum",
+  "albumReleaseType": "AlbumRelease",
+  "genre": "80s Synth-Rock",
+  "datePublished": "2026-12-25",
+  "temporalCoverage": "2012-09-19",
+  "publisher": {
+    "@type": "Organization",
+    "name": "DistroKid"
+  },
+  "conditionsOfAccess": "Cleared for Distribution",
+  "creativeWorkStatus": "Active Release",
+  "subtitle": "20th-Anniversary Emancipation 2-Disc Deluxe Edition",
+  "description": "Released on September 19, 2012 during The Stardust Engine's Burnout Hiatus to mark the 20th Anniversary of reclaiming 100% of their masters from Apex Records, this 2-disc, 36-track Deluxe Edition pairs the original 1987 debut album with twenty-three uncensored studio restorations, twelve-inch club mixes, promo radio edits, Draper Road upright-piano blueprints, Progress Street cousin transition takes, and rejected basement outtakes.",
+  "linerNotes": [
+    "When Electric Color first arrived in August 1987, the world heard a bright, infectious synth-pop debut propelled by its #2 title single. Inside Sunset Boulevard's Studio A, however, the sessions had been a quiet tug-of-war: producer Vance Sterling and A&R executive Arthur Pembrook barred Ryan O'Connell's guitar from 'Another Night', replaced Cassidy O'Connell's ferocious punk-rock lead vocal on 'Out of Time' with a varisped 95-second surfer-band novelty cut dropped from the vinyl LP, and buried Cassidy's gleaming chime-bell synthesizer response underneath the chorus mix of 'The Stardust Engine'.",
+    "Released on September 19, 2012—twenty years to the day after Band Manager and General Counsel Holly O'Connell walked out of Apex Records with signed transfer deeds handing 100% of the band's master tapes over to Engine Room Records—this two-disc Deluxe Edition pairs the untouched thirteen-track 1987 album on Disc 1 with twenty-three archival recordings on Disc 2.",
+    "Disc 2 opens by restoring the family's original full-band master of 'Another Night' and Cassidy's uncut 2:56 garage-rock blitz on 'Out of Time', gathers Sunset Boulevard's extended twelve-inch dance mixes and promotional radio singles, and traces the band's private two-stage songwriting architecture—beginning with four pre-synth upright-piano and acoustic-guitar takes of 'The Stardust Engine' on Draper Road (culminating in Take 9 for parents Daniel and Sarah O'Connell and Take 10 for all four parents together, prompting Aunt Martha and Uncle Jack to insist Evan and Tyler come listen), continuing through Ryan and Cassidy's August 1985 sibling showcase for the twins, the cousins' first Progress Street rehearsals, and the 1986 rejected demos, before closing on two intimate brother-and-sister upright-piano blueprint takes of 'Electric Color'."
+  ],
+  "studioArchives": [
+    {
+      "title": "Restoring 'Another Night' & Cassidy's Uncut 'Out of Time'",
+      "icon": "fa-guitar",
+      "variant": "info",
+      "content": "Disc 2 leads off with the two 1987 performances Sunset Boulevard suppressed hardest: the family's original 3:17 full-band AOR master of 'Another Night' (recorded before Apex wrote 'No guitar allowed' across the Track 10 call sheet) and Cassidy's fiery 2:56 uncut garage-rock lead vocal on 'Out of Time' (which rattled executives so badly they barred her from the mic and varisped a rushed male pass into a 1:35 beach-band throwaway)."
+    },
+    {
+      "title": "Upright Piano & Acoustic Guitar First: The Evolution of 'The Stardust Engine'",
+      "icon": "fa-music",
+      "variant": "info",
+      "content": "Every Stardust Engine song begins privately with Cassidy at the upright piano and Ryan on acoustic guitar before cousins Evan and Tyler Wright step in on bass and drums. Tracks 9 through 16 of Disc 2 follow the band's namesake anthem across seven years—from its quiet 78 BPM first draft after visiting Holloway's Music & Pawn, through mid-tempo Take 4, Take 9 when Mom and Dad first heard them, and Take 10 played for Aunt Martha and Uncle Jack (who promptly sent Evan and Tyler over to listen), into one last August 1985 sibling showcase for the twins and the cousins' first acoustic and electric basement takes, straight into the 1986 'Rejected Mix'."
+    }
+  ],
+  "loreLinks": [
+    {
+      "label": "Read Book 1: Holloway's Music & Pawn, Progress Street & The $1.00 Cross-License",
+      "url": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-2-the-analog-years-the-sonic-signature-1979-1985/the-analog-years-the-sonic-signature-1979-1985",
+      "description": "Follow Ryan, Cassidy, Holly, Evan, and Tyler from Draper Road and Holloway's pawn shop window to Aunt Martha's Progress Street NE basement."
+    }
+  ]
+}

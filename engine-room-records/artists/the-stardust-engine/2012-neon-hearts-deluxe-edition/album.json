@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Neon Hearts (Deluxe Edition)",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "StudioAlbum",
+  "albumReleaseType": "AlbumRelease",
+  "genre": "80s Synth-Pop",
+  "datePublished": "2026-12-25",
+  "temporalCoverage": "2012-09-19",
+  "publisher": {
+    "@type": "Organization",
+    "name": "DistroKid"
+  },
+  "conditionsOfAccess": "Cleared for Distribution",
+  "creativeWorkStatus": "Active Release",
+  "subtitle": "20th-Anniversary Emancipation 2-Disc Deluxe Edition",
+  "description": "Released on September 19, 2012 during The Stardust Engine's Burnout Hiatus to mark the 20th Anniversary of reclaiming 100% of their masters from Apex Records, this 2-disc, 23-track Deluxe Edition restores the original ten-track April 1989 album sequence on Disc 1 while gathering thirteen bonus tracks on Disc 2—spanning uncensored guitar-and-drum restorations, twelve-inch club and arena mixes, the confiscated 'Hollow Sound' promo single, 'The Promise' sessions, both the 1990 post-crash demo and completed 2004 full-band stadium master of 'Empty Arenas', and the 1992 emancipation demos.",
+  "linerNotes": [
+    "Built from scratch in six frantic weeks after Apex Records aborted February 1989's forced gospel-pop pivot ('The Promise') in the wake of Cydele's 'Worship' broadcast controversy, Neon Hearts marked the peak of The Stardust Engine's Sunset Boulevard cold war—an album where Ryan O'Connell's overdrive pedals were locked in the studio safe until deadline panic yielded Side B's ferocious 'Chain Reaction' and 'Not Your Doll'.",
+    "Released on September 19, 2012—twenty years to the day after Holly O'Connell reclaimed 100% of the band's master tapes, publishing, and trademarks from Apex Records—this 2-disc Deluxe Edition restores Disc 1 to the pure ten-track sequence that shipped in April 1989 (moving both 1989 'The Promise' session tapes to their proper archival home on Disc 2).",
+    "Disc 2 opens by reversing Vance Sterling's three notorious 1989 mix restrictions—unleashing the stadium-shaking Raw Guitar Mix of 'Same Old Song', Ryan's restored nocturnal electric guitar on 'Shadow Dancing', and the full-band rehearsal of 'After the Show' opening on Cassidy's upright piano and Ryan's percussive acoustic guitar before Tyler's drums crash in—followed by Sunset Boulevard's twelve-inch club and arena mixes, A&R's unauthorized razor-spliced promo edit of 'Hollow Sound', the Stage-1 acoustic sketch of 'Neon Hearts', both halves of 'Empty Arenas' back-to-back (answering the heartbroken late-1990 acoustic demo immediately with the completed 2004 Progress Street full-band AOR stadium master), and the 1992 walkout demos culminating in 'The Contract'."
+  ],
+  "studioArchives": [
+    {
+      "title": "Restoring Disc 1's Pure Ten-Track 1989 Sequence",
+      "icon": "fa-compact-disc",
+      "variant": "info",
+      "content": "When Engine Room Records issued the 1999 10th-Anniversary CD of Neon Hearts, Holly appended both aborted February 1989 demos of 'The Promise' as Tracks 11 and 12. For this two-disc Deluxe Edition, Disc 1 returns to the true ten-track sequence ending on 'After the Show', while both 'The Promise' tapes join the expanded 1989–1992 vault on Disc 2."
+    },
+    {
+      "title": "Unleashing 'Same Old Song', 'Shadow Dancing' & 'After the Show'",
+      "icon": "fa-bolt",
+      "variant": "warning",
+      "content": "Disc 2 opens with three uncensored band masters that turn polite 1989 album cuts into stadium rockers: fulfilling Verse 2 of 'Same Old Song' literally with harmonic feedback and hammering acoustic drums, restoring Ryan's crying delay-drenched guitar solo to 'Shadow Dancing', and capturing 'After the Show' moving live from upright piano and acoustic guitar into a thunderous four-cousin anthem."
+    }
+  ],
+  "loreLinks": [
+    {
+      "label": "Read Book 1, Chapter 4: 'The Promise', Cydele's 'Worship' & Six Weeks From Scratch",
+      "url": "https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-4-the-promise-the-six-week-neon-hearts-rush-the-glasses-concession-1989/part-1-count-your-blessings-cydele-s-worship-six-weeks-to-build-neon-hearts-from-scratch",
+      "description": "Experience the 24-hour March 1989 studio whiplash that forced Neon Hearts into existence."
+    }
+  ]
+}

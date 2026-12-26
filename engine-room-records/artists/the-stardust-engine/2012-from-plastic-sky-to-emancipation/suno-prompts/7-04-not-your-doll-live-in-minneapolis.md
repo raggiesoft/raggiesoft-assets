@@ -14,7 +14,7 @@
 
 * **Generation Mode:** **Suno Cover Mode**
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/not-your-doll.wav`
-* **Audio Influence:** **`74%`**
+* **Audio Influence:** **`75%`**
 * **Style Influence:** **`90%`**
 * **Weirdness:** **`0%`**
 * **Vocal Gender UI Setting:** **Female**
@@ -39,7 +39,7 @@ soft whispered pop, studio flat mix, dry vocals, hip hop, rap, country, lo-fi
 
 ## IV. Narrative & Studio Lore
 
-Poetic justice in the exact #4 midpoint of the thirty-minute set: seventy-two hours after Apex forced 'If You Walked Away' into Slot 4 under icy blue spotlights in Chicago, Cassidy claims the permanently retired ballad's slot with her fiercest rock vocal in the catalog—saluting the Twin Cities radio DJs who put Side B on the air.
+Poetic justice in the exact #4 midpoint of the set: everyone onstage knows what occupied Slot 4 seventy-two hours earlier under icy blue spotlights in Chicago (*'If You Walked Away'*). Claiming that permanently retired ballad's slot with a roaring salute to the Minnesota radio DJs who put Side B on the air, Ryan, Cassidy, Evan, and Tyler turn the extended 48-second instrumental relay (guitar into synthesizer and back into guitar before Cassidy's soaring bridge belt) into an unspoken blood-family promise to always have each other's back.
 
 ---
 

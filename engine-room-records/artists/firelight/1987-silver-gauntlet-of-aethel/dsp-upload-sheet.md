@@ -1,16 +1,16 @@
 # Firelight
-## The Silver Gauntlet of Aethel (Theatrical Soundtrack)
+## The Silver Gauntlet of Aethel
 
 > **DSP Upload Quick-Reference Sheet (DistroKid)**
 > Designed for side-by-side use on the distributor upload screen. All version, live venue, demo, mix, and edit suffixes have been stripped from `Name` and placed into `Version` to satisfy strict DSP title validation.
 
 ### Album-Level Upload Settings
 * **Artist / Band Name:** `Firelight`
-* **Album Title:** `The Silver Gauntlet of Aethel (Theatrical Soundtrack)`
-* **Release Type:** `Soundtrack Album` (`SoundtrackAlbum`)
+* **Album Title:** `The Silver Gauntlet of Aethel`
+* **Release Type:** `Studio Album` (`StudioAlbum`)
 * **Total Tracks:** `10` (`0` WAV Masters Ready / `10` In Studio)
 * **Record Label:** `Engine Room Records`
-* **Primary Genre:** `80s Pop / Soundtrack`
+* **Primary Genre:** `80s Pop`
 * **In-Universe Release Date:** `1987-11-21`
 * **Real-World DSP Release Date:** `2026-04-02`
 * **Album UPC / GTIN-12:** `None (Use Distributor-Assigned UPC)`

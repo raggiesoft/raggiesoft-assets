@@ -53,17 +53,26 @@
 - **Track 07:** [`4-07-hollow-sound-promo-radio-edit.md`](./4-07-hollow-sound-promo-radio-edit.md) — *Hollow Sound (Promo Radio Edit)* **[BUILD IN SUNO]**
 - **Track 08:** [`4-08-chain-reaction-extended-arena-mix.md`](./4-08-chain-reaction-extended-arena-mix.md) — *Chain Reaction (Extended Arena Mix)* **[BUILD IN SUNO]**
 
-## Disc 5 — Progress Street Blueprints: Early Worktapes & Rejected Songs (1986–1989)
+## Disc 5 — Draper Road & Progress Street Blueprints: Early Worktapes & Rejected Songs (1979–1989)
 
-- **Track 01:** [`5-01-the-stardust-engine-alternate.md`](./5-01-the-stardust-engine-alternate.md) — *The Stardust Engine (The Rejected Mix)* *[Ready — Existing Master]*
-- **Track 02:** [`5-02-ignition-the-forgers-call-demo-take-3.md`](./5-02-ignition-the-forgers-call-demo-take-3.md) — *Ignition: The Forger's Call (Demo Take 3)* *[Ready — Existing Master]*
-- **Track 03:** [`5-03-radio-silence.md`](./5-03-radio-silence.md) — *Radio Silence* *[Ready — Existing Master]*
-- **Track 04:** [`5-04-sanctuary-in-the-storm.md`](./5-04-sanctuary-in-the-storm.md) — *Sanctuary in the Storm* *[Ready — Existing Master]*
-- **Track 05:** [`5-05-not-her.md`](./5-05-not-her.md) — *Not Her* *[Ready — Existing Master]*
-- **Track 06:** [`5-06-midnight-drivers-demo.md`](./5-06-midnight-drivers-demo.md) — *Midnight Drivers (Basement Demo)* *[Ready — Existing Master]*
-- **Track 07:** [`5-07-the-promise-corporate-demo.md`](./5-07-the-promise-corporate-demo.md) — *The Promise (Corporate Demo)* *[Ready — Existing Master]*
-- **Track 08:** [`5-08-the-promise-sabotage-demo.md`](./5-08-the-promise-sabotage-demo.md) — *The Promise (Sabotage Demo)* *[Ready — Existing Master]*
-- **Track 09:** [`5-09-neon-hearts-acoustic.md`](./5-09-neon-hearts-acoustic.md) — *Neon Hearts (Acoustic Sketch)* *[Ready — Existing Master]*
+- **Track 01:** [`5-01-the-stardust-engine-first-draft-take-1.md`](./5-01-the-stardust-engine-first-draft-take-1.md) — *The Stardust Engine (First Draft Take 1)* **[BUILD IN SUNO]**
+- **Track 02:** [`5-02-the-stardust-engine-upright-piano-take-4.md`](./5-02-the-stardust-engine-upright-piano-take-4.md) — *The Stardust Engine (Upright Piano Take 4)* **[BUILD IN SUNO]**
+- **Track 03:** [`5-03-the-stardust-engine-acoustic-duo-take-9.md`](./5-03-the-stardust-engine-acoustic-duo-take-9.md) — *The Stardust Engine (Acoustic Duo Take 9)* *[Ready — Vaulted Master]*
+- **Track 04:** [`5-04-the-stardust-engine-acoustic-duo-take-10.md`](./5-04-the-stardust-engine-acoustic-duo-take-10.md) — *The Stardust Engine (Acoustic Duo Take 10)* *[Ready — Vaulted Master]*
+- **Track 05:** [`5-05-the-stardust-engine-sibling-showcase-take-12.md`](./5-05-the-stardust-engine-sibling-showcase-take-12.md) — *The Stardust Engine (Sibling Showcase Take 12)* **[BUILD IN SUNO]**
+- **Track 06:** [`5-06-the-stardust-engine-first-cousins-jam-take-13.md`](./5-06-the-stardust-engine-first-cousins-jam-take-13.md) — *The Stardust Engine (First Cousins Jam Take 13)* *[Ready — Vaulted Master]*
+- **Track 07:** [`5-07-the-stardust-engine-progress-street-basement-take-16.md`](./5-07-the-stardust-engine-progress-street-basement-take-16.md) — *The Stardust Engine (Progress Street Basement Take 16)* *[Ready — Vaulted Master]*
+- **Track 08:** [`5-08-the-stardust-engine-alternate.md`](./5-08-the-stardust-engine-alternate.md) — *The Stardust Engine (The Rejected Mix)* *[Ready — Existing Master]*
+- **Track 09:** [`5-09-ignition-the-forgers-call-demo-take-3.md`](./5-09-ignition-the-forgers-call-demo-take-3.md) — *Ignition: The Forger's Call (Demo Take 3)* *[Ready — Existing Master]*
+- **Track 10:** [`5-10-radio-silence.md`](./5-10-radio-silence.md) — *Radio Silence* *[Ready — Existing Master]*
+- **Track 11:** [`5-11-sanctuary-in-the-storm.md`](./5-11-sanctuary-in-the-storm.md) — *Sanctuary in the Storm* *[Ready — Existing Master]*
+- **Track 12:** [`5-12-not-her.md`](./5-12-not-her.md) — *Not Her* *[Ready — Existing Master]*
+- **Track 13:** [`5-13-electric-color-upright-piano-blueprint-take-1.md`](./5-13-electric-color-upright-piano-blueprint-take-1.md) — *Electric Color (Upright Piano Blueprint Take 1)* *[Ready — Vaulted Master]*
+- **Track 14:** [`5-14-electric-color-upright-piano-blueprint-take-2.md`](./5-14-electric-color-upright-piano-blueprint-take-2.md) — *Electric Color (Upright Piano Blueprint Take 2)* *[Ready — Vaulted Master]*
+- **Track 15:** [`5-15-midnight-drivers-demo.md`](./5-15-midnight-drivers-demo.md) — *Midnight Drivers (Basement Demo)* *[Ready — Existing Master]*
+- **Track 16:** [`5-16-the-promise-corporate-demo.md`](./5-16-the-promise-corporate-demo.md) — *The Promise (Corporate Demo)* *[Ready — Existing Master]*
+- **Track 17:** [`5-17-the-promise-sabotage-demo.md`](./5-17-the-promise-sabotage-demo.md) — *The Promise (Sabotage Demo)* *[Ready — Existing Master]*
+- **Track 18:** [`5-18-neon-hearts-acoustic.md`](./5-18-neon-hearts-acoustic.md) — *Neon Hearts (Acoustic Sketch)* *[Ready — Existing Master]*
 
 ## Disc 6 — Without the Leash: Uncensored Mixes & The Emancipation Vault (1987–1992)
 
@@ -72,9 +81,11 @@
 - **Track 03:** [`6-03-same-old-song-raw-guitar-mix.md`](./6-03-same-old-song-raw-guitar-mix.md) — *Same Old Song (Raw Guitar Mix)* **[BUILD IN SUNO]**
 - **Track 04:** [`6-04-shadow-dancing-restored-guitar-mix.md`](./6-04-shadow-dancing-restored-guitar-mix.md) — *Shadow Dancing (Restored Guitar Mix)* **[BUILD IN SUNO]**
 - **Track 05:** [`6-05-after-the-show-full-band-rehearsal.md`](./6-05-after-the-show-full-band-rehearsal.md) — *After the Show (Full Band Rehearsal)* **[BUILD IN SUNO]**
-- **Track 06:** [`6-06-empty-arenas-early-demo.md`](./6-06-empty-arenas-early-demo.md) — *Empty Arenas (Early Demo)* *[Ready — Existing Master]*
-- **Track 07:** [`6-07-atmosphere-warehouse-demo.md`](./6-07-atmosphere-warehouse-demo.md) — *Atmosphere (Warehouse Demo)* *[Ready — Existing Master]*
-- **Track 08:** [`6-08-the-contract.md`](./6-08-the-contract.md) — *The Contract* *[Ready — Existing Master]*
+- **Track 06:** [`6-06-electric-color-original-band-club-mix.md`](./6-06-electric-color-original-band-club-mix.md) — *Electric Color (Original Band Club Mix)* *[Ready — Family 4:24 Mix]*
+- **Track 07:** [`6-07-empty-arenas-early-demo.md`](./6-07-empty-arenas-early-demo.md) — *Empty Arenas (Early Demo)* *[Ready — Existing Master]*
+- **Track 08:** [`6-08-empty-arenas.md`](./6-08-empty-arenas.md) — *Empty Arenas* *[Ready — Existing Master]*
+- **Track 09:** [`6-09-atmosphere-warehouse-demo.md`](./6-09-atmosphere-warehouse-demo.md) — *Atmosphere (Warehouse Demo)* *[Ready — Existing Master]*
+- **Track 10:** [`6-10-the-contract.md`](./6-10-the-contract.md) — *The Contract* *[Ready — Existing Master]*
 
 ## Disc 7 — Live in Minneapolis (October 17, 1989 — Northern Lakes Arena)
 

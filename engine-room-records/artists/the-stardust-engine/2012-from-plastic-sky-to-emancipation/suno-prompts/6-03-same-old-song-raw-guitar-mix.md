@@ -65,7 +65,7 @@ It's just the same old song!
 (Verse 2)
 I'm dreaming of a feedback wail
 A drum kit hit like a hammer on a nail!
-(Thunderous drum fill and roaring guitar power chords answer the line!)
+[Thunderous drum fill and roaring guitar power chords]
 Instead of all this polished sheen
 The safest sound you've ever seen
 
