@@ -12,24 +12,24 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "2.7 MB",
-        "pdf": "1.8 MB",
+        "epub": "6.5 MB",
+        "pdf": "6.6 MB",
         "text_epub": "36 KB",
         "text_pdf": "130 KB",
-        "package_7z": "30 KB",
-        "epub_bytes": 2880630,
-        "pdf_bytes": 1858999,
-        "text_epub_bytes": 36477,
-        "text_pdf_bytes": 132728,
-        "package_7z_bytes": 30590
+        "package_7z": "31 KB",
+        "epub_bytes": 6838226,
+        "pdf_bytes": 6934642,
+        "text_epub_bytes": 36777,
+        "text_pdf_bytes": 133416,
+        "package_7z_bytes": 31649
     },
-    "illustration_count": 8,
+    "illustration_count": 13,
     "word_stats": {
-        "story_word_count": 11460,
+        "story_word_count": 11577,
         "lore_word_count": 197,
-        "combined_word_count": 11657,
+        "combined_word_count": 11774,
         "story_page_count": 42,
-        "combined_page_count": 42,
+        "combined_page_count": 43,
         "reading_hours": 0.8,
         "reading_minutes": 46,
         "novel_equivalent": 0.13,
@@ -39,7 +39,7 @@
         "era_count": 1,
         "chapter_count": 6,
         "part_count": 6,
-        "illustration_count": 8,
+        "illustration_count": 13,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -49,14 +49,14 @@
             "era_num": 1,
             "era_title": "Book 1: Down to Bare Rock",
             "era_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock",
-            "illustration_count": 8,
-            "word_count": 11460,
+            "illustration_count": 13,
+            "word_count": 11577,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Milepost One Hundred Eight",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-1-milepost-one-hundred-eight",
-                    "illustration_count": 1,
+                    "illustration_count": 2,
                     "word_count": 2333,
                     "parts": [
                         {
@@ -76,9 +76,13 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c001-p001-hazard-door-llc-deed.jpg",
                                     "alt": "Inside the Level B4 white-painted cinderblock detention cell with its green vinyl air mattresses, meal-slot steel door, and steamer-trunk rabbit-ear CRT television, a Washington State Patrol trooper stands inside the open rust-orange hazard-striped door while attorney Walter Sato holds open the Dougan Mountain Properties LLC operating agreement and hands the ring of fourteen brass elevator keys to twenty-four-year-old Taylor Dougan beside Andy in his hospital wheelchair, Cindy, and Cassie."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c001-p001-b4-cell-blank-snow-channel-three.jpg",
+                                    "alt": "Inside their windowless Level B4 white-painted cinderblock detention cell with its bare rust-orange steel door and meal-tray slot closed on the left, twenty-two-year-old Andy Dougan sits barefoot in his chrome hospital wheelchair touching his left palm to the silent back wall while pointing across at the thirteen-inch rabbit-ear CRT television on the brown steamer trunk hissing with blank grey-and-white static snow as barefoot Taylor stands beside the front green vinyl air mattress alongside Cassie in her royal-blue beanie and Cindy sitting alertly on the back mattress."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 2
                         }
                     ]
                 },
@@ -86,7 +90,7 @@
                     "chap_num": 2,
                     "chap_title": "Chapter 2: Notice to Quit",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-2-notice-to-quit",
-                    "illustration_count": 1,
+                    "illustration_count": 2,
                     "word_count": 1959,
                     "parts": [
                         {
@@ -106,9 +110,13 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c002-p001-b4-filing-office-ledger-seizure.jpg",
                                     "alt": "Wearing brand-new winter footwear inside the Level B4 cinderblock administrative filing office, twenty-one-year-old Cindy Dougan in her black rectangular glasses and twenty-four-year-old Taylor Dougan inspect the black Elevated Fruitfulness ledger pulled from Brother Gable's abandoned canvas mail sack beside the walnut desk while twenty-two-year-old Andy sits alertly beside the desk in his chrome hospital wheelchair and nineteen-year-old Cassie holds an evidence box in her royal-blue beanie."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c002-p001-b1-twelve-suits-lease-termination.jpg",
+                                    "alt": "Across the deep crimson carpet of Level B1 Founders Commons in front of the motionless 1964 cream-enamel escalators and the marble-and-wrought-iron grand staircase, newly booted Andy Dougan sits in his chrome hospital wheelchair pointing up the marble stairs while five-foot-eleven Taylor Dougan places the stamped Notice of Immediate Lease Termination into stunned Elder Hollis's palms before twelve suited elders, flanked by Cindy cradling the sealed white evidence box, Cassie in her royal-blue beanie and green fleece, attorney Walter Sato, and Washington State Patrol Trooper Mara Lindstrom."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 2
                         }
                     ]
                 },
@@ -150,7 +158,7 @@
                     "chap_num": 4,
                     "chap_title": "Chapter 4: Tiger Fur in the Freight Shaft",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-4-tiger-fur-in-the-freight-shaft",
-                    "illustration_count": 1,
+                    "illustration_count": 2,
                     "word_count": 1375,
                     "parts": [
                         {
@@ -170,9 +178,13 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c004-p001-peelle-freight-bay-tiger-fur-cleanout.jpg",
                                     "alt": "Inside the concrete Star Ground Shipping and Receiving Bay with the 1964 Peelle vertical bi-parting steel freight elevator open on the left and snowy December pines gleaming outside the open loading dock on the right, Taylor and Cindy Dougan push a heavy wooden flatbed dolly loaded with the rolled synthetic tiger-stripe bedspread, leopard-print rug, unplugged alpine lightbox, and gold headboard past the vintage dial scale while Andy rolls alongside in his hospital wheelchair and Cassie guides rolled banners behind them."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c004-p001-b4-unhinging-hazard-detention-door.jpg",
+                                    "alt": "Inside their former Level B4 white-cinderblock cell with the left doorway now completely bare and doorless, gloved Taylor and Cindy Dougan lean the unhinged two-hundred-ten-pound rust-orange Restricted B4-07 detention door flat against the back wall beneath the exhaust fan while Andy grins widely in his chrome hospital wheelchair in the center of the open floor holding the silver magnetic dish of three steel hinge pins on his lap and Cassie kneels in her royal-blue beanie deflating a green vinyl air mattress."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 2
                         }
                     ]
                 },
@@ -180,7 +192,7 @@
                     "chap_num": 5,
                     "chap_title": "Chapter 5: Glazed Concrete and Nine Feet by Nine",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-5-glazed-concrete-and-nine-feet-by-nine",
-                    "illustration_count": 2,
+                    "illustration_count": 3,
                     "word_count": 1591,
                     "parts": [
                         {
@@ -202,11 +214,15 @@
                                     "alt": "Inside their rebuilt Level B3 Douglas-fir and exposed North Cascades granite loft with the retired thirteen-inch rabbit-ear CRT television resting on the cedar bookshelf, Taylor, Andy, Cindy, and Cassie Dougan\u2014visibly heavy-set and dressed warmly in full long-sleeved cotton and flannel loungewear, with Andy's chrome hospital wheelchair parked at easy transfer height right beside the bed\u2014sit smiling side by side across their massive custom nine-foot-by-nine-foot solid white-oak Alaskan King bed beneath a thick cream down comforter."
                                 },
                                 {
+                                    "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c005-p001-glazed-breeze-blocks-and-two-hundred-fourteen-dollars.jpg",
+                                    "alt": "Inside the warm storm-glazed Milepost 124 Coffee & Provisions pavilion with snowy January pines sealed outside the triple-pane glass, a cedar sword-fern planter blocking the dormant 1964 escalator, and Cassie's framed green county food-service permit mounted on the concrete wall above the bakery case, Andy Dougan taps Cindy's angled utility clipboard from his chrome hospital wheelchair on the crimson carpet while Cassie cheers beside the espresso bar and five-foot-eleven Taylor rests her bare palm against the draft-free glass vestibule."
+                                },
+                                {
                                     "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c005-p001-b3-sibling-home-gym-workout.jpg",
                                     "alt": "Inside their brightly lit Level B3 Douglas-fir and exposed North Cascades granite home gym on shock-absorbing black rubber flooring, Andy Dougan cranks the upper-body handcycle from his locked chrome hospital wheelchair beside the wheel-up dual-cable pulley station while Cassie pedals the wide-seat step-through recumbent bike, Cindy rows on the water ergometer, and five-foot-eleven Taylor racks rubber hex dumbbells\u2014all four heavy-set siblings wearing modest athletic t-shirts and sweatpants as they rebuild their strength together."
                                 }
                             ],
-                            "image_count": 2
+                            "image_count": 3
                         }
                     ]
                 },
@@ -214,34 +230,38 @@
                     "chap_num": 6,
                     "chap_title": "Chapter 6: Real Strawberries Under Level B2",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-6-real-strawberries-under-level-b2",
-                    "illustration_count": 1,
-                    "word_count": 1659,
+                    "illustration_count": 2,
+                    "word_count": 1776,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Real Strawberries Under Level B2",
                             "file_path": "e001/c006/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-6-real-strawberries-under-level-b2/real-strawberries-under-level-b2",
-                            "word_count": 1659,
-                            "reading_minutes": 7,
+                            "word_count": 1776,
+                            "reading_minutes": 8,
                             "date": "2025-03-29",
                             "start_time": "09:15",
                             "location": "Star Ground Milepost 124 Coffee & Provisions and Level B2 Underground Greens Conservatory, Eldridge County, Washington",
                             "excerpt": "Warm steam hissed off the commercial espresso wand right as three state highway avalanche-plow operators stomped snowy boots clean inside the glass entry vestibule of Milepost 124 Coffee and Provisions. Behind\u2026",
                             "image": "/raggiesoft-books/images/scenes/bare-rock/e001-c006-p001-b2-real-strawberries-underground-greens.jpg",
-                            "image_alt": "Inside the rebuilt Level B2 Underground Greens Conservatory where thirty-inch western-red-cedar raised soil beds have replaced the old plastic daisies beneath full-spectrum ceiling lights, nineteen-year-old Preston Fletcher and twenty-two-year-old Andy Dougan sit beaming in their chrome hospital folding wheelchairs beside twenty-three-year-old Rebecca Fletcher, Cassie Dougan in her royal-blue beanie and baker's apron, Taylor Dougan, and Cindy Dougan as Preston plants a living white-blossomed alpine strawberry runner into dark organic soil.",
+                            "image_alt": "Inside the rebuilt Level B2 Underground Greens Conservatory where thirty-inch western-red-cedar raised soil beds have replaced the old plastic daisies beneath full-spectrum ceiling lights, nineteen-year-old Preston Fletcher in his everyday manual wheelchair and twenty-two-year-old Andy Dougan in his chrome hospital folding wheelchair sit beaming side by side beside twenty-three-year-old Rebecca Fletcher, Cassie Dougan in her royal-blue beanie and baker's apron, Taylor Dougan, and Cindy Dougan as Preston plants a living white-blossomed alpine strawberry runner into dark organic soil.",
                             "images": [
                                 {
                                     "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c006-p001-b2-real-strawberries-underground-greens.jpg",
-                                    "alt": "Inside the rebuilt Level B2 Underground Greens Conservatory where thirty-inch western-red-cedar raised soil beds have replaced the old plastic daisies beneath full-spectrum ceiling lights, nineteen-year-old Preston Fletcher and twenty-two-year-old Andy Dougan sit beaming in their chrome hospital folding wheelchairs beside twenty-three-year-old Rebecca Fletcher, Cassie Dougan in her royal-blue beanie and baker's apron, Taylor Dougan, and Cindy Dougan as Preston plants a living white-blossomed alpine strawberry runner into dark organic soil."
+                                    "alt": "Inside the rebuilt Level B2 Underground Greens Conservatory where thirty-inch western-red-cedar raised soil beds have replaced the old plastic daisies beneath full-spectrum ceiling lights, nineteen-year-old Preston Fletcher in his everyday manual wheelchair and twenty-two-year-old Andy Dougan in his chrome hospital folding wheelchair sit beaming side by side beside twenty-three-year-old Rebecca Fletcher, Cassie Dougan in her royal-blue beanie and baker's apron, Taylor Dougan, and Cindy Dougan as Preston plants a living white-blossomed alpine strawberry runner into dark organic soil."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c006-p001-outpost-lobby-two-wheelchairs-reunion.jpg",
+                                    "alt": "Out on the sunlit crimson carpet of Milepost 124 Outpost's storm-glazed Star Ground lobby in front of the sword-fern-capped dormant escalators, updated walnut directory, and unkeyed gold passenger elevator, nineteen-year-old Preston Fletcher\u2014seated in his matte-charcoal manual wheelchair with his fourteen-inch space-silver MagnaBook Pro deployed on his scissor-arm tray\u2014and twenty-two-year-old Andy Dougan in his chrome hospital wheelchair meet wheel to wheel in a joyful fist-bump flanked by Rebecca Fletcher holding a clear soil-sensor box and Professor Elena Morales on the left and Taylor, Cindy, and baker's-aproned Cassie Dougan on the right."
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 2
                         }
                     ]
                 }
             ]
         }
     ],
-    "content_revision": "b46c517b7215"
+    "content_revision": "2ce67acc0d75"
 }
