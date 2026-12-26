@@ -63,16 +63,15 @@
 - **Track 06:** [`5-06-the-stardust-engine-first-cousins-jam-take-13.md`](./5-06-the-stardust-engine-first-cousins-jam-take-13.md) — *The Stardust Engine (First Cousins Jam Take 13)* *[Ready — Vaulted Master]*
 - **Track 07:** [`5-07-the-stardust-engine-progress-street-basement-take-16.md`](./5-07-the-stardust-engine-progress-street-basement-take-16.md) — *The Stardust Engine (Progress Street Basement Take 16)* *[Ready — Vaulted Master]*
 - **Track 08:** [`5-08-the-stardust-engine-alternate.md`](./5-08-the-stardust-engine-alternate.md) — *The Stardust Engine (The Rejected Mix)* *[Ready — Existing Master]*
-- **Track 09:** [`5-09-ignition-the-forgers-call-demo-take-3.md`](./5-09-ignition-the-forgers-call-demo-take-3.md) — *Ignition: The Forger's Call (Demo Take 3)* *[Ready — Existing Master]*
-- **Track 10:** [`5-10-radio-silence.md`](./5-10-radio-silence.md) — *Radio Silence* *[Ready — Existing Master]*
-- **Track 11:** [`5-11-sanctuary-in-the-storm.md`](./5-11-sanctuary-in-the-storm.md) — *Sanctuary in the Storm* *[Ready — Existing Master]*
-- **Track 12:** [`5-12-not-her.md`](./5-12-not-her.md) — *Not Her* *[Ready — Existing Master]*
-- **Track 13:** [`5-13-electric-color-upright-piano-blueprint-take-1.md`](./5-13-electric-color-upright-piano-blueprint-take-1.md) — *Electric Color (Upright Piano Blueprint Take 1)* *[Ready — Vaulted Master]*
-- **Track 14:** [`5-14-electric-color-upright-piano-blueprint-take-2.md`](./5-14-electric-color-upright-piano-blueprint-take-2.md) — *Electric Color (Upright Piano Blueprint Take 2)* *[Ready — Vaulted Master]*
-- **Track 15:** [`5-15-midnight-drivers-demo.md`](./5-15-midnight-drivers-demo.md) — *Midnight Drivers (Basement Demo)* *[Ready — Existing Master]*
-- **Track 16:** [`5-16-the-promise-corporate-demo.md`](./5-16-the-promise-corporate-demo.md) — *The Promise (Corporate Demo)* *[Ready — Existing Master]*
-- **Track 17:** [`5-17-the-promise-sabotage-demo.md`](./5-17-the-promise-sabotage-demo.md) — *The Promise (Sabotage Demo)* *[Ready — Existing Master]*
-- **Track 18:** [`5-18-neon-hearts-acoustic.md`](./5-18-neon-hearts-acoustic.md) — *Neon Hearts (Acoustic Sketch)* *[Ready — Existing Master]*
+- **Track 09:** [`5-09-radio-silence.md`](./5-09-radio-silence.md) — *Radio Silence* *[Ready — Existing Master]*
+- **Track 10:** [`5-10-sanctuary-in-the-storm.md`](./5-10-sanctuary-in-the-storm.md) — *Sanctuary in the Storm* *[Ready — Existing Master]*
+- **Track 11:** [`5-11-not-her.md`](./5-11-not-her.md) — *Not Her* *[Ready — Existing Master]*
+- **Track 12:** [`5-12-electric-color-upright-piano-blueprint-take-1.md`](./5-12-electric-color-upright-piano-blueprint-take-1.md) — *Electric Color (Upright Piano Blueprint Take 1)* *[Ready — Vaulted Master]*
+- **Track 13:** [`5-13-electric-color-upright-piano-blueprint-take-2.md`](./5-13-electric-color-upright-piano-blueprint-take-2.md) — *Electric Color (Upright Piano Blueprint Take 2)* *[Ready — Vaulted Master]*
+- **Track 14:** [`5-14-midnight-drivers-demo.md`](./5-14-midnight-drivers-demo.md) — *Midnight Drivers (Basement Demo)* *[Ready — Existing Master]*
+- **Track 15:** [`5-15-the-promise-corporate-demo.md`](./5-15-the-promise-corporate-demo.md) — *The Promise (Corporate Demo)* *[Ready — Existing Master]*
+- **Track 16:** [`5-16-the-promise-sabotage-demo.md`](./5-16-the-promise-sabotage-demo.md) — *The Promise (Sabotage Demo)* *[Ready — Existing Master]*
+- **Track 17:** [`5-17-neon-hearts-acoustic.md`](./5-17-neon-hearts-acoustic.md) — *Neon Hearts (Acoustic Sketch)* *[Ready — Existing Master]*
 
 ## Disc 6 — Without the Leash: Uncensored Mixes & The Emancipation Vault (1987–1992)
 

@@ -1,10 +1,10 @@
 
 # The Hoshizora Ensemble - Master Discography & Lore
-Compiled on: 12-25-2026 11:36:22 PM
+Compiled on: 12-26-2026 09:45:18 AM
 
 # Hoshizora no Uta: Voyages on the Seto Inland Sea (1978)
 * **Narrative Era:** 1978
-* **Real-World DSP Release:** 2026-12-25
+* **Real-World DSP Release:** 2026-12-26
 
 ## Hoshizora no Uta (Song of the Starry Sky) (Japanese Version)
 ### Lore

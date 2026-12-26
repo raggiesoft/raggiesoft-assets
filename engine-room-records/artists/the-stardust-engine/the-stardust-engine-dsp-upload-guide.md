@@ -1519,50 +1519,44 @@
 * ID3 / Vorbis Tag: The Stardust Engine (The Rejected Mix)
 * ISRC: QTA7V2642601
 
-30 (D2-T17). Ignition: The Forger's Call
-* Name: Ignition: The Forger's Call
-* Version: Demo Take 3
-* ID3 / Vorbis Tag: Ignition: The Forger's Call (Demo Take 3)
-* ISRC: QTAHP2600045
-
-31 (D2-T18). Radio Silence
+30 (D2-T17). Radio Silence
 * Name: Radio Silence
 * Version: None (Leave Blank on DSP)
 * ID3 / Vorbis Tag: Radio Silence
 * ISRC: QTA7V2642602
 
-32 (D2-T19). Sanctuary in the Storm
+31 (D2-T18). Sanctuary in the Storm
 * Name: Sanctuary in the Storm
 * Version: None (Leave Blank on DSP)
 * ID3 / Vorbis Tag: Sanctuary in the Storm
 * ISRC: QTA7V2642610
 
-33 (D2-T20). Not Her
+32 (D2-T19). Not Her
 * Name: Not Her
 * Version: None (Leave Blank on DSP)
 * ID3 / Vorbis Tag: Not Her
 * ISRC: QTA7V2642611
 
-34 (D2-T21). Midnight Drivers
+33 (D2-T20). Midnight Drivers
 * Name: Midnight Drivers
 * Version: Basement Demo
 * ID3 / Vorbis Tag: Midnight Drivers (Basement Demo)
 * ISRC: QZWFW2601366
 
-35 (D2-T22). Electric Color
+34 (D2-T21). Electric Color
 * Name: Electric Color
 * Version: Upright Piano Blueprint Take 1
 * ID3 / Vorbis Tag: Electric Color (Upright Piano Blueprint Take 1)
 * ISRC: QTAHP2600084
 
-36 (D2-T23). Electric Color
+35 (D2-T22). Electric Color
 * Name: Electric Color
 * Version: Upright Piano Blueprint Take 2
 * ID3 / Vorbis Tag: Electric Color (Upright Piano Blueprint Take 2)
 * ISRC: QTAHP2600085
 
 ---
-## From Plastic Sky to Emancipation (2012) — Compilation / Anthology
+## From Plastic Sky to Emancipation (2012) — Box Set
 * **Album Folder:** `2012-from-plastic-sky-to-emancipation` • **UPC:** `None` • **Genre:** `80s Synth-Rock, AOR, Live Arena Rock, Archival Box Set`
 
 1 (D1-T1). Electric Color
@@ -1841,163 +1835,157 @@
 * ID3 / Vorbis Tag: The Stardust Engine (The Rejected Mix)
 * ISRC: QTA7V2642601
 
-47 (D5-T9). Ignition: The Forger's Call
-* Name: Ignition: The Forger's Call
-* Version: Demo Take 3
-* ID3 / Vorbis Tag: Ignition: The Forger's Call (Demo Take 3)
-* ISRC: QTAHP2600045
-
-48 (D5-T10). Radio Silence
+47 (D5-T9). Radio Silence
 * Name: Radio Silence
 * Version: None (Leave Blank on DSP)
 * ID3 / Vorbis Tag: Radio Silence
 * ISRC: QTA7V2642602
 
-49 (D5-T11). Sanctuary in the Storm
+48 (D5-T10). Sanctuary in the Storm
 * Name: Sanctuary in the Storm
 * Version: None (Leave Blank on DSP)
 * ID3 / Vorbis Tag: Sanctuary in the Storm
 * ISRC: QTA7V2642610
 
-50 (D5-T12). Not Her
+49 (D5-T11). Not Her
 * Name: Not Her
 * Version: None (Leave Blank on DSP)
 * ID3 / Vorbis Tag: Not Her
 * ISRC: QTA7V2642611
 
-51 (D5-T13). Electric Color
+50 (D5-T12). Electric Color
 * Name: Electric Color
 * Version: Upright Piano Blueprint Take 1
 * ID3 / Vorbis Tag: Electric Color (Upright Piano Blueprint Take 1)
 * ISRC: QTAHP2600084
 
-52 (D5-T14). Electric Color
+51 (D5-T13). Electric Color
 * Name: Electric Color
 * Version: Upright Piano Blueprint Take 2
 * ID3 / Vorbis Tag: Electric Color (Upright Piano Blueprint Take 2)
 * ISRC: QTAHP2600085
 
-53 (D5-T15). Midnight Drivers
+52 (D5-T14). Midnight Drivers
 * Name: Midnight Drivers
 * Version: Basement Demo
 * ID3 / Vorbis Tag: Midnight Drivers (Basement Demo)
 * ISRC: QZWFW2601366
 
-54 (D5-T16). The Promise
+53 (D5-T15). The Promise
 * Name: The Promise
 * Version: Corporate Demo
 * ID3 / Vorbis Tag: The Promise (Corporate Demo)
 * ISRC: QZTBA2678359
 
-55 (D5-T17). The Promise
+54 (D5-T16). The Promise
 * Name: The Promise
 * Version: Sabotage Demo
 * ID3 / Vorbis Tag: The Promise (Sabotage Demo)
 * ISRC: QZTBA2678360
 
-56 (D5-T18). Neon Hearts
+55 (D5-T17). Neon Hearts
 * Name: Neon Hearts
 * Version: Acoustic Sketch
 * ID3 / Vorbis Tag: Neon Hearts (Acoustic Sketch)
 * ISRC: QTA7V2642606
 
-57 (D6-T1). Another Night
+56 (D6-T1). Another Night
 * Name: Another Night
 * Version: Restored Guitar Mix
 * ID3 / Vorbis Tag: Another Night (Restored Guitar Mix)
 * ISRC: QTAHP2600069
 
-58 (D6-T2). Out of Time
+57 (D6-T2). Out of Time
 * Name: Out of Time
 * Version: Uncut Garage Take
 * ID3 / Vorbis Tag: Out of Time (Uncut Garage Take)
 * ISRC: QTAHP2600070
 
-59 (D6-T3). Same Old Song
+58 (D6-T3). Same Old Song
 * Name: Same Old Song
 * Version: Raw Guitar Mix
 * ID3 / Vorbis Tag: Same Old Song (Raw Guitar Mix)
 * ISRC: QTAHP2600089
 
-60 (D6-T4). Shadow Dancing
+59 (D6-T4). Shadow Dancing
 * Name: Shadow Dancing
 * Version: Restored Guitar Mix
 * ID3 / Vorbis Tag: Shadow Dancing (Restored Guitar Mix)
 * ISRC: QTAHP2600090
 
-61 (D6-T5). After the Show
+60 (D6-T5). After the Show
 * Name: After the Show
 * Version: Full Band Rehearsal
 * ID3 / Vorbis Tag: After the Show (Full Band Rehearsal)
 * ISRC: QTAHP2600091
 
-62 (D6-T6). Electric Color
+61 (D6-T6). Electric Color
 * Name: Electric Color
 * Version: Original Band Club Mix
 * ID3 / Vorbis Tag: Electric Color (Original Band Club Mix)
 * ISRC: QTAHP2600072
 
-63 (D6-T7). Empty Arenas
+62 (D6-T7). Empty Arenas
 * Name: Empty Arenas
 * Version: Early Demo
 * ID3 / Vorbis Tag: Empty Arenas (Early Demo)
 * ISRC: QTA7V2642604
 
-64 (D6-T8). Empty Arenas
+63 (D6-T8). Empty Arenas
 * Name: Empty Arenas
 * Version: None (Leave Blank on DSP)
 * ID3 / Vorbis Tag: Empty Arenas
 * ISRC: QTA7X2646243
 
-65 (D6-T9). Atmosphere
+64 (D6-T9). Atmosphere
 * Name: Atmosphere
 * Version: Warehouse Demo
 * ID3 / Vorbis Tag: Atmosphere (Warehouse Demo)
 * ISRC: QZTB62697618
 
-66 (D6-T10). The Contract
+65 (D6-T10). The Contract
 * Name: The Contract
 * Version: None (Leave Blank on DSP)
 * ID3 / Vorbis Tag: The Contract
 * ISRC: QTA7V2642605
 
-67 (D7-T1). The Stardust Engine
+66 (D7-T1). The Stardust Engine
 * Name: The Stardust Engine
 * Version: Live in Minneapolis
 * ID3 / Vorbis Tag: The Stardust Engine (Live in Minneapolis)
 * ISRC: QTAHP2600062
 
-68 (D7-T2). Neon Hearts
+67 (D7-T2). Neon Hearts
 * Name: Neon Hearts
 * Version: Live in Minneapolis
 * ID3 / Vorbis Tag: Neon Hearts (Live in Minneapolis)
 * ISRC: QTAHP2600063
 
-69 (D7-T3). Chain Reaction
+68 (D7-T3). Chain Reaction
 * Name: Chain Reaction
 * Version: Live in Minneapolis
 * ID3 / Vorbis Tag: Chain Reaction (Live in Minneapolis)
 * ISRC: QTAHP2600064
 
-70 (D7-T4). Not Your Doll
+69 (D7-T4). Not Your Doll
 * Name: Not Your Doll
 * Version: Live in Minneapolis
 * ID3 / Vorbis Tag: Not Your Doll (Live in Minneapolis)
 * ISRC: QTAHP2600065
 
-71 (D7-T5). My Anchor Holds
+70 (D7-T5). My Anchor Holds
 * Name: My Anchor Holds
 * Version: Live in Minneapolis
 * ID3 / Vorbis Tag: My Anchor Holds (Live in Minneapolis)
 * ISRC: QTAHP2600066
 
-72 (D7-T6). Break the Walls
+71 (D7-T6). Break the Walls
 * Name: Break the Walls
 * Version: Live in Minneapolis
 * ID3 / Vorbis Tag: Break the Walls (Live in Minneapolis)
 * ISRC: QTAHP2600067
 
-73 (D7-T7). Electric Color
+72 (D7-T7). Electric Color
 * Name: Electric Color
 * Version: Live in Minneapolis
 * ID3 / Vorbis Tag: Electric Color (Live in Minneapolis)

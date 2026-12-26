@@ -35,10 +35,9 @@
 - **Track 14:** [`2-14-the-stardust-engine-first-cousins-jam-take-13.md`](./2-14-the-stardust-engine-first-cousins-jam-take-13.md) — *The Stardust Engine (First Cousins Jam Take 13)*
 - **Track 15:** [`2-15-the-stardust-engine-progress-street-basement-take-16.md`](./2-15-the-stardust-engine-progress-street-basement-take-16.md) — *The Stardust Engine (Progress Street Basement Take 16)*
 - **Track 16:** [`2-16-the-stardust-engine-alternate.md`](./2-16-the-stardust-engine-alternate.md) — *The Stardust Engine (The Rejected Mix)*
-- **Track 17:** [`2-17-ignition-the-forgers-call-demo-take-3.md`](./2-17-ignition-the-forgers-call-demo-take-3.md) — *Ignition: The Forger's Call (Demo Take 3)*
-- **Track 18:** [`2-18-radio-silence.md`](./2-18-radio-silence.md) — *Radio Silence*
-- **Track 19:** [`2-19-sanctuary-in-the-storm.md`](./2-19-sanctuary-in-the-storm.md) — *Sanctuary in the Storm*
-- **Track 20:** [`2-20-not-her.md`](./2-20-not-her.md) — *Not Her*
-- **Track 21:** [`2-21-midnight-drivers-demo.md`](./2-21-midnight-drivers-demo.md) — *Midnight Drivers (Basement Demo)*
-- **Track 22:** [`2-22-electric-color-upright-piano-blueprint-take-1.md`](./2-22-electric-color-upright-piano-blueprint-take-1.md) — *Electric Color (Upright Piano Blueprint Take 1)*
-- **Track 23:** [`2-23-electric-color-upright-piano-blueprint-take-2.md`](./2-23-electric-color-upright-piano-blueprint-take-2.md) — *Electric Color (Upright Piano Blueprint Take 2)*
+- **Track 17:** [`2-17-radio-silence.md`](./2-17-radio-silence.md) — *Radio Silence*
+- **Track 18:** [`2-18-sanctuary-in-the-storm.md`](./2-18-sanctuary-in-the-storm.md) — *Sanctuary in the Storm*
+- **Track 19:** [`2-19-not-her.md`](./2-19-not-her.md) — *Not Her*
+- **Track 20:** [`2-20-midnight-drivers-demo.md`](./2-20-midnight-drivers-demo.md) — *Midnight Drivers (Basement Demo)*
+- **Track 21:** [`2-21-electric-color-upright-piano-blueprint-take-1.md`](./2-21-electric-color-upright-piano-blueprint-take-1.md) — *Electric Color (Upright Piano Blueprint Take 1)*
+- **Track 22:** [`2-22-electric-color-upright-piano-blueprint-take-2.md`](./2-22-electric-color-upright-piano-blueprint-take-2.md) — *Electric Color (Upright Piano Blueprint Take 2)*

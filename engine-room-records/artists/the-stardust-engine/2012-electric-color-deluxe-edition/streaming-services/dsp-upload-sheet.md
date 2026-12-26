@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Electric Color (Deluxe Edition)`
 * **Release Type:** `Studio Album` (`StudioAlbum`)
-* **Total Tracks:** `36` (`36` WAV Masters Ready / `0` In Studio)
+* **Total Tracks:** `35` (`35` WAV Masters Ready / `0` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `80s Synth-Rock`
 * **In-Universe Release Date:** `2012-09-19`
@@ -22,7 +22,7 @@
 
 ---
 
-### Songs (36 Tracks)
+### Songs (35 Tracks)
 
 1. [Disc 1 • Track 1] Electric Color
 * **Name:** Electric Color
@@ -299,70 +299,60 @@
 * **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-16-the-stardust-engine-alternate.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/2-16-the-stardust-engine-alternate.txt`
 
-30. [Disc 2 • Track 17] Ignition: The Forger's Call
-* **Name:** Ignition: The Forger's Call
-* **Version:** Demo Take 3
-* **ID3 / Vorbis Tagged Title:** `Ignition: The Forger's Call (Demo Take 3)`
-* **ISRC:** QTAHP2600045
-* **Duration:** 4:31 • **Instrumental:** No • **Explicit:** No
-* **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-17-ignition-the-forgers-call-demo-take-3.wav` (✅ Ready)
-* **Clean DSP Lyrics:** `streaming-services/lyrics/2-17-ignition-the-forgers-call-demo-take-3.txt`
-
-31. [Disc 2 • Track 18] Radio Silence
+30. [Disc 2 • Track 17] Radio Silence
 * **Name:** Radio Silence
 * **Version:** None (Leave Blank on DSP)
 * **ID3 / Vorbis Tagged Title:** `Radio Silence`
 * **ISRC:** QTA7V2642602
 * **Duration:** 4:29 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-18-radio-silence.wav` (✅ Ready)
-* **Clean DSP Lyrics:** `streaming-services/lyrics/2-18-radio-silence.txt`
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-17-radio-silence.wav` (✅ Ready)
+* **Clean DSP Lyrics:** `streaming-services/lyrics/2-17-radio-silence.txt`
 
-32. [Disc 2 • Track 19] Sanctuary in the Storm
+31. [Disc 2 • Track 18] Sanctuary in the Storm
 * **Name:** Sanctuary in the Storm
 * **Version:** None (Leave Blank on DSP)
 * **ID3 / Vorbis Tagged Title:** `Sanctuary in the Storm`
 * **ISRC:** QTA7V2642610
 * **Duration:** 5:19 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-19-sanctuary-in-the-storm.wav` (✅ Ready)
-* **Clean DSP Lyrics:** `streaming-services/lyrics/2-19-sanctuary-in-the-storm.txt`
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-18-sanctuary-in-the-storm.wav` (✅ Ready)
+* **Clean DSP Lyrics:** `streaming-services/lyrics/2-18-sanctuary-in-the-storm.txt`
 
-33. [Disc 2 • Track 20] Not Her
+32. [Disc 2 • Track 19] Not Her
 * **Name:** Not Her
 * **Version:** None (Leave Blank on DSP)
 * **ID3 / Vorbis Tagged Title:** `Not Her`
 * **ISRC:** QTA7V2642611
 * **Duration:** 4:24 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-20-not-her.wav` (✅ Ready)
-* **Clean DSP Lyrics:** `streaming-services/lyrics/2-20-not-her.txt`
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-19-not-her.wav` (✅ Ready)
+* **Clean DSP Lyrics:** `streaming-services/lyrics/2-19-not-her.txt`
 
-34. [Disc 2 • Track 21] Midnight Drivers
+33. [Disc 2 • Track 20] Midnight Drivers
 * **Name:** Midnight Drivers
 * **Version:** Basement Demo
 * **ID3 / Vorbis Tagged Title:** `Midnight Drivers (Basement Demo)`
 * **ISRC:** QZWFW2601366
 * **Duration:** 3:10 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-21-midnight-drivers-demo.wav` (✅ Ready)
-* **Clean DSP Lyrics:** `streaming-services/lyrics/2-21-midnight-drivers-demo.txt`
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-20-midnight-drivers-demo.wav` (✅ Ready)
+* **Clean DSP Lyrics:** `streaming-services/lyrics/2-20-midnight-drivers-demo.txt`
 
-35. [Disc 2 • Track 22] Electric Color
+34. [Disc 2 • Track 21] Electric Color
 * **Name:** Electric Color
 * **Version:** Upright Piano Blueprint Take 1
 * **ID3 / Vorbis Tagged Title:** `Electric Color (Upright Piano Blueprint Take 1)`
 * **ISRC:** QTAHP2600084
 * **Duration:** 2:56 • **Instrumental:** Yes • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-22-electric-color-upright-piano-blueprint-take-1.wav` (✅ Ready)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-21-electric-color-upright-piano-blueprint-take-1.wav` (✅ Ready)
 
-36. [Disc 2 • Track 23] Electric Color
+35. [Disc 2 • Track 22] Electric Color
 * **Name:** Electric Color
 * **Version:** Upright Piano Blueprint Take 2
 * **ID3 / Vorbis Tagged Title:** `Electric Color (Upright Piano Blueprint Take 2)`
 * **ISRC:** QTAHP2600085
 * **Duration:** 3:07 • **Instrumental:** Yes • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-23-electric-color-upright-piano-blueprint-take-2.wav` (✅ Ready)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/vault/wav/2-22-electric-color-upright-piano-blueprint-take-2.wav` (✅ Ready)

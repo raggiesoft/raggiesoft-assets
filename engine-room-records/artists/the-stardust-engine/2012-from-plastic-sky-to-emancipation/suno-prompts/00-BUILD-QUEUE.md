@@ -2056,10 +2056,9 @@ drum machine, electronic beats, drum kit, analog synthesizer, electric guitar, c
 | `3-06` | **My Anchor Holds** (`Live in Chicago`) | `4:18` | `QTAHP2600013` | `1990-live-in-chicago` / `1-06-my-anchor-holds-live-in-chicago` |
 | `3-07` | **Electric Color** (`Live in Chicago`) | `3:27` | `QTAHP2600060` | `1990-live-in-chicago` / `1-07-electric-color-live-in-chicago` |
 | `5-08` | **The Stardust Engine** (`The Rejected Mix`) | `4:14` | `QTA7V2642601` | `2007-lost-sounds` / `1-01-the-stardust-engine-alternate` |
-| `5-09` | **Ignition: The Forger's Call** (`Demo Take 3`) | `4:31` | `QTAHP2600045` | `2016-the-forgers-call` / `1-16-ignition-the-forgers-call-demo-take-3` |
-| `5-10` | **Radio Silence** | `4:29` | `QTA7V2642602` | `2007-lost-sounds` / `1-03-radio-silence` |
-| `5-11` | **Sanctuary in the Storm** | `5:19` | `QTA7V2642610` | `2007-lost-sounds` / `1-13-sanctuary-in-the-storm` |
-| `5-12` | **Not Her** | `4:24` | `QTA7V2642611` | `2007-lost-sounds` / `1-14-not-her` |
+| `5-09` | **Radio Silence** | `4:29` | `QTA7V2642602` | `2007-lost-sounds` / `1-03-radio-silence` |
+| `5-10` | **Sanctuary in the Storm** | `5:19` | `QTA7V2642610` | `2007-lost-sounds` / `1-13-sanctuary-in-the-storm` |
+| `5-11` | **Not Her** | `4:24` | `QTA7V2642611` | `2007-lost-sounds` / `1-14-not-her` |
 | `5-14` | **Midnight Drivers** (`Basement Demo`) | `3:10` | `QZWFW2601366` | `2007-lost-sounds` / `1-02-midnight-drivers-demo` |
 | `5-15` | **The Promise** (`Corporate Demo`) | `3:48` | `QZTBA2678359` | `1989-neon-hearts` / `1-11-the-promise-corporate-demo` |
 | `5-16` | **The Promise** (`Sabotage Demo`) | `3:38` | `QZTBA2678360` | `1989-neon-hearts` / `1-12-the-promise-sabotage-demo` |
