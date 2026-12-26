@@ -1,6 +1,6 @@
 
 # Fractured Prisms - Master Discography & Lore
-Compiled on: 12-26-2026 02:18:20 PM
+Compiled on: 12-26-2026 02:28:33 PM
 
 # Carnaby Street (1983)
 * **Narrative Era:** 1983
@@ -963,4 +963,8 @@ In the hollow square!
 [Outro]
 (90,000 voices roar as the final stadium chord echoes into the Philadelphia night)
 
+
+---
+### Production Disclaimer
+All lyrics and lore are human-authored. Audio composition, instrumentation, and vocals were generated via AI platforms.
 

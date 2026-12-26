@@ -1,7 +1,7 @@
 # *Live at the Crucible* — Master 5-Disc Suno Cover-Mode Build Queue
 
-> **Sorted in Concert & Disc Order (`60` Songs Total Across 5 Discs — `6` ✅ Completed, `54` Queued for Suno):**
-> - **Per-Disc Remaining Counts (`54` Total to Generate):** **Disc 1:** `12` (`2` done) • **Disc 2:** `14` (`0` done) • **Disc 3:** `10` (`2` done) • **Disc 4:** `9` (`0` done) • **Disc 5:** `9` (`2` done).
+> **Sorted in Concert & Disc Order (`60` Songs Total Across 5 Discs — `7` ✅ Completed, `53` Queued for Suno):**
+> - **Per-Disc Remaining Counts (`53` Total to Generate):** **Disc 1:** `12` (`2` done) • **Disc 2:** `14` (`0` done) • **Disc 3:** `10` (`2` done) • **Disc 4:** `9` (`0` done) • **Disc 5:** `8` (`3` done).
 > - **Zero Years in Song Titles / Versions:** Every track uses clean base `.title` + `"version": "Live at the Crucible"` for 100% Apple Music & DistroKid compliance once each disc also ships as its own standalone album.
 > - **75% Cover Audio Influence Rule:** Upload each track's listed `Source Master WAV` into Suno **Cover Mode** with **Audio Influence `75%`**, **Style Influence `90%`**, **Weirdness `0%`**.
 > - **Special Seeds Locked In:**
@@ -9,11 +9,11 @@
 >   - `2-01 Chain Reaction` seeds from **`alternate-takes/chain-reaction-extended-arena-mix.wav`** (`5:59` 2-minute stadium intro vamp kicking off Act III / Disc 2!).
 >   - `2-09 Twin Frequency: The Rhythm Section` includes a dedicated `[Instrumental Break: Bass and Drums Only — Tight Rhythmic Unison Showcase]` & stop-time unison finale to spotlight Evan & Tyler's signature one-instrument pocket discovered on *The Iceberg: Submerged*!
 >   - `3-05 Plastic Sky` and `3-11 Atmosphere` seed directly from **`2011-starfield-calibration`** (`cosmic-tidal-lock/*.wav`)!
->   - `5-11 The Flight Path (feat. Crimson Node)` (True Concert Finale / Song `#60`, after False Ending #1 `Last Bus Home` and False Ending #2 `Electric Color`) seeds from **`crimson-node/master-wav/studio/the-flight-path.wav`** with **Crimson Node + all 300 CPI Marching Forgers**!
+>   - `5-11 The Flight Path (feat. Crimson Node)` (`7:17` True Concert Finale / Song `#60`, after False Ending #1 `Last Bus Home` and False Ending #2 `Electric Color`) is now **✅ COMPLETED & MASTERED** with **Crimson Node + all 300 CPI Marching Forgers**!
 
 ---
 
-## Part 1 — Summary Table of Queued Suno Builds (`#01`–`#54`)
+## Part 1 — Summary Table of Queued Suno Builds (`#01`–`#53`)
 
 | Queue # | Disc-Track | Title (`Live at the Crucible`) | Source WAV (`master-wav/...`) | Audio Inf. | Vocal Gender UI | Prompt File |
 | :---: | :---: | :--- | :--- | :---: | :--- | :--- |
@@ -70,11 +70,10 @@
 | **#51** | `5-07` | **Reignition: Lights Up on Progress Street** | `studio/reignition-lights-up-on-progress-street.wav` | `75%` | Leave Unselected (Male & Female Duet) | [`5-07-reignition-lights-up-on-progress-street.md`](./5-07-reignition-lights-up-on-progress-street.md) |
 | **#52** | `5-08` | **Where the Stars Still Burn** | `studio/where-the-stars-still-burn.wav` | `75%` | Leave Unselected / Blank (Male & Female Stadium Duet) | [`5-08-where-the-stars-still-burn.md`](./5-08-where-the-stars-still-burn.md) |
 | **#53** | `5-09` | **Last Bus Home: Lights Out on Progress Street** | `studio/last-bus-home-lights-out-on-progress-street.wav` | `75%` | Leave Unselected (Male & Female Duet) | [`5-09-last-bus-home-lights-out-on-progress-street.md`](./5-09-last-bus-home-lights-out-on-progress-street.md) |
-| **#54** | `5-11` | **The Flight Path (feat. Crimson Node)** | `crimson-node/master-wav/studio/the-flight-path.wav` | `75%` | Leave Unselected (Female & Male Lead Vocals) | [`5-11-the-flight-path.md`](./5-11-the-flight-path.md) |
 
 ---
 
-## Part 2 — Copy-Paste Suno Prompts (`#01`–`#54`)
+## Part 2 — Copy-Paste Suno Prompts (`#01`–`#53`)
 
 ---
 
@@ -4648,146 +4647,9 @@ Goodnight, Forger Nation.
 (Every stage light, amplifier indicator, and Jumbotron screen cuts to total darkness as 65,000 fans believe the concert has ended)
 ```
 
-#### Build #54 • `5-11-the-flight-path` — *The Flight Path (feat. Crimson Node) (Live at the Crucible)*
-* **Act / Suite:** Act X: Operation Anvil & The True Ending • **Target Runtime:** `~6:35`
-* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/crimson-node/master-wav/studio/the-flight-path.wav`
-* **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-11-the-flight-path.wav`
-* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected (Female & Male Lead Vocals)**
-
-**Styles to Include:**
-```text
-massive 1980s progressive arena rock live stadium concert grand finale with 300-piece collegiate marching band brass section and snare drumline, dual rock drum kits in artillery-strike unison, soaring twin-lead electric guitars, sweeping analog synthesizers, triumphant female and male lead vocals, roaring 65000-person open-air stadium crowd
-```
-
-**Styles to Exclude:**
-```text
-studio flat mix, dry vocals, modern pop, hip hop, rap, country, acoustic ballad, lo-fi, edm, muffled, sluggish
-```
-
-**Lyrics & Stage Banter (Copy-Paste into Suno):**
-```text
-[Live Stadium Crowd Roar Refusing to Leave]
-[Stage Floodlights Snap Back On Over 300 Marching Brass Players]
-
-[Spoken Word Intro]
-[male]
-Wait a second, Blacksburg—nobody told the Marching Forgers to pack up their horns yet!
-Fourteen years ago up in Charlottesville, Electric Color wasn't really the end of the night either!
-Back in two thousand and two, five stubborn Ironheads walked into The Chancellery wearing Navy Blue and Old Gold to introduce our newest Engine Room Records family.
-Tonight, Charlottesville drove down Interstate Eighty-One wearing Maroon and Burnt Orange to help us close down our touring days for good!
-Two drum kits! Two command rigs! Three hundred Marching Forgers!
-Forger Nation, welcome onto our stage... CRIMSON NODE!
-
-[female]
-Three hundred brass horns... Rachel and Tyler on twin drum kits... Emily, take us up!
-
-[Extended Live Stadium Overture]
-[300-Piece Collegiate Marching Brass Fanfare & Dual Drum Kit Artillery Countdown]
-[Atmospheric Analog Synth Swell & Soaring Twin Lead Guitars]
-
-[Massive Beat Drop]
-
-[Verse 1]
-[female]
-The static clears, the room is standing still
-We calculate the angles, bending time and will
-[male]
-I draw the line across the open air
-No sudden moves, I know exactly where
-[female]
-We're taking off, but first we need the key
-
-[Pre-Chorus]
-[female]
-I call the coordinates out loud
-A steady voice above the crowd
-[male]
-I hold my hand out, wait for the command
-The double-tap upon my hand
-[female]
-We never launch without the green light!
-
-[Chorus]
-(Full Band, Dual Drum Kits & Blaring 300-Horn Collegiate Brass Section)
-We are charting the flight path, perfectly aligned
-Leaving the gravity far behind
-We carry the weight, we balance the load
-Following the numbers in the silent code
-Shoulder to shoulder, synchronized and true
-I'll always share the flight path with you!
-
-[Verse 2]
-[female]
-The naval clock is ticking in my head
-We take the leverage, nothing left unsaid
-[male]
-An anchor grounded firmly on the floor
-We rise together, breaking through the door
-[female]
-The heavy crane is ready on the line!
-
-[Pre-Chorus]
-[female]
-I call the coordinates out loud
-A steady voice above the crowd
-[male]
-I hold my hand out, wait for the command
-The double-tap upon my hand
-[female]
-We never launch without the green light!
-
-[Chorus]
-(Full Band, Dual Drum Kits & Blaring 300-Horn Collegiate Brass Section)
-We are charting the flight path, perfectly aligned
-Leaving the gravity far behind
-We carry the weight, we balance the load
-Following the numbers in the silent code
-Shoulder to shoulder, synchronized and true
-I'll always share the flight path with you!
-
-[Bridge]
-[male]
-When the system overloads and the signals start to fray
-[female]
-We build a fortress on the ground to keep the storm at bay
-[male]
-A heavy blanket in the dark, the pressure brings you home
-[female]
-You'll never have to navigate the atmosphere alone!
-
-[Instrumental Solo]
-(Twin lead electric guitars trading phrases with dual analog synthesizers, dual artillery-strike drum kits, and 300 blaring collegiate marching brass horns)
-
-[Final Chorus]
-(Maximum Stadium Power — Both Bands, 300 Marching Brass Horns & 65,000 Voices)
-We are charting the flight path, perfectly aligned
-Leaving the gravity far behind
-We carry the weight, we balance the load
-Following the numbers in the silent code
-Shoulder to shoulder, synchronized and true
-I'll always share the flight path with you!
-
-[Outro]
-(300 Marching Brass Horns & 65,000 Stadium Voices Chanting in Unison)
-[female]
-The flight path is clear!
-[male]
-The anchor is here!
-[female]
-Double-tap, we are cleared to fly!
-[male]
-Double-tap, reaching for the sky!
-(Sustained stadium power chord, 300-horn brass blast, dual gong crash, and midnight fireworks)
-
-[Spoken Outro]
-[male]
-The flight path is clear! Thank you, Crimson Node! Thank you, Marching Forgers!
-Goodnight, Blacksburg—for real this time!
-```
-
 ---
 
-## Part 3 — Already Completed & Wired Live Recordings (`6` Songs)
+## Part 3 — Already Completed & Wired Live Recordings (`7` Songs)
 
 | Disc-Track | File Name | Title | Runtime | Existing ISRC |
 | :---: | :--- | :--- | :---: | :---: |
@@ -4797,3 +4659,4 @@ Goodnight, Blacksburg—for real this time!
 | `3-06` | `3-06-moon-1-tidal-lock` | **Moon 1: Tidal Lock** | `5:34` | `QTAHP2600058` |
 | `5-04` | `5-04-neon-on-the-huckleberry-trail` | **Neon on the Huckleberry Trail** | `5:31` | `QTAHP2600057` |
 | `5-10` | `5-10-electric-color` | **Electric Color** | `5:26` | `QTAHP2600023` |
+| `5-11` | `5-11-the-flight-path` | **The Flight Path (feat. Crimson Node)** | `7:17` | `QTAHP2600092` |

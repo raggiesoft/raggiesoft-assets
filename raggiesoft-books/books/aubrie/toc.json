@@ -14,21 +14,21 @@
     "ebook_sizes": {
         "epub": "66 MB",
         "pdf": "54.7 MB",
-        "text_epub": "985 KB",
+        "text_epub": "986 KB",
         "text_pdf": "4.9 MB",
         "package_7z": "712 KB",
-        "epub_bytes": 69225748,
-        "pdf_bytes": 57391333,
-        "text_epub_bytes": 1009128,
-        "text_pdf_bytes": 5153291,
-        "package_7z_bytes": 729203
+        "epub_bytes": 69225855,
+        "pdf_bytes": 57391610,
+        "text_epub_bytes": 1009227,
+        "text_pdf_bytes": 5153319,
+        "package_7z_bytes": 729283
     },
     "illustration_count": 72,
     "word_stats": {
-        "story_word_count": 414542,
+        "story_word_count": 414588,
         "lore_word_count": 60428,
-        "combined_word_count": 474970,
-        "story_page_count": 1507,
+        "combined_word_count": 475016,
+        "story_page_count": 1508,
         "combined_page_count": 1727,
         "reading_hours": 27.6,
         "reading_minutes": 1658,
@@ -3469,7 +3469,7 @@
             "era_title": "Spring Semester 2016",
             "era_url": "/raggiesoft-books/books/aubrie/spring-semester-2016",
             "illustration_count": 13,
-            "word_count": 25035,
+            "word_count": 25081,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -3563,7 +3563,7 @@
                     "chap_title": "Live at the Crucible & Senior Commencement",
                     "chap_url": "/raggiesoft-books/books/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement",
                     "illustration_count": 13,
-                    "word_count": 17874,
+                    "word_count": 17920,
                     "parts": [
                         {
                             "part_num": 1,
@@ -3716,8 +3716,8 @@
                             "part_title": "Part 7: Electric Color (Live at the Crucible) & The Ride Home",
                             "file_path": "e008/c004/p007.md",
                             "url": "/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-7-electric-color-live-at-the-crucible-the-ride-home",
-                            "word_count": 2987,
-                            "reading_minutes": 12,
+                            "word_count": 3033,
+                            "reading_minutes": 13,
                             "date": "2016-05-21",
                             "start_time": "23:02",
                             "location": "The Crucible & Stadium Transit Loop, Blacksburg, VA",
@@ -3927,5 +3927,5 @@
             ]
         }
     ],
-    "content_revision": "3e08519c36e9"
+    "content_revision": "509ce30a1e06"
 }

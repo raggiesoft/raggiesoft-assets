@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `60` (`6` WAV Masters Ready / `54` In Studio)
+* **Total Tracks:** `60` (`7` WAV Masters Ready / `53` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -620,8 +620,8 @@
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `The Flight Path (Live at the Crucible)`
 * **Featured Artist:** Crimson Node
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 6:35 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600092
+* **Duration:** 7:17 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/5-11-the-flight-path.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/5-11-the-flight-path.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/5-11-the-flight-path.txt`

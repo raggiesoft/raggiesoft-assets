@@ -1,6 +1,6 @@
 
 # The Arctic Symphony Project - Master Discography & Lore
-Compiled on: 12-26-2026 02:18:31 PM
+Compiled on: 12-26-2026 02:28:45 PM
 
 # A Symphony of Snow (1996)
 * **Narrative Era:** 1996
@@ -462,4 +462,8 @@ Rentre à la maison ce soir ! [Make it home tonight!]
 [Big Finish]
 (Soaring final electric guitar cadenza fading into a sustained resonant chord)
 
+
+---
+### Production Disclaimer
+All lyrics and lore are human-authored. Audio composition, instrumentation, and vocals were generated via AI platforms.
 
