@@ -14,24 +14,24 @@
     "ebook_sizes": {
         "epub": "29.8 MB",
         "pdf": "38.1 MB",
-        "text_epub": "147 KB",
-        "text_pdf": "417 KB",
-        "package_7z": "127 KB",
-        "epub_bytes": 31251827,
-        "pdf_bytes": 39951160,
-        "text_epub_bytes": 150232,
-        "text_pdf_bytes": 426740,
-        "package_7z_bytes": 129793
+        "text_epub": "150 KB",
+        "text_pdf": "425 KB",
+        "package_7z": "129 KB",
+        "epub_bytes": 31255408,
+        "pdf_bytes": 39960830,
+        "text_epub_bytes": 153519,
+        "text_pdf_bytes": 435269,
+        "package_7z_bytes": 132445
     },
     "illustration_count": 64,
     "word_stats": {
-        "story_word_count": 56787,
+        "story_word_count": 58014,
         "lore_word_count": 192,
-        "combined_word_count": 56979,
-        "story_page_count": 206,
-        "combined_page_count": 207,
-        "reading_hours": 3.8,
-        "reading_minutes": 227,
+        "combined_word_count": 58206,
+        "story_page_count": 211,
+        "combined_page_count": 212,
+        "reading_hours": 3.9,
+        "reading_minutes": 232,
         "novel_equivalent": 0.6,
         "scale_category": "Compact Novel",
         "scale_badge": "Compact Novel",
@@ -3363,7 +3363,7 @@
             "era_title": "Book 1: Sanctuary in the Clouds",
             "era_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds",
             "illustration_count": 64,
-            "word_count": 56787,
+            "word_count": 58014,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -3868,7 +3868,7 @@
                     "chap_title": "Chapter 5: Star Recall",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall",
                     "illustration_count": 7,
-                    "word_count": 5829,
+                    "word_count": 5870,
                     "parts": [
                         {
                             "part_num": 1,
@@ -3925,7 +3925,7 @@
                             "part_title": "Part 3: Twelve Minutes From Marblemount",
                             "file_path": "e001/c005/p003.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-3-twelve-minutes-from-marblemount",
-                            "word_count": 2402,
+                            "word_count": 2443,
                             "reading_minutes": 10,
                             "date": "2024-09-28",
                             "start_time": "15:34",
@@ -4015,7 +4015,7 @@
                     "chap_title": "Chapter 7: Warm Springs and Joint Authority",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority",
                     "illustration_count": 5,
-                    "word_count": 6367,
+                    "word_count": 7553,
                     "parts": [
                         {
                             "part_num": 1,
@@ -4047,8 +4047,8 @@
                             "part_title": "Part 2: A Door and Curtains on the Sunroom",
                             "file_path": "e001/c007/p002.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-7-warm-springs-and-joint-authority/part-2-a-door-and-curtains-on-the-sunroom",
-                            "word_count": 1994,
-                            "reading_minutes": 8,
+                            "word_count": 3180,
+                            "reading_minutes": 13,
                             "date": "2024-10-05",
                             "start_time": "10:20",
                             "location": "Fletcher Beanstalk Sanctuary (2,850 Feet), 26218 Forest Point Drive NE, Eldridge County, Washington",
@@ -4323,5 +4323,5 @@
             ]
         }
     ],
-    "content_revision": "06462dc07ab1"
+    "content_revision": "dac7cf2c3d83"
 }

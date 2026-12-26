@@ -15,21 +15,21 @@
         "epub": "65 MB",
         "pdf": "99.5 MB",
         "text_epub": "308 KB",
-        "text_pdf": "873 KB",
+        "text_pdf": "874 KB",
         "package_7z": "244 KB",
-        "epub_bytes": 68209100,
-        "pdf_bytes": 104362507,
-        "text_epub_bytes": 315295,
-        "text_pdf_bytes": 893899,
-        "package_7z_bytes": 250029
+        "epub_bytes": 68209365,
+        "pdf_bytes": 104363130,
+        "text_epub_bytes": 315546,
+        "text_pdf_bytes": 894528,
+        "package_7z_bytes": 250208
     },
     "illustration_count": 96,
     "word_stats": {
-        "story_word_count": 116652,
-        "lore_word_count": 78538,
-        "combined_word_count": 195190,
-        "story_page_count": 424,
-        "combined_page_count": 710,
+        "story_word_count": 116758,
+        "lore_word_count": 78634,
+        "combined_word_count": 195392,
+        "story_page_count": 425,
+        "combined_page_count": 711,
         "reading_hours": 7.8,
         "reading_minutes": 467,
         "novel_equivalent": 1.3,
@@ -514,7 +514,7 @@
             "part_count": 15,
             "backstage_count": 3,
             "stop_count": 18,
-            "word_count": 35359,
+            "word_count": 35465,
             "reading_minutes": 142,
             "reading_hours": 2.4,
             "stops": [
@@ -819,8 +819,8 @@
                     "image": "/raggiesoft-books/images/scenes/aubrie/e008/c004/p007/electric-color-rainbow-reclamation.jpg",
                     "url": "/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-7-act-vii-electric-color-lights-out-on-progress-street",
                     "arc_url": "/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-7-act-vii-electric-color-lights-out-on-progress-street?arc=reignition-and-live-at-the-crucible",
-                    "word_count": 3186,
-                    "reading_minutes": 13
+                    "word_count": 3292,
+                    "reading_minutes": 14
                 },
                 {
                     "stop_num": 17,
@@ -1794,14 +1794,14 @@
             "era_title": "Book 6: Reignition & Live at the Crucible (2015\u20132016)",
             "era_url": "/raggiesoft-books/books/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016",
             "illustration_count": 13,
-            "word_count": 17608,
+            "word_count": 17714,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Live at the Crucible (May 21, 2016)",
                     "chap_url": "/raggiesoft-books/books/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016",
                     "illustration_count": 13,
-                    "word_count": 17608,
+                    "word_count": 17714,
                     "parts": [
                         {
                             "part_num": 1,
@@ -1954,8 +1954,8 @@
                             "part_title": "Part 7: Act VII: Electric Color & Lights Out on Progress Street",
                             "file_path": "e006/c001/p007.md",
                             "url": "/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-7-act-vii-electric-color-lights-out-on-progress-street",
-                            "word_count": 3186,
-                            "reading_minutes": 13,
+                            "word_count": 3292,
+                            "reading_minutes": 14,
                             "date": "2016-05-21",
                             "start_time": "23:02",
                             "location": "The Crucible to Progress Street NE, Blacksburg, VA",
@@ -2136,5 +2136,5 @@
             ]
         }
     ],
-    "content_revision": "d514060ec4dd"
+    "content_revision": "5a124ce46a0b"
 }

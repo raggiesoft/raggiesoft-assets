@@ -13,26 +13,26 @@
     "next_series_text": "",
     "ebook_sizes": {
         "epub": "2 MB",
-        "pdf": "969 KB",
-        "text_epub": "34 KB",
-        "text_pdf": "124 KB",
-        "package_7z": "28 KB",
-        "epub_bytes": 2058069,
-        "pdf_bytes": 992206,
-        "text_epub_bytes": 34483,
-        "text_pdf_bytes": 126934,
-        "package_7z_bytes": 28683
+        "pdf": "975 KB",
+        "text_epub": "36 KB",
+        "text_pdf": "130 KB",
+        "package_7z": "30 KB",
+        "epub_bytes": 2060330,
+        "pdf_bytes": 998821,
+        "text_epub_bytes": 36460,
+        "text_pdf_bytes": 132710,
+        "package_7z_bytes": 30534
     },
     "illustration_count": 7,
     "word_stats": {
-        "story_word_count": 10661,
+        "story_word_count": 11449,
         "lore_word_count": 197,
-        "combined_word_count": 10858,
-        "story_page_count": 39,
-        "combined_page_count": 39,
-        "reading_hours": 0.7,
-        "reading_minutes": 43,
-        "novel_equivalent": 0.12,
+        "combined_word_count": 11646,
+        "story_page_count": 42,
+        "combined_page_count": 42,
+        "reading_hours": 0.8,
+        "reading_minutes": 46,
+        "novel_equivalent": 0.13,
         "scale_category": "Short Fiction & Novelette",
         "scale_badge": "Short Fiction",
         "benchmark_note": "Short story / novelette companion (< 17,500 words)",
@@ -50,7 +50,7 @@
             "era_title": "Book 1: Down to Bare Rock",
             "era_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock",
             "illustration_count": 7,
-            "word_count": 10661,
+            "word_count": 11449,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -117,15 +117,15 @@
                     "chap_title": "Chapter 3: Certified Copies and Child Support",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-3-certified-copies-and-child-support",
                     "illustration_count": 1,
-                    "word_count": 1804,
+                    "word_count": 2532,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Certified Copies and Child Support",
                             "file_path": "e001/c003/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-3-certified-copies-and-child-support/certified-copies-and-child-support",
-                            "word_count": 1804,
-                            "reading_minutes": 8,
+                            "word_count": 2532,
+                            "reading_minutes": 11,
                             "date": "2024-12-10",
                             "start_time": "10:20",
                             "location": "Level B2 Covenant Banquet Hall & Star Ground Breeze-Block Entrance, Milepost 124, Eldridge County, Washington",
@@ -147,14 +147,14 @@
                     "chap_title": "Chapter 4: Tiger Fur in the Freight Shaft",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-4-tiger-fur-in-the-freight-shaft",
                     "illustration_count": 1,
-                    "word_count": 1350,
+                    "word_count": 1375,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Tiger Fur in the Freight Shaft",
                             "file_path": "e001/c004/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-4-tiger-fur-in-the-freight-shaft/tiger-fur-in-the-freight-shaft",
-                            "word_count": 1350,
+                            "word_count": 1375,
                             "reading_minutes": 6,
                             "date": "2024-12-14",
                             "start_time": "08:30",
@@ -177,14 +177,14 @@
                     "chap_title": "Chapter 5: Glazed Concrete and Nine Feet by Nine",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-5-glazed-concrete-and-nine-feet-by-nine",
                     "illustration_count": 2,
-                    "word_count": 1556,
+                    "word_count": 1591,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Glazed Concrete and Nine Feet by Nine",
                             "file_path": "e001/c005/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-5-glazed-concrete-and-nine-feet-by-nine/glazed-concrete-and-nine-feet-by-nine",
-                            "word_count": 1556,
+                            "word_count": 1591,
                             "reading_minutes": 7,
                             "date": "2025-01-18",
                             "start_time": "14:10",
@@ -239,5 +239,5 @@
             ]
         }
     ],
-    "content_revision": "3f4b2d4e224e"
+    "content_revision": "21b26554414e"
 }
