@@ -15,4 +15,5 @@
 | `1-07` | `1-07-reignition-lights-up-on-progress-street` | **Reignition: Lights Up on Progress Street** | Act IX: Saturday Night Lights (Homecoming Sprint) | 4:20 | 🎙️ Queued |
 | `1-08` | `1-08-where-the-stars-still-burn` | **Where the Stars Still Burn** | Act IX: Saturday Night Lights (Homecoming Sprint) | 6:32 | 🎙️ Queued |
 | `1-09` | `1-09-last-bus-home-lights-out-on-progress-street` | **Last Bus Home: Lights Out on Progress Street** | Act IX: Saturday Night Lights (Homecoming Sprint) | 5:24 | 🎙️ Queued |
-| `1-10` | `1-10-electric-color` | **Electric Color** | Act X: Operation Anvil (The True Ending) | 5:26 | ✅ `QTAHP2600023` |
+| `1-10` | `1-10-electric-color` | **Electric Color** | Act X: Operation Anvil & The True Ending | 5:26 | ✅ `QTAHP2600023` |
+| `1-11` | `1-11-the-flight-path` | **The Flight Path (feat. Crimson Node)** | Act X: Operation Anvil & The True Ending | 6:35 | 🎙️ Queued |

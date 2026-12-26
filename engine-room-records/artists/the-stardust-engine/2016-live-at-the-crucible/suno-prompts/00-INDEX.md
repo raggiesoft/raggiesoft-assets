@@ -1,9 +1,9 @@
-# *Live at the Crucible* — 5-Disc, 10-Act, 59-Track Master Provenance & Suno Index
+# *Live at the Crucible* — 5-Disc, 10-Act, 60-Track Master Provenance & Suno Index
 
 - **Artist:** The Stardust Engine
 - **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — 5-Disc Live Album)
-- **Concert Date & Schedule:** Saturday, May 21, 2016 • `16:00` Tailgate • `17:00` Bowl Gates • `18:00–20:05` Half 1 (Discs 1–2) • `20:05–20:40` Sunset Halftime Intermission (`Protocol T-10` & Sensory Reset) • `20:40–23:10` Half 2 (Discs 3–5)
-- **Build Status:** `6` Completed WAVs • `53` Queued in [`00-BUILD-QUEUE.md`](./00-BUILD-QUEUE.md) (`59` Total Tracks)
+- **Concert Date & Schedule:** Saturday, May 21, 2016 • `16:00` Tailgate • `17:00` Bowl Gates • `18:00–20:05` Half 1 (Discs 1–2) • `20:05–20:40` Sunset Halftime Intermission (`Protocol T-10` & Sensory Reset) • `20:40–23:18` Half 2 (Discs 3–5)
+- **Build Status:** `6` Completed WAVs • `54` Queued in [`00-BUILD-QUEUE.md`](./00-BUILD-QUEUE.md) (`60` Total Tracks)
 
 | Disc-Track | File Name | Title | Act / Suite | Runtime | Status |
 | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -65,4 +65,5 @@
 | `5-07` | `5-07-reignition-lights-up-on-progress-street` | **Reignition: Lights Up on Progress Street** | Act IX: Saturday Night Lights (Homecoming Sprint) | 4:20 | 🎙️ Queued |
 | `5-08` | `5-08-where-the-stars-still-burn` | **Where the Stars Still Burn** | Act IX: Saturday Night Lights (Homecoming Sprint) | 6:32 | 🎙️ Queued |
 | `5-09` | `5-09-last-bus-home-lights-out-on-progress-street` | **Last Bus Home: Lights Out on Progress Street** | Act IX: Saturday Night Lights (Homecoming Sprint) | 5:24 | 🎙️ Queued |
-| `5-10` | `5-10-electric-color` | **Electric Color** | Act X: Operation Anvil (The True Ending) | 5:26 | ✅ `QTAHP2600023` |
+| `5-10` | `5-10-electric-color` | **Electric Color** | Act X: Operation Anvil & The True Ending | 5:26 | ✅ `QTAHP2600023` |
+| `5-11` | `5-11-the-flight-path` | **The Flight Path (feat. Crimson Node)** | Act X: Operation Anvil & The True Ending | 6:35 | 🎙️ Queued |

@@ -14,7 +14,7 @@
 * **In-Universe Release Date:** `2016-10-15`
 * **Real-World DSP Release Date:** `2026-12-26`
 * **Album UPC / GTIN-12:** `None (Use Distributor-Assigned UPC)`
-* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Standalone Disc 4 live concert volume of May 21, 2016's Live at the Crucible (9 tracks). Stream in The Listening Room or bounce across all 5 individual concert discs and the complete 59-song Live at the Crucible album via Other Versions.*
+* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Standalone Disc 4 live concert volume of May 21, 2016's Live at the Crucible (9 tracks). Stream in The Listening Room or bounce across all 5 individual concert discs and the complete 60-song Live at the Crucible album via Other Versions.*
 * **3000×3000 Cover Art File:** `streaming-services/album-art/album-art.jpg`
 * **Songwriter / Lyricist (Real Human Name):** `Michael P. Ragsdale`
 * **P-Line & C-Line (`℗` & `©`):** `2026 Engine Room Records / Michael P. Ragsdale`

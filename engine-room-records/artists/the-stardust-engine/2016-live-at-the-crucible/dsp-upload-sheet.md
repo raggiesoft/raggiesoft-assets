@@ -8,13 +8,13 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `59` (`6` WAV Masters Ready / `53` In Studio)
+* **Total Tracks:** `60` (`6` WAV Masters Ready / `54` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock`
 * **In-Universe Release Date:** `2016-10-15`
 * **Real-World DSP Release Date:** `2026-10-28`
 * **Album UPC / GTIN-12:** `None (Use Distributor-Assigned UPC)`
-* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Complete 5-disc, 59-track May 21, 2016 CPI homecoming live concert recording featuring all 10 acts across both halves of the four-and-a-half-hour event. Stream free in The Listening Room and explore the full disc-by-disc dossier at stardust.raggiesoft.com/live-at-the-crucible.*
+* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Complete 5-disc, 60-track May 21, 2016 CPI homecoming live concert recording featuring all 10 acts across both halves of the four-and-a-half-hour event. Stream free in The Listening Room and explore the full disc-by-disc dossier at stardust.raggiesoft.com/live-at-the-crucible.*
 * **3000×3000 Cover Art File:** `streaming-services/album-art/album-art.jpg`
 * **Songwriter / Lyricist (Real Human Name):** `Michael P. Ragsdale`
 * **P-Line & C-Line (`℗` & `©`):** `2026 Engine Room Records / Michael P. Ragsdale`
@@ -23,7 +23,7 @@
 
 ---
 
-### Songs (59 Tracks)
+### Songs (60 Tracks)
 
 1. [Disc 1 • Track 1] Ignition: The Forger's Call
 * **Name:** Ignition: The Forger's Call
@@ -614,3 +614,14 @@
 * **Songwriter (Lyricist):** Michael P. Ragsdale
 * **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/5-10-electric-color.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/5-10-electric-color.txt`
+
+60. [Disc 5 • Track 11] The Flight Path
+* **Name:** The Flight Path
+* **Version:** Live at the Crucible
+* **ID3 / Vorbis Tagged Title:** `The Flight Path (Live at the Crucible)`
+* **Featured Artist:** Crimson Node
+* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* **Duration:** 6:35 • **Instrumental:** No • **Explicit:** No
+* **Songwriter (Lyricist):** Michael P. Ragsdale
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/5-11-the-flight-path.wav` (⏳ In Studio)
+* **Clean DSP Lyrics:** `streaming-services/lyrics/5-11-the-flight-path.txt`

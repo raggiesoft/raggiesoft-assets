@@ -48,7 +48,7 @@ We're lighting up the valley like we did before!
 
 [Verse 2]
 [female]
-My Juno keys are warm beneath my hands
+My vintage keys are warm beneath my hands
 Ready for the stages in a hundred lands
 [male]
 Locked my wheels in place beside the microphone

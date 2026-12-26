@@ -2623,6 +2623,13 @@
 * ID3 / Vorbis Tag: Electric Color (Live at the Crucible)
 * ISRC: QTAHP2600023
 
+11. The Flight Path
+* Name: The Flight Path
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Flight Path (Live at the Crucible)
+* Featured Artist: Crimson Node
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
 ---
 ## Live at the Crucible: Our Own Frequency (2016) — Live Album
 * **Album Folder:** `2016-live-at-the-crucible-our-own-frequency` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
@@ -3202,6 +3209,13 @@
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Electric Color (Live at the Crucible)
 * ISRC: QTAHP2600023
+
+60 (D5-T11). The Flight Path
+* Name: The Flight Path
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Flight Path (Live at the Crucible)
+* Featured Artist: Crimson Node
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
 ---
 ## The Forger's Call (2016) — Compilation / Anthology
