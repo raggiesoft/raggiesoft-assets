@@ -9,8 +9,10 @@
     "@type": "MusicGroup",
     "name": "The Stardust Engine"
   },
-  "albumProductionType": "CompilationAlbum",
+  "albumProductionType": "BoxSetAlbum",
+  "albumCategory": "box-set",
   "albumReleaseType": "AlbumRelease",
+  "loreUrl": "https://stardust.raggiesoft.com/emancipation-box-set",
   "genre": "80s Synth-Rock, AOR, Live Arena Rock, Archival Box Set",
   "datePublished": "2026-12-25",
   "temporalCoverage": "2012-09-19",
@@ -53,6 +55,11 @@
     }
   ],
   "loreLinks": [
+    {
+      "label": "Open the Complete 7-Disc Box Set Dossier (stardust.raggiesoft.com)",
+      "url": "https://stardust.raggiesoft.com/emancipation-box-set",
+      "description": "Explore the full disc-by-disc, track-by-track historical dossier covering all 7 discs and 73 recordings in From Plastic Sky to Emancipation."
+    },
     {
       "label": "Read Book 2: Live in Chicago, The Midwest Fifteen & The Northern Lakes Arena Triumph",
       "url": "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-6-live-in-minneapolis-fifteen-thousand-voices-waiting-breaking-the-thirty-minute-cage",
