@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible: Twin Moons`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `12` (`11` WAV Masters Ready / `1` In Studio)
+* **Total Tracks:** `12` (`12` WAV Masters Ready / `0` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -129,10 +129,10 @@
 * **Name:** Atmosphere
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Atmosphere (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 4:22 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600102
+* **Duration:** 5:20 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/vault/wav/1-11-atmosphere.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/vault/wav/1-11-atmosphere.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/1-11-atmosphere.txt`
 
 12. Twin Moons: Touchdown

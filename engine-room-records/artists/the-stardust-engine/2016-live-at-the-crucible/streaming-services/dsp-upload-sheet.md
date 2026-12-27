@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `60` (`15` WAV Masters Ready / `45` In Studio)
+* **Total Tracks:** `60` (`17` WAV Masters Ready / `43` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -409,20 +409,20 @@
 * **Name:** Atmosphere
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Atmosphere (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 4:22 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600102
+* **Duration:** 5:20 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-11-atmosphere.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-11-atmosphere.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/3-11-atmosphere.txt`
 
 40. [Disc 3 • Track 12] Twin Moons: Touchdown
 * **Name:** Twin Moons: Touchdown
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Twin Moons: Touchdown (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 5:25 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600101
+* **Duration:** 6:09 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-12-twin-moons-touchdown.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-12-twin-moons-touchdown.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/3-12-twin-moons-touchdown.txt`
 
 41. [Disc 4 • Track 1] Our Own Frequency

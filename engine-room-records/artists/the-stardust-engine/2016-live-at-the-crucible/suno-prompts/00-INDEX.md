@@ -3,7 +3,7 @@
 - **Artist:** The Stardust Engine
 - **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — 5-Disc Live Album)
 - **Concert Date & Schedule:** Saturday, May 21, 2016 • `16:00` Tailgate • `17:00` Bowl Gates • `18:00–20:05` Half 1 (Discs 1–2) • `20:05–20:40` Sunset Halftime Intermission (`Protocol T-10` & Sensory Reset) • `20:40–23:18` Half 2 (Discs 3–5)
-- **Build Status:** `14` Completed WAVs • `46` Queued in [`00-BUILD-QUEUE.md`](./00-BUILD-QUEUE.md) (`60` Total Tracks)
+- **Build Status:** `17` Completed WAVs • `43` Queued in [`00-BUILD-QUEUE.md`](./00-BUILD-QUEUE.md) (`60` Total Tracks)
 
 | Disc-Track | File Name | Title | Act / Suite | Runtime | Status |
 | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -44,9 +44,9 @@
 | `3-07` | `3-07-moon-2-roche-limit` | **Moon 2: Roche Limit** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:11 | ✅ `QTAHP2600097` |
 | `3-08` | `3-08-impact-mile-marker-98` | **Impact (Mile Marker 98)** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 6:25 | ✅ `QTAHP2600098` |
 | `3-09` | `3-09-mayday-the-intercept` | **Mayday: The Intercept** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 6:35 | ✅ `QTAHP2600099` |
-| `3-10` | `3-10-star-city-orbital-ward` | **Star City: Orbital Ward** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:59 | 🎙️ Queued |
-| `3-11` | `3-11-atmosphere` | **Atmosphere** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 4:22 | 🎙️ Queued |
-| `3-12` | `3-12-twin-moons-touchdown` | **Twin Moons: Touchdown** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:25 | 🎙️ Queued |
+| `3-10` | `3-10-star-city-orbital-ward` | **Star City: Orbital Ward** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 7:21 | ✅ `QTAHP2600100` |
+| `3-11` | `3-11-atmosphere` | **Atmosphere** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:20 | ✅ `QTAHP2600102` |
+| `3-12` | `3-12-twin-moons-touchdown` | **Twin Moons: Touchdown** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 6:09 | ✅ `QTAHP2600101` |
 | `4-01` | `4-01-our-own-frequency` | **Our Own Frequency** | Act VII: Our Own Frequency (Acoustic Sanctuary) | 3:24 | 🎙️ Queued |
 | `4-02` | `4-02-upright-and-amplifier` | **Upright & Amplifier** | Act VII: Our Own Frequency (Acoustic Sanctuary) | 6:07 | 🎙️ Queued |
 | `4-03` | `4-03-ten-years-in-the-quiet` | **Ten Years in the Quiet** | Act VII: Our Own Frequency (Acoustic Sanctuary) | 6:00 | 🎙️ Queued |

@@ -1,7 +1,7 @@
 # *Live at the Crucible* — Master 5-Disc Suno Cover-Mode Build Queue
 
-> **Sorted in Concert & Disc Order (`60` Songs Total Across 5 Discs — `14` ✅ Completed, `46` Queued for Suno):**
-> - **Per-Disc Remaining Counts (`46` Total to Generate):** **Disc 1:** `12` (`2` done) • **Disc 2:** `14` (`0` done) • **Disc 3:** `3` (`9` done) • **Disc 4:** `9` (`0` done) • **Disc 5:** `8` (`3` done).
+> **Sorted in Concert & Disc Order (`60` Songs Total Across 5 Discs — `17` ✅ Completed, `43` Queued for Suno):**
+> - **Per-Disc Remaining Counts (`43` Total to Generate):** **Disc 1:** `12` (`2` done) • **Disc 2:** `14` (`0` done) • **Disc 3:** `0` (`12` done) • **Disc 4:** `9` (`0` done) • **Disc 5:** `8` (`3` done).
 > - **Zero Years in Song Titles / Versions:** Every track uses clean base `.title` + `"version": "Live at the Crucible"` for 100% Apple Music & DistroKid compliance once each disc also ships as its own standalone album.
 > - **75% Cover Audio Influence Rule:** Upload each track's listed `Source Master WAV` into Suno **Cover Mode** with **Audio Influence `75%`**, **Style Influence `90%`**, **Weirdness `0%`**.
 > - **Special Seeds Locked In:**
@@ -13,7 +13,7 @@
 
 ---
 
-## Part 1 — Summary Table of Queued Suno Builds (`#01`–`#46`)
+## Part 1 — Summary Table of Queued Suno Builds (`#01`–`#43`)
 
 | Queue # | Disc-Track | Title (`Live at the Crucible`) | Source WAV (`master-wav/...`) | Audio Inf. | Vocal Gender UI | Prompt File |
 | :---: | :---: | :--- | :--- | :---: | :--- | :--- |
@@ -43,30 +43,27 @@
 | **#24** | `2-12` | **Fifty-Two to Nothing: The Norfolk Reckoning** | `studio/fifty-two-to-nothing-the-norfolk-reckoning.wav` | `75%` | Leave Unselected (Male & Female Duet + Stadium Crowd Chant) | [`2-12-fifty-two-to-nothing-the-norfolk-reckoning.md`](./2-12-fifty-two-to-nothing-the-norfolk-reckoning.md) |
 | **#25** | `2-13` | **Steel and Synthetics** | `outtakes/steel-and-synthetics.wav` | `75%` | Leave Unselected (Male & Female Duet) | [`2-13-steel-and-synthetics.md`](./2-13-steel-and-synthetics.md) |
 | **#26** | `2-14` | **Empty Arenas** | `studio/empty-arenas.wav` | `75%` | Leave Unselected / Blank (Soaring Male Lead, Female Harmony & Massive 65,000-Fan Choir) | [`2-14-empty-arenas.md`](./2-14-empty-arenas.md) |
-| **#27** | `3-10` | **Star City: Orbital Ward** | `studio/star-city-orbital-ward.wav` | `75%` | Male (Calm Planetarium Narrator Into Ryan O'Connell Lead Vocal) | [`3-10-star-city-orbital-ward.md`](./3-10-star-city-orbital-ward.md) |
-| **#28** | `3-11` | **Atmosphere** | `cosmic-tidal-lock/atmosphere-cosmic-tidal-lock.wav` | `75%` | Leave Unselected / Blank (Female & Male Cosmic Space-Rock Duet) | [`3-11-atmosphere.md`](./3-11-atmosphere.md) |
-| **#29** | `3-12` | **Twin Moons: Touchdown** | `studio/twin-moons-touchdown.wav` | `75%` | Leave Unselected (Male & Female Duet — Dual-Album Convergence Finale) | [`3-12-twin-moons-touchdown.md`](./3-12-twin-moons-touchdown.md) |
-| **#30** | `4-01` | **Our Own Frequency** | `studio/our-own-frequency.wav` | `75%` | Unselected | [`4-01-our-own-frequency.md`](./4-01-our-own-frequency.md) |
-| **#31** | `4-02` | **Upright & Amplifier** | `studio/upright-and-amplifier.wav` | `75%` | Leave Unselected / Blank (Intimate Female Lead with Male Acoustic Harmony) | [`4-02-upright-and-amplifier.md`](./4-02-upright-and-amplifier.md) |
-| **#32** | `4-03` | **Ten Years in the Quiet** | `studio/ten-years-in-the-quiet.wav` | `75%` | Leave Unselected / Blank (Intimate Male & Female Acoustic Duet) | [`4-03-ten-years-in-the-quiet.md`](./4-03-ten-years-in-the-quiet.md) |
-| **#33** | `4-04` | **Brother's Keeper** | `studio/brothers-keeper.wav` | `75%` | Unselected | [`4-04-brothers-keeper.md`](./4-04-brothers-keeper.md) |
-| **#34** | `4-05` | **Safe Person** | `studio/safe-person.wav` | `75%` | Unselected | [`4-05-safe-person.md`](./4-05-safe-person.md) |
-| **#35** | `4-06` | **Still Your Safe Person** | `studio/still-your-safe-person.wav` | `75%` | Unselected | [`4-06-still-your-safe-person.md`](./4-06-still-your-safe-person.md) |
-| **#36** | `4-07` | **After the Show** | `alternate-takes/after-the-show-full-band-rehearsal.wav` | `75%` | Leave Unselected / Blank (Male & Female Sibling Duet Building to Full Stadium Band) | [`4-07-after-the-show.md`](./4-07-after-the-show.md) |
-| **#37** | `4-08` | **Echoes in the Wire** | `studio/echoes-in-the-wire.wav` | `75%` | Leave Unselected (Female & Male Sibling Power Ballad Duet) | [`4-08-echoes-in-the-wire.md`](./4-08-echoes-in-the-wire.md) |
-| **#38** | `4-09` | **Worlds Apart** | `studio/worlds-apart.wav` | `75%` | Leave Unselected / Blank (Male & Female Sibling Duet) | [`4-09-worlds-apart.md`](./4-09-worlds-apart.md) |
-| **#39** | `5-01` | **Saturday Night Lights: The Crucible** | `studio/saturday-night-lights-the-crucible.wav` | `75%` | Unselected | [`5-01-saturday-night-lights-the-crucible.md`](./5-01-saturday-night-lights-the-crucible.md) |
-| **#40** | `5-02` | **Progress Street: Where the Fire Began** | `studio/progress-street-where-the-fire-began.wav` | `75%` | Leave Unselected (Male & Female Hometown Duet) | [`5-02-progress-street-where-the-fire-began.md`](./5-02-progress-street-where-the-fire-began.md) |
-| **#41** | `5-03` | **Route 1: Midnight Headlights** | `studio/route-1-midnight-headlights.wav` | `75%` | Male | [`5-03-route-1-midnight-headlights.md`](./5-03-route-1-midnight-headlights.md) |
-| **#42** | `5-05` | **Neon Hearts** | `studio/neon-hearts.wav` | `75%` | Leave Unselected (Female & Male Duet) | [`5-05-neon-hearts.md`](./5-05-neon-hearts.md) |
-| **#43** | `5-06` | **My Anchor Holds** | `studio/my-anchor-holds.wav` | `75%` | Leave Unselected (Female & Male Duet) | [`5-06-my-anchor-holds.md`](./5-06-my-anchor-holds.md) |
-| **#44** | `5-07` | **Reignition: Lights Up on Progress Street** | `studio/reignition-lights-up-on-progress-street.wav` | `75%` | Leave Unselected (Male & Female Duet) | [`5-07-reignition-lights-up-on-progress-street.md`](./5-07-reignition-lights-up-on-progress-street.md) |
-| **#45** | `5-08` | **Where the Stars Still Burn** | `studio/where-the-stars-still-burn.wav` | `75%` | Leave Unselected / Blank (Male & Female Stadium Duet) | [`5-08-where-the-stars-still-burn.md`](./5-08-where-the-stars-still-burn.md) |
-| **#46** | `5-09` | **Last Bus Home: Lights Out on Progress Street** | `studio/last-bus-home-lights-out-on-progress-street.wav` | `75%` | Leave Unselected (Male & Female Duet) | [`5-09-last-bus-home-lights-out-on-progress-street.md`](./5-09-last-bus-home-lights-out-on-progress-street.md) |
+| **#27** | `4-01` | **Our Own Frequency** | `studio/our-own-frequency.wav` | `75%` | Unselected | [`4-01-our-own-frequency.md`](./4-01-our-own-frequency.md) |
+| **#28** | `4-02` | **Upright & Amplifier** | `studio/upright-and-amplifier.wav` | `75%` | Leave Unselected / Blank (Intimate Female Lead with Male Acoustic Harmony) | [`4-02-upright-and-amplifier.md`](./4-02-upright-and-amplifier.md) |
+| **#29** | `4-03` | **Ten Years in the Quiet** | `studio/ten-years-in-the-quiet.wav` | `75%` | Leave Unselected / Blank (Intimate Male & Female Acoustic Duet) | [`4-03-ten-years-in-the-quiet.md`](./4-03-ten-years-in-the-quiet.md) |
+| **#30** | `4-04` | **Brother's Keeper** | `studio/brothers-keeper.wav` | `75%` | Unselected | [`4-04-brothers-keeper.md`](./4-04-brothers-keeper.md) |
+| **#31** | `4-05` | **Safe Person** | `studio/safe-person.wav` | `75%` | Unselected | [`4-05-safe-person.md`](./4-05-safe-person.md) |
+| **#32** | `4-06` | **Still Your Safe Person** | `studio/still-your-safe-person.wav` | `75%` | Unselected | [`4-06-still-your-safe-person.md`](./4-06-still-your-safe-person.md) |
+| **#33** | `4-07` | **After the Show** | `alternate-takes/after-the-show-full-band-rehearsal.wav` | `75%` | Leave Unselected / Blank (Male & Female Sibling Duet Building to Full Stadium Band) | [`4-07-after-the-show.md`](./4-07-after-the-show.md) |
+| **#34** | `4-08` | **Echoes in the Wire** | `studio/echoes-in-the-wire.wav` | `75%` | Leave Unselected (Female & Male Sibling Power Ballad Duet) | [`4-08-echoes-in-the-wire.md`](./4-08-echoes-in-the-wire.md) |
+| **#35** | `4-09` | **Worlds Apart** | `studio/worlds-apart.wav` | `75%` | Leave Unselected / Blank (Male & Female Sibling Duet) | [`4-09-worlds-apart.md`](./4-09-worlds-apart.md) |
+| **#36** | `5-01` | **Saturday Night Lights: The Crucible** | `studio/saturday-night-lights-the-crucible.wav` | `75%` | Unselected | [`5-01-saturday-night-lights-the-crucible.md`](./5-01-saturday-night-lights-the-crucible.md) |
+| **#37** | `5-02` | **Progress Street: Where the Fire Began** | `studio/progress-street-where-the-fire-began.wav` | `75%` | Leave Unselected (Male & Female Hometown Duet) | [`5-02-progress-street-where-the-fire-began.md`](./5-02-progress-street-where-the-fire-began.md) |
+| **#38** | `5-03` | **Route 1: Midnight Headlights** | `studio/route-1-midnight-headlights.wav` | `75%` | Male | [`5-03-route-1-midnight-headlights.md`](./5-03-route-1-midnight-headlights.md) |
+| **#39** | `5-05` | **Neon Hearts** | `studio/neon-hearts.wav` | `75%` | Leave Unselected (Female & Male Duet) | [`5-05-neon-hearts.md`](./5-05-neon-hearts.md) |
+| **#40** | `5-06` | **My Anchor Holds** | `studio/my-anchor-holds.wav` | `75%` | Leave Unselected (Female & Male Duet) | [`5-06-my-anchor-holds.md`](./5-06-my-anchor-holds.md) |
+| **#41** | `5-07` | **Reignition: Lights Up on Progress Street** | `studio/reignition-lights-up-on-progress-street.wav` | `75%` | Leave Unselected (Male & Female Duet) | [`5-07-reignition-lights-up-on-progress-street.md`](./5-07-reignition-lights-up-on-progress-street.md) |
+| **#42** | `5-08` | **Where the Stars Still Burn** | `studio/where-the-stars-still-burn.wav` | `75%` | Leave Unselected / Blank (Male & Female Stadium Duet) | [`5-08-where-the-stars-still-burn.md`](./5-08-where-the-stars-still-burn.md) |
+| **#43** | `5-09` | **Last Bus Home: Lights Out on Progress Street** | `studio/last-bus-home-lights-out-on-progress-street.wav` | `75%` | Leave Unselected (Male & Female Duet) | [`5-09-last-bus-home-lights-out-on-progress-street.md`](./5-09-last-bus-home-lights-out-on-progress-street.md) |
 
 ---
 
-## Part 2 — Copy-Paste Suno Prompts (`#01`–`#46`)
+## Part 2 — Copy-Paste Suno Prompts (`#01`–`#43`)
 
 ---
 
@@ -2239,285 +2236,9 @@ Let the rafters ring inside these empty arenas!
 
 ---
 
-### 🌅 [ 20:05 – 20:40 • 35-MINUTE SUNSET HALFTIME INTERMISSION — PROTOCOL T-10 & SENSORY RESET ]
-
----
-
-### Disc 3 — *Ad Astra: The Complete 12-Song Twin Moons Planetarium Suite*
-
-#### Build #27 • `3-10-star-city-orbital-ward` — *Star City: Orbital Ward (Live at the Crucible)*
-* **Act / Suite:** Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) • **Target Runtime:** `~5:59`
-* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/star-city-orbital-ward.wav`
-* **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/3-10-star-city-orbital-ward.wav`
-* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Male (Calm Planetarium Narrator Into Ryan O'Connell Lead Vocal)**
-
-**Styles to Include:**
-```text
-emotional 1980s progressive space-rock power ballad live stadium concert recording, warm analog synthesizer pads, clean chorus-drenched electric guitar arpeggios building into a soaring stadium guitar solo, steady gated-reverb drums, tender male and female sibling vocal duet, 65000-person stadium lighter/flashlight sea
-```
-
-**Styles to Exclude:**
-```text
-studio flat mix, dry vocals, thrash metal, hip hop, rap, country, edm, lo-fi
-```
-
-**Lyrics & Stage Banter (Copy-Paste into Suno):**
-```text
-[Spoken Intro]
-[Calm Methodical Planetarium Narrator Over Heartbeat Monitor & Clean Guitar]
-Welcome back to the Engine Room Records Planetarium.
-Following the fragmentation event, the central engine has been salvaged and transported to the Star City: Orbital Ward.
-Diagnostics indicate a complete and permanent severing of the T-10 power conduit.
-Automated systems below the damage threshold have officially failed.
-Strict manual maintenance protocols must now be initiated to ensure system survival.
-
-[Intro]
-[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
-
-[Verse 1]
-Strapped down to the diagnostic bed
-Static and the sirens ringing in my head
-They towed the broken metal to the Star City dock
-Now I'm running my life on a four-hour clock
-The automated systems are completely dead
-I've got to run the heavy engine on the manual instead
-
-[Pre-Chorus]
-The T-10 conduit is severed in the dark
-I lost the lower thrusters, but I still have the spark
-Lock the Iron Dome, keep the perimeter tight
-I'm learning how to fly it in the middle of the night!
-
-[Chorus]
-Star City: Orbital Ward!
-Strapped to the table, strapped to the board!
-I hate the heavy chair, I hate the diagnostic room
-But I'm pushing through the fire and I'm pushing through the gloom
-I've got a crew to lift me, I've got a spotter on the time
-A heavy metal mountain that I still have to climb!
-In the Orbital Ward!
-
-[Verse 2]
-Every fifteen minutes I've got to shift the weight
-Trying to keep the pressure off, trying to stay straight
-The freight dogs pull me up the maintenance hatch
-A synchronized lift, a heavy metal catch
-My hands are on the console, I've got the upper gear
-We're rewriting the protocols right out here!
-
-[Pre-Chorus]
-The T-10 conduit is severed in the dark
-I lost the lower thrusters, but I still have the spark
-Lock the Iron Dome, keep the perimeter tight
-I'm learning how to fly it in the middle of the night!
-
-[Chorus]
-Star City: Orbital Ward!
-Strapped to the table, strapped to the board!
-I hate the heavy chair, I hate the diagnostic room
-But I'm pushing through the fire and I'm pushing through the gloom
-I've got a crew to lift me, I've got a spotter on the time
-A heavy metal mountain that I still have to climb!
-In the Orbital Ward!
-
-[Guitar Solo]
-[Soaring Emotional 1980s Stadium Electric Guitar Solo]
-
-[Bridge]
-The connection is broken.
-But the hands still work.
-The legs are silent.
-But the engine still roars!
-
-[Chorus]
-Star City: Orbital Ward!
-Strapped to the table, strapped to the board!
-I hate the heavy chair, I hate the diagnostic room
-But I'm pushing through the fire and I'm pushing through the gloom
-I've got a crew to lift me, I've got a spotter on the time
-A heavy metal mountain that I still have to climb!
-In the Orbital Ward!
-
-[Outro]
-Shift the weight.
-Watch the clock.
-Star City dock.
-[Sustained Stadium Chord & Atmospheric Planetarium Fade]
-```
-
-#### Build #28 • `3-11-atmosphere` — *Atmosphere (Live at the Crucible)*
-* **Act / Suite:** Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) • **Target Runtime:** `~4:22`
-* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/cosmic-tidal-lock/atmosphere-cosmic-tidal-lock.wav`
-* **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/3-11-atmosphere.wav`
-* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected / Blank (Female & Male Cosmic Space-Rock Duet)**
-
-**Styles to Include:**
-```text
-1980s live stadium cinematic space-rock duet at 114 BPM in C Minor, deep pulsing analog synthesizer drone and starlight bells, driving 4/4 gated stadium drums, sliding fretless bassline, crystal-clear female and soaring high tenor male duet vocals, dramatic orbital re-entry crescendo, trading 80s analog synthesizer and chorus-drenched space-rock electric guitar solo, 65000-person open-air stadium planetarium spectacle
-```
-
-**Styles to Exclude:**
-```text
-studio flat mix, dry vocals, hip hop, rap, edm, country, lo-fi, muffled
-```
-
-**Lyrics & Stage Banter (Copy-Paste into Suno):**
-```text
-[Intro]
-[Deep Pulsing Analog Synthesizer Drone & Shimmering Starlight Bells]
-[Driving 4/4 Gated Stadium Drum Beat & Melodic Fretless Bassline]
-
-[Verse 1]
-[female] Black velvet, a million lights
-[female] Floating silent through the endless night
-[female] The world below, a sleeping blue
-[female] I'm holding my breath, I'm thinking of you
-
-[Verse 2]
-[male] The signal's given, the turn is made
-[male] The point of no return, the course is laid
-[male] The fragile hull begins to shake
-[male] A promise that we're bound to make!
-
-[Pre-Chorus]
-[female] Telemetry rising on the glowing screen
-[male] Crossing the boundary of the unseen!
-
-[Chorus]
-[female] Here comes the friction, feel the fire!
-[male] Burning bright with our desire!
-[female] A halo of gold, a crimson glow
-[male] The only way we know to go!
-[female] We're coming home, we're breaking through
-[male] This atmosphere with you!
-
-[Verse 3]
-[female] The pressure builds, the gauges hum
-[male] This is the gravity of what we've become
-[female] A silver spark in the upper air
-[male] Guided home because you're standing there!
-
-[Chorus]
-[female] Here comes the friction, feel the fire!
-[male] Burning bright with our desire!
-[female] A halo of gold, a crimson glow
-[male] The only way we know to go!
-[female] We're coming home, we're breaking through
-[male] This atmosphere with you!
-
-[Bridge]
-[Weightless Spatial Reverb & Shimmering Analog Synth Pads]
-[female] Beyond the shadow, the edges blur
-[male] A wonder and a majesty
-[female] Shining through the clouds!
-
-[Synthesizer and Guitar Solo]
-[Soaring 1980s Analog Synthesizer Lead Trading With Chorus-Drenched Electric Guitar]
-
-[Chorus]
-[female] Here comes the friction, feel the fire!
-[male] Burning bright with our desire!
-[female] A halo of gold, a crimson glow
-[male] The only way we know to go!
-[female] We're coming home, we're breaking through
-[male] This atmosphere with you!
-
-[Outro]
-[female] Breaking through the atmosphere...
-[male] Coming home to you...
-[Lush Analog Synthesizer Pads & 65,000-Voice Stadium Ovation Fade]
-```
-
-#### Build #29 • `3-12-twin-moons-touchdown` — *Twin Moons: Touchdown (Live at the Crucible)*
-* **Act / Suite:** Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) • **Target Runtime:** `~5:25`
-* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/twin-moons-touchdown.wav`
-* **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/3-12-twin-moons-touchdown.wav`
-* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected (Male & Female Duet — Dual-Album Convergence Finale)**
-
-**Styles to Include:**
-```text
-triumphant 1980s progressive synth-rock and stadium AOR live concert finale, merging zero-gravity analog synthesizer pads and melodic fretless bass with soaring overdriven stadium electric guitar and thundering drums, radiant male and female sibling vocal duet, 65000-person open-air stadium crowd roar
-```
-
-**Styles to Exclude:**
-```text
-studio flat mix, dry vocals, hip hop, rap, country, edm, lo-fi
-```
-
-**Lyrics & Stage Banter (Copy-Paste into Suno):**
-```text
-[Intro]
-[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
-
-[Verse 1]
-[male]
-The heat shield cracked but the metal held the line
-I'm breaking through the clouds, I'm reading every sign
-The atmospheric fire is fading in the rear
-I'm dropping down the landing gear!
-I spent a stalemate year floating in the dark
-But I brought the heavy engine back to light the spark!
-
-[Verse 2]
-[female]
-I tracked the telemetry across the velvet black
-I held the heavy tether just to pull you back
-The gravity is equal, the orbital is done
-We're landing in the light of the setting sun
-The silent ocean fades, the violent friction ends
-We're touching down exactly where the atmosphere bends!
-
-[Pre-Chorus]
-[male] The altitude is dropping, the horizon is wide
-[female] We're crossing the terminator side by side!
-[male] The pressure is returning, the compass is true
-[female] The center of the universe is coming into view!
-
-[Chorus]
-[male] Twin Moons! Touching down on the solid ground!
-[female] Twin Moons! Listen to the heavy sound!
-[male] The metal and the stardust shining in the light
-[female] We're walking from the shadow and surviving the night!
-[male] The Engine and the Anchor locking into the groove
-[female] We finally found the gravity, we're ready to move!
-Touchdown!
-
-[Guitar and Synthesizer Solo]
-[Soaring 1980s Stadium Electric Guitar and Analog Synthesizer Unison Solo]
-
-[Bridge]
-[male]
-I thought I lost the wheels in the middle of the crash.
-[female]
-But we built a sanctuary right out of the ash!
-[male] No more floating in the freezing unknown!
-[female] The orbit is over, we are finally home!
-
-[Chorus]
-[male] Twin Moons! Touching down on the solid ground!
-[female] Twin Moons! Listen to the heavy sound!
-[male] The metal and the stardust shining in the light
-[female] We're walking from the shadow and surviving the night!
-[male] The Engine and the Anchor locking into the groove
-[female] We finally found the gravity, we're ready to move!
-Touchdown!
-
-[Outro]
-[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
-
-[Spoken Word Outro]
-[male]
-Atmospheric entry complete. Gravity is stable.
-On behalf of the crew, we would like to thank you for visiting the Engine Room Records Planetarium.
-The simulation is now concluded.
-Please exit safely, and welcome home.
-```
-
----
-
 ### Disc 4 — *Our Own Frequency & After the Show: Living-Room Sanctuary Into Electric Return*
 
-#### Build #30 • `4-01-our-own-frequency` — *Our Own Frequency (Live at the Crucible)*
+#### Build #27 • `4-01-our-own-frequency` — *Our Own Frequency (Live at the Crucible)*
 * **Act / Suite:** Act VII: Our Own Frequency (Acoustic Sanctuary) • **Target Runtime:** `~3:24`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/our-own-frequency.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-01-our-own-frequency.wav`
@@ -2611,7 +2332,7 @@ Just you and me...
 (Fades out with a lingering piano chord, a soft acoustic strum, and gentle applause across the stadium)
 ```
 
-#### Build #31 • `4-02-upright-and-amplifier` — *Upright & Amplifier (Live at the Crucible)*
+#### Build #28 • `4-02-upright-and-amplifier` — *Upright & Amplifier (Live at the Crucible)*
 * **Act / Suite:** Act VII: Our Own Frequency (Acoustic Sanctuary) • **Target Runtime:** `~6:07`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/upright-and-amplifier.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-02-upright-and-amplifier.wav`
@@ -2701,7 +2422,7 @@ Where the music began.
 (Final soft piano chord fades out)
 ```
 
-#### Build #32 • `4-03-ten-years-in-the-quiet` — *Ten Years in the Quiet (Live at the Crucible)*
+#### Build #29 • `4-03-ten-years-in-the-quiet` — *Ten Years in the Quiet (Live at the Crucible)*
 * **Act / Suite:** Act VII: Our Own Frequency (Acoustic Sanctuary) • **Target Runtime:** `~6:00`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/ten-years-in-the-quiet.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-03-ten-years-in-the-quiet.wav`
@@ -2818,7 +2539,7 @@ Ten years stronger.
 Ready when you are, sis.
 ```
 
-#### Build #33 • `4-04-brothers-keeper` — *Brother's Keeper (Live at the Crucible)*
+#### Build #30 • `4-04-brothers-keeper` — *Brother's Keeper (Live at the Crucible)*
 * **Act / Suite:** Act VII: Our Own Frequency (Acoustic Sanctuary) • **Target Runtime:** `~4:29`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/brothers-keeper.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-04-brothers-keeper.wav`
@@ -2922,7 +2643,7 @@ We keep each other grounded.
 (Fade out on a single, resonating piano chord as 65,000 fans rise in a deeply moved standing ovation)
 ```
 
-#### Build #34 • `4-05-safe-person` — *Safe Person (Live at the Crucible)*
+#### Build #31 • `4-05-safe-person` — *Safe Person (Live at the Crucible)*
 * **Act / Suite:** Act VII: Our Own Frequency (Acoustic Sanctuary) • **Target Runtime:** `~3:07`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/safe-person.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-05-safe-person.wav`
@@ -3000,7 +2721,7 @@ Always.
 (Fade out on a single, resonating acoustic guitar chord followed by a warm, roaring ovation)
 ```
 
-#### Build #35 • `4-06-still-your-safe-person` — *Still Your Safe Person (Live at the Crucible)*
+#### Build #32 • `4-06-still-your-safe-person` — *Still Your Safe Person (Live at the Crucible)*
 * **Act / Suite:** Act VII: Our Own Frequency (Acoustic Sanctuary) • **Target Runtime:** `~4:15`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/still-your-safe-person.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-06-still-your-safe-person.wav`
@@ -3105,7 +2826,7 @@ Always, Cass.
 (Final lingering grand piano chord and warm acoustic guitar strum fading into a deeply moved, roaring 65000-person standing ovation)
 ```
 
-#### Build #36 • `4-07-after-the-show` — *After the Show (Live at the Crucible)*
+#### Build #33 • `4-07-after-the-show` — *After the Show (Live at the Crucible)*
 * **Act / Suite:** Act VIII: After the Show (The 0:44 Full-Band Re-Entry) • **Target Runtime:** `~3:28`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/alternate-takes/after-the-show-full-band-rehearsal.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-07-after-the-show.wav`
@@ -3169,7 +2890,7 @@ After the show...
 [Resolves on a single ringing acoustic guitar arpeggio and piano chord]
 ```
 
-#### Build #37 • `4-08-echoes-in-the-wire` — *Echoes in the Wire (Live at the Crucible)*
+#### Build #34 • `4-08-echoes-in-the-wire` — *Echoes in the Wire (Live at the Crucible)*
 * **Act / Suite:** Act VIII: After the Show (The 0:44 Full-Band Re-Entry) • **Target Runtime:** `~4:41`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/echoes-in-the-wire.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-08-echoes-in-the-wire.wav`
@@ -3253,7 +2974,7 @@ Still burning...
 (The synth pad swells to a warm, unresolved chord and fades into the roar of The Crucible)
 ```
 
-#### Build #38 • `4-09-worlds-apart` — *Worlds Apart (Live at the Crucible)*
+#### Build #35 • `4-09-worlds-apart` — *Worlds Apart (Live at the Crucible)*
 * **Act / Suite:** Act VIII: After the Show (The 0:44 Full-Band Re-Entry) • **Target Runtime:** `~4:35`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/worlds-apart.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-09-worlds-apart.wav`
@@ -3326,7 +3047,7 @@ Worlds apart...
 
 ### Disc 5 — *Saturday Night Lights & Operation Anvil: The Fourth-Quarter Homecoming Finale*
 
-#### Build #39 • `5-01-saturday-night-lights-the-crucible` — *Saturday Night Lights: The Crucible (Live at the Crucible)*
+#### Build #36 • `5-01-saturday-night-lights-the-crucible` — *Saturday Night Lights: The Crucible (Live at the Crucible)*
 * **Act / Suite:** Act IX: Saturday Night Lights (Homecoming Sprint) • **Target Runtime:** `~4:37`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/saturday-night-lights-the-crucible.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-01-saturday-night-lights-the-crucible.wav`
@@ -3453,7 +3174,7 @@ Inside The Crucible!
 Under the Saturday night lights!
 ```
 
-#### Build #40 • `5-02-progress-street-where-the-fire-began` — *Progress Street: Where the Fire Began (Live at the Crucible)*
+#### Build #37 • `5-02-progress-street-where-the-fire-began` — *Progress Street: Where the Fire Began (Live at the Crucible)*
 * **Act / Suite:** Act IX: Saturday Night Lights (Homecoming Sprint) • **Target Runtime:** `~4:31`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/progress-street-where-the-fire-began.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-02-progress-street-where-the-fire-began.wav`
@@ -3568,7 +3289,7 @@ Five hearts beating as one!
 (Triumphant final stadium rock chord and massive drum crash fade out)
 ```
 
-#### Build #41 • `5-03-route-1-midnight-headlights` — *Route 1: Midnight Headlights (Live at the Crucible)*
+#### Build #38 • `5-03-route-1-midnight-headlights` — *Route 1: Midnight Headlights (Live at the Crucible)*
 * **Act / Suite:** Act IX: Saturday Night Lights (Homecoming Sprint) • **Target Runtime:** `~5:09`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/route-1-midnight-headlights.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-03-route-1-midnight-headlights.wav`
@@ -3664,7 +3385,7 @@ Midnight headlights in the valley fog!
 (Soaring guitar lead over driving drums, ending on a sharp stadium hit)
 ```
 
-#### Build #42 • `5-05-neon-hearts` — *Neon Hearts (Live at the Crucible)*
+#### Build #39 • `5-05-neon-hearts` — *Neon Hearts (Live at the Crucible)*
 * **Act / Suite:** Act IX: Saturday Night Lights (Homecoming Sprint) • **Target Runtime:** `~3:57`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/neon-hearts.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-05-neon-hearts.wav`
@@ -3739,7 +3460,7 @@ My neon heart...
 (fades out)
 ```
 
-#### Build #43 • `5-06-my-anchor-holds` — *My Anchor Holds (Live at the Crucible)*
+#### Build #40 • `5-06-my-anchor-holds` — *My Anchor Holds (Live at the Crucible)*
 * **Act / Suite:** Act IX: Saturday Night Lights (Homecoming Sprint) • **Target Runtime:** `~5:02`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/my-anchor-holds.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-06-my-anchor-holds.wav`
@@ -3807,7 +3528,7 @@ My anchor holds...
 (Fades out with piano and synth)
 ```
 
-#### Build #44 • `5-07-reignition-lights-up-on-progress-street` — *Reignition: Lights Up on Progress Street (Live at the Crucible)*
+#### Build #41 • `5-07-reignition-lights-up-on-progress-street` — *Reignition: Lights Up on Progress Street (Live at the Crucible)*
 * **Act / Suite:** Act IX: Saturday Night Lights (Homecoming Sprint) • **Target Runtime:** `~4:20`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/reignition-lights-up-on-progress-street.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-07-reignition-lights-up-on-progress-street.wav`
@@ -3935,7 +3656,7 @@ The fire is back!
 (Final ringing D-Major stadium power chord and gong crash)
 ```
 
-#### Build #45 • `5-08-where-the-stars-still-burn` — *Where the Stars Still Burn (Live at the Crucible)*
+#### Build #42 • `5-08-where-the-stars-still-burn` — *Where the Stars Still Burn (Live at the Crucible)*
 * **Act / Suite:** Act IX: Saturday Night Lights (Homecoming Sprint) • **Target Runtime:** `~6:32`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/where-the-stars-still-burn.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-08-where-the-stars-still-burn.wav`
@@ -4055,7 +3776,7 @@ See you out on the horizon!
 (Final triumphant, sustained G-Major stadium chord fading into starlight)
 ```
 
-#### Build #46 • `5-09-last-bus-home-lights-out-on-progress-street` — *Last Bus Home: Lights Out on Progress Street (Live at the Crucible)*
+#### Build #43 • `5-09-last-bus-home-lights-out-on-progress-street` — *Last Bus Home: Lights Out on Progress Street (Live at the Crucible)*
 * **Act / Suite:** Act IX: Saturday Night Lights (Homecoming Sprint) • **Target Runtime:** `~5:24`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/last-bus-home-lights-out-on-progress-street.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-09-last-bus-home-lights-out-on-progress-street.wav`
@@ -4164,7 +3885,7 @@ Goodnight, Forger Nation.
 
 ---
 
-## Part 3 — Already Completed & Wired Live Recordings (`14` Songs)
+## Part 3 — Already Completed & Wired Live Recordings (`17` Songs)
 
 | Disc-Track | File Name | Title | Runtime | Existing ISRC |
 | :---: | :--- | :--- | :---: | :---: |
@@ -4179,6 +3900,9 @@ Goodnight, Forger Nation.
 | `3-07` | `3-07-moon-2-roche-limit` | **Moon 2: Roche Limit** | `5:11` | `QTAHP2600097` |
 | `3-08` | `3-08-impact-mile-marker-98` | **Impact (Mile Marker 98)** | `6:25` | `QTAHP2600098` |
 | `3-09` | `3-09-mayday-the-intercept` | **Mayday: The Intercept** | `6:35` | `QTAHP2600099` |
+| `3-10` | `3-10-star-city-orbital-ward` | **Star City: Orbital Ward** | `7:21` | `QTAHP2600100` |
+| `3-11` | `3-11-atmosphere` | **Atmosphere** | `5:20` | `QTAHP2600102` |
+| `3-12` | `3-12-twin-moons-touchdown` | **Twin Moons: Touchdown** | `6:09` | `QTAHP2600101` |
 | `5-04` | `5-04-neon-on-the-huckleberry-trail` | **Neon on the Huckleberry Trail** | `5:31` | `QTAHP2600057` |
 | `5-10` | `5-10-electric-color` | **Electric Color** | `5:26` | `QTAHP2600023` |
 | `5-11` | `5-11-the-flight-path` | **The Flight Path (feat. Crimson Node)** | `7:17` | `QTAHP2600092` |
