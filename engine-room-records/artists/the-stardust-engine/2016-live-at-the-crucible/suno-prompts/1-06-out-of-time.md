@@ -51,7 +51,7 @@ Setting up a blistering sister-fronted one-two rock punch straight into *"Not Yo
 [female] ONE! TWO! ONE-TWO-THREE-FOUR!
 
 [Intro]
-*(High-speed analog synth-punk hook locks in with overdriven basement guitar)*
+[High-speed analog synth-punk hook locks in with overdriven basement guitar]
 One! Two! One, two, three, four!
 
 [Verse 1]
@@ -83,7 +83,7 @@ Out of time!
 Gonna break free—gonna cross the line!
 
 [Extended Basement Guitar & Synth Jam]
-*(Thirty-five seconds of chaotic, exhilarating Progress Street garage-rock electric guitar shredding trading rapid-fire riffs with Cassidy's driving analog synthesizer and Tyler's thunderous tom rolls)*
+[Thirty-five seconds of chaotic, exhilarating Progress Street garage-rock electric guitar shredding trading rapid-fire riffs with Cassidy's driving analog synthesizer and Tyler's thunderous tom rolls]
 
 [Bridge]
 No suits in the basement!
@@ -101,5 +101,5 @@ Gonna break free—gonna cross the line!
 [Outro]
 Out of time! (Out of time!)
 Out of time! (Out of time!)
-*(Crashing garage-rock riff ends abruptly on a raw basement power chord)*
+[Crashing garage-rock riff ends abruptly on a raw basement power chord]
 ```

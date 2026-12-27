@@ -47,7 +47,7 @@ As twilight deepens into blue hour over the Appalachian ridges behind the stadiu
 
 ```text
 [Intro]
-*(Instrumental - A deep, pulsing synthesizer bassline cuts through the silence, anchored by a sparse, echoing drum machine that mimics the hypnotic rhythm of windshield wipers.)*
+[Instrumental - A deep, pulsing synthesizer bassline cuts through the silence, anchored by a sparse, echoing drum machine that mimics the hypnotic rhythm of windshield wipers]
 
 [Verse 1]
 Headlights cut across the rain
@@ -76,14 +76,14 @@ But I'm safe right here, between your eyes and mine
 Midnight drivers, in the fading light
 
 [Bridge]
-*(The beat drops out, leaving only an ethereal, sweeping synth pad. The vocals become intimate and quiet.)*
+[The beat drops out, leaving only an ethereal, sweeping synth pad. The vocals become intimate and quiet]
 Don't have to talk
 Don't have to say a thing
 The engine hums a rhythm
 The future's what we bring
 
 [Synth Solo]
-*(Instrumental - Cassidy delivers a moody, atmospheric synthesizer solo that weaves through the heavy reverb of the drum track.)*
+[Instrumental - Cassidy delivers a moody, atmospheric synthesizer solo that weaves through the heavy reverb of the drum track]
 
 [Chorus]
 Driving in the dark, running on neon fumes
@@ -93,5 +93,5 @@ But I'm safe right here, between your eyes and mine
 Midnight drivers, in the fading light
 
 [Outro]
-*(Instrumental fade-out with a heavy, distinct echo on the snare drum, trailing off into the dark)*
+[Instrumental fade-out with a heavy, distinct echo on the snare drum, trailing off into the dark]
 ```

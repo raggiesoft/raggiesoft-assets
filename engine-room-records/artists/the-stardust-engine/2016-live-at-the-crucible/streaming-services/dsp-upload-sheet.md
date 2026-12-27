@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `60` (`12` WAV Masters Ready / `48` In Studio)
+* **Total Tracks:** `60` (`14` WAV Masters Ready / `46` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -379,20 +379,20 @@
 * **Name:** Impact (Mile Marker 98)
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Impact (Mile Marker 98) (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 4:49 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600098
+* **Duration:** 6:25 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-08-impact-mile-marker-98.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-08-impact-mile-marker-98.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/3-08-impact-mile-marker-98.txt`
 
 37. [Disc 3 • Track 9] Mayday: The Intercept
 * **Name:** Mayday: The Intercept
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Mayday: The Intercept (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 5:03 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600099
+* **Duration:** 6:35 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-09-mayday-the-intercept.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-09-mayday-the-intercept.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/3-09-mayday-the-intercept.txt`
 
 38. [Disc 3 • Track 10] Star City: Orbital Ward

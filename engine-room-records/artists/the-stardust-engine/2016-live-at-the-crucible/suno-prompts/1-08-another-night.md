@@ -50,7 +50,7 @@ Seeded directly from the family's beloved `3:17` *Without the Leash* (*Restored 
 [female] Back in eighty-seven, somebody wrote 'No guitar allowed' across our mixing board on this song. We always loved playing this one together—turn it all the way up, Ry!
 
 [Intro]
-*(Soaring chorus-drenched electric guitar lead entwines with shimmering 1987 analog synthesizers and punchy gated drums)*
+[Soaring chorus-drenched electric guitar lead entwines with shimmering 1987 analog synthesizers and punchy gated drums]
 
 [Verse 1]
 The clock on the wall is ticking slow
@@ -79,7 +79,7 @@ Another night—for goodness sake!
 For goodness sake!
 
 [Guitar & Synth Bridge]
-*(Ryan's soaring 1987 AOR electric guitar solo tears wide open across the bridge, harmonizing directly with Cassidy's shimmering analog synthesizers before dropping into a sparkling arpeggiator build)*
+[Ryan's soaring 1987 AOR electric guitar solo tears wide open across the bridge, harmonizing directly with Cassidy's shimmering analog synthesizers before dropping into a sparkling arpeggiator build]
 
 [Chorus]
 It's just another night without you (Oh-oh)
@@ -90,5 +90,5 @@ Another night—for goodness sake!
 [Outro]
 Another night!
 Another night...
-*(Twin electric guitar and analog synthesizer harmony resolves cleanly on a sustained final chord)*
+[Twin electric guitar and analog synthesizer harmony resolves cleanly on a sustained final chord]
 ```

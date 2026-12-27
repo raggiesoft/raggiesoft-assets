@@ -3,7 +3,7 @@
 - **Artist:** The Stardust Engine
 - **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — 5-Disc Live Album)
 - **Concert Date & Schedule:** Saturday, May 21, 2016 • `16:00` Tailgate • `17:00` Bowl Gates • `18:00–20:05` Half 1 (Discs 1–2) • `20:05–20:40` Sunset Halftime Intermission (`Protocol T-10` & Sensory Reset) • `20:40–23:18` Half 2 (Discs 3–5)
-- **Build Status:** `7` Completed WAVs • `53` Queued in [`00-BUILD-QUEUE.md`](./00-BUILD-QUEUE.md) (`60` Total Tracks)
+- **Build Status:** `14` Completed WAVs • `46` Queued in [`00-BUILD-QUEUE.md`](./00-BUILD-QUEUE.md) (`60` Total Tracks)
 
 | Disc-Track | File Name | Title | Act / Suite | Runtime | Status |
 | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -36,14 +36,14 @@
 | `2-13` | `2-13-steel-and-synthetics` | **Steel and Synthetics** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 4:36 | 🎙️ Queued |
 | `2-14` | `2-14-empty-arenas` | **Empty Arenas** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 5:33 | 🎙️ Queued |
 | `3-01` | `3-01-escape-velocity-ad-astra` | **Escape Velocity (Ad Astra)** | Act V: Cosmic Tidal Lock (Moon 1) | 13:03 | ✅ `QTAHP2600042` |
-| `3-02` | `3-02-apoapsis` | **Apoapsis** | Act V: Cosmic Tidal Lock (Moon 1) | 5:21 | 🎙️ Queued |
-| `3-03` | `3-03-second-apoapsis` | **Second Apoapsis** | Act V: Cosmic Tidal Lock (Moon 1) | 3:41 | 🎙️ Queued |
-| `3-04` | `3-04-the-spectrum-true-color` | **The Spectrum (True Color)** | Act V: Cosmic Tidal Lock (Moon 1) | 7:54 | 🎙️ Queued |
-| `3-05` | `3-05-plastic-sky` | **Plastic Sky** | Act V: Cosmic Tidal Lock (Moon 1) | 4:47 | 🎙️ Queued |
+| `3-02` | `3-02-apoapsis` | **Apoapsis** | Act V: Cosmic Tidal Lock (Moon 1) | 5:40 | ✅ `QTAHP2600093` |
+| `3-03` | `3-03-second-apoapsis` | **Second Apoapsis** | Act V: Cosmic Tidal Lock (Moon 1) | 5:05 | ✅ `QTAHP2600094` |
+| `3-04` | `3-04-the-spectrum-true-color` | **The Spectrum (True Color)** | Act V: Cosmic Tidal Lock (Moon 1) | 6:46 | ✅ `QTAHP2600095` |
+| `3-05` | `3-05-plastic-sky` | **Plastic Sky** | Act V: Cosmic Tidal Lock (Moon 1) | 5:40 | ✅ `QTAHP2600096` |
 | `3-06` | `3-06-moon-1-tidal-lock` | **Moon 1: Tidal Lock** | Act V: Cosmic Tidal Lock (Moon 1) | 5:34 | ✅ `QTAHP2600058` |
-| `3-07` | `3-07-moon-2-roche-limit` | **Moon 2: Roche Limit** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 4:15 | 🎙️ Queued |
-| `3-08` | `3-08-impact-mile-marker-98` | **Impact (Mile Marker 98)** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 4:49 | 🎙️ Queued |
-| `3-09` | `3-09-mayday-the-intercept` | **Mayday: The Intercept** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:03 | 🎙️ Queued |
+| `3-07` | `3-07-moon-2-roche-limit` | **Moon 2: Roche Limit** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:11 | ✅ `QTAHP2600097` |
+| `3-08` | `3-08-impact-mile-marker-98` | **Impact (Mile Marker 98)** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 6:25 | ✅ `QTAHP2600098` |
+| `3-09` | `3-09-mayday-the-intercept` | **Mayday: The Intercept** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 6:35 | ✅ `QTAHP2600099` |
 | `3-10` | `3-10-star-city-orbital-ward` | **Star City: Orbital Ward** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:59 | 🎙️ Queued |
 | `3-11` | `3-11-atmosphere` | **Atmosphere** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 4:22 | 🎙️ Queued |
 | `3-12` | `3-12-twin-moons-touchdown` | **Twin Moons: Touchdown** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:25 | 🎙️ Queued |

@@ -2826,13 +2826,13 @@
 * Name: Impact (Mile Marker 98)
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Impact (Mile Marker 98) (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600098
 
 9. Mayday: The Intercept
 * Name: Mayday: The Intercept
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Mayday: The Intercept (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600099
 
 10. Star City: Orbital Ward
 * Name: Star City: Orbital Ward
@@ -3070,13 +3070,13 @@
 * Name: Impact (Mile Marker 98)
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Impact (Mile Marker 98) (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600098
 
 37 (D3-T9). Mayday: The Intercept
 * Name: Mayday: The Intercept
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Mayday: The Intercept (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600099
 
 38 (D3-T10). Star City: Orbital Ward
 * Name: Star City: Orbital Ward

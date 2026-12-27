@@ -1,6 +1,6 @@
 
 # The Stardust Engine - Master Discography & Lore
-Compiled on: 12-26-2026 07:49:42 PM
+Compiled on: 12-26-2026 08:15:27 PM
 
 # Electric Color (1987)
 * **Narrative Era:** 1987
@@ -29654,7 +29654,7 @@ Tidal lock.
 
 ## Moon 2: Roche Limit (Live at the Crucible)
 ### Lore
-Exploding directly out of the fading starfield of Cassidy's *"Moon 1: Tidal Lock"* to kick off **Act IV: *Roche Limit & Mile Marker 98 (Moon 2 — Ryan's Heavy-Friction Orbit)***, **"Moon 2: Roche Limit"** (from Disc 2 of 1997's *Hard Reset* and Track 1 of Ryan's 2003 solo-led concept album *Mile Marker 98*) shatters the zero-gravity calm of the stadium with crimson strobe lights, pounding double-kit drums, and Ryan O'Connell's blistering, distorted electric guitar. Where Cassidy's *Moon 1* used the astrophysics of a tidal lock to celebrate stable, unbreakable loyalty, Ryan uses the **Roche limit**—the exact gravitational distance at which a satellite is torn to pieces by tidal forces—as a visceral, high-friction thesis statement confronting the trauma of the December 10, 1990 crash.
+Exploding directly out of the fading starfield of Cassidy's *"Moon 1: Tidal Lock"* to kick off **Act VI: *Roche Limit, Re-Entry & Touchdown (Moon 2 — Ryan's Heavy-Friction Orbit)***, **"Moon 2: Roche Limit"** (from Disc 2 of 1997's *Hard Reset* and Track 1 of Ryan's 2003 solo-led concept album *Mile Marker 98*) shatters the zero-gravity calm of the stadium with crimson strobe lights and thirteen seconds of Ryan O'Connell's unaccompanied electric guitar screaming across 65,000 roaring Forgers before Tyler's double-kick stadium drums detonate (`0:13.5`). Where Ryan originally sang the studio cut alone to confront the gravitational pull and trauma of the December 10, 1990 crash, live inside The Crucible Cassidy refuses to let her brother cross the Roche Limit by himself—jumping onto her microphone in both Pre-Choruses (`1:15` & `2:23`, *"I'm accelerating faster to the bitter end!"* / *"—I'm a satellite!"*) and soaring above Ryan on upper-octave chorus harmonies before Ryan tears through a blistering shred solo and four razor-sharp stop-time power-chord stabs.
 
 ### Lyrics
 
@@ -32605,7 +32605,7 @@ System failure.
 
 ## Impact (Mile Marker 98) (Live at the Crucible)
 ### Lore
-The visceral title cut of Ryan's 2003 concept album *Mile Marker 98* (*Moon 2*). Translating the night of December 10, 1990 into a cosmic collision in a treacherous debris field, **"Impact (Mile Marker 98)"** recounts how Ryan was cautiously piloting the band's 1988 Holt Freighter van at 40 MPH with hazard beacons active when a speeding vehicle clipped their rear quarter panel near Mile Marker 98, rolling the van twice and leaving Ryan pinned in the wreckage with a complete T10 spinal cord injury (*"We hit a massive fragment in the great unknown / At Mile Marker 98, I lost the throne! / We're barely alive, but we survived the night!"*).
+The visceral title cut of Ryan's 2003 concept album *Mile Marker 98* (*Moon 2*). Opening with an extended eighty-second stadium guitar cadenza and thunderous double-kick assault before translating the night of December 10, 1990 into a cosmic collision in a treacherous debris field, **"Impact (Mile Marker 98)"** recounts how Ryan was cautiously piloting the band's 1988 Holt Freighter van at 40 MPH with hazard beacons active when a speeding vehicle clipped their rear quarter panel near Mile Marker 98, rolling the van twice and leaving Ryan pinned in the wreckage with a complete T10 spinal cord injury (*"We hit a massive fragment in the great unknown / At Mile Marker 98, I lost the throne! / We're barely alive, but we survived the night!"*). In the hushed acoustic-and-synth bridge (`4:43`), Cassidy steps gently to her microphone to sing *"They pulled me from the wreckage, pulled me from the fire"* before Ryan screams *"But I left half of myself in the twisting wire!"* into an explosive final chorus and machine-gun stop-time cutoff.
 
 ### Lyrics
 
@@ -32687,7 +32687,7 @@ Mile Marker 98.
 
 ## Mayday: The Intercept (Live at the Crucible)
 ### Lore
-Directly answering the wreckage of *"Impact (Mile Marker 98)"*, Ryan and Cassidy unleash the high-friction arena-rock rescue anthem of 2003's *Mile Marker 98*—singing how Cassidy, Holly, Evan, and Tyler tracked his telemetry across the debris field after the December 10, 1990 Interstate 81 Mile Marker 98 crash and pulled the Engine from the atmospheric fire.
+Directly answering the wreckage of *"Impact (Mile Marker 98)"*, Ryan and Cassidy unleash an extended six-and-a-half-minute stadium rendition of the high-friction arena-rock rescue anthem from 2003's *Mile Marker 98*—trading urgent full-throttle verses and choruses across a roaring ninety-second emergency-frequency overture to recount how Cassidy, Holly, Evan, and Tyler tracked his telemetry across the debris field after the December 10, 1990 Interstate 81 Mile Marker 98 crash and pulled the Engine from the atmospheric fire (*"The cavalry is here."*).
 
 ### Lyrics
 

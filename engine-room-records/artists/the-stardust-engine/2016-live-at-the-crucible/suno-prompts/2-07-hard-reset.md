@@ -108,11 +108,11 @@ The view is unfolding
 SYSTEM... ONLINE!
 
 [Guitar Solo]
-*(A soaring, melodic solo that mimics the feeling of zero-gravity flight. Lots of delay and chorus.)*
+[A soaring, melodic solo that mimics the feeling of zero-gravity flight. Lots of delay and chorus]
 
 [Outro]
 We are online
 Course laid in
 Let's fly
-*(Final power chord rings out, followed by the hum of a stable engine)*
+[Final power chord rings out, followed by the hum of a stable engine]
 ```
