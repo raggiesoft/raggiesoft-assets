@@ -17,22 +17,22 @@
         "text_epub": "46 KB",
         "text_pdf": "159 KB",
         "package_7z": "40 KB",
-        "epub_bytes": 9385677,
-        "pdf_bytes": 11144546,
-        "text_epub_bytes": 47116,
-        "text_pdf_bytes": 162324,
-        "package_7z_bytes": 41189
+        "epub_bytes": 9385910,
+        "pdf_bytes": 11145010,
+        "text_epub_bytes": 47335,
+        "text_pdf_bytes": 163240,
+        "package_7z_bytes": 41379
     },
     "illustration_count": 16,
     "word_stats": {
-        "story_word_count": 15695,
+        "story_word_count": 15777,
         "lore_word_count": 235,
-        "combined_word_count": 15930,
+        "combined_word_count": 16012,
         "story_page_count": 57,
         "combined_page_count": 58,
-        "reading_hours": 1,
+        "reading_hours": 1.1,
         "reading_minutes": 63,
-        "novel_equivalent": 0.17,
+        "novel_equivalent": 0.18,
         "scale_category": "Short Fiction & Novelette",
         "scale_badge": "Short Fiction",
         "benchmark_note": "Short story / novelette companion (< 17,500 words)",
@@ -50,7 +50,7 @@
             "era_title": "Book 1: Down to Bare Rock",
             "era_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock",
             "illustration_count": 16,
-            "word_count": 15695,
+            "word_count": 15777,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -162,14 +162,14 @@
                     "chap_title": "Chapter 4: Certified Copies and Child Support",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-4-certified-copies-and-child-support",
                     "illustration_count": 2,
-                    "word_count": 3320,
+                    "word_count": 3374,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Certified Copies and Child Support",
                             "file_path": "e001/c004/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-4-certified-copies-and-child-support/certified-copies-and-child-support",
-                            "word_count": 3320,
+                            "word_count": 3374,
                             "reading_minutes": 14,
                             "date": "2024-12-10",
                             "start_time": "10:20",
@@ -199,14 +199,14 @@
                     "chap_title": "Chapter 5: Tiger Fur in the Freight Shaft",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-5-tiger-fur-in-the-freight-shaft",
                     "illustration_count": 2,
-                    "word_count": 1439,
+                    "word_count": 1441,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Tiger Fur in the Freight Shaft",
                             "file_path": "e001/c005/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-5-tiger-fur-in-the-freight-shaft/tiger-fur-in-the-freight-shaft",
-                            "word_count": 1439,
+                            "word_count": 1441,
                             "reading_minutes": 6,
                             "date": "2024-12-14",
                             "start_time": "08:30",
@@ -274,15 +274,15 @@
                     "chap_title": "Chapter 7: Real Strawberries Under Level B2",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-7-real-strawberries-under-level-b2",
                     "illustration_count": 2,
-                    "word_count": 1983,
+                    "word_count": 2009,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Real Strawberries Under Level B2",
                             "file_path": "e001/c007/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-7-real-strawberries-under-level-b2/real-strawberries-under-level-b2",
-                            "word_count": 1983,
-                            "reading_minutes": 8,
+                            "word_count": 2009,
+                            "reading_minutes": 9,
                             "date": "2025-03-29",
                             "start_time": "09:15",
                             "location": "Star Ground Milepost 124 Coffee & Provisions and Level B2 Underground Greens Conservatory, Eldridge County, Washington",
@@ -339,5 +339,5 @@
             ]
         }
     ],
-    "content_revision": "1d7bcc7f2ef5"
+    "content_revision": "236b89cb1e5d"
 }
