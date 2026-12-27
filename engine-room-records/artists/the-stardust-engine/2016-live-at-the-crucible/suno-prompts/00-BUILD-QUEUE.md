@@ -26,7 +26,7 @@
 | **#07** | `1-09` | **Radio Silence** | `studio/radio-silence.wav` | `75%` | Leave Unselected / Blank (Male & Female Synth-Rock Duet) | [`1-09-radio-silence.md`](./1-09-radio-silence.md) |
 | **#08** | `1-10` | **Shadow Dancing** | `alternate-takes/shadow-dancing-restored-guitar-mix.wav` | `75%` | Leave Unselected / Blank (Female & Male Nocturnal AOR Duet) | [`1-10-shadow-dancing.md`](./1-10-shadow-dancing.md) |
 | **#09** | `1-11` | **Break the Walls** | `studio/break-the-walls.wav` | `75%` | Leave Unselected / Blank (Male & Female Rock Duet) | [`1-11-break-the-walls.md`](./1-11-break-the-walls.md) |
-| **#10** | `1-12` | **The Contract** | `studio/the-contract.wav` | `75%` | Leave Unselected (Male & Female Duet) | [`1-12-the-contract.md`](./1-12-the-contract.md) |
+| **#10** | `1-12` | **The Contract** | `outtakes/the-contract.wav` | `75%` | Leave Unselected (Male & Female Duet) | [`1-12-the-contract.md`](./1-12-the-contract.md) |
 | **#11** | `1-13` | **Fifth Gear: The Architect's Shield** | `studio/fifth-gear-the-architects-shield.wav` | `75%` | Female | [`1-13-fifth-gear-the-architects-shield.md`](./1-13-fifth-gear-the-architects-shield.md) |
 | **#12** | `1-14` | **The Iceberg: Submerged** | `studio/the-iceberg-submerged.wav` | `75%` | Female | [`1-14-the-iceberg-submerged.md`](./1-14-the-iceberg-submerged.md) |
 | **#13** | `2-01` | **Chain Reaction** | `alternate-takes/chain-reaction-extended-arena-mix.wav` | `75%` | Male (or Leave Unselected with Male Lead & Gang Chorus) | [`2-01-chain-reaction.md`](./2-01-chain-reaction.md) |
@@ -41,16 +41,16 @@
 | **#22** | `2-10` | **No Strings on the Master** | `studio/no-strings-on-the-master.wav` | `75%` | Male | [`2-10-no-strings-on-the-master.md`](./2-10-no-strings-on-the-master.md) |
 | **#23** | `2-11` | **Midnight Drivers** | `studio/midnight-drivers.wav` | `75%` | Leave Unselected (Male & Female Sibling Duet) | [`2-11-midnight-drivers.md`](./2-11-midnight-drivers.md) |
 | **#24** | `2-12` | **Fifty-Two to Nothing: The Norfolk Reckoning** | `studio/fifty-two-to-nothing-the-norfolk-reckoning.wav` | `75%` | Leave Unselected (Male & Female Duet + Stadium Crowd Chant) | [`2-12-fifty-two-to-nothing-the-norfolk-reckoning.md`](./2-12-fifty-two-to-nothing-the-norfolk-reckoning.md) |
-| **#25** | `2-13` | **Steel and Synthetics** | `studio/steel-and-synthetics.wav` | `75%` | Leave Unselected (Male & Female Duet) | [`2-13-steel-and-synthetics.md`](./2-13-steel-and-synthetics.md) |
+| **#25** | `2-13` | **Steel and Synthetics** | `outtakes/steel-and-synthetics.wav` | `75%` | Leave Unselected (Male & Female Duet) | [`2-13-steel-and-synthetics.md`](./2-13-steel-and-synthetics.md) |
 | **#26** | `2-14` | **Empty Arenas** | `studio/empty-arenas.wav` | `75%` | Leave Unselected / Blank (Soaring Male Lead, Female Harmony & Massive 65,000-Fan Choir) | [`2-14-empty-arenas.md`](./2-14-empty-arenas.md) |
 | **#27** | `3-02` | **Apoapsis** | `studio/apoapsis.wav` | `75%` | Instrumental (with ethereal wordless female vocalise) | [`3-02-apoapsis.md`](./3-02-apoapsis.md) |
 | **#28** | `3-03` | **Second Apoapsis** | `studio/second-apoapsis.wav` | `75%` | Instrumental | [`3-03-second-apoapsis.md`](./3-03-second-apoapsis.md) |
 | **#29** | `3-04` | **The Spectrum (True Color)** | `studio/the-spectrum-true-color.wav` | `75%` | Female (Cassidy O'Connell solo Cosmic Tidal Lock showcase) | [`3-04-the-spectrum-true-color.md`](./3-04-the-spectrum-true-color.md) |
 | **#30** | `3-05` | **Plastic Sky** | `cosmic-tidal-lock/plastic-sky-cosmic-tidal-lock.wav` | `75%` | Female | [`3-05-plastic-sky.md`](./3-05-plastic-sky.md) |
 | **#31** | `3-07` | **Moon 2: Roche Limit** | `studio/moon-2-roche-limit.wav` | `75%` | Male (Ryan O'Connell high-intensity rock vocal) | [`3-07-moon-2-roche-limit.md`](./3-07-moon-2-roche-limit.md) |
-| **#32** | `3-08` | **Impact (Mile Marker 98)** | `studio/impact-mile-marker-98.wav` | `75%` | Male (Ryan O'Connell lead vocal with Cassidy dramatic harmonies) | [`3-08-impact-mile-marker-98.md`](./3-08-impact-mile-marker-98.md) |
-| **#33** | `3-09` | **Mayday: The Intercept** | `studio/mayday-the-intercept.wav` | `75%` | Leave Unselected (Male & Female Urgent Call-and-Response Duet) | [`3-09-mayday-the-intercept.md`](./3-09-mayday-the-intercept.md) |
-| **#34** | `3-10` | **Star City: Orbital Ward** | `studio/star-city-orbital-ward.wav` | `75%` | Leave Unselected (Male & Female Emotional Duet) | [`3-10-star-city-orbital-ward.md`](./3-10-star-city-orbital-ward.md) |
+| **#32** | `3-08` | **Impact (Mile Marker 98)** | `studio/impact.wav` | `75%` | Male (Ryan O'Connell lead vocal with Cassidy dramatic harmonies) | [`3-08-impact-mile-marker-98.md`](./3-08-impact-mile-marker-98.md) |
+| **#33** | `3-09` | **Mayday: The Intercept** | `studio/mayday-the-intercept.wav` | `75%` | Male (Ryan O'Connell Urgent Lead Vocal with Backing Harmonies) | [`3-09-mayday-the-intercept.md`](./3-09-mayday-the-intercept.md) |
+| **#34** | `3-10` | **Star City: Orbital Ward** | `studio/star-city-orbital-ward.wav` | `75%` | Male (Calm Planetarium Narrator Into Ryan O'Connell Lead Vocal) | [`3-10-star-city-orbital-ward.md`](./3-10-star-city-orbital-ward.md) |
 | **#35** | `3-11` | **Atmosphere** | `cosmic-tidal-lock/atmosphere-cosmic-tidal-lock.wav` | `75%` | Leave Unselected / Blank (Female & Male Cosmic Space-Rock Duet) | [`3-11-atmosphere.md`](./3-11-atmosphere.md) |
 | **#36** | `3-12` | **Twin Moons: Touchdown** | `studio/twin-moons-touchdown.wav` | `75%` | Leave Unselected (Male & Female Duet — Dual-Album Convergence Finale) | [`3-12-twin-moons-touchdown.md`](./3-12-twin-moons-touchdown.md) |
 | **#37** | `4-01` | **Our Own Frequency** | `studio/our-own-frequency.wav` | `75%` | Unselected | [`4-01-our-own-frequency.md`](./4-01-our-own-frequency.md) |
@@ -802,7 +802,7 @@ Break the walls!
 
 #### Build #10 • `1-12-the-contract` — *The Contract (Live at the Crucible)*
 * **Act / Suite:** Act II: Without the Leash & The Architect's Shield • **Target Runtime:** `~3:18`
-* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/the-contract.wav`
+* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/outtakes/the-contract.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/1-12-the-contract.wav`
 * **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected (Male & Female Duet)**
 
@@ -2072,7 +2072,7 @@ Go Forgers!
 
 #### Build #25 • `2-13-steel-and-synthetics` — *Steel and Synthetics (Live at the Crucible)*
 * **Act / Suite:** Act IV: The Fortress, Twin Frequency & Forger Nation's Vow • **Target Runtime:** `~4:36`
-* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/steel-and-synthetics.wav`
+* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/outtakes/steel-and-synthetics.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/2-13-steel-and-synthetics.wav`
 * **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected (Male & Female Duet)**
 
@@ -2271,11 +2271,11 @@ heavy metal distortion, screaming vocals, fast punk drums, studio flat mix, hip 
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
 [Instrumental]
-*(The track opens with a sprawling, ethereal ambient intro across the darkened stadium. Shimmering, pristine analog synthesizers wash over the 65,000-seat bowl.)*
-
-*(Evan introduces a slow, highly melodic bassline that anchors the floating atmosphere, joined by spacious, echoing percussion from Tyler Wright and Darius "Doc" Holloway.)*
-
-*(Ryan utilizes a volume pedal on his electric guitar, creating swelling, atmospheric waves of sound that mimic the slow, majestic rotation of a planet viewed from high orbit.)*
+[Live Darkened Stadium Ambience]
+[Zero-Gravity Shimmering Analog Polyphonic Synthesizer Pads]
+[Slow Melodic Fretless Electric Bass & Spacious Echoing Stadium Percussion]
+[Volume-Pedal Chorus Electric Guitar Swells Under Open Night Stars]
+[Lush Atmospheric Fade Into Second Apoapsis]
 ```
 
 #### Build #28 • `3-03-second-apoapsis` — *Second Apoapsis (Live at the Crucible)*
@@ -2297,11 +2297,10 @@ heavy metal distortion, aggressive vocals, fast drums, studio flat mix, hip hop,
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
 [Instrumental]
-*(Bleeding directly out of "Apoapsis", the spacious stadium percussion slowly begins to drive a more cinematic, deliberate rhythm.)*
-
-*(Cassidy's synthesizers grow brighter and more complex, weaving intricate arpeggios around Evan's melodic bassline.)*
-
-*(Ryan's volume-pedal guitar swells transform into a massive, echoing, cinematic build across the stadium PA, reaching a towering crescendo before suddenly dropping away into a quiet, ethereal outro that sets the stage for the vocals of "The Spectrum [True Color]".)*
+[Spacious Gated Stadium Percussion & Pulsing Fretless Bass]
+[Bright Crystalline Analog Synthesizer Bell Arpeggios]
+[Towering Cinematic Volume-Pedal Electric Guitar Crescendo]
+[Quiet Ethereal Starlight Outro Bleeding Into The Spectrum]
 ```
 
 #### Build #29 • `3-04-the-spectrum-true-color` — *The Spectrum (True Color) (Live at the Crucible)*
@@ -2323,7 +2322,7 @@ studio flat mix, dry vocals, heavy metal screaming, hip hop, rap, country, lo-fi
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
 [Intro: The Gray]
-*(The track opens seamlessly out of the fading echoes of "Second Apoapsis". A slow, pulsing bassline anchors a massive, shimmering synth pad across the darkened stadium before Cassidy's ethereal vocals drift in.)*
+[Sustained Stadium Chord & Atmospheric Planetarium Fade]
 
 [Verse 1]
 We left the atmosphere, the world was gray
@@ -2346,7 +2345,7 @@ This is the electric color!
 The universe waking up for you...
 
 [Instrumental Spacewalk]
-*(A sweeping instrumental section. Evan's bassline locks into a slow, hypnotic groove while Cassidy layers intricate, sparkling synthesizer arpeggios that mimic stars passing by the observation deck window.)*
+[Hypnotic Fretless Bass Groove & Sparkling Analog Synth Arpeggios]
 
 [Verse 2]
 They wanted a painted sky, a plastic sun
@@ -2371,13 +2370,13 @@ This is the electric color!
 The universe waking up for you...
 
 [The Solo]
-*(Ryan delivers a massive, soaring, and highly emotional electric guitar solo—vast and echoing, filling the open-air bowl of The Crucible under the Blacksburg stars.)*
+[Soaring Emotional 1980s Stadium Electric Guitar Solo]
 
 [Outro]
 The true spectrum.
 Ultraviolet and blue.
 We finally found the color.
-*(The song slowly dissolves into an atmospheric synth fade-out, trailing off like stardust into "Moon 1: Tidal Lock".)*
+[Sustained Stadium Chord & Atmospheric Planetarium Fade]
 ```
 
 #### Build #30 • `3-05-plastic-sky` — *Plastic Sky (Live at the Crucible)*
@@ -2482,7 +2481,7 @@ studio flat mix, dry vocals, soft acoustic ballad, country, hip hop, rap, edm, l
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
 [Intro]
-*(An aggressive, pounding 1980s drum fill shatters the ambient space. Ryan's heavy, distorted electric guitar riff locks in with Evan's driving synth-bass.)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 
 [Verse 1]
 I see the warning on the console screen
@@ -2531,7 +2530,7 @@ A total system failure, a lethal dose
 Yeah, we crossed the Roche Limit!
 
 [Guitar Solo]
-*(Ryan unleashes a blisteringly fast, aggressive electric guitar solo at center-left stage while explosive drums and heavy synth pads pulse underneath, simulating a vessel vibrating itself to pieces under extreme gravitational stress.)*
+[Soaring Emotional 1980s Stadium Electric Guitar Solo]
 
 [Chorus]
 We crossed the Roche Limit!
@@ -2545,12 +2544,12 @@ Yeah, we crossed the Roche Limit!
 [Outro]
 Tearing me apart.
 System failure.
-*(A final, heavy guitar chord rings out into a wall of amplifier feedback that launches straight into "Impact [Mile Marker 98]".)*
+[Sustained Stadium Chord & Atmospheric Planetarium Fade]
 ```
 
 #### Build #32 • `3-08-impact-mile-marker-98` — *Impact (Mile Marker 98) (Live at the Crucible)*
 * **Act / Suite:** Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) • **Target Runtime:** `~4:49`
-* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/impact-mile-marker-98.wav`
+* **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/impact.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/3-08-impact-mile-marker-98.wav`
 * **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Male (Ryan O'Connell lead vocal with Cassidy dramatic harmonies)**
 
@@ -2567,7 +2566,7 @@ studio flat mix, dry vocals, upbeat bubblegum pop, country, hip hop, rap, edm, l
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
 [Intro]
-*(A driving, heavy 1980s electric guitar riff cuts through the stadium darkness, backed by a pounding, relentless hard-rock drumbeat.)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 
 [Verse 1]
 I was holding the controls, trying to beat the storm
@@ -2618,7 +2617,7 @@ We're barely alive, but we survived the night!
 Yeah, we're barely alive!
 
 [Guitar Solo]
-*(The rhythm section drops into a heavy, stomping groove as Ryan unleashes a blistering, emotional 1980s electric guitar solo capturing the adrenaline and catastrophic loss of control.)*
+[Soaring Emotional 1980s Stadium Electric Guitar Solo]
 
 [Bridge]
 The engine is running, but the connection is dead.
@@ -2640,14 +2639,14 @@ Yeah, we're barely alive!
 We're barely alive.
 The T-10 circuit is blown.
 Mile Marker 98.
-*(The heavy guitar riff chugs to a grinding halt as emergency warning klaxons echo across the stadium straight into "Mayday: The Intercept".)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 ```
 
 #### Build #33 • `3-09-mayday-the-intercept` — *Mayday: The Intercept (Live at the Crucible)*
 * **Act / Suite:** Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) • **Target Runtime:** `~5:03`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/mayday-the-intercept.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/3-09-mayday-the-intercept.wav`
-* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected (Male & Female Urgent Call-and-Response Duet)**
+* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Male (Ryan O'Connell Urgent Lead Vocal with Backing Harmonies)**
 
 **Styles to Include:**
 ```text
@@ -2662,10 +2661,10 @@ studio flat mix, dry vocals, slow acoustic, country, hip hop, rap, edm, lo-fi
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
 [Intro]
-*(A heavy, distorted electric guitar mimics the fast, staccato radar pings from "Telemetry". Suddenly, a massive, booming 1980s hard rock drum fill kicks in, followed by a driving, urgent bassline. The energy is desperate and fast.)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 
 [Verse 1]
-*(Aggressive, emotional male rock vocals)*
+[Atmospheric Analog Synth Swell Across Darkened Stadium]
 I was suffocating slowly in the broken shell
 Drowning in the static of a burning hell
 But the console flickered with a sudden bright green
@@ -2712,7 +2711,7 @@ I received the telemetry, I'm reading the line
 Get here to the debris field, we're running out of time!
 
 [Guitar Solo]
-*(An explosive, high-energy 1980s arena rock guitar solo. It sounds triumphant, shedding the brooding darkness of the previous tracks as the cavalry officially arrives to pull him from the wreckage.)*
+[Soaring Emotional 1980s Stadium Electric Guitar Solo]
 
 [Bridge]
 You didn't leave me in the dark.
@@ -2732,14 +2731,14 @@ Get here to the debris field, we're running out of time!
 You read the line.
 You made the time.
 The cavalry is here.
-*(The driving drum beat ends with a massive, final cymbal crash. The heavy guitar chords ring out victoriously, slowly fading into a stable, pulsing electronic hum)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 ```
 
 #### Build #34 • `3-10-star-city-orbital-ward` — *Star City: Orbital Ward (Live at the Crucible)*
 * **Act / Suite:** Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) • **Target Runtime:** `~5:59`
 * **Upload Source WAV:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/star-city-orbital-ward.wav`
 * **Save Downloaded WAV As:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/3-10-star-city-orbital-ward.wav`
-* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Leave Unselected (Male & Female Emotional Duet)**
+* **Sliders:** Audio Influence **`75%`** • Style Influence **`90%`** • Weirdness **`0%`** • Vocal Gender: **Male (Calm Planetarium Narrator Into Ryan O'Connell Lead Vocal)**
 
 **Styles to Include:**
 ```text
@@ -2754,7 +2753,7 @@ studio flat mix, dry vocals, thrash metal, hip hop, rap, country, edm, lo-fi
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
 [Spoken Intro]
-*(Spoken clearly, calmly, and methodically by the Planetarium Narrator over a slow, echoing heartbeat monitor and Ryan's brooding clean electric guitar.)*
+[Calm Methodical Planetarium Narrator Over Heartbeat Monitor & Clean Guitar]
 Welcome back to the Engine Room Records Planetarium.
 Following the fragmentation event, the central engine has been salvaged and transported to the Star City: Orbital Ward.
 Diagnostics indicate a complete and permanent severing of the T-10 power conduit.
@@ -2762,7 +2761,7 @@ Automated systems below the damage threshold have officially failed.
 Strict manual maintenance protocols must now be initiated to ensure system survival.
 
 [Intro]
-*(The narrator cuts out. The clean guitar is joined by a heavy, slow, stomping 1980s drum beat and a deep, pulsing bassline.)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 
 [Verse 1]
 Strapped down to the diagnostic bed
@@ -2811,7 +2810,7 @@ A heavy metal mountain that I still have to climb!
 In the Orbital Ward!
 
 [Guitar Solo]
-*(Ryan unleashes a soaring, emotional electric guitar solo full of bent notes and sustained amplifier feedback.)*
+[Soaring Emotional 1980s Stadium Electric Guitar Solo]
 
 [Bridge]
 The connection is broken.
@@ -2832,7 +2831,7 @@ In the Orbital Ward!
 Shift the weight.
 Watch the clock.
 Star City dock.
-*(The heavy guitar fades into the slow rhythmic beeping of the monitor before exploding into the triumphant finale of Act IV, "Twin Moons: Touchdown".)*
+[Sustained Stadium Chord & Atmospheric Planetarium Fade]
 ```
 
 #### Build #35 • `3-11-atmosphere` — *Atmosphere (Live at the Crucible)*
@@ -2937,9 +2936,10 @@ studio flat mix, dry vocals, hip hop, rap, country, edm, lo-fi
 **Lyrics & Stage Banter (Copy-Paste into Suno):**
 ```text
 [Intro]
-*(A massive, thundering 1980s hard-rock drum fill explodes out of the gate. Instantly, Ryan's heavy, distorted electric guitar locks into a triumphant riff, mirrored note-for-note by Cassidy's sweeping analog synthesizer.)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 
-[Verse 1: Ryan]
+[Verse 1]
+[male]
 The heat shield cracked but the metal held the line
 I'm breaking through the clouds, I'm reading every sign
 The atmospheric fire is fading in the rear
@@ -2947,7 +2947,8 @@ I'm dropping down the landing gear!
 I spent a stalemate year floating in the dark
 But I brought the heavy engine back to light the spark!
 
-[Verse 2: Cassidy]
+[Verse 2]
+[female]
 I tracked the telemetry across the velvet black
 I held the heavy tether just to pull you back
 The gravity is equal, the orbital is done
@@ -2955,13 +2956,15 @@ We're landing in the light of the setting sun
 The silent ocean fades, the violent friction ends
 We're touching down exactly where the atmosphere bends!
 
-[Pre-Chorus: Ryan & Cassidy]
+[Pre-Chorus]
+[Male and Female Duet]
 The altitude is dropping, the horizon is wide
 We're crossing the terminator side by side!
 The pressure is returning, the compass is true
 The center of the universe is coming into view!
 
-[Chorus: Ryan & Cassidy]
+[Chorus]
+[Male and Female Duet]
 Twin Moons! Touching down on the solid ground!
 Twin Moons! Listen to the heavy sound!
 The metal and the stardust shining in the light
@@ -2971,15 +2974,19 @@ We finally found the gravity, we're ready to move!
 Touchdown!
 
 [Guitar and Synthesizer Solo]
-*(Ryan and Cassidy trade solos across the stage—Ryan unleashing a blistering, bluesy hard-rock guitar lead and Cassidy answering immediately with a soaring, ethereal synthesizer run before intertwining in twin harmony.)*
+[Sustained Stadium Chord & Atmospheric Planetarium Fade]
 
 [Bridge]
-(Ryan) I thought I lost the wheels in the middle of the crash.
-(Cassidy) But we built a sanctuary right out of the ash!
-(Both) No more floating in the freezing unknown!
+[male]
+I thought I lost the wheels in the middle of the crash.
+[female]
+But we built a sanctuary right out of the ash!
+[Male and Female Duet]
+No more floating in the freezing unknown!
 The orbit is over, we are finally home!
 
-[Chorus: Ryan & Cassidy]
+[Chorus]
+[Male and Female Duet]
 Twin Moons! Touching down on the solid ground!
 Twin Moons! Listen to the heavy sound!
 The metal and the stardust shining in the light
@@ -2989,9 +2996,10 @@ We finally found the gravity, we're ready to move!
 Touchdown!
 
 [Outro]
-*(The heavy music crescendos into a massive, sustained final chord. The guitars and drums slowly fade away, leaving only a warm, pulsing synthesizer drone.)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 
-[Spoken Word Outro: Planetarium Narrator]
+[Spoken Word Outro]
+[male]
 Atmospheric entry complete. Gravity is stable.
 On behalf of the crew, we would like to thank you for visiting the Engine Room Records Planetarium.
 The simulation is now concluded.

@@ -47,7 +47,7 @@ The sweeping vocal finale of **The Apoapsis Suite** from Disc 2 of 1997's *Hard 
 
 ```text
 [Intro: The Gray]
-*(The track opens seamlessly out of the fading echoes of "Second Apoapsis". A slow, pulsing bassline anchors a massive, shimmering synth pad across the darkened stadium before Cassidy's ethereal vocals drift in.)*
+[Sustained Stadium Chord & Atmospheric Planetarium Fade]
 
 [Verse 1]
 We left the atmosphere, the world was gray
@@ -70,7 +70,7 @@ This is the electric color!
 The universe waking up for you...
 
 [Instrumental Spacewalk]
-*(A sweeping instrumental section. Evan's bassline locks into a slow, hypnotic groove while Cassidy layers intricate, sparkling synthesizer arpeggios that mimic stars passing by the observation deck window.)*
+[Hypnotic Fretless Bass Groove & Sparkling Analog Synth Arpeggios]
 
 [Verse 2]
 They wanted a painted sky, a plastic sun
@@ -95,11 +95,11 @@ This is the electric color!
 The universe waking up for you...
 
 [The Solo]
-*(Ryan delivers a massive, soaring, and highly emotional electric guitar solo—vast and echoing, filling the open-air bowl of The Crucible under the Blacksburg stars.)*
+[Soaring Emotional 1980s Stadium Electric Guitar Solo]
 
 [Outro]
 The true spectrum.
 Ultraviolet and blue.
 We finally found the color.
-*(The song slowly dissolves into an atmospheric synth fade-out, trailing off like stardust into "Moon 1: Tidal Lock".)*
+[Sustained Stadium Chord & Atmospheric Planetarium Fade]
 ```

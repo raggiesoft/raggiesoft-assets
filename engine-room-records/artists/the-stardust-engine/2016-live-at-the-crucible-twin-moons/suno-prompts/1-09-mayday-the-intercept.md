@@ -17,7 +17,7 @@
 * **Audio Influence:** **`75%`**
 * **Style Influence:** **`90%`**
 * **Weirdness:** **`0%`**
-* **Vocal Gender UI Setting:** `Leave Unselected (Male & Female Urgent Call-and-Response Duet)`
+* **Vocal Gender UI Setting:** `Male (Ryan O'Connell Urgent Lead Vocal with Backing Harmonies)`
 
 ---
 
@@ -47,10 +47,10 @@ Transitioning directly from *Moon 1* into the heavy, high-friction arena rock of
 
 ```text
 [Intro]
-*(A heavy, distorted electric guitar mimics the fast, staccato radar pings from "Telemetry". Suddenly, a massive, booming 1980s hard rock drum fill kicks in, followed by a driving, urgent bassline. The energy is desperate and fast.)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 
 [Verse 1]
-*(Aggressive, emotional male rock vocals)*
+[Atmospheric Analog Synth Swell Across Darkened Stadium]
 I was suffocating slowly in the broken shell
 Drowning in the static of a burning hell
 But the console flickered with a sudden bright green
@@ -97,7 +97,7 @@ I received the telemetry, I'm reading the line
 Get here to the debris field, we're running out of time!
 
 [Guitar Solo]
-*(An explosive, high-energy 1980s arena rock guitar solo. It sounds triumphant, shedding the brooding darkness of the previous tracks as the cavalry officially arrives to pull him from the wreckage.)*
+[Soaring Emotional 1980s Stadium Electric Guitar Solo]
 
 [Bridge]
 You didn't leave me in the dark.
@@ -117,5 +117,5 @@ Get here to the debris field, we're running out of time!
 You read the line.
 You made the time.
 The cavalry is here.
-*(The driving drum beat ends with a massive, final cymbal crash. The heavy guitar chords ring out victoriously, slowly fading into a stable, pulsing electronic hum)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 ```

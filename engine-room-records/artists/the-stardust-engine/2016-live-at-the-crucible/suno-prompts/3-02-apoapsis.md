@@ -47,9 +47,9 @@ Having achieved escape velocity (`11.2 km/s`) to break free of Earth's gravity o
 
 ```text
 [Instrumental]
-*(The track opens with a sprawling, ethereal ambient intro across the darkened stadium. Shimmering, pristine analog synthesizers wash over the 65,000-seat bowl.)*
-
-*(Evan introduces a slow, highly melodic bassline that anchors the floating atmosphere, joined by spacious, echoing percussion from Tyler Wright and Darius "Doc" Holloway.)*
-
-*(Ryan utilizes a volume pedal on his electric guitar, creating swelling, atmospheric waves of sound that mimic the slow, majestic rotation of a planet viewed from high orbit.)*
+[Live Darkened Stadium Ambience]
+[Zero-Gravity Shimmering Analog Polyphonic Synthesizer Pads]
+[Slow Melodic Fretless Electric Bass & Spacious Echoing Stadium Percussion]
+[Volume-Pedal Chorus Electric Guitar Swells Under Open Night Stars]
+[Lush Atmospheric Analog Synthesizer Fade-Out]
 ```

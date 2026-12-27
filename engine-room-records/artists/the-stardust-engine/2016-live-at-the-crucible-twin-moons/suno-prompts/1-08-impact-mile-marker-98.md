@@ -13,7 +13,7 @@
 
 * **Generation Mode:** **Cover** of Studio Master
 * **Source Studio Master WAV to Upload:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/impact-mile-marker-98.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/impact.wav`
 * **Audio Influence:** **`75%`**
 * **Style Influence:** **`90%`**
 * **Weirdness:** **`0%`**
@@ -47,7 +47,7 @@ The visceral title cut of Ryan's 2003 concept album *Mile Marker 98* (*Moon 2*).
 
 ```text
 [Intro]
-*(A driving, heavy 1980s electric guitar riff cuts through the stadium darkness, backed by a pounding, relentless hard-rock drumbeat.)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 
 [Verse 1]
 I was holding the controls, trying to beat the storm
@@ -98,7 +98,7 @@ We're barely alive, but we survived the night!
 Yeah, we're barely alive!
 
 [Guitar Solo]
-*(The rhythm section drops into a heavy, stomping groove as Ryan unleashes a blistering, emotional 1980s electric guitar solo capturing the adrenaline and catastrophic loss of control.)*
+[Soaring Emotional 1980s Stadium Electric Guitar Solo]
 
 [Bridge]
 The engine is running, but the connection is dead.
@@ -120,5 +120,5 @@ Yeah, we're barely alive!
 We're barely alive.
 The T-10 circuit is blown.
 Mile Marker 98.
-*(The heavy guitar riff chugs to a grinding halt as emergency warning klaxons echo across the stadium straight into "Mayday: The Intercept".)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 ```

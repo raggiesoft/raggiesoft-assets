@@ -47,7 +47,7 @@ Exploding directly out of the fading starfield of Cassidy's *"Moon 1: Tidal Lock
 
 ```text
 [Intro]
-*(An aggressive, pounding 1980s drum fill shatters the ambient space. Ryan's heavy, distorted electric guitar riff locks in with Evan's driving synth-bass.)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 
 [Verse 1]
 I see the warning on the console screen
@@ -96,7 +96,7 @@ A total system failure, a lethal dose
 Yeah, we crossed the Roche Limit!
 
 [Guitar Solo]
-*(Ryan unleashes a blisteringly fast, aggressive electric guitar solo at center-left stage while explosive drums and heavy synth pads pulse underneath, simulating a vessel vibrating itself to pieces under extreme gravitational stress.)*
+[Soaring Emotional 1980s Stadium Electric Guitar Solo]
 
 [Chorus]
 We crossed the Roche Limit!
@@ -110,5 +110,5 @@ Yeah, we crossed the Roche Limit!
 [Outro]
 Tearing me apart.
 System failure.
-*(A final, heavy guitar chord rings out into a wall of amplifier feedback that launches straight into "Impact [Mile Marker 98]".)*
+[Sustained Stadium Chord & Atmospheric Planetarium Fade]
 ```

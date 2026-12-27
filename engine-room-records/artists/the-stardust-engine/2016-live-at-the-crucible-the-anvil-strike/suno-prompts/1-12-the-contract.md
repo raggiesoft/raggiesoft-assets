@@ -13,7 +13,7 @@
 
 * **Generation Mode:** **Cover** of Studio Master
 * **Source Studio Master WAV to Upload:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/studio/the-contract.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/outtakes/the-contract.wav`
 * **Audio Influence:** **`75%`**
 * **Style Influence:** **`90%`**
 * **Weirdness:** **`0%`**

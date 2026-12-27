@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `60` (`7` WAV Masters Ready / `53` In Studio)
+* **Total Tracks:** `60` (`12` WAV Masters Ready / `48` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -319,40 +319,40 @@
 * **Name:** Apoapsis
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Apoapsis (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 5:21 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600093
+* **Duration:** 5:40 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-02-apoapsis.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-02-apoapsis.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/3-02-apoapsis.txt`
 
 31. [Disc 3 • Track 3] Second Apoapsis
 * **Name:** Second Apoapsis
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Second Apoapsis (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 3:41 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600094
+* **Duration:** 5:05 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-03-second-apoapsis.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-03-second-apoapsis.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/3-03-second-apoapsis.txt`
 
 32. [Disc 3 • Track 4] The Spectrum (True Color)
 * **Name:** The Spectrum (True Color)
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `The Spectrum (True Color) (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 7:54 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600095
+* **Duration:** 6:46 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-04-the-spectrum-true-color.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-04-the-spectrum-true-color.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/3-04-the-spectrum-true-color.txt`
 
 33. [Disc 3 • Track 5] Plastic Sky
 * **Name:** Plastic Sky
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Plastic Sky (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 4:47 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600096
+* **Duration:** 5:40 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-05-plastic-sky.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-05-plastic-sky.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/3-05-plastic-sky.txt`
 
 34. [Disc 3 • Track 6] Moon 1: Tidal Lock
@@ -369,10 +369,10 @@
 * **Name:** Moon 2: Roche Limit
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Moon 2: Roche Limit (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 4:15 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600097
+* **Duration:** 5:11 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-07-moon-2-roche-limit.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-07-moon-2-roche-limit.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/3-07-moon-2-roche-limit.txt`
 
 36. [Disc 3 • Track 8] Impact (Mile Marker 98)

@@ -2790,25 +2790,25 @@
 * Name: Apoapsis
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Apoapsis (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600093
 
 3. Second Apoapsis
 * Name: Second Apoapsis
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Second Apoapsis (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600094
 
 4. The Spectrum (True Color)
 * Name: The Spectrum (True Color)
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: The Spectrum (True Color) (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600095
 
 5. Plastic Sky
 * Name: Plastic Sky
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Plastic Sky (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600096
 
 6. Moon 1: Tidal Lock
 * Name: Moon 1: Tidal Lock
@@ -2820,7 +2820,7 @@
 * Name: Moon 2: Roche Limit
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Moon 2: Roche Limit (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600097
 
 8. Impact (Mile Marker 98)
 * Name: Impact (Mile Marker 98)
@@ -3034,25 +3034,25 @@
 * Name: Apoapsis
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Apoapsis (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600093
 
 31 (D3-T3). Second Apoapsis
 * Name: Second Apoapsis
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Second Apoapsis (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600094
 
 32 (D3-T4). The Spectrum (True Color)
 * Name: The Spectrum (True Color)
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: The Spectrum (True Color) (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600095
 
 33 (D3-T5). Plastic Sky
 * Name: Plastic Sky
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Plastic Sky (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600096
 
 34 (D3-T6). Moon 1: Tidal Lock
 * Name: Moon 1: Tidal Lock
@@ -3064,7 +3064,7 @@
 * Name: Moon 2: Roche Limit
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Moon 2: Roche Limit (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600097
 
 36 (D3-T8). Impact (Mile Marker 98)
 * Name: Impact (Mile Marker 98)

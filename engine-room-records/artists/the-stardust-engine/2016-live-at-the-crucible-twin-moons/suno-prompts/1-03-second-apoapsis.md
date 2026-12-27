@@ -47,9 +47,8 @@ The second movement of **The Apoapsis Suite** from Disc 2 of 1997's *Hard Reset*
 
 ```text
 [Instrumental]
-*(Bleeding directly out of "Apoapsis", the spacious stadium percussion slowly begins to drive a more cinematic, deliberate rhythm.)*
-
-*(Cassidy's synthesizers grow brighter and more complex, weaving intricate arpeggios around Evan's melodic bassline.)*
-
-*(Ryan's volume-pedal guitar swells transform into a massive, echoing, cinematic build across the stadium PA, reaching a towering crescendo before suddenly dropping away into a quiet, ethereal outro that sets the stage for the vocals of "The Spectrum [True Color]".)*
+[Spacious Gated Stadium Percussion & Pulsing Fretless Bass]
+[Bright Crystalline Analog Synthesizer Bell Arpeggios]
+[Towering Cinematic Volume-Pedal Electric Guitar Crescendo]
+[Quiet Ethereal Starlight Synthesizer Fade-Out]
 ```

@@ -17,7 +17,7 @@
 * **Audio Influence:** **`75%`**
 * **Style Influence:** **`90%`**
 * **Weirdness:** **`0%`**
-* **Vocal Gender UI Setting:** `Leave Unselected (Male & Female Emotional Duet)`
+* **Vocal Gender UI Setting:** `Male (Calm Planetarium Narrator Into Ryan O'Connell Lead Vocal)`
 
 ---
 
@@ -47,7 +47,7 @@ Following the rescue of *"Mayday: The Intercept"*, **"Star City: Orbital Ward"**
 
 ```text
 [Spoken Intro]
-*(Spoken clearly, calmly, and methodically by the Planetarium Narrator over a slow, echoing heartbeat monitor and Ryan's brooding clean electric guitar.)*
+[Calm Methodical Planetarium Narrator Over Heartbeat Monitor & Clean Guitar]
 Welcome back to the Engine Room Records Planetarium.
 Following the fragmentation event, the central engine has been salvaged and transported to the Star City: Orbital Ward.
 Diagnostics indicate a complete and permanent severing of the T-10 power conduit.
@@ -55,7 +55,7 @@ Automated systems below the damage threshold have officially failed.
 Strict manual maintenance protocols must now be initiated to ensure system survival.
 
 [Intro]
-*(The narrator cuts out. The clean guitar is joined by a heavy, slow, stomping 1980s drum beat and a deep, pulsing bassline.)*
+[Heavy Driving 1980s Arena Rock Guitar Riff & Thunderous Stadium Drums]
 
 [Verse 1]
 Strapped down to the diagnostic bed
@@ -104,7 +104,7 @@ A heavy metal mountain that I still have to climb!
 In the Orbital Ward!
 
 [Guitar Solo]
-*(Ryan unleashes a soaring, emotional electric guitar solo full of bent notes and sustained amplifier feedback.)*
+[Soaring Emotional 1980s Stadium Electric Guitar Solo]
 
 [Bridge]
 The connection is broken.
@@ -125,5 +125,5 @@ In the Orbital Ward!
 Shift the weight.
 Watch the clock.
 Star City dock.
-*(The heavy guitar fades into the slow rhythmic beeping of the monitor before exploding into the triumphant finale of Act IV, "Twin Moons: Touchdown".)*
+[Sustained Stadium Chord & Atmospheric Planetarium Fade]
 ```
