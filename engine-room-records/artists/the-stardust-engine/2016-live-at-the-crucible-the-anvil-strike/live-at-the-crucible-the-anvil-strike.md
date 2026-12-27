@@ -1014,7 +1014,7 @@ The architect behind the sound!
 ***
 
 **LORE NOTE:**
-Closing Disc 1 and completing the three-song tribute to Holly O'Connell, Cassidy unleashes 2015's *Reignition* favorite celebrating Holly passing the Delaware Bar in August 2015 and executing "The Delaware Migration" (*"Like an iceberg—nine-tenths underneath the sea!"*). In the `4:12–4:46` coda—right under Cassidy's spoken *"Submerged and untouchable... Thank you, Holly"*—identical twins **Evan** and **Tyler Wright** lock into the exact **one-instrument rhythmic unison** (transient-locked sixteenth-note kick-and-bass ostinato culminating in synchronized stop-time unison punches) that they first discovered during the 2015 studio sessions for this very song, directly foreshadowing their expanded hometown showcase on Disc 2's *"Twin Frequency: The Rhythm Section"*!
+Closing Disc 1 and completing the three-song tribute to Holly O'Connell, Cassidy unleashes a five-and-a-half-minute stadium rendition of 2015's *Reignition* favorite celebrating Holly passing the Delaware Bar in August 2015 and executing "The Delaware Migration" (*"Come on, everybody sing it! ... Like an iceberg—nine-tenths underneath the sea!"*). In the `5:01–5:24` coda—right after Cassidy shouts *"Submerged and untouchable! ... Thank you, Holly!"*—identical twins **Evan** and **Tyler Wright** lock into the exact **one-instrument rhythmic unison** (transient-locked sixteenth-note kick-and-bass ostinato culminating in synchronized stop-time unison stadium punches) that they first discovered during the 2015 studio sessions for this very song, directly foreshadowing their expanded hometown showcase on Disc 2's *"Twin Frequency: The Rhythm Section"*!
 
 **LYRICS:**
 

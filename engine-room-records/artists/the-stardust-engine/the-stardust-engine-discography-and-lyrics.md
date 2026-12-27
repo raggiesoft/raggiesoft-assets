@@ -1,6 +1,6 @@
 
 # The Stardust Engine - Master Discography & Lore
-Compiled on: 12-26-2026 08:56:12 PM
+Compiled on: 12-26-2026 11:47:48 PM
 
 # Electric Color (1987)
 * **Narrative Era:** 1987
@@ -25636,7 +25636,7 @@ IT'S THUNDER IN THE RAIN! YEAH!
 
 ## Before the Distance (Live at the Crucible)
 ### Lore
-**PART III OF V (*THE STORY OF JOHN & ERIN* — EMOTIONAL CENTERPIECE).** Cassidy steps to the center microphone for the sweeping 1980s stadium power anthem from 2004's *Progress Street* (*"When the steel doors close and the platform clears..."*). On the 120-foot screen behind the band, young Erin drives her power wheelchair through the November rain along **Commonwealth Mall** under **The Keystone Bridge** to block the front wheelchair ramp of a departing bus—refusing to let her brother's abuser isolate him for the weekend (the exact song and story that later hits Jessica like a thunderbolt aboard her commuter train from Kent Station to Seattle King Street Station in November 2006).
+**PART III OF V (*THE STORY OF JOHN & ERIN* — EMOTIONAL CENTERPIECE).** Opening with a fierce spoken dedication two blocks south of the very street where the story unfolds (*"Out on Commonwealth Mall beneath Keystone Bridge, in the pouring November rain—when your twin brother can't see the trap closing around him, you roll your chair straight onto the bus ramp before the steel doors close!"*), Cassidy steps to the center microphone for a soaring, nearly six-minute live performance of the 1980s stadium power ballad from 2004's *Progress Street* (*"When the steel doors close and the platform clears..."*). On the 120-foot screen behind the band, young Erin drives her power wheelchair through the November rain along **Commonwealth Mall** under **The Keystone Bridge** to block the front wheelchair ramp of a departing bus—refusing to let her brother's abuser isolate him for the weekend (the exact song and story that later hits Jessica like a thunderbolt aboard her commuter train from Kent Station to Seattle King Street Station in November 2006).
 
 ### Lyrics
 
@@ -29171,7 +29171,7 @@ The architect behind the sound!
 
 ## The Iceberg: Submerged (Live at the Crucible)
 ### Lore
-Closing Disc 1 and completing the three-song tribute to Holly O'Connell, Cassidy unleashes 2015's *Reignition* favorite celebrating Holly passing the Delaware Bar in August 2015 and executing "The Delaware Migration" (*"Like an iceberg—nine-tenths underneath the sea!"*). In the `4:12–4:46` coda—right under Cassidy's spoken *"Submerged and untouchable... Thank you, Holly"*—identical twins **Evan** and **Tyler Wright** lock into the exact **one-instrument rhythmic unison** (transient-locked sixteenth-note kick-and-bass ostinato culminating in synchronized stop-time unison punches) that they first discovered during the 2015 studio sessions for this very song, directly foreshadowing their expanded hometown showcase on Disc 2's *"Twin Frequency: The Rhythm Section"*!
+Closing Disc 1 and completing the three-song tribute to Holly O'Connell, Cassidy unleashes a five-and-a-half-minute stadium rendition of 2015's *Reignition* favorite celebrating Holly passing the Delaware Bar in August 2015 and executing "The Delaware Migration" (*"Come on, everybody sing it! ... Like an iceberg—nine-tenths underneath the sea!"*). In the `5:01–5:24` coda—right after Cassidy shouts *"Submerged and untouchable! ... Thank you, Holly!"*—identical twins **Evan** and **Tyler Wright** lock into the exact **one-instrument rhythmic unison** (transient-locked sixteenth-note kick-and-bass ostinato culminating in synchronized stop-time unison stadium punches) that they first discovered during the 2015 studio sessions for this very song, directly foreshadowing their expanded hometown showcase on Disc 2's *"Twin Frequency: The Rhythm Section"*!
 
 ### Lyrics
 
@@ -31072,7 +31072,7 @@ The architect behind the sound!
 
 ## The Iceberg: Submerged (Live at the Crucible)
 ### Lore
-Closing Disc 1 and completing the three-song tribute to Holly O'Connell, Cassidy unleashes 2015's *Reignition* favorite celebrating Holly passing the Delaware Bar in August 2015 and executing "The Delaware Migration" (*"Like an iceberg—nine-tenths underneath the sea!"*). In the `4:12–4:46` coda—right under Cassidy's spoken *"Submerged and untouchable... Thank you, Holly"*—identical twins **Evan** and **Tyler Wright** lock into the exact **one-instrument rhythmic unison** (transient-locked sixteenth-note kick-and-bass ostinato culminating in synchronized stop-time unison punches) that they first discovered during the 2015 studio sessions for this very song, directly foreshadowing their expanded hometown showcase on Disc 2's *"Twin Frequency: The Rhythm Section"*!
+Closing Disc 1 and completing the three-song tribute to Holly O'Connell, Cassidy unleashes a five-and-a-half-minute stadium rendition of 2015's *Reignition* favorite celebrating Holly passing the Delaware Bar in August 2015 and executing "The Delaware Migration" (*"Come on, everybody sing it! ... Like an iceberg—nine-tenths underneath the sea!"*). In the `5:01–5:24` coda—right after Cassidy shouts *"Submerged and untouchable! ... Thank you, Holly!"*—identical twins **Evan** and **Tyler Wright** lock into the exact **one-instrument rhythmic unison** (transient-locked sixteenth-note kick-and-bass ostinato culminating in synchronized stop-time unison stadium punches) that they first discovered during the 2015 studio sessions for this very song, directly foreshadowing their expanded hometown showcase on Disc 2's *"Twin Frequency: The Rhythm Section"*!
 
 ### Lyrics
 
@@ -31346,7 +31346,7 @@ IT'S THUNDER IN THE RAIN! YEAH!
 
 ## Before the Distance (Live at the Crucible)
 ### Lore
-**PART III OF V (*THE STORY OF JOHN & ERIN* — EMOTIONAL CENTERPIECE).** Cassidy steps to the center microphone for the sweeping 1980s stadium power anthem from 2004's *Progress Street* (*"When the steel doors close and the platform clears..."*). On the 120-foot screen behind the band, young Erin drives her power wheelchair through the November rain along **Commonwealth Mall** under **The Keystone Bridge** to block the front wheelchair ramp of a departing bus—refusing to let her brother's abuser isolate him for the weekend (the exact song and story that later hits Jessica like a thunderbolt aboard her commuter train from Kent Station to Seattle King Street Station in November 2006).
+**PART III OF V (*THE STORY OF JOHN & ERIN* — EMOTIONAL CENTERPIECE).** Opening with a fierce spoken dedication two blocks south of the very street where the story unfolds (*"Out on Commonwealth Mall beneath Keystone Bridge, in the pouring November rain—when your twin brother can't see the trap closing around him, you roll your chair straight onto the bus ramp before the steel doors close!"*), Cassidy steps to the center microphone for a soaring, nearly six-minute live performance of the 1980s stadium power ballad from 2004's *Progress Street* (*"When the steel doors close and the platform clears..."*). On the 120-foot screen behind the band, young Erin drives her power wheelchair through the November rain along **Commonwealth Mall** under **The Keystone Bridge** to block the front wheelchair ramp of a departing bus—refusing to let her brother's abuser isolate him for the weekend (the exact song and story that later hits Jessica like a thunderbolt aboard her commuter train from Kent Station to Seattle King Street Station in November 2006).
 
 ### Lyrics
 

@@ -3,7 +3,7 @@
 - **Artist:** The Stardust Engine
 - **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — 5-Disc Live Album)
 - **Concert Date & Schedule:** Saturday, May 21, 2016 • `16:00` Tailgate • `17:00` Bowl Gates • `18:00–20:05` Half 1 (Discs 1–2) • `20:05–20:40` Sunset Halftime Intermission (`Protocol T-10` & Sensory Reset) • `20:40–23:18` Half 2 (Discs 3–5)
-- **Build Status:** `17` Completed WAVs • `43` Queued in [`00-BUILD-QUEUE.md`](./00-BUILD-QUEUE.md) (`60` Total Tracks)
+- **Build Status:** `19` Completed WAVs • `41` Queued in [`00-BUILD-QUEUE.md`](./00-BUILD-QUEUE.md) (`60` Total Tracks)
 
 | Disc-Track | File Name | Title | Act / Suite | Runtime | Status |
 | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -20,11 +20,11 @@
 | `1-11` | `1-11-break-the-walls` | **Break the Walls** | Act II: Without the Leash & The Architect's Shield | 5:30 | 🎙️ Queued |
 | `1-12` | `1-12-the-contract` | **The Contract** | Act II: Without the Leash & The Architect's Shield | 3:18 | 🎙️ Queued |
 | `1-13` | `1-13-fifth-gear-the-architects-shield` | **Fifth Gear: The Architect's Shield** | Act II: Without the Leash & The Architect's Shield | 4:39 | 🎙️ Queued |
-| `1-14` | `1-14-the-iceberg-submerged` | **The Iceberg: Submerged** | Act II: Without the Leash & The Architect's Shield | 4:46 | 🎙️ Queued |
+| `1-14` | `1-14-the-iceberg-submerged` | **The Iceberg: Submerged** | Act II: Without the Leash & The Architect's Shield | 5:30 | ✅ `QTAHP2600104` |
 | `2-01` | `2-01-chain-reaction` | **Chain Reaction** | Act III: Chain Reaction & The Story of John & Erin | 5:59 | 🎙️ Queued |
 | `2-02` | `2-02-seconds-into-forever` | **Seconds Into Forever** | Act III: Chain Reaction & The Story of John & Erin | 2:32 | 🎙️ Queued |
 | `2-03` | `2-03-thunder-in-the-rain` | **Thunder in the Rain** | Act III: Chain Reaction & The Story of John & Erin | 4:34 | 🎙️ Queued |
-| `2-04` | `2-04-before-the-distance` | **Before the Distance** | Act III: Chain Reaction & The Story of John & Erin | 5:01 | 🎙️ Queued |
+| `2-04` | `2-04-before-the-distance` | **Before the Distance** | Act III: Chain Reaction & The Story of John & Erin | 5:54 | ✅ `QTAHP2600103` |
 | `2-05` | `2-05-sanctuary-in-the-storm` | **Sanctuary in the Storm** | Act III: Chain Reaction & The Story of John & Erin | 5:19 | 🎙️ Queued |
 | `2-06` | `2-06-not-her` | **Not Her** | Act III: Chain Reaction & The Story of John & Erin | 4:24 | 🎙️ Queued |
 | `2-07` | `2-07-hard-reset` | **Hard Reset** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 3:44 | 🎙️ Queued |

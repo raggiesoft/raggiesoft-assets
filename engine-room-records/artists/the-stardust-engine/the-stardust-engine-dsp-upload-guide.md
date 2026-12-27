@@ -2497,7 +2497,7 @@
 * Name: Before the Distance
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Before the Distance (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600103
 
 5. Sanctuary in the Storm
 * Name: Sanctuary in the Storm
@@ -2774,7 +2774,7 @@
 * Name: The Iceberg: Submerged
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: The Iceberg: Submerged (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600104
 
 ---
 ## Live at the Crucible: Twin Moons (2016) — Live Album
@@ -2938,7 +2938,7 @@
 * Name: The Iceberg: Submerged
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: The Iceberg: Submerged (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600104
 
 15 (D2-T1). Chain Reaction
 * Name: Chain Reaction
@@ -2962,7 +2962,7 @@
 * Name: Before the Distance
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Before the Distance (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600103
 
 19 (D2-T5). Sanctuary in the Storm
 * Name: Sanctuary in the Storm

@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible: The Anvil Strike`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `14` (`2` WAV Masters Ready / `12` In Studio)
+* **Total Tracks:** `14` (`3` WAV Masters Ready / `11` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -159,8 +159,8 @@
 * **Name:** The Iceberg: Submerged
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `The Iceberg: Submerged (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 4:46 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600104
+* **Duration:** 5:30 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike/vault/wav/1-14-the-iceberg-submerged.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike/vault/wav/1-14-the-iceberg-submerged.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/1-14-the-iceberg-submerged.txt`

@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible: Commonwealth Mall`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `14` (`0` WAV Masters Ready / `14` In Studio)
+* **Total Tracks:** `14` (`1` WAV Masters Ready / `13` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -59,10 +59,10 @@
 * **Name:** Before the Distance
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Before the Distance (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 5:01 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600103
+* **Duration:** 5:54 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/vault/wav/1-04-before-the-distance.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/vault/wav/1-04-before-the-distance.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/1-04-before-the-distance.txt`
 
 5. Sanctuary in the Storm

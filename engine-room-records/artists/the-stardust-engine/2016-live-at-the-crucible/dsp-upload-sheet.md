@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `60` (`17` WAV Masters Ready / `43` In Studio)
+* **Total Tracks:** `60` (`19` WAV Masters Ready / `41` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -159,10 +159,10 @@
 * **Name:** The Iceberg: Submerged
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `The Iceberg: Submerged (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 4:46 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600104
+* **Duration:** 5:30 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/1-14-the-iceberg-submerged.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/1-14-the-iceberg-submerged.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/1-14-the-iceberg-submerged.txt`
 
 15. [Disc 2 • Track 1] Chain Reaction
@@ -199,10 +199,10 @@
 * **Name:** Before the Distance
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Before the Distance (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 5:01 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600103
+* **Duration:** 5:54 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/2-04-before-the-distance.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/2-04-before-the-distance.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/2-04-before-the-distance.txt`
 
 19. [Disc 2 • Track 5] Sanctuary in the Storm

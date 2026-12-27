@@ -1,6 +1,6 @@
 
 # Mana Canvas - Master Discography & Lore
-Compiled on: 12-26-2026 08:56:18 PM
+Compiled on: 12-26-2026 11:47:53 PM
 
 # Runebreaker (1992)
 * **Narrative Era:** 1992

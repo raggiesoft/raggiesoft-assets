@@ -9,7 +9,7 @@
 | `1-01` | `1-01-chain-reaction` | **Chain Reaction** | Act III: Chain Reaction & The Story of John & Erin | 5:59 | 🎙️ Queued |
 | `1-02` | `1-02-seconds-into-forever` | **Seconds Into Forever** | Act III: Chain Reaction & The Story of John & Erin | 2:32 | 🎙️ Queued |
 | `1-03` | `1-03-thunder-in-the-rain` | **Thunder in the Rain** | Act III: Chain Reaction & The Story of John & Erin | 4:34 | 🎙️ Queued |
-| `1-04` | `1-04-before-the-distance` | **Before the Distance** | Act III: Chain Reaction & The Story of John & Erin | 5:01 | 🎙️ Queued |
+| `1-04` | `1-04-before-the-distance` | **Before the Distance** | Act III: Chain Reaction & The Story of John & Erin | 5:54 | ✅ `QTAHP2600103` |
 | `1-05` | `1-05-sanctuary-in-the-storm` | **Sanctuary in the Storm** | Act III: Chain Reaction & The Story of John & Erin | 5:19 | 🎙️ Queued |
 | `1-06` | `1-06-not-her` | **Not Her** | Act III: Chain Reaction & The Story of John & Erin | 4:24 | 🎙️ Queued |
 | `1-07` | `1-07-hard-reset` | **Hard Reset** | Act IV: The Fortress, Twin Frequency & Forger Nation's Vow | 3:44 | 🎙️ Queued |
