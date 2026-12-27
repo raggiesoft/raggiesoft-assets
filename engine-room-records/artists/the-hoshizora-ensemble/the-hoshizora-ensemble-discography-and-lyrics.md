@@ -1,6 +1,6 @@
 
 # The Hoshizora Ensemble - Master Discography & Lore
-Compiled on: 12-26-2026 08:15:22 PM
+Compiled on: 12-26-2026 08:35:51 PM
 
 # Hoshizora no Uta: Voyages on the Seto Inland Sea (1978)
 * **Narrative Era:** 1978
@@ -72,8 +72,4 @@ Ah, starry sky, travel across the night
 Goodnight, traveler
 See you tomorrow
 
-
----
-### Production Disclaimer
-All lyrics and lore are human-authored. Audio composition, instrumentation, and vocals were generated via AI platforms.
 

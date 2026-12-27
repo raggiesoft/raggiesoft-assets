@@ -13,8 +13,8 @@
 | `1-05` | `1-05-plastic-sky` | **Plastic Sky** | Act V: Cosmic Tidal Lock (Moon 1) | 5:40 | ✅ `QTAHP2600096` |
 | `1-06` | `1-06-moon-1-tidal-lock` | **Moon 1: Tidal Lock** | Act V: Cosmic Tidal Lock (Moon 1) | 5:34 | ✅ `QTAHP2600058` |
 | `1-07` | `1-07-moon-2-roche-limit` | **Moon 2: Roche Limit** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:11 | ✅ `QTAHP2600097` |
-| `1-08` | `1-08-impact-mile-marker-98` | **Impact (Mile Marker 98)** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 4:49 | 🎙️ Queued |
-| `1-09` | `1-09-mayday-the-intercept` | **Mayday: The Intercept** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:03 | 🎙️ Queued |
-| `1-10` | `1-10-star-city-orbital-ward` | **Star City: Orbital Ward** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:59 | 🎙️ Queued |
+| `1-08` | `1-08-impact-mile-marker-98` | **Impact (Mile Marker 98)** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 6:25 | ✅ `QTAHP2600098` |
+| `1-09` | `1-09-mayday-the-intercept` | **Mayday: The Intercept** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 6:35 | ✅ `QTAHP2600099` |
+| `1-10` | `1-10-star-city-orbital-ward` | **Star City: Orbital Ward** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 7:21 | ✅ `QTAHP2600100` |
 | `1-11` | `1-11-atmosphere` | **Atmosphere** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 4:22 | 🎙️ Queued |
-| `1-12` | `1-12-twin-moons-touchdown` | **Twin Moons: Touchdown** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 5:25 | 🎙️ Queued |
+| `1-12` | `1-12-twin-moons-touchdown` | **Twin Moons: Touchdown** | Act VI: Roche Limit, Re-Entry & Touchdown (Moon 2) | 6:10 | 🎙️ Queued |

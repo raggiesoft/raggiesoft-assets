@@ -47,7 +47,7 @@ Performed in its full `4:37` *Without the Leash* (*Restored Guitar Mix*) glory a
 
 ```text
 [Intro]
-*(Shimmering nocturnal analog synthesizer arpeggios entwine with Ryan's haunting stereo-delay electric guitar lead)*
+[Shimmering nocturnal analog synthesizer arpeggios entwine with Ryan's haunting stereo-delay electric guitar lead]
 
 [Verse 1]
 The city lights are cold tonight
@@ -78,7 +78,7 @@ Afraid to stop, afraid to fall
 Just shadows on the wall
 
 [Guitar Solo & Bridge]
-*(Dramatic 36-second overdriven 1989 electric guitar solo weaves directly through Cassidy's dark analog synthesizers)*
+[Dramatic 36-second overdriven 1989 electric guitar solo weaves directly through Cassidy's dark analog synthesizers]
 Is this real? I'll never know
 Just follow where the music goes
 Just keep on dancing...
@@ -94,5 +94,5 @@ Just shadows on the wall
 [Outro]
 Shadows on the wall...
 Shadow dancing...
-*(Echoing nocturnal electric guitar melody and shimmering analog arpeggiator fade into the night)*
+[Echoing nocturnal electric guitar melody and shimmering analog arpeggiator fade into the night]
 ```

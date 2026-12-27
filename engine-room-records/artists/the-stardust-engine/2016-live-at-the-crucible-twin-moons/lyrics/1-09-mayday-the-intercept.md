@@ -1,5 +1,5 @@
 **LORE NOTE:**
-Directly answering the wreckage of *"Impact (Mile Marker 98)"*, Ryan and Cassidy unleash the high-friction arena-rock rescue anthem of 2003's *Mile Marker 98*—singing how Cassidy, Holly, Evan, and Tyler tracked his telemetry across the debris field after the December 10, 1990 Interstate 81 Mile Marker 98 crash and pulled the Engine from the atmospheric fire.
+Directly answering the wreckage of *"Impact (Mile Marker 98)"*, Ryan and Cassidy unleash an extended six-and-a-half-minute stadium rendition of the high-friction arena-rock rescue anthem from 2003's *Mile Marker 98*—trading urgent full-throttle verses and choruses across a roaring ninety-second emergency-frequency overture to recount how Cassidy, Holly, Evan, and Tyler tracked his telemetry across the debris field after the December 10, 1990 Interstate 81 Mile Marker 98 crash and pulled the Engine from the atmospheric fire (*"The cavalry is here."*).
 
 **LYRICS:**
 

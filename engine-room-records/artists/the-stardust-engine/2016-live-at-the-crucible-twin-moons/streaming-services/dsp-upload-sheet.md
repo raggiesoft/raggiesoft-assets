@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible: Twin Moons`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `12` (`9` WAV Masters Ready / `3` In Studio)
+* **Total Tracks:** `12` (`11` WAV Masters Ready / `1` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -119,10 +119,10 @@
 * **Name:** Star City: Orbital Ward
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Star City: Orbital Ward (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 5:59 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600100
+* **Duration:** 7:21 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/vault/wav/1-10-star-city-orbital-ward.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/vault/wav/1-10-star-city-orbital-ward.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/1-10-star-city-orbital-ward.txt`
 
 11. Atmosphere
@@ -139,8 +139,8 @@
 * **Name:** Twin Moons: Touchdown
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Twin Moons: Touchdown (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 5:25 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600101
+* **Duration:** 6:09 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/vault/wav/1-12-twin-moons-touchdown.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/vault/wav/1-12-twin-moons-touchdown.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/1-12-twin-moons-touchdown.txt`

@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `60` (`14` WAV Masters Ready / `46` In Studio)
+* **Total Tracks:** `60` (`15` WAV Masters Ready / `45` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -399,10 +399,10 @@
 * **Name:** Star City: Orbital Ward
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Star City: Orbital Ward (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 5:59 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600100
+* **Duration:** 7:21 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-10-star-city-orbital-ward.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-10-star-city-orbital-ward.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/3-10-star-city-orbital-ward.txt`
 
 39. [Disc 3 • Track 11] Atmosphere

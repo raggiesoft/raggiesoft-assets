@@ -14,24 +14,24 @@
     "ebook_sizes": {
         "epub": "39.1 MB",
         "pdf": "52.7 MB",
-        "text_epub": "168 KB",
-        "text_pdf": "474 KB",
+        "text_epub": "169 KB",
+        "text_pdf": "475 KB",
         "package_7z": "145 KB",
-        "epub_bytes": 40990932,
-        "pdf_bytes": 55277571,
-        "text_epub_bytes": 172495,
-        "text_pdf_bytes": 485251,
-        "package_7z_bytes": 148181
+        "epub_bytes": 40991099,
+        "pdf_bytes": 55277429,
+        "text_epub_bytes": 172653,
+        "text_pdf_bytes": 486067,
+        "package_7z_bytes": 148342
     },
     "illustration_count": 75,
     "word_stats": {
-        "story_word_count": 65575,
+        "story_word_count": 65655,
         "lore_word_count": 237,
-        "combined_word_count": 65812,
-        "story_page_count": 238,
-        "combined_page_count": 239,
+        "combined_word_count": 65892,
+        "story_page_count": 239,
+        "combined_page_count": 240,
         "reading_hours": 4.4,
-        "reading_minutes": 262,
+        "reading_minutes": 263,
         "novel_equivalent": 0.7,
         "scale_category": "Compact Novel",
         "scale_badge": "Compact Novel",
@@ -3363,7 +3363,7 @@
             "era_title": "Book 1: Sanctuary in the Clouds",
             "era_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds",
             "illustration_count": 75,
-            "word_count": 65575,
+            "word_count": 65655,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -3773,15 +3773,15 @@
                     "chap_title": "Chapter 4: Plastic Daisies and Brass Keys",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys",
                     "illustration_count": 8,
-                    "word_count": 8910,
+                    "word_count": 8923,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: Zero Dollars and Checkerboard Tile",
                             "file_path": "e001/c004/p001.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-1-zero-dollars-and-checkerboard-tile",
-                            "word_count": 3044,
-                            "reading_minutes": 13,
+                            "word_count": 2435,
+                            "reading_minutes": 10,
                             "date": "2023-10-30",
                             "start_time": "10:15",
                             "location": "Levels B4 & B1, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
@@ -3838,12 +3838,12 @@
                             "part_title": "Part 3: The Door With the Hazard Stripes",
                             "file_path": "e001/c004/p003.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-3-the-door-with-the-hazard-stripes",
-                            "word_count": 3616,
-                            "reading_minutes": 15,
+                            "word_count": 4238,
+                            "reading_minutes": 17,
                             "date": "2024-08-24",
                             "start_time": "14:45",
                             "location": "Star Ground Shipping & Receiving Bay and Level B4 East Utility Corridor, Mount Horeb Tabernacle, Eldridge County, Washington",
-                            "excerpt": "Preston turned nineteen years old on a Wednesday in late August without a birthday card, a slice of chocolate sheet cake, or a three-minute phone call from home. When he tapped Elder Hollis's sleeve gently\u2026",
+                            "excerpt": "Everything in Preston's underground routine shifted during the second week of August\u2014seven weeks before the end of September\u2014without anybody down on Level B4 explaining a single reason why. Starting Monday\u2026",
                             "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-shipping-receiving-freight-elevator-chores.jpg",
                             "image_alt": "Inside the enclosed 1960s board-formed concrete Shipping and Receiving Bay of Mount Horeb Tabernacle beside the open Peelle-style vertical bi-parting steel Freight Elevator, nineteen-year-old Preston Fletcher sits in his chrome hospital folding wheelchair checking off dry-goods cartons on an angled wooden clipboard while an older grey-bearded warehouse steward in grey coveralls loads cardboard boxes onto a flatbed dolly beside a vintage round dial platform scale and the distant SERVICE ONLY double doors remain closed.",
                             "images": [
@@ -3858,6 +3858,7 @@
                             ],
                             "image_count": 2,
                             "backstage": [
+                                "books/rebecca/august-2024-the-seven-week-step-back-and-too-late",
                                 "books/rebecca/august-24-2024-the-other-side-of-the-wire-grate"
                             ]
                         }
@@ -3868,14 +3869,14 @@
                     "chap_title": "Chapter 5: Star Recall",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall",
                     "illustration_count": 9,
-                    "word_count": 8387,
+                    "word_count": 8446,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The First of the High Honors",
                             "file_path": "e001/c005/p001.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-5-star-recall/part-1-the-first-of-the-high-honors",
-                            "word_count": 2439,
+                            "word_count": 2498,
                             "reading_minutes": 10,
                             "date": "2024-09-28",
                             "start_time": "14:15",
@@ -3897,7 +3898,10 @@
                                     "alt": "Inside the windowless light-grey painted cinderblock basement room between the imitation-gold plastic bed and the glowing pink Hollywood lightbulb vanity mirror, nineteen-year-old Preston sits in his chrome folding wheelchair holding Matt Caldwell's cream staff memo card angled toward his eyes in stunned realization while a closed black clamshell flip phone rests on the lavender laminate desk beside him."
                                 }
                             ],
-                            "image_count": 3
+                            "image_count": 3,
+                            "backstage": [
+                                "books/rebecca/august-2024-the-seven-week-step-back-and-too-late"
+                            ]
                         },
                         {
                             "part_num": 2,
@@ -4125,14 +4129,14 @@
                     "chap_title": "Chapter 8: The Subpoenaed Ledger and the Maiden Name",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name",
                     "illustration_count": 6,
-                    "word_count": 5798,
+                    "word_count": 5806,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: Seven Names Below Level B2",
                             "file_path": "e001/c008/p001.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-8-the-subpoenaed-ledger-and-the-maiden-name/part-1-seven-names-below-level-b2",
-                            "word_count": 1991,
+                            "word_count": 1999,
                             "reading_minutes": 8,
                             "date": "2024-11-12",
                             "start_time": "10:30",
@@ -4417,5 +4421,5 @@
             ]
         }
     ],
-    "content_revision": "d5b5f32b843e"
+    "content_revision": "c8441f80fc85"
 }

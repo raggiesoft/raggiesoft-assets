@@ -47,8 +47,8 @@ studio flat mix, dry vocals, hip hop, rap, edm, country, lo-fi, muffled
 
 ```text
 [Intro]
-(Deep, pulsing analog synthesizer drone and shimmering starlight bells open in wide stereo)
-(A driving 4/4 gated drum beat and melodic fretless bassline lock into a tense, propulsive groove)
+[Deep Pulsing Analog Synthesizer Drone & Shimmering Starlight Bells]
+[Driving 4/4 Gated Stadium Drum Beat & Melodic Fretless Bassline]
 
 [Verse 1]
 [female] Black velvet, a million lights
@@ -89,13 +89,13 @@ studio flat mix, dry vocals, hip hop, rap, edm, country, lo-fi, muffled
 [male] This atmosphere with you!
 
 [Bridge]
-(Rhythm section drops out into weightless spatial reverb; harmonized vocals float over shimmering analog synth pads)
+[Weightless Spatial Reverb & Shimmering Analog Synth Pads]
 [female] Beyond the shadow, the edges blur
 [male] A wonder and a majesty
 [female] Shining through the clouds!
 
 [Synthesizer and Guitar Solo]
-(A soaring 1980s analog synthesizer lead trades phrases with a chorus-drenched space-rock electric guitar over a sliding fretless bassline)
+[Soaring 1980s Analog Synthesizer Lead Trading With Chorus-Drenched Electric Guitar]
 
 [Chorus]
 [female] Here comes the friction, feel the fire!
@@ -108,5 +108,5 @@ studio flat mix, dry vocals, hip hop, rap, edm, country, lo-fi, muffled
 [Outro]
 [female] Breaking through the atmosphere...
 [male] Coming home to you...
-(Lush analog synthesizer pads slowly cool and fade into crystal silence)
+[Lush Analog Synthesizer Pads & 65,000-Voice Stadium Ovation Fade]
 ```

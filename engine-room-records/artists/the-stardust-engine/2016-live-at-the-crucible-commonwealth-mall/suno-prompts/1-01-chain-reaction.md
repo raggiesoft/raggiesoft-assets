@@ -47,7 +47,7 @@ Kicking off Disc 2 and Act III using the band's canonical set-starter seed—the
 
 ```text
 [Extended Stadium Arena Intro Vamp]
-*(Nearly two-minute booming 1989 stadium drum march, sixteenth-note analog keyboard sequencer pulse, and climbing electric guitar runway built to ignite an arena set)*
+[Nearly two-minute booming 1989 stadium drum march, sixteenth-note analog keyboard sequencer pulse, and climbing electric guitar runway built to ignite an arena set]
 Yeah-eh-eh-eh!
 
 [Verse 1]
@@ -65,7 +65,7 @@ It's time to break the mold!
 A story that's about to be told!
 
 [Technical Arena Electric Guitar Solo]
-*(Fifty-second blistering 1980s shredding electric guitar solo answered by soaring stadium synth-brass stabs)*
+[Fifty-second blistering 1980s shredding electric guitar solo answered by soaring stadium synth-brass stabs]
 
 [Verse 2]
 This plastic world is gonna crack
@@ -82,7 +82,7 @@ It's time to break the mold!
 A story that's about to be told!
 
 [Stadium Clap-Along Drum Breakdown & Twin Guitar/Synth Duel]
-*(Extended forty-four-second arena percussion breakdown trading twin-harmony electric guitar leads and analog polysynth runs)*
+[Extended forty-four-second arena percussion breakdown trading twin-harmony electric guitar leads and analog polysynth runs]
 
 [Chorus]
 A chain reaction! *(Oh-oh!)*
@@ -95,5 +95,5 @@ A story that's about to be told!
 [Arena Finale]
 Chain reaction! *(Oh-oh!)*
 It's time to break the mold!
-*(Sustained stadium power chord and booming arena drum finale)*
+[Sustained stadium power chord and booming arena drum finale]
 ```
