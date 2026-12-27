@@ -15,23 +15,23 @@
         "epub": "43.3 MB",
         "pdf": "59.3 MB",
         "text_epub": "177 KB",
-        "text_pdf": "496 KB",
+        "text_pdf": "497 KB",
         "package_7z": "152 KB",
-        "epub_bytes": 45452326,
-        "pdf_bytes": 62133676,
-        "text_epub_bytes": 181060,
-        "text_pdf_bytes": 507907,
-        "package_7z_bytes": 155504
+        "epub_bytes": 45452984,
+        "pdf_bytes": 62135062,
+        "text_epub_bytes": 181755,
+        "text_pdf_bytes": 509091,
+        "package_7z_bytes": 156000
     },
     "illustration_count": 81,
     "word_stats": {
-        "story_word_count": 69314,
+        "story_word_count": 69617,
         "lore_word_count": 237,
-        "combined_word_count": 69551,
-        "story_page_count": 252,
-        "combined_page_count": 253,
+        "combined_word_count": 69854,
+        "story_page_count": 253,
+        "combined_page_count": 254,
         "reading_hours": 4.6,
-        "reading_minutes": 277,
+        "reading_minutes": 278,
         "novel_equivalent": 0.8,
         "scale_category": "Compact Novel",
         "scale_badge": "Compact Novel",
@@ -3363,7 +3363,7 @@
             "era_title": "Book 1: Sanctuary in the Clouds",
             "era_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds",
             "illustration_count": 81,
-            "word_count": 69314,
+            "word_count": 69617,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -3773,7 +3773,7 @@
                     "chap_title": "Chapter 4: Plastic Daisies and Brass Keys",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys",
                     "illustration_count": 13,
-                    "word_count": 11372,
+                    "word_count": 11675,
                     "parts": [
                         {
                             "part_num": 1,
@@ -3867,8 +3867,8 @@
                             "part_title": "Part 4: Simply Keep Each Other Warm",
                             "file_path": "e001/c004/p004.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-4-plastic-daisies-and-brass-keys/part-4-simply-keep-each-other-warm",
-                            "word_count": 3206,
-                            "reading_minutes": 13,
+                            "word_count": 3509,
+                            "reading_minutes": 15,
                             "date": "2024-08-31",
                             "start_time": "15:15",
                             "location": "Room B4-14 & Level B1 Main Commercial Kitchen, Mount Horeb Tabernacle, State Route 20 Milepost 124, Eldridge County, Washington",
@@ -4465,5 +4465,5 @@
             ]
         }
     ],
-    "content_revision": "a871507ba1f0"
+    "content_revision": "f1eae64594ac"
 }
