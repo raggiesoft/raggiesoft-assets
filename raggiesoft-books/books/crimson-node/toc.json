@@ -12,26 +12,26 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "40.9 MB",
-        "pdf": "39.2 MB",
-        "text_epub": "267 KB",
-        "text_pdf": "735 KB",
-        "package_7z": "214 KB",
-        "epub_bytes": 42900519,
-        "pdf_bytes": 41095768,
-        "text_epub_bytes": 273906,
-        "text_pdf_bytes": 752580,
-        "package_7z_bytes": 219444
+        "epub": "42.1 MB",
+        "pdf": "39.7 MB",
+        "text_epub": "278 KB",
+        "text_pdf": "762 KB",
+        "package_7z": "223 KB",
+        "epub_bytes": 44145940,
+        "pdf_bytes": 41658330,
+        "text_epub_bytes": 284767,
+        "text_pdf_bytes": 780481,
+        "package_7z_bytes": 228182
     },
-    "illustration_count": 73,
+    "illustration_count": 77,
     "word_stats": {
-        "story_word_count": 104559,
-        "lore_word_count": 37732,
-        "combined_word_count": 142291,
-        "story_page_count": 380,
-        "combined_page_count": 517,
-        "reading_hours": 7,
-        "reading_minutes": 418,
+        "story_word_count": 108685,
+        "lore_word_count": 38413,
+        "combined_word_count": 147098,
+        "story_page_count": 395,
+        "combined_page_count": 535,
+        "reading_hours": 7.2,
+        "reading_minutes": 435,
         "novel_equivalent": 1.2,
         "scale_category": "Full-Length Contemporary Novel",
         "scale_badge": "Full-Length Novel",
@@ -39,7 +39,7 @@
         "era_count": 4,
         "chapter_count": 34,
         "part_count": 40,
-        "illustration_count": 73,
+        "illustration_count": 77,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -49,8 +49,8 @@
             "era_num": 1,
             "era_title": "Book 1: One of the Girls",
             "era_url": "/raggiesoft-books/books/crimson-node/book-1-one-of-the-girls",
-            "illustration_count": 7,
-            "word_count": 9649,
+            "illustration_count": 8,
+            "word_count": 10861,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -120,16 +120,16 @@
                     "chap_num": 3,
                     "chap_title": "Chapter 3: The First-Floor Anchor \u2013 1995 to 1997",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-1-one-of-the-girls/chapter-3-the-first-floor-anchor-1995-to-1997",
-                    "illustration_count": 1,
-                    "word_count": 2074,
+                    "illustration_count": 2,
+                    "word_count": 3286,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Room 108, The Wide Table & Parallel Vectors",
                             "file_path": "e001/c003/p001.md",
                             "url": "/crimson-node/book-1-one-of-the-girls/chapter-3-the-first-floor-anchor-1995-to-1997/room-108-the-wide-table-parallel-vectors",
-                            "word_count": 2074,
-                            "reading_minutes": 9,
+                            "word_count": 3286,
+                            "reading_minutes": 14,
                             "date": "1995-10-12",
                             "start_time": "07:10",
                             "location": "Northwood High School, Virginia Beach, Virginia",
@@ -140,9 +140,13 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c002-p001-northwood-freshman-history-atlas.jpg",
                                     "alt": "On a sunny October afternoon in 1995 inside Mr. Harrison's first-floor ninth-grade World History classroom at Northwood High School\u2014with a green chalkboard behind rows of blue combo desks\u2014fourteen-year-old Matt Miller smiles from his manual wheelchair at his wide accessible front-window table behind an angled black laptop displaying giant bold seventy-two-point Quantum WritePad text while freshman Lauren Mitchell pulls up a chair sharing an oversized open historical atlas across the tabletop, Marcus Reid grins from the adjacent desk, and paraprofessional Arthur Vance stands quietly five paces back."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e001-c003-p001-kempsville-garage-david-sarah-zercher-1997.jpg",
+                                    "alt": "At 6:40 AM on Saturday, November 15, 1997 inside the half-workshop, half-power-rack Kempsville two-car garage in Virginia Beach, towering six-foot-eleven natural bodybuilder father David Miller in a fitted charcoal crew-neck gym shirt spots eighteen-year-old six-foot-four Sarah Miller in a modest royal-navy crew-neck sweatshirt and dark athletic pants as she executes a textbook front-cradled Zercher squat inside an extra-tall welded steel power cage over thick black rubber mats, while sixteen-year-old Matt Miller watches proudly from his manual wheelchair logging her sets on his inward-facing matte-black laptop"
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 2
                         }
                     ]
                 },
@@ -217,7 +221,7 @@
             "era_title": "Book 2: The Illusion",
             "era_url": "/raggiesoft-books/books/crimson-node/book-2-the-illusion",
             "illustration_count": 24,
-            "word_count": 49439,
+            "word_count": 50242,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -667,15 +671,15 @@
                     "chap_title": "Chapter 12: The Virginia Beach Test Drive \u2013 June 13\u201314, 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-2-the-illusion/chapter-12-the-virginia-beach-test-drive-june-13-14-1999",
                     "illustration_count": 1,
-                    "word_count": 3508,
+                    "word_count": 4311,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Two Duffel Bags, Clinical Boot Camp & Two-Twenty-Five in the Dark",
                             "file_path": "e002/c013/p001.md",
                             "url": "/crimson-node/book-2-the-illusion/chapter-12-the-virginia-beach-test-drive-june-13-14-1999/two-duffel-bags-clinical-boot-camp-two-twenty-five-in-the-dark",
-                            "word_count": 3508,
-                            "reading_minutes": 15,
+                            "word_count": 4311,
+                            "reading_minutes": 18,
                             "date": "1999-06-13",
                             "start_time": "13:30",
                             "location": "Miller Residence, Virginia Beach, Virginia",
@@ -698,23 +702,23 @@
             "era_num": 3,
             "era_title": "Book 3: The Albemarle Sanctuary",
             "era_url": "/raggiesoft-books/books/crimson-node/book-3-the-albemarle-sanctuary",
-            "illustration_count": 17,
-            "word_count": 23550,
+            "illustration_count": 19,
+            "word_count": 24874,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Two Houses Off Route 29 \u2013 Saturday, July 17, 1999",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-3-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999",
-                    "illustration_count": 1,
-                    "word_count": 1729,
+                    "illustration_count": 3,
+                    "word_count": 3053,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Wall-to-Wall Nest, Three Huskies & The Garage Ramp",
                             "file_path": "e003/c001/p001.md",
                             "url": "/crimson-node/book-3-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999/the-wall-to-wall-nest-three-huskies-the-garage-ramp",
-                            "word_count": 1729,
-                            "reading_minutes": 7,
+                            "word_count": 3053,
+                            "reading_minutes": 13,
                             "date": "1999-07-17",
                             "start_time": "14:15",
                             "location": "The Kids House & The Adults House, Northern Albemarle County, Virginia",
@@ -725,9 +729,17 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/crimson-node/e002-c001-p001-albemarle-kids-house-move-in-nest.jpg",
                                     "alt": "On a sunny Saturday afternoon on July 17, 1999 inside the sunlit living room of the Albemarle County Kids House\u2014covered wall-to-wall with thick dark-navy gymnastic mats instead of traditional couches\u2014eighteen-year-old Matt Miller beams from his manual wheelchair as Siberian Huskies Kodiak and Echo greet him while Courtney Evans kneels beside his left wheel with a box labeled COMMAND RIG CABLES, six-foot-four Sarah Miller carries a rolled foam bolster behind him, Shiloh Brooks smiles beside his right wheel, and Jessica Brooks strings blue network cable in the background hallway."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e003-c001-p002-adults-house-garage-home-gym-1999.jpg",
+                                    "alt": "At 8:35 AM on Sunday, July 18, 1999 inside the converted two-car garage shared home gym of the Adults House in Northern Albemarle County\u2014floored wall-to-wall with thick black horse-stall rubber mats and accessible via an unobstructed wide wooden wheelchair ramp into the main house\u2014six-foot-eleven natural bodybuilder David Miller spots six-foot-four incoming medical student Sarah Miller on a heavy front-cradled Zercher squat inside their extra-tall eight-foot-six welded steel power cage while Shiloh Brooks works seated lat pulldowns facing the left pulley stack, Courtney Evans practices a textbook goblet squat beside Rachel and Emily at the right dumbbell rack, and eighteen-year-old Matt Miller logs their sets on his inward-facing matte-black laptop"
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e003-c001-p002-three-way-meat-budget-sunday-meal-prep.jpg",
+                                    "alt": "On a sunny Sunday afternoon on July 18, 1999 inside the spacious sunlit Adults House kitchen in Northern Albemarle County, six-foot-eleven natural bodybuilder David Miller and six-foot-four incoming medical student Sarah Miller stand side by side at the wide butcher-block island weighing out massive trays of roasted chicken breast, sliced top-round steak, jasmine rice, and broccoli across two digital gram scales into neat stacks of royal-blue-lid and charcoal-lid glass meal containers, while Uncle Casper holds up a long wholesale butcher receipt with a dry grin at the oak breakfast nook beside Aunt Katrina, Linda, seated eighteen-year-old Matt Miller behind his inward-facing matte-black laptop, and smiling Courtney Evans"
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 3
                         }
                     ]
                 },
@@ -1000,8 +1012,8 @@
             "era_num": 4,
             "era_title": "Book 4: Safe Mode & Forever",
             "era_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever",
-            "illustration_count": 25,
-            "word_count": 21921,
+            "illustration_count": 26,
+            "word_count": 22708,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -1097,16 +1109,16 @@
                     "chap_num": 4,
                     "chap_title": "Chapter 4: With Distinction \u2013 May 2003 to September 2004",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever/chapter-4-with-distinction-may-2003-to-september-2004",
-                    "illustration_count": 1,
-                    "word_count": 1661,
+                    "illustration_count": 2,
+                    "word_count": 2408,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Open Doors, Five Years Earned & The Circuit Court Petition",
                             "file_path": "e004/c004/p001.md",
                             "url": "/crimson-node/book-4-safe-mode-forever/chapter-4-with-distinction-may-2003-to-september-2004/open-doors-five-years-earned-the-circuit-court-petition",
-                            "word_count": 1661,
-                            "reading_minutes": 7,
+                            "word_count": 2408,
+                            "reading_minutes": 10,
                             "date": "2004-09-24",
                             "start_time": "09:15",
                             "location": "The University of the Piedmont, The Kids House & Albemarle County Circuit Court, Charlottesville, Virginia",
@@ -1117,9 +1129,13 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/crimson-node/e004-c004-p001-albemarle-circuit-court-name-change.jpg",
                                     "alt": "On Friday morning, September 24, 2004 inside the sunlit historic wood-paneled courtroom of the Albemarle County Circuit Court in downtown Charlottesville, twenty-three-year-old Courtney Evans in a soft sage cotton cardigan and slacks stands smiling with quiet resolve at the oak petitioner's table as a kind female judge stamps her legal name-change order to Courtney Evans Miller, while twenty-three-year-old Matt Miller in a comfortable collarless crew-neck cotton shirt beams from his manual wheelchair in the front accessible aisle beside Sarah Miller, Shiloh Brooks, Linda Miller, and Valerie Evans."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/crimson-node/e004-c004-p001-up-weight-room-natural-four-plates-2003.jpg",
+                                    "alt": "At 12:20 PM on Thursday, November 6, 2003 inside the sunlit red-brick and arched-window North Grounds Weight Room at The University of the Piedmont, six-foot-four third-year medical student Sarah Miller in a modest heather-gray crew-neck gym t-shirt, full-length dark athletic pants, and brown leather lifting belt pulls a heavy four-plate hex-bar deadlift with flawless form beside her blue insulated meal cooler and gallon water jug, spotted proudly by twenty-two-year-old Matt Miller in his manual wheelchair behind his inward-facing matte-black laptop alongside Shiloh Brooks and Courtney Evans while two collegiate athletes in the adjacent power rack watch in stunned admiration"
                                 }
                             ],
-                            "image_count": 1
+                            "image_count": 2
                         }
                     ]
                 },
@@ -1230,14 +1246,14 @@
                     "chap_title": "Chapter 8: Live at The Crucible & The Flight Path \u2013 May 2016",
                     "chap_url": "/raggiesoft-books/books/crimson-node/book-4-safe-mode-forever/chapter-8-live-at-the-crucible-the-flight-path-may-2016",
                     "illustration_count": 15,
-                    "word_count": 7250,
+                    "word_count": 7290,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: Closed Gates, Single-Pulse Lockstep & A Rahoo in Forger Maroon",
                             "file_path": "e004/c008/p001.md",
                             "url": "/crimson-node/book-4-safe-mode-forever/chapter-8-live-at-the-crucible-the-flight-path-may-2016/part-1-closed-gates-single-pulse-lockstep-a-rahoo-in-forger-maroon",
-                            "word_count": 2825,
+                            "word_count": 2865,
                             "reading_minutes": 12,
                             "date": "2016-05-21",
                             "start_time": "14:35",
@@ -1348,5 +1364,5 @@
             ]
         }
     ],
-    "content_revision": "33a2d7562ded"
+    "content_revision": "d917399323e4"
 }
