@@ -1,6 +1,6 @@
 
 # Fractured Prisms - Master Discography & Lore
-Compiled on: 12-26-2026 11:47:45 PM
+Compiled on: 12-27-2026 09:10:42 PM
 
 # Carnaby Street (1983)
 * **Narrative Era:** 1983
@@ -150,7 +150,7 @@ It's unfolding...
 ### Lore
 "Strangers in the Stream" captures the profound culture shock and isolation Rhys and Claire experienced after fleeing Romford for their father's childhood home in Williamsport, Maryland. The lyrics explicitly reference this transatlantic dislocation ("We stepped ashore in a different age / A thousand miles from the open stage") and the surreal quiet of their new sanctuary. 
 
-Sonically, the track relies heavily on a smooth fretless bass groove. This is Rhys's synthetic, mechanical attempt to replicate the deep, complex low-end melodies of their late cousin Julian Hayes, whose Rickenbacker bass and cello gave the family's original 1970s sound its cinematic weight. Without Julian, Rhys leans entirely on these colder, synthetic string replications to bridge the gap.
+Sonically, the track relies heavily on a smooth fretless bass groove. This is Rhys's synthetic, mechanical attempt to replicate the deep, complex low-end melodies of their late cousin Julian Hayes, whose vintage maple-body electric bass and cello gave the family's original 1970s sound its cinematic weight. Without Julian, Rhys leans entirely on these colder, synthetic string replications to bridge the gap.
 
 ### Lyrics
 
