@@ -1,11 +1,11 @@
-# `5-05-neon-hearts` — *Neon Hearts (Live at the Crucible)*
+# `6-05-neon-hearts` — *Neon Hearts (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act VI — Full-Band Electric Return & Homecoming Finale)
 * **Original Studio Release:** 1989: *Neon Hearts* (Track 01)
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000+ open-air stadium)
 * **Save Downloaded Master WAV As:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-05-neon-hearts.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/6-05-neon-hearts.wav`
 
 ---
 
@@ -46,6 +46,11 @@ The band's 1989 hit title track, performed with the soaring 1980s arena-rock gui
 ## V. Lyrics (Copy-Paste into Suno)
 
 ```text
+[Thunderous Ovation After Forger Nation's Takeover of Huckleberry Trail]
+[Spoken Word Intro]
+[female]
+We could hear you singing Huckleberry Trail all the way to Christiansburg! Back in eighty-nine we had to play this next title track under somebody else's rules—tonight, Neon Hearts belongs to Blacksburg!
+
 (Verse 1)
 The city's humming, the lights are low
 I'm waiting for you, I'm ready to go

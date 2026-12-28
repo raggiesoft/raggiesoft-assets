@@ -46,6 +46,11 @@ As twilight deepens into blue hour over the Appalachian ridges behind the stadiu
 ## V. Lyrics (Copy-Paste into Suno)
 
 ```text
+[Evening Breeze Across the Stadium Bowl]
+[Spoken Word Intro]
+[female]
+For every late-night drive up Interstate Eighty-One and Business Four-Sixty watching the Blue Ridge headlights carry us home—this is Midnight Drivers.
+
 [Intro]
 [Instrumental - A deep, pulsing synthesizer bassline cuts through the silence, anchored by a sparse, echoing drum machine that mimics the hypnotic rhythm of windshield wipers]
 

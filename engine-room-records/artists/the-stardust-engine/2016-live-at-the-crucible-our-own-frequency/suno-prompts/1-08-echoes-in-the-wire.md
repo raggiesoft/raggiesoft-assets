@@ -1,11 +1,11 @@
-# `4-08-echoes-in-the-wire` — *Echoes in the Wire (Live at the Crucible)*
+# `5-08-echoes-in-the-wire` — *Echoes in the Wire (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act VI — Full-Band Electric Return & Homecoming Finale)
 * **Original Studio Release:** 1997: *Hard Reset* (Disc 1, Track 09)
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000+ open-air stadium)
 * **Save Downloaded Master WAV As:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-08-echoes-in-the-wire.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-08-echoes-in-the-wire.wav`
 
 ---
 
@@ -46,6 +46,11 @@ studio flat mix, dry vocals, hip hop, rap, country, edm, lo-fi, rushed tempo
 ## V. Lyrics (Copy-Paste into Suno)
 
 ```text
+[Deafening Cheer as the Full Electric Band Stands Together Under the Night Sky]
+[Spoken Word Intro]
+[female]
+Evan and Tyler are back on deck! Light up those wristbands across the dark—this is Echoes in the Wire!
+
 [Live Stadium Ambience]
 [Intro]
 (A lone, echoing piano plays a simple, sad melody in the dark stadium)

@@ -1,4 +1,4 @@
-# `4-05-safe-person` — *Safe Person (Live at the Crucible)*
+# `5-05-safe-person` — *Safe Person (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act V — Our Own Frequency: Intimate Acoustic Block)
@@ -24,6 +24,11 @@ drums, percussion, bass guitar, electric guitar, heavy distortion, brass section
 
 #### Lyrics (Copy-Paste into Suno)
 ```text
+[Warm Hometown Applause After the Summer Festival Announcement Settles]
+[Spoken Word Intro]
+[female]
+Before the whole world comes to Blacksburg next August... this one is just for the guy sitting right beside my piano bench. You've always been my Safe Person, Ry.
+
 [Quiet Stadium Ambience]
 [Gentle, Solitary Piano Intro]
 (Acoustic guitar softly joins the piano)
@@ -83,5 +88,3 @@ You're my safe person...
 Always.
 (Fade out on a single, resonating acoustic guitar chord followed by a warm, roaring ovation)
 ```
-
----

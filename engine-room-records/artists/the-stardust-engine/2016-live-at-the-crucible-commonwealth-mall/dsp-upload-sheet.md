@@ -12,9 +12,9 @@
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
 * **In-Universe Release Date:** `2016-10-15`
-* **Real-World DSP Release Date:** `2026-12-26`
+* **Real-World DSP Release Date:** `2026-12-28`
 * **Album UPC / GTIN-12:** `None (Use Distributor-Assigned UPC)`
-* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Standalone Disc 2 live concert volume of May 21, 2016's Live at the Crucible (14 tracks). Stream in The Listening Room or bounce across all 5 individual concert discs and the complete 60-song Live at the Crucible album via Other Versions.*
+* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Standalone Disc 2 of 6 live concert volume of May 21, 2016's Live at the Crucible (14 tracks, <= 74:00 Red Book CD). Stream in The Listening Room or switch across all 6 individual concert discs and the complete 69-song Live at the Crucible album via Other Versions.*
 * **3000×3000 Cover Art File:** `streaming-services/album-art/album-art.jpg`
 * **Songwriter / Lyricist (Real Human Name):** `Michael P. Ragsdale`
 * **P-Line & C-Line (`℗` & `©`):** `2026 Engine Room Records / Michael P. Ragsdale`

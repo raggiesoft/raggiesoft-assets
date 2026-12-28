@@ -46,6 +46,11 @@ studio flat mix, dry vocals, hip hop, rap, edm, country, lo-fi, muffled
 ## V. Lyrics & Stage Banter (Copy-Paste into Suno)
 
 ```text
+[Rafters-Shaking Applause After Before the Distance Softens to a Hush]
+[Spoken Word Intro]
+[male]
+For twenty-one years, Chapter Four of John and Erin sat locked inside Holly's master vault until Lost Sounds. For the very first time on a live stage anywhere—here is what happened when Erin came back in from the storm!
+
 [Intro]
 (Dramatic piano intro with atmospheric, shimmering synthesizer pads)
 

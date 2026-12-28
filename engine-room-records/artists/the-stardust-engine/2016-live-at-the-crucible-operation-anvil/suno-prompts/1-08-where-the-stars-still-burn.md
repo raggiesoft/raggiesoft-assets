@@ -1,11 +1,11 @@
-# `5-08-where-the-stars-still-burn` — *Where the Stars Still Burn (Live at the Crucible)*
+# `6-08-where-the-stars-still-burn` — *Where the Stars Still Burn (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
-* **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Disc 5, Track 08 • Act IX: Saturday Night Lights (Homecoming Sprint))
+* **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Disc 6, Track 08 • Act XI: Saturday Night Lights & Huckleberry Trail))
 * **Origin Catalog Release:** `2015-reignition`
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000-seat open-air stadium)
 * **Save Downloaded Master WAV As:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-08-where-the-stars-still-burn.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/6-08-where-the-stars-still-burn.wav`
 
 ---
 
@@ -46,6 +46,11 @@ Completing the live performance of all eleven tracks from 2015's *Reignition* ac
 ## V. Lyrics & Stage Banter (Copy-Paste into Suno)
 
 ```text
+[65,000 Fans Cheering Past Midnight]
+[Spoken Word Intro]
+[male]
+Look straight up past those floodlight towers at Orion hanging over the Blue Ridge... thirty autumn seasons later, this is still Where the Stars Still Burn!
+
 [Intro]
 (Lush, sweeping 1980s polyphonic analog synthesizer fanfare and shimmering arpeggiated keyboards in G Major)
 (Twin harmonizing electric guitars and massive 80s gated-reverb drums enter at 134 BPM)

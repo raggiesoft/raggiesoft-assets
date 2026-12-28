@@ -1,6 +1,6 @@
 
 # Fractured Prisms - Master Discography & Lore
-Compiled on: 12-27-2026 09:10:42 PM
+Compiled on: 12-28-2026 12:47:43 AM
 
 # Carnaby Street (1983)
 * **Narrative Era:** 1983

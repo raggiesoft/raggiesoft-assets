@@ -457,4 +457,3 @@ Ad astra!
 (Spoken softly into the microphone over the cheering crowd)
 Thank you so much...
 ```
-

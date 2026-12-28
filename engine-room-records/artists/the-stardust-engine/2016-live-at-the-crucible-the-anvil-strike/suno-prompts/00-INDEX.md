@@ -1,7 +1,7 @@
 # *Live at the Crucible: The Anvil Strike* — Standalone Disc 1 Master Provenance & Suno Index
 
 - **Artist:** The Stardust Engine
-- **Album:** *Live at the Crucible: The Anvil Strike* (`2016-live-at-the-crucible-the-anvil-strike` — Standalone Release of *Live at the Crucible* Disc 1)
+- **Album:** *Live at the Crucible: The Anvil Strike* (`2016-live-at-the-crucible-the-anvil-strike` — Standalone Release of *Live at the Crucible* Disc 1 of 6)
 - **Shared Master WAV Vault Folder:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/`
 
 | Track | File Name | Title | Act / Suite | Runtime | Status |

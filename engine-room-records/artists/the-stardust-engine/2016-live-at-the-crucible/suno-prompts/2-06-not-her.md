@@ -46,6 +46,11 @@ studio flat mix, dry vocals, hip hop, rap, edm, country, lo-fi, muffled
 ## V. Lyrics & Stage Banter (Copy-Paste into Suno)
 
 ```text
+[Loud Hometown Cheer]
+[Spoken Word Intro]
+[male]
+And here is Chapter Five—also making its live concert debut tonight! Because nobody messes with your sister on this campus. This is Not Her!
+
 [Verse 1]
 I see you move, I see your style
 That easy charm, that practiced smile

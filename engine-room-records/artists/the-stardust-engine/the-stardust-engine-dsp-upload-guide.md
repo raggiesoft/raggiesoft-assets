@@ -2560,6 +2560,70 @@
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
 ---
+## Live at the Crucible: Mile Marker 98 (2016) — Live Album
+* **Album Folder:** `2016-live-at-the-crucible-mile-marker-98-moon-2` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
+
+1. Moon 2: Roche Limit
+* Name: Moon 2: Roche Limit
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Moon 2: Roche Limit (Live at the Crucible)
+* ISRC: QTAHP2600097
+
+2. Fragmentation: Debris Field
+* Name: Fragmentation: Debris Field
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Fragmentation: Debris Field (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+3. Impact (Mile Marker 98)
+* Name: Impact (Mile Marker 98)
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Impact (Mile Marker 98) (Live at the Crucible)
+* ISRC: QTAHP2600098
+
+4. Mayday: The Intercept
+* Name: Mayday: The Intercept
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Mayday: The Intercept (Live at the Crucible)
+* ISRC: QTAHP2600099
+
+5. Star City: Orbital Ward
+* Name: Star City: Orbital Ward
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Star City: Orbital Ward (Live at the Crucible)
+* ISRC: QTAHP2600100
+
+6. The Anchor's Hold
+* Name: The Anchor's Hold
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Anchor's Hold (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+7. The Penumbra: Transit
+* Name: The Penumbra: Transit
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Penumbra: Transit (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+8. Artificial Gravity
+* Name: Artificial Gravity
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Artificial Gravity (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+9. Atmosphere
+* Name: Atmosphere
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Atmosphere (Live at the Crucible)
+* ISRC: QTAHP2600102
+
+10. Twin Moons: Touchdown
+* Name: Twin Moons: Touchdown
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Twin Moons: Touchdown (Live at the Crucible)
+* ISRC: QTAHP2600101
+
+---
 ## Live at the Crucible: Operation Anvil (2016) — Live Album
 * **Album Folder:** `2016-live-at-the-crucible-operation-anvil` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
 
@@ -2689,6 +2753,76 @@
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
 ---
+## Live at the Crucible: Sanctuary (2016) — Live Album
+* **Album Folder:** `2016-live-at-the-crucible-sanctuary-moon-1` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
+
+1. Escape Velocity (Ad Astra)
+* Name: Escape Velocity (Ad Astra)
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Escape Velocity (Ad Astra) (Live at the Crucible)
+* ISRC: QTAHP2600042
+
+2. Apoapsis
+* Name: Apoapsis
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Apoapsis (Live at the Crucible)
+* ISRC: QTAHP2600093
+
+3. Second Apoapsis
+* Name: Second Apoapsis
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Second Apoapsis (Live at the Crucible)
+* ISRC: QTAHP2600094
+
+4. The Spectrum (True Color)
+* Name: The Spectrum (True Color)
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Spectrum (True Color) (Live at the Crucible)
+* ISRC: QTAHP2600095
+
+5. Plastic Sky
+* Name: Plastic Sky
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Plastic Sky (Live at the Crucible)
+* ISRC: QTAHP2600096
+
+6. Moon 1: Tidal Lock
+* Name: Moon 1: Tidal Lock
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Moon 1: Tidal Lock (Live at the Crucible)
+* ISRC: QTAHP2600058
+
+7. Periapsis (Closest Approach)
+* Name: Periapsis (Closest Approach)
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Periapsis (Closest Approach) (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+8. Silent Ocean (Mare Tranquillitatis)
+* Name: Silent Ocean (Mare Tranquillitatis)
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Silent Ocean (Mare Tranquillitatis) (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+9. The Penumbra
+* Name: The Penumbra
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Penumbra (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+10. Goldilocks Zone
+* Name: Goldilocks Zone
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Goldilocks Zone (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+11. Sanctuary: Zero G
+* Name: Sanctuary: Zero G
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Sanctuary: Zero G (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+---
 ## Live at the Crucible: The Anvil Strike (2016) — Live Album
 * **Album Folder:** `2016-live-at-the-crucible-the-anvil-strike` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
 
@@ -2775,82 +2909,6 @@
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: The Iceberg: Submerged (Live at the Crucible)
 * ISRC: QTAHP2600104
-
----
-## Live at the Crucible: Twin Moons (2016) — Live Album
-* **Album Folder:** `2016-live-at-the-crucible-twin-moons` • **UPC:** `None` • **Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
-
-1. Escape Velocity (Ad Astra)
-* Name: Escape Velocity (Ad Astra)
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: Escape Velocity (Ad Astra) (Live at the Crucible)
-* ISRC: QTAHP2600042
-
-2. Apoapsis
-* Name: Apoapsis
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: Apoapsis (Live at the Crucible)
-* ISRC: QTAHP2600093
-
-3. Second Apoapsis
-* Name: Second Apoapsis
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: Second Apoapsis (Live at the Crucible)
-* ISRC: QTAHP2600094
-
-4. The Spectrum (True Color)
-* Name: The Spectrum (True Color)
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: The Spectrum (True Color) (Live at the Crucible)
-* ISRC: QTAHP2600095
-
-5. Plastic Sky
-* Name: Plastic Sky
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: Plastic Sky (Live at the Crucible)
-* ISRC: QTAHP2600096
-
-6. Moon 1: Tidal Lock
-* Name: Moon 1: Tidal Lock
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: Moon 1: Tidal Lock (Live at the Crucible)
-* ISRC: QTAHP2600058
-
-7. Moon 2: Roche Limit
-* Name: Moon 2: Roche Limit
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: Moon 2: Roche Limit (Live at the Crucible)
-* ISRC: QTAHP2600097
-
-8. Impact (Mile Marker 98)
-* Name: Impact (Mile Marker 98)
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: Impact (Mile Marker 98) (Live at the Crucible)
-* ISRC: QTAHP2600098
-
-9. Mayday: The Intercept
-* Name: Mayday: The Intercept
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: Mayday: The Intercept (Live at the Crucible)
-* ISRC: QTAHP2600099
-
-10. Star City: Orbital Ward
-* Name: Star City: Orbital Ward
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: Star City: Orbital Ward (Live at the Crucible)
-* ISRC: QTAHP2600100
-
-11. Atmosphere
-* Name: Atmosphere
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: Atmosphere (Live at the Crucible)
-* ISRC: QTAHP2600102
-
-12. Twin Moons: Touchdown
-* Name: Twin Moons: Touchdown
-* Version: Live at the Crucible
-* ID3 / Vorbis Tag: Twin Moons: Touchdown (Live at the Crucible)
-* ISRC: QTAHP2600101
 
 ---
 ## Live at the Crucible (2016) — Live Album
@@ -3060,157 +3118,211 @@
 * ID3 / Vorbis Tag: Moon 1: Tidal Lock (Live at the Crucible)
 * ISRC: QTAHP2600058
 
-35 (D3-T7). Moon 2: Roche Limit
+35 (D3-T7). Periapsis (Closest Approach)
+* Name: Periapsis (Closest Approach)
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Periapsis (Closest Approach) (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+36 (D3-T8). Silent Ocean (Mare Tranquillitatis)
+* Name: Silent Ocean (Mare Tranquillitatis)
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Silent Ocean (Mare Tranquillitatis) (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+37 (D3-T9). The Penumbra
+* Name: The Penumbra
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Penumbra (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+38 (D3-T10). Goldilocks Zone
+* Name: Goldilocks Zone
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Goldilocks Zone (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+39 (D3-T11). Sanctuary: Zero G
+* Name: Sanctuary: Zero G
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Sanctuary: Zero G (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+40 (D4-T1). Moon 2: Roche Limit
 * Name: Moon 2: Roche Limit
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Moon 2: Roche Limit (Live at the Crucible)
 * ISRC: QTAHP2600097
 
-36 (D3-T8). Impact (Mile Marker 98)
+41 (D4-T2). Fragmentation: Debris Field
+* Name: Fragmentation: Debris Field
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Fragmentation: Debris Field (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+42 (D4-T3). Impact (Mile Marker 98)
 * Name: Impact (Mile Marker 98)
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Impact (Mile Marker 98) (Live at the Crucible)
 * ISRC: QTAHP2600098
 
-37 (D3-T9). Mayday: The Intercept
+43 (D4-T4). Mayday: The Intercept
 * Name: Mayday: The Intercept
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Mayday: The Intercept (Live at the Crucible)
 * ISRC: QTAHP2600099
 
-38 (D3-T10). Star City: Orbital Ward
+44 (D4-T5). Star City: Orbital Ward
 * Name: Star City: Orbital Ward
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Star City: Orbital Ward (Live at the Crucible)
 * ISRC: QTAHP2600100
 
-39 (D3-T11). Atmosphere
+45 (D4-T6). The Anchor's Hold
+* Name: The Anchor's Hold
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Anchor's Hold (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+46 (D4-T7). The Penumbra: Transit
+* Name: The Penumbra: Transit
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: The Penumbra: Transit (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+47 (D4-T8). Artificial Gravity
+* Name: Artificial Gravity
+* Version: Live at the Crucible
+* ID3 / Vorbis Tag: Artificial Gravity (Live at the Crucible)
+* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+
+48 (D4-T9). Atmosphere
 * Name: Atmosphere
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Atmosphere (Live at the Crucible)
 * ISRC: QTAHP2600102
 
-40 (D3-T12). Twin Moons: Touchdown
+49 (D4-T10). Twin Moons: Touchdown
 * Name: Twin Moons: Touchdown
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Twin Moons: Touchdown (Live at the Crucible)
 * ISRC: QTAHP2600101
 
-41 (D4-T1). Our Own Frequency
+50 (D5-T1). Our Own Frequency
 * Name: Our Own Frequency
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Our Own Frequency (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-42 (D4-T2). Upright & Amplifier
+51 (D5-T2). Upright & Amplifier
 * Name: Upright & Amplifier
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Upright & Amplifier (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-43 (D4-T3). Ten Years in the Quiet
+52 (D5-T3). Ten Years in the Quiet
 * Name: Ten Years in the Quiet
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Ten Years in the Quiet (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-44 (D4-T4). Brother's Keeper
+53 (D5-T4). Brother's Keeper
 * Name: Brother's Keeper
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Brother's Keeper (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-45 (D4-T5). Safe Person
+54 (D5-T5). Safe Person
 * Name: Safe Person
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Safe Person (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-46 (D4-T6). Still Your Safe Person
+55 (D5-T6). Still Your Safe Person
 * Name: Still Your Safe Person
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Still Your Safe Person (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-47 (D4-T7). After the Show
+56 (D5-T7). After the Show
 * Name: After the Show
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: After the Show (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-48 (D4-T8). Echoes in the Wire
+57 (D5-T8). Echoes in the Wire
 * Name: Echoes in the Wire
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Echoes in the Wire (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-49 (D4-T9). Worlds Apart
+58 (D5-T9). Worlds Apart
 * Name: Worlds Apart
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Worlds Apart (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-50 (D5-T1). Saturday Night Lights: The Crucible
+59 (D6-T1). Saturday Night Lights: The Crucible
 * Name: Saturday Night Lights: The Crucible
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Saturday Night Lights: The Crucible (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-51 (D5-T2). Progress Street: Where the Fire Began
+60 (D6-T2). Progress Street: Where the Fire Began
 * Name: Progress Street: Where the Fire Began
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Progress Street: Where the Fire Began (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-52 (D5-T3). Route 1: Midnight Headlights
+61 (D6-T3). Route 1: Midnight Headlights
 * Name: Route 1: Midnight Headlights
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Route 1: Midnight Headlights (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-53 (D5-T4). Neon on the Huckleberry Trail
+62 (D6-T4). Neon on the Huckleberry Trail
 * Name: Neon on the Huckleberry Trail
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Neon on the Huckleberry Trail (Live at the Crucible)
 * ISRC: QTAHP2600057
 
-54 (D5-T5). Neon Hearts
+63 (D6-T5). Neon Hearts
 * Name: Neon Hearts
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Neon Hearts (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-55 (D5-T6). My Anchor Holds
+64 (D6-T6). My Anchor Holds
 * Name: My Anchor Holds
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: My Anchor Holds (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-56 (D5-T7). Reignition: Lights Up on Progress Street
+65 (D6-T7). Reignition: Lights Up on Progress Street
 * Name: Reignition: Lights Up on Progress Street
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Reignition: Lights Up on Progress Street (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-57 (D5-T8). Where the Stars Still Burn
+66 (D6-T8). Where the Stars Still Burn
 * Name: Where the Stars Still Burn
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Where the Stars Still Burn (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-58 (D5-T9). Last Bus Home: Lights Out on Progress Street
+67 (D6-T9). Last Bus Home: Lights Out on Progress Street
 * Name: Last Bus Home: Lights Out on Progress Street
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Last Bus Home: Lights Out on Progress Street (Live at the Crucible)
 * ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
 
-59 (D5-T10). Electric Color
+68 (D6-T10). Electric Color
 * Name: Electric Color
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Electric Color (Live at the Crucible)
 * ISRC: QTAHP2600023
 
-60 (D5-T11). The Flight Path
+69 (D6-T11). The Flight Path
 * Name: The Flight Path
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: The Flight Path (Live at the Crucible)

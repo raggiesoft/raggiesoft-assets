@@ -1,4 +1,4 @@
-# `5-10-electric-color` — *Electric Color (Live at the Crucible)*
+# `6-10-electric-color` — *Electric Color (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act VI — The True Ending (with the 300-Piece CPI Marching Forgers))
@@ -8,7 +8,7 @@
 
 ### Track 24 (Act VI — The True Ending): `Electric Color (Live at the Crucible)` *(DOWNLOADED, HARPER-PACKAGED & LIVE — `ISRC: QTAHP2600023`)*
 * **Status:** **DOWNLOADED & ARCHIVED IN VAULT (`00:05:26.00`, 48kHz / 16-bit Stereo PCM WAV)**
-* **Master WAV Location:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-10-electric-color.wav`
+* **Master WAV Location:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/6-10-electric-color.wav`
 * **Audited Second-by-Second Sonic Timeline (for Jordan's Section 104, Row A Scene in `/books/aubrie/e008`):**
   - **`0:00 – 0:23` (Spoken Intro & Kevlar Marching Snare Roll-Off):** Right after the false ending of *"Last Bus Home: Lights Out on Progress Street"*, all 300 members of the **CPI Marching Forgers** march back onto the stage in the dark. At `0:03`, Cassidy shouts over the stadium PA: *"Blacksburg! We've been all over the world... but there is no better feeling... than ending this entire tour... right here at home... IN THE CRUCIBLE!"* At `0:14`, the **CPI Marching Forgers** high-tension Kevlar snare battery begins ratcheting underneath as Cassidy roars: *"Are you with us one last time, Forger Nation?! (`0:17`) LET'S GO!! (`0:21`)"*
   - **`0:23 – 1:40` (The 77-Second Unfamiliar AOR / Stadium Rock & Marching Forgers Overture):** Launches into a massive 1980s Album-Oriented Rock (AOR) / Stadium Metal & 300-Piece Collegiate Brass overture (`"Exercise 87-B: The Anvil Finale"`) that sounds **zero percent** like the 1987 Dance Synth-Pop original (`0:23–0:36` brass fanfare + twin-lead guitar harmony; `0:36–0:54` Ryan's stadium shred solo; `0:54–1:02` palm-muted arena guitar chugs; `1:02–1:11` 300-Piece Marching Forgers horn stabs and snare rolls; `1:11–1:32` dual-lead guitar and synth-brass climb; `1:32–1:40` heavy palm-muted rock crescendo).
@@ -127,4 +127,3 @@ AND IT ALL STARTED WITH YOU!
 Thank you Forger Nation! Thank you Blacksburg!
 We love you! We're home! Goodnight!
 ```
-

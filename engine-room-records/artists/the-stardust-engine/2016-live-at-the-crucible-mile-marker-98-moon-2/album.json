@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Live at the Crucible: Mile Marker 98",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "LiveAlbum",
+  "albumCategory": "live",
+  "albumReleaseType": "AlbumRelease",
+  "albumFamilyId": "live-at-the-crucible",
+  "editionLabel": "Disc 4: Mile Marker 98 (Moon 2)",
+  "loreUrl": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-4-mile-marker-98-moon-2-planetarium",
+  "genre": "Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock",
+  "temporalCoverage": "2016-10-15",
+  "datePublished": "2026-12-28",
+  "description": "Disc 4 of The Stardust Engine's May 21, 2016 Blacksburg homecoming concert inside The Crucible (10 tracks, 61:01 Red Book CD). Returning at 9:35 PM from the 25-minute Planetarium Intermission under molten-crimson wristbands, Ryan and Cassidy confront the December 10, 1990 Interstate 81 crash across 'Moon 2: Roche Limit', the Planetarium Narrator's shattered intro on 'Fragmentation: Debris Field', 'Impact (Mile Marker 98)', 'Mayday: The Intercept', Engine Room Records' 100th official 2026 QTAHP recording 'Star City: Orbital Ward' (QTAHP2600100), 'The Anchor's Hold', 'The Penumbra: Transit', 'Artificial Gravity', 'Atmosphere', and 'Twin Moons: Touchdown'.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Engine Room Records"
+  },
+  "dspExempt": true,
+  "dspNotice": "Standalone Disc 4 of 6 live concert volume of May 21, 2016's Live at the Crucible (10 tracks, <= 74:00 Red Book CD). Stream in The Listening Room or switch across all 6 individual concert discs and the complete 69-song Live at the Crucible album via Other Versions.",
+  "albumRelease": {
+    "@type": "MusicRelease",
+    "datePublished": "2026-12-28"
+  },
+  "subtitle": "Acts VII & VIII • Moon 2 Planetarium Suite: Roche Limit, Star City & Touchdown (May 21, 2016)",
+  "linerNotes": [
+    "Returning refreshed at 9:35 PM after the 25-minute Planetarium Intermission (making the Planetarium Narrator's 'Welcome back to the Engine Room Records Planetarium' greeting 100% literal!), Ryan opens Moon 2 with 13.5 seconds of unaccompanied screaming electric guitar on 'Moon 2: Roche Limit' before Tyler's snare crack cuts off the narrator on 'Fragmentation: Debris Field' straight into 'Impact (Mile Marker 98)' and 'Mayday: The Intercept'.",
+    "At the emotional center of Disc 4 stands Track 5 ('Star City: Orbital Ward', 7:21—celebrated as Engine Room Records' 100th official 2026 US ISRC recording, QTAHP2600100), where Cassidy and 65,000 Forgers trade every Protocol T-10 line with Ryan, followed by Ryan's hospital dedication to Cassidy on 'The Anchor's Hold', sibling guitar-and-synth solos through 'The Penumbra: Transit', seated six-string resilience on 'Artificial Gravity', the finalized Starfield Calibration re-entry burn of 'Atmosphere', and 'Twin Moons: Touchdown' ahead of Intermission #3."
+  ],
+  "studioArchives": [
+    {
+      "title": "Catalog Milestone QTAHP2600100 — 'Star City: Orbital Ward' & 65,000 Voices Sharing Protocol T-10",
+      "icon": "fa-certificate",
+      "variant": "primary",
+      "content": "Track 5 ('Star City: Orbital Ward — Live at the Crucible', 7:21) marks a landmark Engine Room Records catalog milestone as official 2026 US ISRC #100 (QTAHP2600100), transforming Ryan's solitary 1990 hospital memory into a 65,000-voice hometown anthem."
+    }
+  ],
+  "loreLinks": [
+    {
+      "label": "Open Disc 4 Concert Dossier (Mile Marker 98 (Moon 2))",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-4-mile-marker-98-moon-2-planetarium",
+      "description": "Explore the dedicated stage-by-stage and track-by-track dossier for Live at the Crucible: Mile Marker 98."
+    },
+    {
+      "label": "Open Complete 6-Disc Live at the Crucible Master Dossier",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible",
+      "description": "View all 6 discs, 3 accessible intermissions, and all 69 songs together."
+    }
+  ]
+}

@@ -47,10 +47,10 @@ studio flat mix, dry vocals, hip hop, rap, edm, country, lo-fi, muffled
 
 ```text
 (Spoken Intro)
-[male] Look around this bowl at eight o'clock in the golden sun, Cass... Back in late nineteen ninety, when I first came home from Star City General in this chair and all the tour dates disappeared, Holly rolled a quiet tape on Progress Street while we sang about being terrified that every arena had gone dark forever.
+[male] Look around this bowl in the golden Blacksburg sun, Cass... Back in late nineteen ninety, when I first came home from Star City General in this chair and all the tour dates disappeared, Holly rolled a quiet tape on Progress Street while we sang about being terrified that every arena had gone dark forever.
 [female] Tonight we aren't afraid anymore—because sixty-five thousand of you are standing right here with us!
 (Deafening 65,000-person roar)
-[male] We're gonna take thirty-five minutes after this song to catch our breath for Halftime while the sun goes down—so sing this one all the way across the valley, Forger Nation!
+[male] We're gonna take our Sunset Dinner Intermission right after this song while the sun drops behind the Blue Ridge so we can come back under the stars for the Planetarium—so sing this one all the way across the valley, Forger Nation!
 
 [Intro]
 (Shimmering 1980s analog synthesizer pad and echoing arpeggiated electric guitar)

@@ -1,7 +1,7 @@
 # `3-05-plastic-sky` — *Plastic Sky (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
-* **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Disc 3, Track 05 • Act V: Cosmic Tidal Lock (Moon 1))
+* **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Disc 3, Track 05 • Act V: Liftoff, Planetarium Rotunda & Tidal Lock (Moon 1))))
 * **Origin Catalog Release:** `2011-starfield-calibration`
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000-seat open-air stadium)
 * **Save Downloaded Master WAV As:**

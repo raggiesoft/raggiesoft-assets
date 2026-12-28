@@ -1,11 +1,11 @@
-# `4-07-after-the-show` — *After the Show (Live at the Crucible)*
+# `5-07-after-the-show` — *After the Show (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
-* **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Disc 4, Track 07 • Act VIII: After the Show (The 0:44 Full-Band Re-Entry))
+* **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Disc 5, Track 07 • Act X: After the Show (Electric Stadium Bridge))))
 * **Origin Catalog Release:** `2012-without-the-leash`
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000-seat open-air stadium)
 * **Save Downloaded Master WAV As:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-07-after-the-show.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-07-after-the-show.wav`
 
 ---
 
@@ -46,6 +46,11 @@ studio flat mix, dry vocals, hip hop, rap, edm, country, lo-fi, muffled
 ## V. Lyrics & Stage Banter (Copy-Paste into Suno)
 
 ```text
+[Soft Stadium Hush Under Two Warm Spotlights]
+[Spoken Word Intro]
+[male]
+Thank you for sitting in our living room with us for these six songs, Blacksburg... now let's see if our twin cousins are ready in the wings after the show.
+
 [Intro]
 [Intimate Stage-1 opening: warm upright piano and fingerpicked acoustic guitar]
 

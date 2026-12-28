@@ -46,6 +46,11 @@ A second live rarity pulled from 2007's *Lost Sounds* vault compilation, spotlig
 ## V. Lyrics (Copy-Paste into Suno)
 
 ```text
+[Roaring Stadium Applause]
+[Spoken Word Intro]
+[female]
+Thirty years ago they told us a rock band had to choose between heavy guitars and nineteen-eighties synthesizers. Around here, iron and keyboards are family—Steel and Synthetics!
+
 [Intro]
 (A driving, heavy drumbeat accompanied by a thick, analog synth bass and a distorted rhythm guitar)
 

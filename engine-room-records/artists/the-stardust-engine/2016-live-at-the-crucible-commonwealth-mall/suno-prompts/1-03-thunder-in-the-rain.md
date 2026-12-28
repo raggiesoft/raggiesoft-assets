@@ -46,6 +46,11 @@ studio flat mix, dry vocals, hip hop, rap, edm, country, lo-fi, muffled
 ## V. Lyrics & Stage Banter (Copy-Paste into Suno)
 
 ```text
+[Stadium Crowd Cheers]
+[Spoken Word Intro]
+[female]
+Chapter Two of John and Erin! Three weeks after Kincaid Hall, the sky opens up over Keystone Bridge and Commonwealth Mall—this is Thunder in the Rain!
+
 [Intro]
 (Explosive drum fill)
 (Synthesizer stab in C Minor)

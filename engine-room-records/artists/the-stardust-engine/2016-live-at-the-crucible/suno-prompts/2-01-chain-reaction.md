@@ -46,6 +46,11 @@ Kicking off Disc 2 and Act III using the band's canonical set-starter seed—the
 ## V. Lyrics & Stage Banter (Copy-Paste into Suno)
 
 ```text
+[65,000 Fans Roaring as the Band Returns From the Afternoon Quarter Breather]
+[Spoken Word Intro]
+[male]
+Welcome back to Set Two, Forger Nation! Let me see sixty-five thousand pairs of hands clapping with Tyler Wright right now—let's start a Chain Reaction!
+
 [Extended Stadium Arena Intro Vamp]
 [Nearly two-minute booming 1989 stadium drum march, sixteenth-note analog keyboard sequencer pulse, and climbing electric guitar runway built to ignite an arena set]
 Yeah-eh-eh-eh!

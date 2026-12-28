@@ -46,9 +46,11 @@ Reprising the legendary Twin Cities liberation arrangement from *Live in Minneap
 ## V. Lyrics & Stage Banter (Copy-Paste into Suno)
 
 ```text
-(Spoken Intro)
-Are you ready to raise the roof with us, Minnesota?! Let's break the walls!
-(Crowd roars)
+[Live Stadium Crowd Roar]
+[Spoken Word Intro]
+[male]
+Are you ready to shake these Ironstone walls all the way across Montgomery County, Blacksburg?! Let's break the walls!
+(65,000 fans roar)
 
 (Verse 1)
 Been counting the days in this neon cage

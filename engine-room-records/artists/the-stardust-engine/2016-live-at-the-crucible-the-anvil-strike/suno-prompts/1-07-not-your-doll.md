@@ -134,5 +134,3 @@ Hear my voice!
 Hear my voice!
 [Crashing Final Stadium Power Chord and Deafening 65000 Person Roar]
 ```
-
----

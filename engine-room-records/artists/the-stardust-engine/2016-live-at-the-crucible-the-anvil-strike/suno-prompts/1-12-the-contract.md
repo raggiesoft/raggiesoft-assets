@@ -46,6 +46,11 @@ Because they are playing at home for their alma mater, the band digs deep into 2
 ## V. Lyrics (Copy-Paste into Suno)
 
 ```text
+[Deafening Stadium Cheer]
+[Spoken Word Intro]
+[male]
+These last three songs of Set One are for our little sister Holly O'Connell over at Stage Left! In nineteen ninety-two we walked out of Sunset Boulevard and tore their paper cage in half because a sixteen-year-old See-Pea-Eye freshman wrote our shield first—this is The Contract!
+
 [Intro]
 (Fast, aggressive, distorted punk-rock power chords)
 

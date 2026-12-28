@@ -46,6 +46,11 @@ From 1995's independent cassette release *The Warehouse Tapes*. Ryan dedicates t
 ## V. Lyrics (Copy-Paste into Suno)
 
 ```text
+[Raw Electric Guitar Feedback Swell Over Cheering Crowd]
+[Spoken Word Intro]
+[male]
+For everybody who ever told you to turn your real voice down so you'd fit neatly on their plastic dial—turn up the Static, Blacksburg!
+
 (Verse 1)
 You wanted pop, you wanted clean
 A hollow sound from a thin machine

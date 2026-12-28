@@ -1,4 +1,4 @@
-# `5-04-neon-on-the-huckleberry-trail` — *Neon on the Huckleberry Trail (Live at the Crucible)*
+# `6-04-neon-on-the-huckleberry-trail` — *Neon on the Huckleberry Trail (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act VI — Full-Band Electric Return & Homecoming Finale)
@@ -122,5 +122,3 @@ Race you back to Progress Street!
 You're on, Cass!
 (Roaring cheers from 65000 Forgers)
 ```
-
----

@@ -46,6 +46,11 @@ One of the loudest moments of the entire two-hour show. Pointing up at the North
 ## V. Lyrics (Copy-Paste into Suno)
 
 ```text
+[Deafening Crowd Roar as the North End Zone Scoreboard Flashes CPI 52 - VDU 0]
+[Spoken Word Intro]
+[male]
+Hey, The Anvil—take a look up at that North End Zone scoreboard right now! Somebody remember what happened down in Norfolk last November?! FIFTY-TWO TO NOTHING!
+
 [Intro]
 (Thunderous marching drumline snare cadence by Tyler with massive 1980s gated reverb)
 (Triumphant 1980s analog synthesizer brass fanfare in C Minor)

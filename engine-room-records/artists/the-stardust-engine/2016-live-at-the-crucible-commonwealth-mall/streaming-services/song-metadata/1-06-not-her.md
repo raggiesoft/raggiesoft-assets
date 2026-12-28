@@ -6,7 +6,7 @@
 * **ID3 / Vorbis Tagged Title:** Not Her (Live at the Crucible)
 * **Primary Artist:** The Stardust Engine
 * **Genre:** Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock
-* **Real-World DSP Release Date:** 2026-12-26
+* **Real-World DSP Release Date:** 2026-12-28
 * **Already got an ISRC code? (US ISRC Prefix QTAHP):** 
 
 **DistroKid Store Selection Policy (EXCLUDE ANTI-AI STORES):**

@@ -51,5 +51,3 @@ WIN! SEE-PEA-EYE!
 [Sharp Drum Major Cut-Off Snap to Instant Silence]
 [Deafening 60000 Person Stadium Eruption]
 ```
-
----

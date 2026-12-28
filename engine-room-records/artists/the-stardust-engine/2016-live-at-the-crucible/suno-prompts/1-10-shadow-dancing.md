@@ -46,6 +46,11 @@ Performed in its full `4:37` *Without the Leash* (*Restored Guitar Mix*) glory a
 ## V. Lyrics & Stage Banter (Copy-Paste into Suno)
 
 ```text
+[Warm Stadium Applause]
+[Spoken Word Intro]
+[female]
+In nineteen eighty-nine they buried Ryan's echo guitar deep under a studio fader on this next song—tonight under the Blacksburg sky, let it ring all the way to the mountain ridge, Ry!
+
 [Intro]
 [Shimmering nocturnal analog synthesizer arpeggios entwine with Ryan's haunting stereo-delay electric guitar lead]
 

@@ -1,4 +1,4 @@
-# `5-01-saturday-night-lights-the-crucible` — *Saturday Night Lights: The Crucible (Live at the Crucible)*
+# `6-01-saturday-night-lights-the-crucible` — *Saturday Night Lights: The Crucible (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act VI — Full-Band Electric Return & Homecoming Finale)
@@ -133,5 +133,3 @@ Inside The Crucible!
 [female]
 Under the Saturday night lights!
 ```
-
----

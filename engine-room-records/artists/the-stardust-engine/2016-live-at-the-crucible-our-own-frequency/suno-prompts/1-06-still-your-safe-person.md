@@ -1,4 +1,4 @@
-# `4-06-still-your-safe-person` — *Still Your Safe Person (Live at the Crucible)*
+# `5-06-still-your-safe-person` — *Still Your Safe Person (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act V — Our Own Frequency: Intimate Acoustic Block)
@@ -110,5 +110,3 @@ Still your safe person...
 Always, Cass.
 (Final lingering grand piano chord and warm acoustic guitar strum fading into a deeply moved, roaring 65000-person standing ovation)
 ```
-
----

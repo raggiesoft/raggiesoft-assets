@@ -2555,7 +2555,450 @@ Tidal lock.
 
 
 ***
-### **3-07-moon-2-roche-limit.md**
+### **3-07-periapsis-closest-approach.md**
+***
+
+**LORE NOTE:**
+Officially opening **Act VI** under pitch-black Appalachian stars right after *"Moon 1: Tidal Lock"*, the Engine Room Records Planetarium Narrator delivers the evening's first planetarium greeting (*"Welcome to the Engine Room Records Planetarium and our presentation of Sanctuary..."*) before Cassidy hits the accelerator on a breathless 16th-note analog-sequencer orbital slingshot across 65,000 sapphire-and-violet glowing wristbands.
+
+**LYRICS:**
+
+[Spoken Intro]
+*(Spoken clearly, calmly, and methodically, like a narrator in a planetarium documentary. A fast-pulsing electronic hum begins to build.)*
+Welcome to the Engine Room Records Planetarium and our presentation of Sanctuary. Having established our initial tidal lock, our trajectory now brings us to the periapsis. This is the point in our orbit closest to the parent body, where gravitational pull is strongest and our velocity reaches its absolute maximum. Please remain seated as we initiate the orbital slingshot maneuver.
+
+[Intro]
+*(Instrumental - The track immediately blasts off with a fast, pulsing 16th-note analog synthesizer sequencer. A crisp, highly quantized drum machine locks in, setting a dangerously fast, driving tempo before Cassidy's vocals cut in, drenched in spatial reverb.)*
+
+[Verse 1]
+The shadow grows, the planet swells
+I'm dropping down the gravity wells
+But I'm not here to crash and burn
+I'm riding on the massive turn
+The telemetry is spinning wild
+But my trajectory is perfectly dialed
+
+[Pre-Chorus]
+The sequencer is running hot
+I'm lining up the perfect shot
+A hundred thousand miles an hour
+Stealing all the giant's power!
+
+[Chorus]
+Periapsis! Cutting through the zone
+Flying faster than I've ever known
+Closest approach, scraping the sky
+Using the pull just to watch it fly by
+We're taking the momentum and breaking the route
+Periapsis! Riding the slingshot out!
+
+[Verse 2]
+The atmosphere is brushing the glass
+A blur of violet as I pass
+I feel the friction start to heat
+But I am perfectly on the beat
+They thought the gravity would hold me down
+But I'm just using it to leave this town
+
+[Pre-Chorus]
+The sequencer is running hot
+I'm lining up the perfect shot
+A hundred thousand miles an hour
+Stealing all the giant's power!
+
+[Chorus]
+Periapsis! Cutting through the zone
+Flying faster than I've ever known
+Closest approach, scraping the sky
+Using the pull just to watch it fly by
+We're taking the momentum and breaking the route
+Periapsis! Riding the slingshot out!
+
+[Bridge]
+*(The driving drum machine drops out. The rapid sequencer continues alone, creating a feeling of breathless suspension at the very bottom of the orbital curve.)*
+Hold your breath at the edge of the wire
+Don't look down at the atmospheric fire
+Feel the apex.
+Hold the nerve.
+Slingshot... release!
+
+[Synth Solo]
+*(Instrumental - The drums slam back in. Cassidy delivers a blistering, high-speed arpeggiated synthesizer solo that cascades over the driving beat, simulating the feeling of absolute velocity.)*
+
+[Chorus]
+Periapsis! Cutting through the zone
+Flying faster than I've ever known
+Closest approach, scraping the sky
+Using the pull just to watch it fly by
+We're taking the momentum and breaking the route
+Periapsis! Riding the slingshot out!
+
+[Outro]
+Riding the slingshot out.
+Maximum velocity.
+Periapsis.
+*(The vocals echo into the distance as the fast sequencer slowly fades out, simulating a ship disappearing into the black)*
+
+
+***
+### **3-08-silent-ocean-mare-tranquillitatis.md**
+***
+
+**LORE NOTE:**
+The song that inspired the entire **Engine Room Records Planetarium** concept in 2003. Stepping to her synthesizer console beneath a single sapphire beam, Cassidy tells 65,000 hushed Forgers how staring up at the Sea of Tranquility from Progress Street sparked the dream of a weightless dome—before descending into the chest-rattling sub-bass heartbeat and lonely whale-song analog lead of *"Silent Ocean (Mare Tranquillitatis)"*.
+
+**LYRICS:**
+
+[Pin-Drop Starlit Stadium Hush]
+[Slow Rhythmic Electronic Heartbeat Pulse & Deep Sub-Bass Hum]
+
+[Spoken Word Intro]
+[female]
+(soft, reverent, echoing gently across the dark stadium)
+Thirteen years ago on Progress Street, I looked up through a telescope at the Sea of Tranquility and wondered what it would feel like to float somewhere completely quiet. This next song is the reason we built the Engine Room Records Planetarium. Welcome to the Silent Ocean.
+
+[Intro]
+*(A slow, rhythmic electronic pulse mimicking a fading heartbeat. A massive, deep sub-bass rumbles underneath. The spatial reverb is cranked to maximum, creating an ocean of empty, terrifying space.)*
+
+[Verse 1]
+I crossed the border to the Sea of Tranquility
+No wind, no waves, just an endless facility
+The dust is untouched by a single human hand
+A billion years of silence in the silver sand
+I look for a horizon, but the line is completely gone
+Just an infinite black where the sun hasn't shone
+
+[Pre-Chorus]
+The communications array is completely dark
+Not a single transmission, not a single spark
+I am floating at the bottom of the deepest sea
+
+[Chorus]
+Welcome to the silent ocean
+Drifting here without any motion
+A million stars, but not a single sound
+No up, no down, no solid ground
+It's beautiful and it's freezing cold
+A story of the void that was never told
+The silent ocean
+
+[Verse 2]
+I can see the galaxies spiraling out of reach
+Like tiny glowing shells on an empty beach
+The sheer scale of it is crushing my chest
+A terrifying peace, a permanent rest
+There is no friction here, there is no air
+Just the overwhelming weight of the empty stare
+
+[Pre-Chorus]
+The communications array is completely dark
+Not a single transmission, not a single spark
+I am floating at the bottom of the deepest sea
+
+[Chorus]
+Welcome to the silent ocean
+Drifting here without any motion
+A million stars, but not a single sound
+No up, no down, no solid ground
+It's beautiful and it's freezing cold
+A story of the void that was never told
+The silent ocean
+
+[Synthesizer Solo]
+*(The sub-bass drops out entirely. A single, high-pitched analog synthesizer slowly bends and echoes across the stereo field, sounding like a lonely whale song transmitted through the vacuum of space.)*
+
+[Bridge]
+Absolute zero.
+The freezing of time.
+A perfect vacuum.
+A mountain I can't climb.
+
+[Chorus]
+Welcome to the silent ocean
+Drifting here without any motion
+A million stars, but not a single sound
+No up, no down, no solid ground
+It's beautiful and it's freezing cold
+A story of the void that was never told
+The silent ocean
+
+[Outro]
+Mare Tranquillitatis.
+Not a single sound.
+*(The electronic pulse slowly fades away, leaving only the sound of deep, sustained, echoing spatial reverb before cutting to total silence)*
+
+
+***
+### **3-09-the-penumbra.md**
+***
+
+**LORE NOTE:**
+The Planetarium Narrator returns over an icy metallic drone to warn that the parent planet has moved directly across the sun—plunging all 65,000 LED wristbands in The Crucible completely dark as Cassidy pilots through the freezing celestial eclipse of *"The Penumbra"* to set up the blinding sunrise of *"Goldilocks Zone"*.
+
+**LYRICS:**
+
+[Spoken Intro]
+*(Spoken clearly, calmly, and methodically, like a narrator in a planetarium documentary. A low, freezing, metallic drone hums in the background.)*
+As our trajectory continues, the massive body of the parent planet moves directly between us and the sun. 
+We are now entering the penumbra—the outer edge of the celestial shadow. 
+The temperature will begin to drop rapidly as the light is obscured. 
+Solar efficiency will fall to critical levels. 
+Prepare for deep space isolation as we cross the threshold into total darkness.
+
+[Intro]
+*(The narration ends. A harsh, metallic, mechanical drum machine locks into a rigid mid-tempo beat. A heavy, distorted fretless bassline drones underneath. Cold, icy analog synthesizers slowly creep into the mix, dripping in a hollow, isolating spatial reverb.)*
+
+[Verse 1]
+*(Sung)*
+The edge of the planet is cutting the light
+A massive eclipse in the middle of the night
+The temperature drops on the console screen
+The coldest shadow that I've ever seen
+The solar arrays are starting to freeze
+A sudden drop by a hundred degrees
+
+[Pre-Chorus]
+Entering the shadow, crossing the line
+Losing the light, losing the sign
+The power is draining, the cabin is dark
+Waiting in the black for a single spark
+
+[Chorus]
+Caught in the penumbra, cold and blind
+Leaving the warmth of the sun behind
+A temporary death in the deep space freeze
+Drifting completely on the dark space breeze
+Hold your breath and wait for the dawn
+Caught in the penumbra until the night is gone
+
+[Verse 2]
+The machinery hums with a desperate sound
+A million miles from the solid ground
+The silence out here has a sharper edge
+Like standing alone on an icy ledge
+I close my eyes in the pitch-black room
+Swallowed alive by the planetary tomb
+
+[Pre-Chorus]
+Entering the shadow, crossing the line
+Losing the light, losing the sign
+The power is draining, the cabin is dark
+Waiting in the black for a single spark
+
+[Chorus]
+Caught in the penumbra, cold and blind
+Leaving the warmth of the sun behind
+A temporary death in the deep space freeze
+Drifting completely on the dark space breeze
+Hold your breath and wait for the dawn
+Caught in the penumbra until the night is gone
+
+[Synthesizer Solo]
+*(The mechanical drum beat marches forward relentlessly. Cassidy plays a chilling, dissonant analog synthesizer solo. It does not soar; it creeps and echoes like cracking ice echoing through an empty metal hull.)*
+
+[Bridge]
+Just a phase of the orbit.
+Just a test of the steel.
+The shadow is heavy.
+But the math is real.
+Wait for the transit...
+Wait for the light...
+
+[Chorus]
+Caught in the penumbra, cold and blind
+Leaving the warmth of the sun behind
+A temporary death in the deep space freeze
+Drifting completely on the dark space breeze
+Hold your breath and wait for the dawn
+Caught in the penumbra until the night is gone
+
+[Outro]
+Wait for the dawn.
+The solar arrays are dark.
+In the penumbra.
+*(The icy synths slowly cut out, leaving only the relentless, cold mechanical drum machine ticking away until it abruptly stops, plunging the track into silence)*
+
+
+***
+### **3-10-goldilocks-zone.md**
+***
+
+**LORE NOTE:**
+Breaking out of the freezing eclipse of *"The Penumbra"*, all 65,000 wristbands across The Crucible burst simultaneously into warm emerald-and-solar-gold light! Driven by Evan Wright's bouncing fretless bass solo and Cassidy's shimmering synth-brass chords, *"Goldilocks Zone"* celebrates finding the exact habitable distance from the past where liquid water—and joy—can survive.
+
+**LYRICS:**
+
+[Sudden Shimmering Burst of Warm Golden Analog Synthesizer Chords]
+[65,000 Stadium Wristbands Ignite Emerald and Gold as Crowd Cheers]
+
+[Spoken Word Intro]
+[female]
+(bright, joyful, smiling ear to ear)
+Look at those lights come back on across this valley! Not too close to the fire, not too far out in the freezing dark—Blacksburg, welcome to the Goldilocks Zone!
+
+[Intro]
+*(A bright, shimmering analog synthesizer cuts through the darkness like a sudden burst of sunlight. A driving, upbeat 4/4 drum machine kicks in, accompanied by a bouncy, melodic fretless bassline. The energy is instantly warm, uplifting, and victorious.)*
+
+[Verse 1]
+I was freezing in the shadow, losing all the light
+Drifting in the vacuum of a never-ending night
+But the orbit kept on turning, the mathematics held
+The ice upon the solar panels slowly starts to melt
+I can see the star rising over the horizon line
+Everything is nominal, the telemetry is fine
+
+[Pre-Chorus]
+Not too close to the atmospheric fire
+Not too far in the deep space wire
+I found the perfect circle, the habitable ring
+I can feel the warmth making the metal sing!
+
+[Chorus]
+I'm living in the Goldilocks Zone!
+The perfect little orbit that I call my own
+No more freezing in the dark, no more burning in the sun
+The calculations are complete, the heavy work is done
+I'm breathing in the air, I'm feeling so alive
+I found the perfect distance to survive!
+Right here in the Goldilocks Zone!
+
+[Verse 2]
+I used to think the gravity was going to pull me down
+Or I'd be lost in the empty where there isn't any sound
+But there's a narrow little window where the water doesn't freeze
+Where you can take the heavy spacesuit off and finally catch a breeze
+I'm planting down a flag in the middle of the gold
+A sanctuary story that is waiting to be told
+
+[Pre-Chorus]
+Not too close to the atmospheric fire
+Not too far in the deep space wire
+I found the perfect circle, the habitable ring
+I can feel the warmth making the metal sing!
+
+[Chorus]
+I'm living in the Goldilocks Zone!
+The perfect little orbit that I call my own
+No more freezing in the dark, no more burning in the sun
+The calculations are complete, the heavy work is done
+I'm breathing in the air, I'm feeling so alive
+I found the perfect distance to survive!
+Right here in the Goldilocks Zone!
+
+[Fretless Bass & Synth Solo]
+*(The driving drum beat keeps the energy high. Evan’s fretless bass takes the lead, sliding and bouncing with incredible groove. Cassidy layers bright, soaring synth-brass chords over the top, creating a massive, triumphant wall of 80s pop sound.)*
+
+[Bridge]
+The temperature is holding.
+The pressure is exact.
+The sanctuary is open.
+And I'm never going back!
+
+[Chorus]
+I'm living in the Goldilocks Zone!
+The perfect little orbit that I call my own
+No more freezing in the dark, no more burning in the sun
+The calculations are complete, the heavy work is done
+I'm breathing in the air, I'm feeling so alive
+I found the perfect distance to survive!
+Right here in the Goldilocks Zone!
+
+[Outro]
+The perfect distance.
+Right here in the gold.
+Never going back.
+*(The upbeat drum beat and bright synths slowly fade out, leaving a warm, comfortable echoing hum)*
+
+
+***
+### **3-11-sanctuary-zero-g.md**
+***
+
+**LORE NOTE:**
+The monumental closing climax of **Disc 3 (*Sanctuary — Moon 1*)**! Joined on the 8-tier stage risers by the **120-member CPI Department of Theatre Arts Company & University Choir**—turning *"Welcome to the Sanctuary, welcome to the clear!"* into a rafters-shaking theatrical wall of harmony alongside Ryan's intercepted radio transmission and 65,000 singing Forgers—the track fades to lone piano as the **Planetarium Narrator** announces the **25-minute Planetarium Intermission** before *Moon 2: Mile Marker 98*.
+
+**LYRICS:**
+
+[Warm Stadium Ovation as the 120-Voice CPI Theatre Company & University Choir Takes the Risers]
+[Spoken Word Intro]
+[female]
+Please welcome the See-Pea-Eye Department of Theatre Arts Company and University Choir up onto our risers to take Moon One home! Sing it up to the stars with us, Blacksburg!
+
+[Intro]
+(A single, echoing grand piano chord strikes. A massive, towering wall of analog synth brass and sweeping spatial reverb rises from the silence as thunderous 4/4 stadium gated drums enter.)
+
+[Radio Transmission: Heavy Distorted Static]
+(Muffled, indistinguishable male shouting through crackling radio static)
+
+[Verse 1: Clear Female Lead]
+The navigation is finally aligned
+I left the atmosphere and gravity behind
+Floating in the center of the velvet and the black
+A million miles away and never looking back
+But the console is blinking with a sudden glowing light
+A heavy transmission cutting through the night
+
+[Pre-Chorus]
+The signal is crossing the great divide
+A ghost in the machine from the other side
+Two different orbits, two different speeds
+But the mathematics give us everything we need
+
+[Chorus: Female Lead + Massive 120-Voice Theater Company Choir]
+Welcome to the Sanctuary, welcome to the clear!
+The zero-G is perfect and there is no friction here!
+Suspended in the silence, suspended in the deep
+A promise that the metal and the memory will keep!
+We are spinning in the dark, we are flying through the sea
+Floating forever in the Sanctuary!
+
+[Verse 2: Radio Transmission Fading Distortion Into Sibling Duet]
+[male] I hear the heavy static of a broken engine roar
+[male] I hear the heavy knocking on the heavy blast door
+[male] You are burning up the friction in a fatal asteroid ring
+[female] While I am in the silence listening to the planets sing
+[duet] But the radio is open and the frequency is shared
+[duet] A twin moon system perfectly paired!
+
+[Pre-Chorus]
+The signal is crossing the great divide
+A ghost in the machine from the other side
+Two different orbits, two different speeds
+But the mathematics give us everything we need!
+
+[Chorus: Female & Male Duet + Massive Theater Company Choir & 65,000 Fans]
+Welcome to the Sanctuary, welcome to the clear!
+The zero-G is perfect and there is no friction here!
+Suspended in the silence, suspended in the deep
+A promise that the metal and the memory will keep!
+We are spinning in the dark, we are flying through the sea
+Floating forever in the Sanctuary!
+
+[Symphonic Crescendo]
+(Lightning-fast classical grand piano arpeggios spiral upward beneath towering analog synth-brass and wordless soaring 120-voice theatrical choir harmonies!)
+
+[Final Chorus: Full Band, Massive Theater Company Choir & 65,000 Stadium Voices]
+Welcome to the Sanctuary, welcome to the clear!
+The zero-G is perfect and there is no friction here!
+Suspended in the silence, suspended in the deep
+A promise that the metal and the memory will keep!
+We are spinning in the dark, we are flying through the sea
+Floating forever in the Sanctuary!
+
+[Outro]
+(The massive wall of sound drops away to a slow, echoing piano melody and a low electronic drone.)
+
+[Spoken Outro: Planetarium Narrator]
+(Spoken clearly, calmly, and methodically like a planetarium documentary narrator)
+This concludes our journey through Moon One: the Zero-G Sanctuary.
+We have explored the physics of the tidal lock, the quiet expanse of the silent ocean, and the delicate balance of the Goldilocks zone.
+The Engine Room Records Planetarium will now pause for a brief intermission before we cross the Roche Limit into Moon Two: Mile Marker Ninety-Eight.
+Please enjoy the Blacksburg stars—we will return shortly.
+[Warm 65,000-Person Stadium Applause Swells]
+
+
+***
+### **4-01-moon-2-roche-limit.md**
 ***
 
 **LORE NOTE:**
@@ -2631,7 +3074,96 @@ System failure.
 
 
 ***
-### **3-08-impact-mile-marker-98.md**
+### **4-02-fragmentation-debris-field.md**
+***
+
+**LORE NOTE:**
+Right after *"Moon 2: Roche Limit"* shatters the quiet following the Planetarium Intermission, the Planetarium Narrator calmly reports terminal structural fragmentation—only to be cut off mid-breath by Tyler Wright's earth-shattering snare crack and Ryan's drop-tuned wall of molten-crimson stadium guitars on *"Fragmentation: Debris Field"*!
+
+**LYRICS:**
+
+[Spoken Intro]
+*(Spoken clearly, calmly, and methodically, like a narrator in a planetarium documentary. A low, menacing rumble of amplifier feedback begins to swell in the background.)*
+Welcome back to the Engine Room Records Planetarium. 
+Having crossed the Roche Limit, the structural integrity of our satellite has officially failed. 
+We are now experiencing terminal fragmentation. 
+As tidal forces overcome gravitational self-attraction, the celestial body shatters into a high-velocity debris field. 
+Please remain seated and brace for immediate impact.
+
+[Intro]
+*(The planetarium narration is abruptly cut off by an earth-shattering snare crack. A massive, chugging, drop-tuned electric guitar riff explodes into the stereo field. The drums are heavy, acoustic, and pounding. Pure 1990s industrial arena rock.)*
+
+[Verse 1]
+*(Aggressive male rock vocals)*
+The ground is cracking right beneath my boots
+We're ripping up the foundation, pulling the roots
+The sky is falling in a million jagged pieces
+The pressure building up and it never releases!
+I look up and the moon is ripped in half
+Nothing left to do but watch it burn and laugh
+
+[Pre-Chorus]
+The gravity is dead, the center cannot hold
+The core is spilling out, a story never told
+It's raining heavy metal from a shattered sky
+Kiss the quiet sanctuary a bitter goodbye!
+
+[Chorus]
+Fragmentation! We're blowing it apart!
+A million flying pieces of a heavy metal heart
+Fragmentation! Welcome to the crash!
+Turning all the history to cinders and to ash
+We're living in the middle of a debris field
+No blast doors, no shelter, no shield!
+Fragmentation!
+
+[Verse 2]
+I can see the black guitars falling through the space
+A violent collision in the human race
+The magma is spilling from the broken crust
+Turning all the monuments to powder and dust
+You wanted a reaction, you wanted a spark?
+Well now we're throwing fire right into the dark!
+
+[Pre-Chorus]
+The gravity is dead, the center cannot hold
+The core is spilling out, a story never told
+It's raining heavy metal from a shattered sky
+Kiss the quiet sanctuary a bitter goodbye!
+
+[Chorus]
+Fragmentation! We're blowing it apart!
+A million flying pieces of a heavy metal heart
+Fragmentation! Welcome to the crash!
+Turning all the history to cinders and to ash
+We're living in the middle of a debris field
+No blast doors, no shelter, no shield!
+Fragmentation!
+
+[Guitar & Drum Bridge]
+*(The vocals drop out. The drummer goes absolutely berserk on the toms, building a tribal, industrial rhythm. Ryan layers in a series of screeching, dissonant guitar pick-slides that sound like massive tectonic plates grinding together and snapping.)*
+
+[Guitar Solo]
+*(A blistering, aggressive, wah-soaked guitar solo that rips through the heavy rhythm section. It is chaotic, unpolished, and completely visceral—the exact opposite of Cassidy's clean, classical piano arpeggios.)*
+
+[Chorus]
+Fragmentation! We're blowing it apart!
+A million flying pieces of a heavy metal heart
+Fragmentation! Welcome to the crash!
+Turning all the history to cinders and to ash
+We're living in the middle of a debris field
+No blast doors, no shelter, no shield!
+Fragmentation!
+
+[Outro]
+No shield!
+In the debris field!
+Watch it shatter!
+*(The instruments collide in a massive, chaotic final hit, ringing out with heavy, squealing amplifier feedback until it abruptly cuts to dead silence)*
+
+
+***
+### **4-03-impact-mile-marker-98.md**
 ***
 
 **LORE NOTE:**
@@ -2717,7 +3249,7 @@ Mile Marker 98.
 
 
 ***
-### **3-09-mayday-the-intercept.md**
+### **4-04-mayday-the-intercept.md**
 ***
 
 **LORE NOTE:**
@@ -2800,7 +3332,7 @@ The cavalry is here.
 
 
 ***
-### **3-10-star-city-orbital-ward.md**
+### **4-05-star-city-orbital-ward.md**
 ***
 
 **LORE NOTE:**
@@ -2891,7 +3423,297 @@ Star City dock.
 
 
 ***
-### **3-11-atmosphere.md**
+### **4-06-the-anchors-hold.md**
+***
+
+**LORE NOTE:**
+Immediately following the 65,000-voice `Protocol T-10` triumph of *"Star City: Orbital Ward"* (`QTAHP2600100`), Ryan looks across the darkened stage at Cassidy behind her keyboards and thanks her for sleeping curled up in a vinyl hospital chair in December 1990—unleashing the towering 1980s stadium power ballad *"The Anchor's Hold"*.
+
+**LYRICS:**
+
+[Warm Stadium Applause Softens to a Quiet Starlit Hush]
+[Slow Clean Chorus-Pedal Electric Guitar Chords Echo Gently]
+
+[Spoken Word Intro]
+[male]
+(quiet, deeply emotional, clear)
+When I woke up at Star City General in December of nineteen ninety, I couldn't feel the floor anymore... and the very first thing I saw was my little sister curled up asleep in a vinyl chair in the corner because she refused to go home without me. Cass... you've been the Anchor's Hold my whole life.
+
+[Intro]
+*(A slow, clean chorus-pedal electric guitar picks a melancholic, 1980s ballad progression. A heavy, echoing gated snare drum hits on the two and four, establishing a massive stadium-ballad tempo. The atmosphere is quiet but incredibly heavy.)*
+
+[Verse 1]
+*(Emotional, gritty male rock vocals)*
+The monitors are humming in the artificial light
+I've been staring at the ceiling through a never-ending night
+I can't feel the floor beneath me, the gravity is gone
+Just a broken piece of metal waiting for the dawn
+But I turn my heavy head and look across the room
+You're sleeping in the corner, a beacon in the gloom
+You didn't take the transport, you didn't fly away
+You planted down your boots and swore that you would stay
+
+[Pre-Chorus]
+The structural integrity is completely compromised
+But I can see the sanctuary reflecting in your eyes
+You cross the silent ward and you pull me to your chest
+Holding down the armor so the Engine gets to rest!
+
+[Chorus]
+You are the Anchor's Hold!
+Keeping me from drifting out into the cold
+When the orbit was broken, when the vessel was wrecked
+You wrapped your arms around the damage to protect!
+A gravitational embrace in the middle of the dark
+Holding all the pieces, saving the spark
+I'm surviving the crash because you wouldn't let me go
+You are the Anchor's Hold!
+
+[Verse 2]
+They're running the diagnostics, reading out the chart
+They can fix the heavy machinery but they cannot fix the heart
+I was terrified of floating into the endless black
+A ghost inside a machine that is never coming back
+But you're standing by the console, your hands upon the glass
+Refusing every order to let the moment pass
+You pull me in again, tighter than before
+We're fighting off the vacuum right here on the floor!
+
+[Pre-Chorus]
+The structural integrity is completely compromised
+But I can see the sanctuary reflecting in your eyes
+You cross the silent ward and you pull me to your chest
+Holding down the armor so the Engine gets to rest!
+
+[Chorus]
+You are the Anchor's Hold!
+Keeping me from drifting out into the cold
+When the orbit was broken, when the vessel was wrecked
+You wrapped your arms around the damage to protect!
+A gravitational embrace in the middle of the dark
+Holding all the pieces, saving the spark
+I'm surviving the crash because you wouldn't let me go
+You are the Anchor's Hold!
+
+[Guitar Solo]
+*(The clean guitar drops out, replaced by a massive, soaring, distorted electric guitar solo. It is dripping with emotion, crying and bending notes over the slow, pounding drum beat. It is the peak of 1980s arena rock balladry.)*
+
+[Bridge]
+I can't feel my legs.
+I can't feel the ground.
+But I can feel your arms.
+And I am safe and sound!
+
+[Chorus]
+You are the Anchor's Hold!
+Keeping me from drifting out into the cold
+When the orbit was broken, when the vessel was wrecked
+You wrapped your arms around the damage to protect!
+A gravitational embrace in the middle of the dark
+Holding all the pieces, saving the spark
+I'm surviving the crash because you wouldn't let me go
+You are the Anchor's Hold!
+
+[Outro]
+Never let me go.
+The gravitational embrace.
+Holding me in place.
+*(The heavy instrumentation drops away, leaving only the clean chorus guitar picking a final, beautiful chord that slowly fades into the silence of the medical bay)*
+
+
+***
+### **4-07-the-penumbra-transit.md**
+***
+
+**LORE NOTE:**
+Serving as the heavy-rock mirror to Disc 3's *"The Penumbra"*, the Planetarium Narrator delivers the identical celestial eclipse warning—except now Ryan is no longer alone in the dark: sitting in the co-pilot seat while Cassidy pilots the damaged ship home, brother and sister trade blistering distorted guitar and icy analog synthesizer solos across *"The Penumbra: Transit"*.
+
+**LYRICS:**
+
+[Spoken Intro]
+*(Spoken clearly, calmly, and methodically, like a narrator in a planetarium documentary. A low, freezing, metallic drone hums in the background.)*
+As our trajectory continues, the massive body of the parent planet moves directly between us and the sun. 
+We are now entering the penumbra—the outer edge of the celestial shadow. 
+The temperature will begin to drop rapidly as the light is obscured. 
+Solar efficiency will fall to critical levels. 
+Prepare for deep space isolation as we cross the threshold into total darkness.
+
+[Intro]
+*(The narration ends. A rigid, mechanical mid-tempo drum beat locks in. A heavy, distorted rhythm guitar begins chugging underneath, instantly answered by a sweeping, icy analog synthesizer lead. The fusion of hard rock and cosmic pop is immediate and massive.)*
+
+[Verse 1]
+*(Aggressive, melodic male rock vocals)*
+They cleared the dock and cut the heavy lines
+Leaving all the medical machinery behind
+I'm sitting in the co-pilot seat in the dark
+Watching my Anchor try to pilot the spark
+But the edge of the planet is cutting the light
+A massive eclipse in the middle of the night
+I see the temperature drop on the console screen
+The coldest shadow that we've ever seen!
+
+[Pre-Chorus]
+Entering the shadow, crossing the line
+Losing the light, losing the sign
+The power is draining, the cabin is dark
+But I'm not alone in the middle of the dark!
+
+[Chorus]
+We're caught in the penumbra, cold and blind
+Leaving the warmth of the sun behind
+But the engine is running and the heavy guitars play
+We're pushing through the shadow to the light of day!
+I lost my legs but I didn't lose the fight
+We're riding through the center of the endless night!
+Transit through the penumbra!
+
+[Verse 2]
+The machinery hums with a desperate sound
+A million miles from the solid ground
+I look at the crew in the freezing air
+The freight dogs and the captain sitting right there
+The solar arrays are starting to freeze
+A sudden drop by a hundred degrees
+But the structural integrity is holding the line
+I've got the family here and the telemetry is fine!
+
+[Pre-Chorus]
+Entering the shadow, crossing the line
+Losing the light, losing the sign
+The power is draining, the cabin is dark
+But I'm not alone in the middle of the dark!
+
+[Chorus]
+We're caught in the penumbra, cold and blind
+Leaving the warmth of the sun behind
+But the engine is running and the heavy guitars play
+We're pushing through the shadow to the light of day!
+I lost my legs but I didn't lose the fight
+We're riding through the center of the endless night!
+Transit through the penumbra!
+
+[Guitar & Synthesizer Duet Solo]
+*(Ryan unleashes a blistering, distorted electric guitar solo. Halfway through, Cassidy's chilling, dissonant analog synthesizer answers him. The two instruments trade lines back and forth over the mechanical drum beat, a perfect musical representation of the siblings navigating the dark together.)*
+
+[Bridge]
+Just a phase of the orbit.
+Just a test of the steel.
+The shadow is heavy.
+But the Anchor holds the wheel!
+
+[Chorus]
+We're caught in the penumbra, cold and blind
+Leaving the warmth of the sun behind
+But the engine is running and the heavy guitars play
+We're pushing through the shadow to the light of day!
+I lost my legs but I didn't lose the fight
+We're riding through the center of the endless night!
+Transit through the penumbra!
+
+[Outro]
+Wait for the dawn.
+We're making the transit.
+Through the penumbra.
+*(The heavy guitars and icy synths sustain a final, massive chord together, echoing out into the cold vacuum as the mechanical drum machine abruptly stops)*
+
+
+***
+### **4-08-artificial-gravity.md**
+***
+
+**LORE NOTE:**
+Ryan's direct *Moon 2* counterpart to Cassidy's *"Goldilocks Zone"*. Resting an acoustic-electric six-string across his lap in his titanium wheelchair, Ryan speaks quietly about the 'Stalemate Year' of 1991—re-learning how to play guitar from a seated position and engineering his own *"Artificial Gravity"* right before *"Atmosphere"* and *"Twin Moons: Touchdown"* bring the spacecraft home.
+
+**LYRICS:**
+
+[Quiet Starlit Stadium Hush]
+[Single Acoustic Guitar Chord Strums Gently Over a Heartbeat Kick Drum]
+
+[Spoken Word Intro]
+[male]
+(steady, honest, warm)
+All through nineteen ninety-one, I had to re-learn how to hold a six-string guitar resting flat across the lap of this wheelchair. When natural gravity stops holding you up... you spin the hull and engineer your own. This is Artificial Gravity.
+
+[Intro]
+*(A raw, stripped-down acoustic guitar picks a steady, grounded rhythm. A muted, muffled kick drum thumps like a slow heartbeat. The energy is restrained, cautious, and deliberate.)*
+
+[Verse 1]
+*(Restrained, gritty male rock vocals)*
+The natural physics don't apply to me no more
+I can't feel the boots resting on the cabin floor
+The medical bay is quiet and the damage is done
+I'm a stationary moon staring at a distant sun
+I've got the six strings resting heavy on my knee
+Trying to remember how the Engine used to be
+My hands are still calloused, my grip is still tight
+Just trying to find the gravity in the middle of the night
+
+[Pre-Chorus]
+The thrusters are cold, the lower decks are dark
+But I'm blowing on the embers of a heavy metal spark
+If the planet won't hold me, if the orbit is dead
+I'm gonna have to spin the metal hull instead!
+
+[Chorus]
+Artificial Gravity!
+Building up the pressure inside of me!
+Artificial Gravity!
+A heavy rotation so the pilot can see!
+If the natural pull is permanently gone
+I'll engineer the weight just to carry on!
+Making my own Artificial Gravity!
+
+[Verse 2]
+*(A clean, chorus-pedal electric guitar joins the acoustic, thickening the sound. The drum beat becomes a steady, 1980s mid-tempo rock march, but it remains controlled.)*
+It’s a stalemate year in the center of the void
+Picking up the pieces of the ship that got destroyed
+I'm mapping out the protocols, tracking every hour
+Rerouting the cables to the auxiliary power
+I can't stand up to look out of the glass
+But I can feel the friction of the cosmic dust pass
+
+[Pre-Chorus]
+The thrusters are cold, the lower decks are dark
+But I'm blowing on the embers of a heavy metal spark
+If the planet won't hold me, if the orbit is dead
+I'm gonna have to spin the metal hull instead!
+
+[Chorus]
+Artificial Gravity!
+Building up the pressure inside of me!
+Artificial Gravity!
+A heavy rotation so the pilot can see!
+If the natural pull is permanently gone
+I'll engineer the weight just to carry on!
+Making my own Artificial Gravity!
+
+[Guitar Solo]
+*(Ryan plays a very clean, blues-inspired 1980s rock solo. It does not shred or scream; it is deliberate, melodic, and deeply emotional. It is the sound of a musician re-learning the fretboard from a new perspective.)*
+
+[Bridge]
+The engine is quiet, but it hasn't stopped.
+The pressure is holding, the anchor is dropped.
+I'm spinning the wheel, I'm finding the ground.
+I'm pulling the weight from the inside out!
+
+[Chorus]
+Artificial Gravity!
+Building up the pressure inside of me!
+Artificial Gravity!
+A heavy rotation so the pilot can see!
+If the natural pull is permanently gone
+I'll engineer the weight just to carry on!
+Making my own Artificial Gravity!
+
+[Outro]
+I'll engineer the weight.
+The stalemate year.
+Artificial Gravity.
+*(The electric guitar drops out, leaving only the original acoustic guitar pattern. It slowly slows down, coming to a gentle, controlled stop)*
+
+
+***
+### **4-09-atmosphere.md**
 ***
 
 **LORE NOTE:**
@@ -2965,7 +3787,7 @@ Star City dock.
 
 
 ***
-### **3-12-twin-moons-touchdown.md**
+### **4-10-twin-moons-touchdown.md**
 ***
 
 **LORE NOTE:**
@@ -3036,7 +3858,7 @@ Please exit safely, and welcome home.
 
 
 ***
-### **4-01-our-own-frequency.md**
+### **5-01-our-own-frequency.md**
 ***
 
 **LORE NOTE:**
@@ -3121,7 +3943,7 @@ Just you and me...
 
 
 ***
-### **4-02-upright-and-amplifier.md**
+### **5-02-upright-and-amplifier.md**
 ***
 
 **LORE NOTE:**
@@ -3202,7 +4024,7 @@ Where the music began.
 
 
 ***
-### **4-03-ten-years-in-the-quiet.md**
+### **5-03-ten-years-in-the-quiet.md**
 ***
 
 **LORE NOTE:**
@@ -3310,7 +4132,7 @@ Ready when you are, sis.
 
 
 ***
-### **4-04-brothers-keeper.md**
+### **5-04-brothers-keeper.md**
 ***
 
 **LORE NOTE:**
@@ -3405,7 +4227,7 @@ We keep each other grounded.
 
 
 ***
-### **4-05-safe-person.md**
+### **5-05-safe-person.md**
 ***
 
 **LORE NOTE:**
@@ -3474,7 +4296,7 @@ Always.
 
 
 ***
-### **4-06-still-your-safe-person.md**
+### **5-06-still-your-safe-person.md**
 ***
 
 **LORE NOTE:**
@@ -3589,7 +4411,7 @@ Always, Cass.
 
 
 ***
-### **4-07-after-the-show.md**
+### **5-07-after-the-show.md**
 ***
 
 **LORE NOTE:**
@@ -3644,7 +4466,7 @@ After the show...
 
 
 ***
-### **4-08-echoes-in-the-wire.md**
+### **5-08-echoes-in-the-wire.md**
 ***
 
 **LORE NOTE:**
@@ -3719,7 +4541,7 @@ Still burning...
 
 
 ***
-### **4-09-worlds-apart.md**
+### **5-09-worlds-apart.md**
 ***
 
 **LORE NOTE:**
@@ -3779,7 +4601,7 @@ Worlds apart...
 
 
 ***
-### **5-01-saturday-night-lights-the-crucible.md**
+### **6-01-saturday-night-lights-the-crucible.md**
 ***
 
 **LORE NOTE:**
@@ -3890,7 +4712,7 @@ Under the Saturday night lights!
 
 
 ***
-### **5-02-progress-street-where-the-fire-began.md**
+### **6-02-progress-street-where-the-fire-began.md**
 ***
 
 **LORE NOTE:**
@@ -3996,7 +4818,7 @@ Five hearts beating as one!
 
 
 ***
-### **5-03-route-1-midnight-headlights.md**
+### **6-03-route-1-midnight-headlights.md**
 ***
 
 **LORE NOTE:**
@@ -4083,7 +4905,7 @@ Midnight headlights in the valley fog!
 
 
 ***
-### **5-04-neon-on-the-huckleberry-trail.md**
+### **6-04-neon-on-the-huckleberry-trail.md**
 ***
 
 **LORE NOTE:**
@@ -4192,7 +5014,7 @@ You're on, Cass!
 
 
 ***
-### **5-05-neon-hearts.md**
+### **6-05-neon-hearts.md**
 ***
 
 **LORE NOTE:**
@@ -4258,7 +5080,7 @@ My neon heart...
 
 
 ***
-### **5-06-my-anchor-holds.md**
+### **6-06-my-anchor-holds.md**
 ***
 
 **LORE NOTE:**
@@ -4317,7 +5139,7 @@ My anchor holds...
 
 
 ***
-### **5-07-reignition-lights-up-on-progress-street.md**
+### **6-07-reignition-lights-up-on-progress-street.md**
 ***
 
 **LORE NOTE:**
@@ -4436,7 +5258,7 @@ The fire is back!
 
 
 ***
-### **5-08-where-the-stars-still-burn.md**
+### **6-08-where-the-stars-still-burn.md**
 ***
 
 **LORE NOTE:**
@@ -4547,7 +5369,7 @@ See you out on the horizon!
 
 
 ***
-### **5-09-last-bus-home-lights-out-on-progress-street.md**
+### **6-09-last-bus-home-lights-out-on-progress-street.md**
 ***
 
 **LORE NOTE:**
@@ -4645,7 +5467,7 @@ Goodnight, Forger Nation.
 
 
 ***
-### **5-10-electric-color.md**
+### **6-10-electric-color.md**
 ***
 
 **LORE NOTE:**
@@ -4754,7 +5576,7 @@ We love you! We're home! Goodnight!
 
 
 ***
-### **5-11-the-flight-path.md**
+### **6-11-the-flight-path.md**
 ***
 
 **LORE NOTE:**

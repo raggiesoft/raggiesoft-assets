@@ -46,6 +46,11 @@ Rewinding to the 1997 title track that launched their independent stadium era af
 ## V. Lyrics (Copy-Paste into Suno)
 
 ```text
+[Thunderous Stadium Roar]
+[Spoken Word Intro]
+[female]
+November eighteenth, nineteen ninety-seven—we unlocked the doors of The Fortress right down on Industrial Park Road, stamped thirteen ninety-nine on a double compact disc, and hit Hard Reset!
+
 [Verse 1]
 The G-force fades, the shaking stops
 We're floating past the mountain tops

@@ -1,4 +1,4 @@
-# `4-01-our-own-frequency` — *Our Own Frequency (Live at the Crucible)*
+# `5-01-our-own-frequency` — *Our Own Frequency (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act V — Our Own Frequency: Intimate Acoustic Block)
@@ -31,7 +31,7 @@ drums, bass guitar, electric guitar, heavy distortion, brass section, marching b
 [female]
 Evan and Tyler are gonna take five backstage for a little bit. Back in two thousand and eight, right in the middle of our ten-year hiatus, Ryan and I couldn't face the cameras or the stadiums anymore. So we locked the front door of our house right down the road on Progress Street, sat down in the living room with just an acoustic guitar, a piano, and two microphones, and recorded an album we never toured.
 [male]
-We just uploaded it on a Tuesday morning with one sentence: "We're still here, and we're okay." We never thought we'd play these three songs in a stadium... but tonight, sixty-five thousand of you feel just like our living room.
+We just uploaded it on a Tuesday morning with one sentence: "We're still here, and we're okay." We never thought we'd play these six living-room songs inside a stadium... but tonight, sixty-five thousand of you feel just like home on Progress Street.
 
 [Intro]
 (A warm, inviting acoustic guitar and piano duet intro in a hushed stadium)
@@ -99,5 +99,3 @@ Our own frequency...
 Just you and me...
 (Fades out with a lingering piano chord, a soft acoustic strum, and gentle applause across the stadium)
 ```
-
----

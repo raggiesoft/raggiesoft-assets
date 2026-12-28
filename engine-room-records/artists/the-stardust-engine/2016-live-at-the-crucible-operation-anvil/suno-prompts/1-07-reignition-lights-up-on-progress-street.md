@@ -1,11 +1,11 @@
-# `5-07-reignition-lights-up-on-progress-street` — *Reignition: Lights Up on Progress Street (Live at the Crucible)*
+# `6-07-reignition-lights-up-on-progress-street` — *Reignition: Lights Up on Progress Street (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act VI — Full-Band Electric Return & Homecoming Finale)
 * **Original Studio Release:** 2015: *Reignition* (Track 12)
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000+ open-air stadium)
 * **Save Downloaded Master WAV As:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-07-reignition-lights-up-on-progress-street.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/6-07-reignition-lights-up-on-progress-street.wav`
 
 ---
 

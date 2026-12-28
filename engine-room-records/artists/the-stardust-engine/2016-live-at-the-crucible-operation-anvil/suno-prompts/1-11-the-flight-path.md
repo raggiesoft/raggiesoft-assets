@@ -1,11 +1,11 @@
-# `5-11-the-flight-path` — *The Flight Path (feat. Crimson Node) (Live at the Crucible)*
+# `6-11-the-flight-path` — *The Flight Path (feat. Crimson Node) (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine (feat. **Crimson Node** & **The 300-Piece CPI Marching Forgers**)
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act X — Operation Anvil: True Concert Finale, Song #60 of 60)
 * **Original Studio Release:** 2002: *Crimson Node* (Track 1) • 2002 Live Debut Together: *Live at the Chancellery* (Track 14)
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000+ open-air stadium)
 * **Save Downloaded Master WAV As:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-11-the-flight-path.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/6-11-the-flight-path.wav`
 
 ---
 

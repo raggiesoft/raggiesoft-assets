@@ -1,11 +1,11 @@
-# `5-02-progress-street-where-the-fire-began` — *Progress Street: Where the Fire Began (Live at the Crucible)*
+# `6-02-progress-street-where-the-fire-began` — *Progress Street: Where the Fire Began (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act VI — Full-Band Electric Return & Homecoming Finale)
 * **Original Studio Release:** 2004: *Progress Street* (Track 01)
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000+ open-air stadium)
 * **Save Downloaded Master WAV As:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-02-progress-street-where-the-fire-began.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/6-02-progress-street-where-the-fire-began.wav`
 
 ---
 
@@ -46,6 +46,11 @@ Singing about the house on Progress Street NE just a mile and a half north of th
 ## V. Lyrics (Copy-Paste into Suno)
 
 ```text
+[Blazing Fourth-Quarter Floodlights & Deafening Stadium Roar]
+[Spoken Word Intro]
+[female]
+August nineteen eighty-five—Aunt Martha handed five kids the keys to a white farmhouse right down Progress Street Northeast, and we never once lived in a dorm! Let's take it back to where the fire began!
+
 [Intro]
 (Bright, triumphant 1980s analog synthesizer fanfare)
 (Massive pounding gated-reverb snare drum roll and driving bassline kick in)

@@ -428,5 +428,3 @@ IGNITION!
 (IGNITION!)
 (Massive Pyrotechnic Explosion, Ringing Anvil Strike, and Guitar Feedback)
 ```
-
----

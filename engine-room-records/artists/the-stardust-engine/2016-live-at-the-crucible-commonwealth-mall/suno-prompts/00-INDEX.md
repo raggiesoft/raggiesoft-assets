@@ -1,7 +1,7 @@
 # *Live at the Crucible: Commonwealth Mall* — Standalone Disc 2 Master Provenance & Suno Index
 
 - **Artist:** The Stardust Engine
-- **Album:** *Live at the Crucible: Commonwealth Mall* (`2016-live-at-the-crucible-commonwealth-mall` — Standalone Release of *Live at the Crucible* Disc 2)
+- **Album:** *Live at the Crucible: Commonwealth Mall* (`2016-live-at-the-crucible-commonwealth-mall` — Standalone Release of *Live at the Crucible* Disc 2 of 6)
 - **Shared Master WAV Vault Folder:** `raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/`
 
 | Track | File Name | Title | Act / Suite | Runtime | Status |

@@ -1,11 +1,11 @@
-# `4-03-ten-years-in-the-quiet` — *Ten Years in the Quiet (Live at the Crucible)*
+# `5-03-ten-years-in-the-quiet` — *Ten Years in the Quiet (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
-* **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Disc 4, Track 03 • Act VII: Our Own Frequency (Acoustic Sanctuary))
+* **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Disc 5, Track 03 • Act IX: Our Own Frequency (Living-Room Sanctuary))))
 * **Origin Catalog Release:** `2015-reignition`
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000-seat open-air stadium)
 * **Save Downloaded Master WAV As:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-03-ten-years-in-the-quiet.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-03-ten-years-in-the-quiet.wav`
 
 ---
 
@@ -46,6 +46,11 @@ Performed as an intimate piano-and-acoustic-guitar living-room duet right before
 ## V. Lyrics & Stage Banter (Copy-Paste into Suno)
 
 ```text
+[Gentle Applause Softens to Living-Room Silence]
+[Spoken Word Intro]
+[male]
+In two thousand and four, the lights and the noise finally got louder than our heads could take, so we came home to Blacksburg and closed the screen door for ten quiet years. Thank you for letting us heal at our own pace.
+
 [Intro]
 (Gentle acoustic piano and clean chorused electric guitar arpeggios at 84 BPM)
 (Warm analog synthesizer strings swell softly underneath)

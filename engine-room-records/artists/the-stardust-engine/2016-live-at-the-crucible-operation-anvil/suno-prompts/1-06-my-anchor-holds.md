@@ -1,11 +1,11 @@
-# `5-06-my-anchor-holds` — *My Anchor Holds (Live at the Crucible)*
+# `6-06-my-anchor-holds` — *My Anchor Holds (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act VI — Full-Band Electric Return & Homecoming Finale)
 * **Original Studio Release:** 1987: *Electric Color* (Track 03)
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000+ open-air stadium)
 * **Save Downloaded Master WAV As:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-06-my-anchor-holds.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/6-06-my-anchor-holds.wav`
 
 ---
 
@@ -46,6 +46,11 @@ One of the signature anthems from 1987's *Electric Color*, with 65,000 voices si
 ## V. Lyrics (Copy-Paste into Suno)
 
 ```text
+[Warm Golden Stadium Glow]
+[Spoken Word Intro]
+[male]
+Hold every light you've got high up into this midnight Virginia sky for the people who carried you through the storm—My Anchor Holds!
+
 (Verse 1)
 The lights are bright, but the room is cold
 Another story that's bought and sold

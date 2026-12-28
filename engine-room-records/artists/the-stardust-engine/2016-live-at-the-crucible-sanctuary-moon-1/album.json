@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MusicAlbum",
+    "Product"
+  ],
+  "name": "Live at the Crucible: Sanctuary",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "The Stardust Engine"
+  },
+  "albumProductionType": "LiveAlbum",
+  "albumCategory": "live",
+  "albumReleaseType": "AlbumRelease",
+  "albumFamilyId": "live-at-the-crucible",
+  "editionLabel": "Disc 3: Sanctuary (Moon 1)",
+  "loreUrl": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-3-sanctuary-moon-1-planetarium",
+  "genre": "Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock",
+  "temporalCoverage": "2016-10-15",
+  "datePublished": "2026-12-28",
+  "description": "Disc 3 of The Stardust Engine's May 21, 2016 Blacksburg homecoming concert inside The Crucible (11 tracks, 69:46 Red Book CD). Launching at 8:00 PM across Blacksburg's 8:28 PM sunset into pitch-black mountain starlight with all four stadium floodlight towers dark, Cassidy O'Connell leads the complete Moon 1 Zero-G Planetarium presentation: her 13:03 live debut of 'Escape Velocity (Ad Astra)', the unbroken 17:31 gapless Planetarium Rotunda trio ('Apoapsis' -> 'Second Apoapsis' -> 'The Spectrum [True Color]'), 'Plastic Sky', 'Moon 1: Tidal Lock', the Planetarium Narrator's opening welcome on 'Periapsis (Closest Approach)', the Sea of Tranquility vacuum ballad 'Silent Ocean (Mare Tranquillitatis)', 'The Penumbra', 'Goldilocks Zone', and the 120-voice CPI Theatre Company & University Choir finale on 'Sanctuary: Zero G' leading into the 25-minute Planetarium Intermission.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Engine Room Records"
+  },
+  "dspExempt": true,
+  "dspNotice": "Standalone Disc 3 of 6 live concert volume of May 21, 2016's Live at the Crucible (11 tracks, <= 74:00 Red Book CD). Stream in The Listening Room or switch across all 6 individual concert discs and the complete 69-song Live at the Crucible album via Other Versions.",
+  "albumRelease": {
+    "@type": "MusicRelease",
+    "datePublished": "2026-12-28"
+  },
+  "subtitle": "Acts V & VI • Moon 1 Planetarium Suite: Liftoff, Silent Ocean & Goldilocks Zone (May 21, 2016)",
+  "linerNotes": [
+    "Timed precisely to Blacksburg's 8:28 PM May 21 sunset following the 69-minute Sunset Dinner and Protocol T-10 Intermission, Disc 3 begins at 8:00 PM as twilight deepens into total Appalachian starlight across the 13:03 live premiere of 'Escape Velocity (Ad Astra)' and the unbroken 17:31 zero-crossing Planetarium Rotunda Suite ('Apoapsis', 'Second Apoapsis', and 'The Spectrum [True Color]').",
+    "Now under pitch-black mountain stars with all four floodlight towers off and 65,000 sapphire and emerald-gold wristbands glowing like an orbital dome, Cassidy expands Moon 1 across 'Plastic Sky', 'Moon 1: Tidal Lock', the Planetarium Narrator's official opening welcome on 'Periapsis (Closest Approach)', 'Silent Ocean (Mare Tranquillitatis)'—the Sea of Tranquility ballad that inspired the Engine Room Records Planetarium—the freezing eclipse of 'The Penumbra', the sunlit burst of 'Goldilocks Zone', and 'Sanctuary: Zero G' featuring the 120-voice CPI Department of Theatre Arts Company & University Choir on the stage risers before the Planetarium Narrator announces Intermission #2."
+  ],
+  "studioArchives": [
+    {
+      "title": "The Unbroken 17:31 'Apoapsis' Planetarium Rotunda Suite (Tracks 2 -> 3 -> 4)",
+      "icon": "fa-planet-ringed",
+      "variant": "info",
+      "content": "Mastered across zero-crossing boundaries so all three recordings flow as one continuous 17-minute-and-31-second progressive space-rock movement—heard in-universe inside the Engine Room Records Planetarium Rotunda ahead of Moon 1 and Moon 2 screenings—'Apoapsis', 'Second Apoapsis', and 'The Spectrum (True Color)' carry The Crucible from deep twilight into true astronomical night."
+    }
+  ],
+  "loreLinks": [
+    {
+      "label": "Open Disc 3 Concert Dossier (Sanctuary (Moon 1))",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible/disc-3-sanctuary-moon-1-planetarium",
+      "description": "Explore the dedicated stage-by-stage and track-by-track dossier for Live at the Crucible: Sanctuary."
+    },
+    {
+      "label": "Open Complete 6-Disc Live at the Crucible Master Dossier",
+      "url": "https://stardust.raggiesoft.com/live-at-the-crucible",
+      "description": "View all 6 discs, 3 accessible intermissions, and all 69 songs together."
+    }
+  ]
+}

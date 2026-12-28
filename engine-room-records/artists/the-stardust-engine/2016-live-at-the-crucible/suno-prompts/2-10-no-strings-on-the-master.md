@@ -46,6 +46,11 @@ Riding the adrenaline straight out of Evan and Tyler's rhythm-section clinic, Ry
 ## V. Lyrics & Stage Banter (Copy-Paste into Suno)
 
 ```text
+[65,000-Fan Ovation for Evan and Tyler Wright]
+[Spoken Word Intro]
+[male]
+How about Evan and Tyler Wright on that twin pocket?! Every single master tape in our vault belongs to the family that played the notes—zero strings attached!
+
 [Intro]
 (Blistering 146 BPM overdriven 1980s electric guitar riff in D Minor)
 (Driving analog tonewheel organ and polyphonic synth stabs)

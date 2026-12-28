@@ -1,11 +1,11 @@
-# `4-09-worlds-apart` — *Worlds Apart (Live at the Crucible)*
+# `5-09-worlds-apart` — *Worlds Apart (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
-* **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Disc 4, Track 09 • Act VIII: After the Show (The 0:44 Full-Band Re-Entry))
+* **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Disc 5, Track 09 • Act X: After the Show (Electric Stadium Bridge))))
 * **Origin Catalog Release:** `1987-electric-color`
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000-seat open-air stadium)
 * **Save Downloaded Master WAV As:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/4-09-worlds-apart.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-09-worlds-apart.wav`
 
 ---
 
@@ -46,6 +46,11 @@ Closing Disc 4 before the fourth-quarter stadium lights blaze on for Disc 5, Rya
 ## V. Lyrics & Stage Banter (Copy-Paste into Suno)
 
 ```text
+[Roaring Stadium Applause]
+[Spoken Word Intro]
+[male]
+No matter how many miles separated Progress Street from the rest of the world over the last thirty years, our hearts always beat on Blacksburg time. Here's Worlds Apart!
+
 (Verse 1)
 Another mile on a lonely road
 Just trying to get back to you

@@ -1,11 +1,11 @@
-# `5-09-last-bus-home-lights-out-on-progress-street` — *Last Bus Home: Lights Out on Progress Street (Live at the Crucible)*
+# `6-09-last-bus-home-lights-out-on-progress-street` — *Last Bus Home: Lights Out on Progress Street (Live at the Crucible)*
 
 * **Artist:** The Stardust Engine
 * **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — Act VI — Full-Band Electric Return & Homecoming Finale)
 * **Original Studio Release:** 2004: *Progress Street* (Track 12 — The False Ending of *Live at the Crucible*)
 * **Concert Date & Venue:** Saturday, May 21, 2016 • **The Crucible** (Blacksburg, VA — 65,000+ open-air stadium)
 * **Save Downloaded Master WAV As:**
-  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/5-09-last-bus-home-lights-out-on-progress-street.wav`
+  `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/master-wav/live/2016-live-at-the-crucible/6-09-last-bus-home-lights-out-on-progress-street.wav`
 
 ---
 
@@ -46,6 +46,13 @@ studio flat mix, dry vocals, heavy metal screaming, hip hop, rap, country, edm, 
 ## V. Lyrics (Copy-Paste into Suno)
 
 ```text
+[Deeply Emotional Midnight Stadium Ovation]
+[Spoken Word Intro]
+[female]
+From five kids in a basement on Draper Road and a farmhouse on Progress Street—thank you for thirty unforgettable years on the road, Forger Nation.
+[male]
+Get home safe tonight on those kneeling Blue Ridge Transit shuttles, Blacksburg. We love you... this is Last Bus Home.
+
 [Intro]
 (Gentle, cinematic grand piano chords layered with a warm 1980s analog synthesizer pad)
 (A melodic, crying electric guitar lead plays a nostalgic theme)
