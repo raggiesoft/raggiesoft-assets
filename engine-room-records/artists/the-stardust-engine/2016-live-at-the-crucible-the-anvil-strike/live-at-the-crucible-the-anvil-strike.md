@@ -255,7 +255,237 @@ We're taking flight...
 
 
 ***
-### **1-04-main-engine-start.md**
+### **1-04-fifty-two-to-nothing-the-norfolk-reckoning.md**
+***
+
+**LORE NOTE:**
+Closing Act I (*The Alma Mater Opening*) before all 300 uniformed members of the **CPI Marching Forgers** leave the stage! Right after 300 collegiate brass horns answer Cassidy's chorus leitmotif on *"The Stardust Engine"*, Ryan holds the entire marching band on the risers for one more stadium earthquake and points his sunburst guitar neck across the bowl at the North End Zone scoreboard—where sophomore **Jordan Fuller** (sitting in Accessible Section 104, Row A, Seat 1) had suffered his catastrophic `38–0` Homecoming collapse against Virginia Dominion University (VDU) in September 2014. As Tyler and The Engine Room's 30 Kevlar marching snares shatter the old `0–38` ghost into blazing gold **`CPI FORGERS: 52 — VDU ADMIRALS: 0`** numerals, all 300 Marching Forgers and 65,000 fans roar *"FIFTY-TWO TO NOTHING! PUT IT ON THE BOARD!"*
+
+**LYRICS:**
+
+[Deafening Stadium Crowd Roar]
+[Spoken Word Intro]
+[male]
+Hold it right there—keep all three hundred Marching Forgers right here on this stage—we're turning this into a Crucible fourth quarter! Hey, The Anvil—take a look up at that North End Zone scoreboard right now! Somebody remember what happened down in Norfolk last October?!
+[female]
+How'd those T-shirts look by the fourth quarter, Forger Nation?! Put your hands together for YOUR CPI Marching Forgers—FIFTY-TWO TO NOTHING!
+
+[Intro]
+[Thunderous Kevlar Marching Snare Drumline Cadence and 1980s Gated Reverb Stadium Drums]
+[Explosive 300-Piece Collegiate Marching Band Brass Fanfare and Analog Synthesizer Brass in C Minor]
+[Driving Overdriven Stadium Electric Guitar Riff Kicks In]
+
+[Verse 1]
+[male]
+Three hundred sixty-five days with the numbers on the wall
+Stenciled on the mirrors down the weight-room hall
+We kept our focus steady through the winter rain
+Working every morning til we broke the chain
+[female]
+Then we rolled down to the harbor for the autumn crown
+Saw the old numbers printed all across the town
+Banners in the tidewater, music in the street
+Listen to the iron marching down the concrete!
+
+[Pre-Chorus]
+[male]
+No holding back today! Keep the starters on the grass!
+[female]
+Every single quarter is a masterclass!
+From the opening kickoff to the final cheer
+Hear the anvils ringing loud and clear!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and Stadium Gang Vocals]
+Fifty-two to nothing! Put it on the board!
+Hear the mighty thunder of the Forger chord!
+You wore the old numbers on your Homecoming chest
+Till the mountains came down and put the talk to rest!
+Maroon and burnt orange underneath the autumn sky
+Raise our banners high for CPI!
+Fifty-two to nothing! Hear the stadium call
+Forger Nation stands above it all!
+
+[Verse 2]
+[female]
+Fourth quarter ticking and the defense holds the line
+Protecting every inch of the goal-line design
+[male]
+Maroon and burnt orange in the coastal breeze
+Every single play is a masterpiece!
+From Blacksburg to the harbor, hear the victory song
+This is where the heart of the mountains belongs!
+
+[Pre-Chorus]
+[female]
+No holding back today! Keep the starters on the grass!
+[male]
+Every single quarter is a masterclass!
+From the opening kickoff to the final cheer
+Hear the anvils ringing loud and clear!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and Stadium Gang Vocals]
+Fifty-two to nothing! Put it on the board!
+Hear the mighty thunder of the Forger chord!
+You wore the old numbers on your Homecoming chest
+Till the mountains came down and put the talk to rest!
+Maroon and burnt orange underneath the autumn sky
+Raise our banners high for CPI!
+Fifty-two to nothing! Hear the stadium call
+Forger Nation stands above it all!
+
+[Bridge]
+[High-Tension Kevlar Marching Drumline Breakdown With Stomping Stadium Boots and Sousaphone Brass Stabs]
+(Gang Chant)
+HOLD THAT LINE! STRIKE THAT IRON!
+HOLD THAT LINE! STRIKE THAT IRON!
+[male]
+From the weight-room mirror to the scoreboard sky—
+All hail CPI!
+
+[Guitar & Synthesizer Solo]
+[Blazing 1980s Twin Electric Guitar and Analog Synthesizer Duel Backed by 300 Marching Brass Horns]
+
+[Final Chorus]
+[Maximum Stadium Energy With 300 Marching Brass Horns and 65000-Fan Gang Vocals]
+Fifty-two to nothing! Put it on the board!
+Hear the mighty thunder of the Forger chord!
+You wore the old numbers on your Homecoming chest
+Till the mountains came down and put the talk to rest!
+Fifty-two to nothing! Hear the stadium call
+Forger Nation stands above it all!
+
+[Outro]
+[Grand 300-Horn Collegiate Marching Band Fanfare and Gated Stadium Drums]
+Fifty-two to nothing!
+Go Forgers!
+[Final Ringing Anvil Chime and Sustained C-Minor Power Chord]
+[Deafening Stadium Crowd Eruption]
+
+
+***
+### **1-05-saturday-night-lights-the-crucible.md**
+***
+
+**LORE NOTE:**
+The **live concert debut** of 2004's *"Saturday Night Lights: The Crucible"*—expanded into a monumental 300-horn collegiate rock-and-brass finale to Act I (*The Alma Mater Opening*) before the **CPI Marching Forgers** leave the stage! Keeping their unbreakable twelve-year vow never to perform this song live anywhere on Earth except inside **The Crucible** (where CPI plays the band's 2004 gold CD between the third and fourth quarters of every home football game), Ryan and Cassidy ask all 65,000 fans to raise **four fingers high** in the afternoon Blacksburg sky while all 300 Marching Forgers—thirty sousaphones, blazing trumpets, mellophones, trombones, and The Engine Room's high-tension Kevlar snare battery—lock into Tyler's drums and Ryan's stadium guitar as the entire concrete bowl jumps in unison (*"GO FORGERS! GO CPI!"*).
+
+**LYRICS:**
+
+[Deafening Stadium Crowd Roar]
+[Spoken Word Intro]
+[male]
+Before our Marching Forgers head down that tunnel—back in October two thousand and four, we snuck a gold CD into that press box up there for the fourth quarter against Monongahela State!
+[female]
+And we made a sacred vow that we would never play this song live anywhere on Earth except inside these four walls! Hold four fingers high with all three hundred CPI Marching Forgers—welcome to Saturday Night Lights inside The Crucible!
+
+[Intro]
+[Explosive 300-Piece Collegiate Marching Band Brass Fanfare, Analog Synthesizer Brass, and Soaring Stadium Guitars]
+[Thunderous Kevlar Marching Snare Battery and Pounding 1980s Gated Reverb Stadium Drums]
+
+[Verse 1]
+[male]
+October eighty-six and the mountain air is cold
+A student contest flyer printed out in bold
+[female]
+They asked for a brand new anthem to shake the autumn night
+A song to lead the Forgers out into the stadium light!
+[male]
+We rolled the tape machine into our basement room
+[female]
+And wrote a thunderclap to make the valley boom!
+
+[Pre-Chorus]
+[male]
+Sixty thousand standing in the maroon and orange sea!
+[female]
+Waiting for the signal at CPI with me!
+[male]
+Feel the concrete tremble underneath your feet!
+[female]
+Hear the loudest house in college sports repeat!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and 65000-Fan Crowd Singalong]
+Under the Saturday night lights! Inside The Crucible!
+Where the sound of the engine makes us invincible!
+Hear the Forger's Call echoing across the sky!
+Raise the maroon and orange banners high!
+When the tunnel opens up and the speakers roar
+We're not just a basement band anymore!
+
+[Verse 2]
+[female]
+Tyler on the drums like a marching thunder line
+[male]
+Evan on the bass keeping clockwork time
+[female]
+Analog synths rising like a rocket on the pad
+[male]
+Pouring out every ounce of fire that we had!
+[female]
+From the press box roof down to the fifty-yard line
+[male]
+Sixty thousand voices singing every single line!
+
+[Pre-Chorus]
+[male]
+Sixty thousand standing in the maroon and orange sea!
+[female]
+Waiting for the signal at CPI with me!
+[male]
+Feel the concrete tremble underneath your feet!
+[female]
+Hear the loudest house in college sports repeat!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and 65000-Fan Crowd Singalong]
+Under the Saturday night lights! Inside The Crucible!
+Where the sound of the engine makes us invincible!
+Hear the Forger's Call echoing across the sky!
+Raise the maroon and orange banners high!
+When the tunnel opens up and the speakers roar
+We're not just a basement band anymore!
+
+[Guitar & Marching Brass Solo]
+[Explosive 1980s Stadium Electric Guitar Solo Trading Triumphant Phrases With 300 Marching Brass Horns and Analog Synthesizer Brass]
+
+[Bridge]
+[High-Tension Kevlar Marching Drumline Cadence and Acapella Stadium Crowd Singalong]
+[female]
+Go Forgers! Hear the valley sing!
+(Crowd Vocals Only)
+GO FORGERS!
+[male]
+Go CPI! Let the iron bell ring!
+(Crowd Vocals Only)
+GO CPI!
+[female]
+That was the night our destiny was cast
+[male]
+A Saturday night memory built to last!
+
+[Final Chorus]
+[Maximum Stadium Energy With 300 Marching Brass Horns, Sousaphones, and 65000-Fan Choir]
+Under the Saturday night lights! Inside The Crucible!
+Where the sound of the engine makes us invincible!
+Hear the Forger's Call echoing across the sky!
+Raise the maroon and orange banners high!
+When the tunnel opens up and the speakers roar
+We're not just a basement band anymore!
+
+[Outro]
+[Grand 300-Horn Collegiate Marching Band Triumph Chord and Sustained Stadium Guitar Power Chord]
+[male]
+Inside The Crucible!
+[female]
+Under the Saturday night lights! Give it up for the three-hundred-strong CPI Marching Forgers!
+[Deafening Stadium Crowd Eruption]
+
+
+***
+### **1-06-main-engine-start.md**
 ***
 
 **LORE NOTE:**
@@ -367,7 +597,7 @@ We are in orbit!
 
 
 ***
-### **1-05-same-old-song.md**
+### **1-07-same-old-song.md**
 ***
 
 **LORE NOTE:**
@@ -428,7 +658,7 @@ Not singing their same old song!
 
 
 ***
-### **1-06-out-of-time.md**
+### **1-08-out-of-time.md**
 ***
 
 **LORE NOTE:**
@@ -495,7 +725,7 @@ Out of time! (Out of time!)
 
 
 ***
-### **1-07-not-your-doll.md**
+### **1-09-not-your-doll.md**
 ***
 
 **LORE NOTE:**
@@ -508,10 +738,12 @@ A massive stadium production number where Cassidy hands her wraparound synthesiz
 
 [Spoken Word Intro]
 [female]
-Back in nineteen eighty-seven, a record executive in a three-thousand-dollar suit looked at my brother and me and decided that a girl from Blacksburg wasn't allowed to play heavy rock and roll! They pointed at Ryan and called him the Engine... and they pointed at me, handed me a pink plastic script, and told me to smile, stay quiet behind the keyboards, and be their little Stardust! Well, tonight I'm standing front and center in our house—and nobody puts a cage around this voice ever again!
+Growing up in the eighties, the fiercest women on rock radio taught me that a girl never had to whisper, smile on cue, or play somebody's porcelain ornament to own a stage! Back in Los Angeles, a record executive in a three-thousand-dollar suit hid the fact that Ryan was my brother, handed me a pastel-pink script, and told me to soften up, sing pretty, and never touch heavy rock and roll! Well, tonight I'm standing front and center in our house—the amps are on ten, and nobody puts a leash on this voice ever again!
 
 [Intro]
-(Explosive twin-lead 1980s hard rock electric guitars, thundering dual drum kits, and punchy stadium brass stabs)
+(Explosive dual-kit stadium drum detonation, crunching high-gain twin hard-rock electric guitars, and Cassidy's roof-shattering rock wail)
+Yeeeeaaaah-ohhh!
+Ohhh, yeah!
 
 [Verse 1]
 [female]
@@ -614,7 +846,7 @@ Hear my voice!
 
 
 ***
-### **1-08-another-night.md**
+### **1-10-another-night.md**
 ***
 
 **LORE NOTE:**
@@ -670,7 +902,7 @@ Another night...
 
 
 ***
-### **1-09-radio-silence.md**
+### **1-11-radio-silence.md**
 ***
 
 **LORE NOTE:**
@@ -739,7 +971,7 @@ Just silence...
 
 
 ***
-### **1-10-shadow-dancing.md**
+### **1-12-shadow-dancing.md**
 ***
 
 **LORE NOTE:**
@@ -799,7 +1031,7 @@ Shadow dancing...
 
 
 ***
-### **1-11-break-the-walls.md**
+### **1-13-break-the-walls.md**
 ***
 
 **LORE NOTE:**
@@ -857,7 +1089,7 @@ Break the walls!
 
 
 ***
-### **1-12-the-contract.md**
+### **1-14-the-contract.md**
 ***
 
 **LORE NOTE:**
@@ -929,7 +1161,7 @@ We are out of here!
 
 
 ***
-### **1-13-fifth-gear-the-architects-shield.md**
+### **1-15-fifth-gear-the-architects-shield.md**
 ***
 
 **LORE NOTE:**
@@ -1010,7 +1242,7 @@ The architect behind the sound!
 
 
 ***
-### **1-14-the-iceberg-submerged.md**
+### **1-16-the-iceberg-submerged.md**
 ***
 
 **LORE NOTE:**

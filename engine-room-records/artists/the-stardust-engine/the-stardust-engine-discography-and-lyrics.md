@@ -1,6 +1,6 @@
 
 # The Stardust Engine - Master Discography & Lore
-Compiled on: 12-28-2026 10:20:29 PM
+Compiled on: 12-28-2026 11:44:25 PM
 
 # Electric Color (1987)
 * **Narrative Era:** 1987
@@ -26188,104 +26188,6 @@ Midnight drivers, in the fading light
 [Outro]
 *(Instrumental fade-out with a heavy, distinct echo on the snare drum, trailing off into the dark)*
 
-## Fifty-Two to Nothing: The Norfolk Reckoning (Live at the Crucible)
-### Lore
-One of the loudest moments of the entire two-hour show. Pointing up at the North End Zone scoreboard of The Crucible—where sophomore **Jordan Shawn Kelly** (sitting in Accessible Field Section 104, Row A) had suffered his catastrophic `38–0` Homecoming meltdown against Virginia Dominion University (VDU) in September 2014—Ryan and Cassidy unleash the stadium stomper from 2015's *Reignition* celebrating CPI's retaliatory **52–0 shutout victory** in Norfolk, permanently overwriting the `38–0` ghost with 65,000 Forgers roaring *"FIFTY-TWO TO NOTHING! PUT IT ON THE BOARD!"*
-
-### Lyrics
-
-[Intro]
-(Thunderous marching drumline snare cadence by Tyler with massive 1980s gated reverb)
-(Triumphant 1980s analog synthesizer brass fanfare in C Minor)
-(Driving overdriven stadium electric guitar riff kicks in at 138 BPM)
-
-[Verse 1]
-[male]
-Three hundred sixty-five days with the numbers on the wall
-Stenciled on the mirrors down the weight-room hall
-We kept our focus steady through the winter rain
-Working every morning til we broke the chain
-[female]
-Then we rolled down to the harbor for the autumn crown
-Saw the old numbers printed all across the town
-Banners in the tidewater, music in the street
-Listen to the iron marching down the concrete!
-
-[Pre-Chorus]
-[male]
-No holding back today! Keep the starters on the grass!
-[female]
-Every single quarter is a masterclass!
-From the opening kickoff to the final cheer
-Hear the anvils ringing loud and clear!
-
-[Chorus]
-(Stadium Gang Vocals)
-Fifty-two to nothing! Put it on the board!
-Hear the mighty thunder of the Forger chord!
-You wore the old numbers on your Homecoming chest
-Till the mountains came down and put the talk to rest!
-Maroon and burnt orange underneath the autumn sky
-Raise our banners high for CPI!
-Fifty-two to nothing! Hear the stadium call
-Forger Nation stands above it all!
-
-[Verse 2]
-[female]
-Fourth quarter ticking and the defense holds the line
-Protecting every inch of the goal-line design
-[male]
-Maroon and burnt orange in the coastal breeze
-Every single play is a masterpiece!
-From Blacksburg to the harbor, hear the victory song
-This is where the heart of the mountains belongs!
-
-[Pre-Chorus]
-[female]
-No holding back today! Keep the starters on the grass!
-[male]
-Every single quarter is a masterclass!
-From the opening kickoff to the final cheer
-Hear the anvils ringing loud and clear!
-
-[Chorus]
-(Stadium Gang Vocals)
-Fifty-two to nothing! Put it on the board!
-Hear the mighty thunder of the Forger chord!
-You wore the old numbers on your Homecoming chest
-Till the mountains came down and put the talk to rest!
-Maroon and burnt orange underneath the autumn sky
-Raise our banners high for CPI!
-Fifty-two to nothing! Hear the stadium call
-Forger Nation stands above it all!
-
-[Bridge]
-(Marching drumline breakdown with stomping stadium boots and brass stabs)
-(Gang Chant)
-HOLD THAT LINE! STRIKE THAT IRON!
-HOLD THAT LINE! STRIKE THAT IRON!
-[male]
-From the weight-room mirror to the scoreboard sky—
-All hail CPI!
-
-[Guitar & Synthesizer Solo]
-(Blazing 1980s twin guitar and analog synth duel trading high-speed melodic runs over pounding double-kick drums)
-
-[Final Chorus]
-(Stadium Gang Vocals)
-Fifty-two to nothing! Put it on the board!
-Hear the mighty thunder of the Forger chord!
-You wore the old numbers on your Homecoming chest
-Till the mountains came down and put the talk to rest!
-Fifty-two to nothing! Hear the stadium call
-Forger Nation stands above it all!
-
-[Outro]
-(Stadium Brass & Gated Drums)
-Fifty-two to nothing!
-Go Forgers!
-(Final ringing anvil chime and C-Minor power chord)
-
 ## Steel and Synthetics (Live at the Crucible)
 ### Lore
 A second live rarity pulled from 2007's *Lost Sounds* vault compilation, spotlighting the high-voltage interplay between Cassidy's analog synthesizer rig and Ryan's overdriven electric guitar right before the stadium floodlights cut to black for the cosmic centerpiece of the show.
@@ -27261,113 +27163,6 @@ Please exit safely, and welcome home.
 # Live at the Crucible: Operation Anvil (2016) [LiveAlbum]
 * **Narrative Era:** 2016
 * **Real-World DSP Release:** 2026-12-28
-
-## Saturday Night Lights: The Crucible (Live at the Crucible)
-### Lore
-**THE LIVE CONCERT DEBUT.** Although the studio recording of **"Saturday Night Lights: The Crucible"** (from 2004's *Progress Street*) first blasted over the stadium PA between the 3rd and 4th quarters on October 8, 2004, the band vowed they would **ONLY ever perform the song live when playing inside The Crucible** (deliberately omitting it even from 2005's *Live in Norfolk*). As the four massive Ironstone floodlight towers blaze at 100% power to kick off the fourth-quarter sprint of the concert, The Stardust Engine unleashes the live concert debut of *"Saturday Night Lights: The Crucible"* to a 65,000-voice roar of *"GO FORGERS! GO CPI!"*
-
-### Lyrics
-
-[Spoken Word Intro - Live Concert Debut]
-(The four towering Ironstone floodlight banks of The Crucible blaze at full Saturday night power)
-[male]
-Back in October 2004, we snuck a gold CD into that press box up there for the fourth quarter against Monongahela State!
-[female]
-And we made a sacred vow that we would NEVER play this song live anywhere on Earth except inside these four walls! For the very first time in concert... welcome to Saturday Night Lights inside The Crucible!
-
-[Intro]
-(Triumphant 1980s synthesizer brass fanfare over a thunderous, drumline-style stadium cadence)
-(Roaring electric guitar riff kicks in with massive gated-reverb drums)
-
-[Verse 1]
-[male]
-October eighty-six and the mountain air is cold
-A student contest flyer printed out in bold
-[female]
-They asked for a brand new anthem to shake the autumn night
-A song to lead the Forgers out into the stadium light!
-[male]
-We rolled the tape machine into our basement room
-[female]
-And wrote a thunderclap to make the valley boom!
-
-[Pre-Chorus]
-[male]
-Sixty thousand standing in the maroon and orange sea!
-[female]
-Waiting for the signal at CPI with me!
-[male]
-Feel the concrete tremble underneath your feet!
-[female]
-Hear the loudest house in college sports repeat!
-
-[Chorus]
-Under the Saturday night lights! Inside The Crucible!
-Where the sound of the engine makes us invincible!
-Hear the Forger's Call echoing across the sky!
-Raise the maroon and orange banners high!
-When the tunnel opens up and the speakers roar
-We're not just a basement band anymore!
-
-[Verse 2]
-[female]
-Tyler on the drums like a marching thunder line
-[male]
-Evan on the bass keeping clockwork time
-[female]
-Analog synths rising like a rocket on the pad
-[male]
-Pouring out every ounce of fire that we had!
-[female]
-From the press box roof down to the fifty-yard line
-[male]
-Sixty thousand voices singing every single line!
-
-[Pre-Chorus]
-[male]
-Sixty thousand standing in the maroon and orange sea!
-[female]
-Waiting for the signal at CPI with me!
-[male]
-Feel the concrete tremble underneath your feet!
-[female]
-Hear the loudest house in college sports repeat!
-
-[Chorus]
-Under the Saturday night lights! Inside The Crucible!
-Where the sound of the engine makes us invincible!
-Hear the Forger's Call echoing across the sky!
-Raise the maroon and orange banners high!
-When the tunnel opens up and the speakers roar
-We're not just a basement band anymore!
-
-[Guitar Solo]
-(Explosive, celebratory 1980s stadium-rock guitar solo backed by triumphant synth brass and thunderous drumline fills)
-
-[Bridge]
-[female]
-Go Forgers! Hear the valley sing!
-[male]
-Go CPI! Let the iron bell ring!
-[female]
-That was the night our destiny was cast
-[male]
-A Saturday night memory built to last!
-
-[Chorus]
-Under the Saturday night lights! Inside The Crucible!
-Where the sound of the engine makes us invincible!
-Hear the Forger's Call echoing across the sky!
-Raise the maroon and orange banners high!
-When the tunnel opens up and the speakers roar
-We're not just a basement band anymore!
-
-[Outro]
-[male]
-Inside The Crucible!
-[female]
-Under the Saturday night lights!
-(Massive stadium drum finale and soaring guitar chord)
 
 ## Progress Street: Where the Fire Began (Live at the Crucible)
 ### Lore
@@ -30092,6 +29887,228 @@ Shining so bright...
 We're taking flight...
 (fades out on an epic, sustained guitar chord)
 
+## Fifty-Two to Nothing: The Norfolk Reckoning (Live at the Crucible)
+### Lore
+Closing Act I (*The Alma Mater Opening*) before all 300 uniformed members of the **CPI Marching Forgers** leave the stage! Right after 300 collegiate brass horns answer Cassidy's chorus leitmotif on *"The Stardust Engine"*, Ryan holds the entire marching band on the risers for one more stadium earthquake and points his sunburst guitar neck across the bowl at the North End Zone scoreboard—where sophomore **Jordan Fuller** (sitting in Accessible Section 104, Row A, Seat 1) had suffered his catastrophic `38–0` Homecoming collapse against Virginia Dominion University (VDU) in September 2014. As Tyler and The Engine Room's 30 Kevlar marching snares shatter the old `0–38` ghost into blazing gold **`CPI FORGERS: 52 — VDU ADMIRALS: 0`** numerals, all 300 Marching Forgers and 65,000 fans roar *"FIFTY-TWO TO NOTHING! PUT IT ON THE BOARD!"*
+
+### Lyrics
+
+[Deafening Stadium Crowd Roar]
+[Spoken Word Intro]
+[male]
+Hold it right there—keep all three hundred Marching Forgers right here on this stage—we're turning this into a Crucible fourth quarter! Hey, The Anvil—take a look up at that North End Zone scoreboard right now! Somebody remember what happened down in Norfolk last October?!
+[female]
+How'd those T-shirts look by the fourth quarter, Forger Nation?! Put your hands together for YOUR CPI Marching Forgers—FIFTY-TWO TO NOTHING!
+
+[Intro]
+[Thunderous Kevlar Marching Snare Drumline Cadence and 1980s Gated Reverb Stadium Drums]
+[Explosive 300-Piece Collegiate Marching Band Brass Fanfare and Analog Synthesizer Brass in C Minor]
+[Driving Overdriven Stadium Electric Guitar Riff Kicks In]
+
+[Verse 1]
+[male]
+Three hundred sixty-five days with the numbers on the wall
+Stenciled on the mirrors down the weight-room hall
+We kept our focus steady through the winter rain
+Working every morning til we broke the chain
+[female]
+Then we rolled down to the harbor for the autumn crown
+Saw the old numbers printed all across the town
+Banners in the tidewater, music in the street
+Listen to the iron marching down the concrete!
+
+[Pre-Chorus]
+[male]
+No holding back today! Keep the starters on the grass!
+[female]
+Every single quarter is a masterclass!
+From the opening kickoff to the final cheer
+Hear the anvils ringing loud and clear!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and Stadium Gang Vocals]
+Fifty-two to nothing! Put it on the board!
+Hear the mighty thunder of the Forger chord!
+You wore the old numbers on your Homecoming chest
+Till the mountains came down and put the talk to rest!
+Maroon and burnt orange underneath the autumn sky
+Raise our banners high for CPI!
+Fifty-two to nothing! Hear the stadium call
+Forger Nation stands above it all!
+
+[Verse 2]
+[female]
+Fourth quarter ticking and the defense holds the line
+Protecting every inch of the goal-line design
+[male]
+Maroon and burnt orange in the coastal breeze
+Every single play is a masterpiece!
+From Blacksburg to the harbor, hear the victory song
+This is where the heart of the mountains belongs!
+
+[Pre-Chorus]
+[female]
+No holding back today! Keep the starters on the grass!
+[male]
+Every single quarter is a masterclass!
+From the opening kickoff to the final cheer
+Hear the anvils ringing loud and clear!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and Stadium Gang Vocals]
+Fifty-two to nothing! Put it on the board!
+Hear the mighty thunder of the Forger chord!
+You wore the old numbers on your Homecoming chest
+Till the mountains came down and put the talk to rest!
+Maroon and burnt orange underneath the autumn sky
+Raise our banners high for CPI!
+Fifty-two to nothing! Hear the stadium call
+Forger Nation stands above it all!
+
+[Bridge]
+[High-Tension Kevlar Marching Drumline Breakdown With Stomping Stadium Boots and Sousaphone Brass Stabs]
+(Gang Chant)
+HOLD THAT LINE! STRIKE THAT IRON!
+HOLD THAT LINE! STRIKE THAT IRON!
+[male]
+From the weight-room mirror to the scoreboard sky—
+All hail CPI!
+
+[Guitar & Synthesizer Solo]
+[Blazing 1980s Twin Electric Guitar and Analog Synthesizer Duel Backed by 300 Marching Brass Horns]
+
+[Final Chorus]
+[Maximum Stadium Energy With 300 Marching Brass Horns and 65000-Fan Gang Vocals]
+Fifty-two to nothing! Put it on the board!
+Hear the mighty thunder of the Forger chord!
+You wore the old numbers on your Homecoming chest
+Till the mountains came down and put the talk to rest!
+Fifty-two to nothing! Hear the stadium call
+Forger Nation stands above it all!
+
+[Outro]
+[Grand 300-Horn Collegiate Marching Band Fanfare and Gated Stadium Drums]
+Fifty-two to nothing!
+Go Forgers!
+[Final Ringing Anvil Chime and Sustained C-Minor Power Chord]
+[Deafening Stadium Crowd Eruption]
+
+## Saturday Night Lights: The Crucible (Live at the Crucible)
+### Lore
+The **live concert debut** of 2004's *"Saturday Night Lights: The Crucible"*—expanded into a monumental 300-horn collegiate rock-and-brass finale to Act I (*The Alma Mater Opening*) before the **CPI Marching Forgers** leave the stage! Keeping their unbreakable twelve-year vow never to perform this song live anywhere on Earth except inside **The Crucible** (where CPI plays the band's 2004 gold CD between the third and fourth quarters of every home football game), Ryan and Cassidy ask all 65,000 fans to raise **four fingers high** in the afternoon Blacksburg sky while all 300 Marching Forgers—thirty sousaphones, blazing trumpets, mellophones, trombones, and The Engine Room's high-tension Kevlar snare battery—lock into Tyler's drums and Ryan's stadium guitar as the entire concrete bowl jumps in unison (*"GO FORGERS! GO CPI!"*).
+
+### Lyrics
+
+[Deafening Stadium Crowd Roar]
+[Spoken Word Intro]
+[male]
+Before our Marching Forgers head down that tunnel—back in October two thousand and four, we snuck a gold CD into that press box up there for the fourth quarter against Monongahela State!
+[female]
+And we made a sacred vow that we would never play this song live anywhere on Earth except inside these four walls! Hold four fingers high with all three hundred CPI Marching Forgers—welcome to Saturday Night Lights inside The Crucible!
+
+[Intro]
+[Explosive 300-Piece Collegiate Marching Band Brass Fanfare, Analog Synthesizer Brass, and Soaring Stadium Guitars]
+[Thunderous Kevlar Marching Snare Battery and Pounding 1980s Gated Reverb Stadium Drums]
+
+[Verse 1]
+[male]
+October eighty-six and the mountain air is cold
+A student contest flyer printed out in bold
+[female]
+They asked for a brand new anthem to shake the autumn night
+A song to lead the Forgers out into the stadium light!
+[male]
+We rolled the tape machine into our basement room
+[female]
+And wrote a thunderclap to make the valley boom!
+
+[Pre-Chorus]
+[male]
+Sixty thousand standing in the maroon and orange sea!
+[female]
+Waiting for the signal at CPI with me!
+[male]
+Feel the concrete tremble underneath your feet!
+[female]
+Hear the loudest house in college sports repeat!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and 65000-Fan Crowd Singalong]
+Under the Saturday night lights! Inside The Crucible!
+Where the sound of the engine makes us invincible!
+Hear the Forger's Call echoing across the sky!
+Raise the maroon and orange banners high!
+When the tunnel opens up and the speakers roar
+We're not just a basement band anymore!
+
+[Verse 2]
+[female]
+Tyler on the drums like a marching thunder line
+[male]
+Evan on the bass keeping clockwork time
+[female]
+Analog synths rising like a rocket on the pad
+[male]
+Pouring out every ounce of fire that we had!
+[female]
+From the press box roof down to the fifty-yard line
+[male]
+Sixty thousand voices singing every single line!
+
+[Pre-Chorus]
+[male]
+Sixty thousand standing in the maroon and orange sea!
+[female]
+Waiting for the signal at CPI with me!
+[male]
+Feel the concrete tremble underneath your feet!
+[female]
+Hear the loudest house in college sports repeat!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and 65000-Fan Crowd Singalong]
+Under the Saturday night lights! Inside The Crucible!
+Where the sound of the engine makes us invincible!
+Hear the Forger's Call echoing across the sky!
+Raise the maroon and orange banners high!
+When the tunnel opens up and the speakers roar
+We're not just a basement band anymore!
+
+[Guitar & Marching Brass Solo]
+[Explosive 1980s Stadium Electric Guitar Solo Trading Triumphant Phrases With 300 Marching Brass Horns and Analog Synthesizer Brass]
+
+[Bridge]
+[High-Tension Kevlar Marching Drumline Cadence and Acapella Stadium Crowd Singalong]
+[female]
+Go Forgers! Hear the valley sing!
+(Crowd Vocals Only)
+GO FORGERS!
+[male]
+Go CPI! Let the iron bell ring!
+(Crowd Vocals Only)
+GO CPI!
+[female]
+That was the night our destiny was cast
+[male]
+A Saturday night memory built to last!
+
+[Final Chorus]
+[Maximum Stadium Energy With 300 Marching Brass Horns, Sousaphones, and 65000-Fan Choir]
+Under the Saturday night lights! Inside The Crucible!
+Where the sound of the engine makes us invincible!
+Hear the Forger's Call echoing across the sky!
+Raise the maroon and orange banners high!
+When the tunnel opens up and the speakers roar
+We're not just a basement band anymore!
+
+[Outro]
+[Grand 300-Horn Collegiate Marching Band Triumph Chord and Sustained Stadium Guitar Power Chord]
+[male]
+Inside The Crucible!
+[female]
+Under the Saturday night lights! Give it up for the three-hundred-strong CPI Marching Forgers!
+[Deafening Stadium Crowd Eruption]
+
 ## Main Engine Start (Live at the Crucible)
 ### Lore
 As the main body of the Marching Forgers files into the tunnel (leaving their 20-piece Lead Brass & Drumline Honor Guard at the front lip of the turf), the core four-piece band—Cassidy on her wraparound synthesizers, Ryan in his manual chair at center-left on lead guitar, and identical twins Evan (bass) and Tyler (drums) on the back risers—backed on the stage-left riser by their 5-piece "Orbital Crew" stadium touring section (Marcus Vance on rhythm guitar, Darius "Doc" Holloway on second kit/percussion, Claire Lindqvist on auxiliary synths, and CPI Jazz soloists Prof. Julian Vance on trumpet and Elena Rostova on sax so not a single pre-recorded backing track is ever used on stage) slams straight into the 142 BPM countdown thriller from 2015's *Reignition*. Sixty-five thousand fans count down from ten to liftoff in unison.
@@ -31146,6 +31163,228 @@ Turning our future on, shining so bright!
 Shining so bright...
 We're taking flight...
 (fades out on an epic, sustained guitar chord)
+
+## Fifty-Two to Nothing: The Norfolk Reckoning (Live at the Crucible)
+### Lore
+Closing Act I (*The Alma Mater Opening*) before all 300 uniformed members of the **CPI Marching Forgers** leave the stage! Right after 300 collegiate brass horns answer Cassidy's chorus leitmotif on *"The Stardust Engine"*, Ryan holds the entire marching band on the risers for one more stadium earthquake and points his sunburst guitar neck across the bowl at the North End Zone scoreboard—where sophomore **Jordan Fuller** (sitting in Accessible Section 104, Row A, Seat 1) had suffered his catastrophic `38–0` Homecoming collapse against Virginia Dominion University (VDU) in September 2014. As Tyler and The Engine Room's 30 Kevlar marching snares shatter the old `0–38` ghost into blazing gold **`CPI FORGERS: 52 — VDU ADMIRALS: 0`** numerals, all 300 Marching Forgers and 65,000 fans roar *"FIFTY-TWO TO NOTHING! PUT IT ON THE BOARD!"*
+
+### Lyrics
+
+[Deafening Stadium Crowd Roar]
+[Spoken Word Intro]
+[male]
+Hold it right there—keep all three hundred Marching Forgers right here on this stage—we're turning this into a Crucible fourth quarter! Hey, The Anvil—take a look up at that North End Zone scoreboard right now! Somebody remember what happened down in Norfolk last October?!
+[female]
+How'd those T-shirts look by the fourth quarter, Forger Nation?! Put your hands together for YOUR CPI Marching Forgers—FIFTY-TWO TO NOTHING!
+
+[Intro]
+[Thunderous Kevlar Marching Snare Drumline Cadence and 1980s Gated Reverb Stadium Drums]
+[Explosive 300-Piece Collegiate Marching Band Brass Fanfare and Analog Synthesizer Brass in C Minor]
+[Driving Overdriven Stadium Electric Guitar Riff Kicks In]
+
+[Verse 1]
+[male]
+Three hundred sixty-five days with the numbers on the wall
+Stenciled on the mirrors down the weight-room hall
+We kept our focus steady through the winter rain
+Working every morning til we broke the chain
+[female]
+Then we rolled down to the harbor for the autumn crown
+Saw the old numbers printed all across the town
+Banners in the tidewater, music in the street
+Listen to the iron marching down the concrete!
+
+[Pre-Chorus]
+[male]
+No holding back today! Keep the starters on the grass!
+[female]
+Every single quarter is a masterclass!
+From the opening kickoff to the final cheer
+Hear the anvils ringing loud and clear!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and Stadium Gang Vocals]
+Fifty-two to nothing! Put it on the board!
+Hear the mighty thunder of the Forger chord!
+You wore the old numbers on your Homecoming chest
+Till the mountains came down and put the talk to rest!
+Maroon and burnt orange underneath the autumn sky
+Raise our banners high for CPI!
+Fifty-two to nothing! Hear the stadium call
+Forger Nation stands above it all!
+
+[Verse 2]
+[female]
+Fourth quarter ticking and the defense holds the line
+Protecting every inch of the goal-line design
+[male]
+Maroon and burnt orange in the coastal breeze
+Every single play is a masterpiece!
+From Blacksburg to the harbor, hear the victory song
+This is where the heart of the mountains belongs!
+
+[Pre-Chorus]
+[female]
+No holding back today! Keep the starters on the grass!
+[male]
+Every single quarter is a masterclass!
+From the opening kickoff to the final cheer
+Hear the anvils ringing loud and clear!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and Stadium Gang Vocals]
+Fifty-two to nothing! Put it on the board!
+Hear the mighty thunder of the Forger chord!
+You wore the old numbers on your Homecoming chest
+Till the mountains came down and put the talk to rest!
+Maroon and burnt orange underneath the autumn sky
+Raise our banners high for CPI!
+Fifty-two to nothing! Hear the stadium call
+Forger Nation stands above it all!
+
+[Bridge]
+[High-Tension Kevlar Marching Drumline Breakdown With Stomping Stadium Boots and Sousaphone Brass Stabs]
+(Gang Chant)
+HOLD THAT LINE! STRIKE THAT IRON!
+HOLD THAT LINE! STRIKE THAT IRON!
+[male]
+From the weight-room mirror to the scoreboard sky—
+All hail CPI!
+
+[Guitar & Synthesizer Solo]
+[Blazing 1980s Twin Electric Guitar and Analog Synthesizer Duel Backed by 300 Marching Brass Horns]
+
+[Final Chorus]
+[Maximum Stadium Energy With 300 Marching Brass Horns and 65000-Fan Gang Vocals]
+Fifty-two to nothing! Put it on the board!
+Hear the mighty thunder of the Forger chord!
+You wore the old numbers on your Homecoming chest
+Till the mountains came down and put the talk to rest!
+Fifty-two to nothing! Hear the stadium call
+Forger Nation stands above it all!
+
+[Outro]
+[Grand 300-Horn Collegiate Marching Band Fanfare and Gated Stadium Drums]
+Fifty-two to nothing!
+Go Forgers!
+[Final Ringing Anvil Chime and Sustained C-Minor Power Chord]
+[Deafening Stadium Crowd Eruption]
+
+## Saturday Night Lights: The Crucible (Live at the Crucible)
+### Lore
+The **live concert debut** of 2004's *"Saturday Night Lights: The Crucible"*—expanded into a monumental 300-horn collegiate rock-and-brass finale to Act I (*The Alma Mater Opening*) before the **CPI Marching Forgers** leave the stage! Keeping their unbreakable twelve-year vow never to perform this song live anywhere on Earth except inside **The Crucible** (where CPI plays the band's 2004 gold CD between the third and fourth quarters of every home football game), Ryan and Cassidy ask all 65,000 fans to raise **four fingers high** in the afternoon Blacksburg sky while all 300 Marching Forgers—thirty sousaphones, blazing trumpets, mellophones, trombones, and The Engine Room's high-tension Kevlar snare battery—lock into Tyler's drums and Ryan's stadium guitar as the entire concrete bowl jumps in unison (*"GO FORGERS! GO CPI!"*).
+
+### Lyrics
+
+[Deafening Stadium Crowd Roar]
+[Spoken Word Intro]
+[male]
+Before our Marching Forgers head down that tunnel—back in October two thousand and four, we snuck a gold CD into that press box up there for the fourth quarter against Monongahela State!
+[female]
+And we made a sacred vow that we would never play this song live anywhere on Earth except inside these four walls! Hold four fingers high with all three hundred CPI Marching Forgers—welcome to Saturday Night Lights inside The Crucible!
+
+[Intro]
+[Explosive 300-Piece Collegiate Marching Band Brass Fanfare, Analog Synthesizer Brass, and Soaring Stadium Guitars]
+[Thunderous Kevlar Marching Snare Battery and Pounding 1980s Gated Reverb Stadium Drums]
+
+[Verse 1]
+[male]
+October eighty-six and the mountain air is cold
+A student contest flyer printed out in bold
+[female]
+They asked for a brand new anthem to shake the autumn night
+A song to lead the Forgers out into the stadium light!
+[male]
+We rolled the tape machine into our basement room
+[female]
+And wrote a thunderclap to make the valley boom!
+
+[Pre-Chorus]
+[male]
+Sixty thousand standing in the maroon and orange sea!
+[female]
+Waiting for the signal at CPI with me!
+[male]
+Feel the concrete tremble underneath your feet!
+[female]
+Hear the loudest house in college sports repeat!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and 65000-Fan Crowd Singalong]
+Under the Saturday night lights! Inside The Crucible!
+Where the sound of the engine makes us invincible!
+Hear the Forger's Call echoing across the sky!
+Raise the maroon and orange banners high!
+When the tunnel opens up and the speakers roar
+We're not just a basement band anymore!
+
+[Verse 2]
+[female]
+Tyler on the drums like a marching thunder line
+[male]
+Evan on the bass keeping clockwork time
+[female]
+Analog synths rising like a rocket on the pad
+[male]
+Pouring out every ounce of fire that we had!
+[female]
+From the press box roof down to the fifty-yard line
+[male]
+Sixty thousand voices singing every single line!
+
+[Pre-Chorus]
+[male]
+Sixty thousand standing in the maroon and orange sea!
+[female]
+Waiting for the signal at CPI with me!
+[male]
+Feel the concrete tremble underneath your feet!
+[female]
+Hear the loudest house in college sports repeat!
+
+[Chorus]
+[Full Rock Band Fuses With 300-Piece Collegiate Marching Band Brass Fanfare and 65000-Fan Crowd Singalong]
+Under the Saturday night lights! Inside The Crucible!
+Where the sound of the engine makes us invincible!
+Hear the Forger's Call echoing across the sky!
+Raise the maroon and orange banners high!
+When the tunnel opens up and the speakers roar
+We're not just a basement band anymore!
+
+[Guitar & Marching Brass Solo]
+[Explosive 1980s Stadium Electric Guitar Solo Trading Triumphant Phrases With 300 Marching Brass Horns and Analog Synthesizer Brass]
+
+[Bridge]
+[High-Tension Kevlar Marching Drumline Cadence and Acapella Stadium Crowd Singalong]
+[female]
+Go Forgers! Hear the valley sing!
+(Crowd Vocals Only)
+GO FORGERS!
+[male]
+Go CPI! Let the iron bell ring!
+(Crowd Vocals Only)
+GO CPI!
+[female]
+That was the night our destiny was cast
+[male]
+A Saturday night memory built to last!
+
+[Final Chorus]
+[Maximum Stadium Energy With 300 Marching Brass Horns, Sousaphones, and 65000-Fan Choir]
+Under the Saturday night lights! Inside The Crucible!
+Where the sound of the engine makes us invincible!
+Hear the Forger's Call echoing across the sky!
+Raise the maroon and orange banners high!
+When the tunnel opens up and the speakers roar
+We're not just a basement band anymore!
+
+[Outro]
+[Grand 300-Horn Collegiate Marching Band Triumph Chord and Sustained Stadium Guitar Power Chord]
+[male]
+Inside The Crucible!
+[female]
+Under the Saturday night lights! Give it up for the three-hundred-strong CPI Marching Forgers!
+[Deafening Stadium Crowd Eruption]
 
 ## Main Engine Start (Live at the Crucible)
 ### Lore
@@ -32691,104 +32930,6 @@ Midnight drivers, in the fading light
 
 [Outro]
 *(Instrumental fade-out with a heavy, distinct echo on the snare drum, trailing off into the dark)*
-
-## Fifty-Two to Nothing: The Norfolk Reckoning (Live at the Crucible)
-### Lore
-One of the loudest moments of the entire two-hour show. Pointing up at the North End Zone scoreboard of The Crucible—where sophomore **Jordan Shawn Kelly** (sitting in Accessible Field Section 104, Row A) had suffered his catastrophic `38–0` Homecoming meltdown against Virginia Dominion University (VDU) in September 2014—Ryan and Cassidy unleash the stadium stomper from 2015's *Reignition* celebrating CPI's retaliatory **52–0 shutout victory** in Norfolk, permanently overwriting the `38–0` ghost with 65,000 Forgers roaring *"FIFTY-TWO TO NOTHING! PUT IT ON THE BOARD!"*
-
-### Lyrics
-
-[Intro]
-(Thunderous marching drumline snare cadence by Tyler with massive 1980s gated reverb)
-(Triumphant 1980s analog synthesizer brass fanfare in C Minor)
-(Driving overdriven stadium electric guitar riff kicks in at 138 BPM)
-
-[Verse 1]
-[male]
-Three hundred sixty-five days with the numbers on the wall
-Stenciled on the mirrors down the weight-room hall
-We kept our focus steady through the winter rain
-Working every morning til we broke the chain
-[female]
-Then we rolled down to the harbor for the autumn crown
-Saw the old numbers printed all across the town
-Banners in the tidewater, music in the street
-Listen to the iron marching down the concrete!
-
-[Pre-Chorus]
-[male]
-No holding back today! Keep the starters on the grass!
-[female]
-Every single quarter is a masterclass!
-From the opening kickoff to the final cheer
-Hear the anvils ringing loud and clear!
-
-[Chorus]
-(Stadium Gang Vocals)
-Fifty-two to nothing! Put it on the board!
-Hear the mighty thunder of the Forger chord!
-You wore the old numbers on your Homecoming chest
-Till the mountains came down and put the talk to rest!
-Maroon and burnt orange underneath the autumn sky
-Raise our banners high for CPI!
-Fifty-two to nothing! Hear the stadium call
-Forger Nation stands above it all!
-
-[Verse 2]
-[female]
-Fourth quarter ticking and the defense holds the line
-Protecting every inch of the goal-line design
-[male]
-Maroon and burnt orange in the coastal breeze
-Every single play is a masterpiece!
-From Blacksburg to the harbor, hear the victory song
-This is where the heart of the mountains belongs!
-
-[Pre-Chorus]
-[female]
-No holding back today! Keep the starters on the grass!
-[male]
-Every single quarter is a masterclass!
-From the opening kickoff to the final cheer
-Hear the anvils ringing loud and clear!
-
-[Chorus]
-(Stadium Gang Vocals)
-Fifty-two to nothing! Put it on the board!
-Hear the mighty thunder of the Forger chord!
-You wore the old numbers on your Homecoming chest
-Till the mountains came down and put the talk to rest!
-Maroon and burnt orange underneath the autumn sky
-Raise our banners high for CPI!
-Fifty-two to nothing! Hear the stadium call
-Forger Nation stands above it all!
-
-[Bridge]
-(Marching drumline breakdown with stomping stadium boots and brass stabs)
-(Gang Chant)
-HOLD THAT LINE! STRIKE THAT IRON!
-HOLD THAT LINE! STRIKE THAT IRON!
-[male]
-From the weight-room mirror to the scoreboard sky—
-All hail CPI!
-
-[Guitar & Synthesizer Solo]
-(Blazing 1980s twin guitar and analog synth duel trading high-speed melodic runs over pounding double-kick drums)
-
-[Final Chorus]
-(Stadium Gang Vocals)
-Fifty-two to nothing! Put it on the board!
-Hear the mighty thunder of the Forger chord!
-You wore the old numbers on your Homecoming chest
-Till the mountains came down and put the talk to rest!
-Fifty-two to nothing! Hear the stadium call
-Forger Nation stands above it all!
-
-[Outro]
-(Stadium Brass & Gated Drums)
-Fifty-two to nothing!
-Go Forgers!
-(Final ringing anvil chime and C-Minor power chord)
 
 ## Steel and Synthetics (Live at the Crucible)
 ### Lore
@@ -35274,113 +35415,6 @@ Even when we're worlds apart
 (Outro)
 Worlds apart...
 (fades)
-
-## Saturday Night Lights: The Crucible (Live at the Crucible)
-### Lore
-**THE LIVE CONCERT DEBUT.** Although the studio recording of **"Saturday Night Lights: The Crucible"** (from 2004's *Progress Street*) first blasted over the stadium PA between the 3rd and 4th quarters on October 8, 2004, the band vowed they would **ONLY ever perform the song live when playing inside The Crucible** (deliberately omitting it even from 2005's *Live in Norfolk*). As the four massive Ironstone floodlight towers blaze at 100% power to kick off the fourth-quarter sprint of the concert, The Stardust Engine unleashes the live concert debut of *"Saturday Night Lights: The Crucible"* to a 65,000-voice roar of *"GO FORGERS! GO CPI!"*
-
-### Lyrics
-
-[Spoken Word Intro - Live Concert Debut]
-(The four towering Ironstone floodlight banks of The Crucible blaze at full Saturday night power)
-[male]
-Back in October 2004, we snuck a gold CD into that press box up there for the fourth quarter against Monongahela State!
-[female]
-And we made a sacred vow that we would NEVER play this song live anywhere on Earth except inside these four walls! For the very first time in concert... welcome to Saturday Night Lights inside The Crucible!
-
-[Intro]
-(Triumphant 1980s synthesizer brass fanfare over a thunderous, drumline-style stadium cadence)
-(Roaring electric guitar riff kicks in with massive gated-reverb drums)
-
-[Verse 1]
-[male]
-October eighty-six and the mountain air is cold
-A student contest flyer printed out in bold
-[female]
-They asked for a brand new anthem to shake the autumn night
-A song to lead the Forgers out into the stadium light!
-[male]
-We rolled the tape machine into our basement room
-[female]
-And wrote a thunderclap to make the valley boom!
-
-[Pre-Chorus]
-[male]
-Sixty thousand standing in the maroon and orange sea!
-[female]
-Waiting for the signal at CPI with me!
-[male]
-Feel the concrete tremble underneath your feet!
-[female]
-Hear the loudest house in college sports repeat!
-
-[Chorus]
-Under the Saturday night lights! Inside The Crucible!
-Where the sound of the engine makes us invincible!
-Hear the Forger's Call echoing across the sky!
-Raise the maroon and orange banners high!
-When the tunnel opens up and the speakers roar
-We're not just a basement band anymore!
-
-[Verse 2]
-[female]
-Tyler on the drums like a marching thunder line
-[male]
-Evan on the bass keeping clockwork time
-[female]
-Analog synths rising like a rocket on the pad
-[male]
-Pouring out every ounce of fire that we had!
-[female]
-From the press box roof down to the fifty-yard line
-[male]
-Sixty thousand voices singing every single line!
-
-[Pre-Chorus]
-[male]
-Sixty thousand standing in the maroon and orange sea!
-[female]
-Waiting for the signal at CPI with me!
-[male]
-Feel the concrete tremble underneath your feet!
-[female]
-Hear the loudest house in college sports repeat!
-
-[Chorus]
-Under the Saturday night lights! Inside The Crucible!
-Where the sound of the engine makes us invincible!
-Hear the Forger's Call echoing across the sky!
-Raise the maroon and orange banners high!
-When the tunnel opens up and the speakers roar
-We're not just a basement band anymore!
-
-[Guitar Solo]
-(Explosive, celebratory 1980s stadium-rock guitar solo backed by triumphant synth brass and thunderous drumline fills)
-
-[Bridge]
-[female]
-Go Forgers! Hear the valley sing!
-[male]
-Go CPI! Let the iron bell ring!
-[female]
-That was the night our destiny was cast
-[male]
-A Saturday night memory built to last!
-
-[Chorus]
-Under the Saturday night lights! Inside The Crucible!
-Where the sound of the engine makes us invincible!
-Hear the Forger's Call echoing across the sky!
-Raise the maroon and orange banners high!
-When the tunnel opens up and the speakers roar
-We're not just a basement band anymore!
-
-[Outro]
-[male]
-Inside The Crucible!
-[female]
-Under the Saturday night lights!
-(Massive stadium drum finale and soaring guitar chord)
 
 ## Progress Street: Where the Fire Began (Live at the Crucible)
 ### Lore

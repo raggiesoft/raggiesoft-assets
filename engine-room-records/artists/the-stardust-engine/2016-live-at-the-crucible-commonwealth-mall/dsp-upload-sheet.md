@@ -8,13 +8,13 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible: Commonwealth Mall`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `14` (`1` WAV Masters Ready / `13` In Studio)
+* **Total Tracks:** `13` (`2` WAV Masters Ready / `11` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
 * **In-Universe Release Date:** `2016-10-15`
 * **Real-World DSP Release Date:** `2026-12-28`
 * **Album UPC / GTIN-12:** `None (Use Distributor-Assigned UPC)`
-* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Standalone Disc 2 of 6 live concert volume of May 21, 2016's Live at the Crucible (14 tracks, <= 74:00 Red Book CD). Stream in The Listening Room or switch across all 6 individual concert discs and the complete 69-song Live at the Crucible album via Other Versions.*
+* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Standalone Disc 2 of 6 live concert volume of May 21, 2016's Live at the Crucible (13 tracks, 62:57 <= 74:00 Red Book CD). Stream in The Listening Room or switch across all 6 individual concert discs and the complete 69-song Live at the Crucible album via Other Versions.*
 * **3000×3000 Cover Art File:** `streaming-services/album-art/album-art.jpg`
 * **Songwriter / Lyricist (Real Human Name):** `Michael P. Ragsdale`
 * **P-Line & C-Line (`℗` & `©`):** `2026 Engine Room Records / Michael P. Ragsdale`
@@ -23,7 +23,7 @@
 
 ---
 
-### Songs (14 Tracks)
+### Songs (13 Tracks)
 
 1. Chain Reaction
 * **Name:** Chain Reaction
@@ -135,32 +135,22 @@
 * **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/vault/wav/1-11-midnight-drivers.wav` (⏳ In Studio)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/1-11-midnight-drivers.txt`
 
-12. Fifty-Two to Nothing: The Norfolk Reckoning
-* **Name:** Fifty-Two to Nothing: The Norfolk Reckoning
-* **Version:** Live at the Crucible
-* **ID3 / Vorbis Tagged Title:** `Fifty-Two to Nothing: The Norfolk Reckoning (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 4:15 • **Instrumental:** No • **Explicit:** No
-* **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/vault/wav/1-12-fifty-two-to-nothing-the-norfolk-reckoning.wav` (⏳ In Studio)
-* **Clean DSP Lyrics:** `streaming-services/lyrics/1-12-fifty-two-to-nothing-the-norfolk-reckoning.txt`
-
-13. Steel and Synthetics
+12. Steel and Synthetics
 * **Name:** Steel and Synthetics
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Steel and Synthetics (Live at the Crucible)`
 * **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
 * **Duration:** 4:36 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/vault/wav/1-13-steel-and-synthetics.wav` (⏳ In Studio)
-* **Clean DSP Lyrics:** `streaming-services/lyrics/1-13-steel-and-synthetics.txt`
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/vault/wav/1-12-steel-and-synthetics.wav` (⏳ In Studio)
+* **Clean DSP Lyrics:** `streaming-services/lyrics/1-12-steel-and-synthetics.txt`
 
-14. Empty Arenas
+13. Empty Arenas
 * **Name:** Empty Arenas
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Empty Arenas (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 5:33 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600109
+* **Duration:** 6:46 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/vault/wav/1-14-empty-arenas.wav` (⏳ In Studio)
-* **Clean DSP Lyrics:** `streaming-services/lyrics/1-14-empty-arenas.txt`
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/vault/wav/1-13-empty-arenas.wav` (✅ Ready)
+* **Clean DSP Lyrics:** `streaming-services/lyrics/1-13-empty-arenas.txt`
