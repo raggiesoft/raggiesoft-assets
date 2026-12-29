@@ -12,26 +12,26 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "54 MB",
-        "pdf": "75 MB",
-        "text_epub": "216 KB",
-        "text_pdf": "605 KB",
-        "package_7z": "184 KB",
-        "epub_bytes": 56664296,
-        "pdf_bytes": 78616143,
-        "text_epub_bytes": 221170,
-        "text_pdf_bytes": 619084,
-        "package_7z_bytes": 188420
+        "epub": "53.3 MB",
+        "pdf": "73.7 MB",
+        "text_epub": "217 KB",
+        "text_pdf": "607 KB",
+        "package_7z": "185 KB",
+        "epub_bytes": 55882464,
+        "pdf_bytes": 77246270,
+        "text_epub_bytes": 222090,
+        "text_pdf_bytes": 621519,
+        "package_7z_bytes": 189332
     },
-    "illustration_count": 94,
+    "illustration_count": 95,
     "word_stats": {
-        "story_word_count": 86401,
+        "story_word_count": 86792,
         "lore_word_count": 247,
-        "combined_word_count": 86648,
-        "story_page_count": 314,
-        "combined_page_count": 315,
+        "combined_word_count": 87039,
+        "story_page_count": 316,
+        "combined_page_count": 317,
         "reading_hours": 5.8,
-        "reading_minutes": 346,
+        "reading_minutes": 347,
         "novel_equivalent": 1,
         "scale_category": "Full-Length Contemporary Novel",
         "scale_badge": "Full-Length Novel",
@@ -39,7 +39,7 @@
         "era_count": 1,
         "chapter_count": 11,
         "part_count": 40,
-        "illustration_count": 94,
+        "illustration_count": 95,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -3362,8 +3362,8 @@
             "era_num": 1,
             "era_title": "Book 1: Sanctuary in the Clouds",
             "era_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds",
-            "illustration_count": 94,
-            "word_count": 86401,
+            "illustration_count": 95,
+            "word_count": 86792,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -4095,16 +4095,16 @@
                     "chap_num": 6,
                     "chap_title": "Chapter 6: Two Thousand Eight Hundred Fifty Feet",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet",
-                    "illustration_count": 6,
-                    "word_count": 5157,
+                    "illustration_count": 7,
+                    "word_count": 5548,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Rebecca to the Rescue",
                             "file_path": "e001/c006/p001.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-6-two-thousand-eight-hundred-fifty-feet/rebecca-to-the-rescue",
-                            "word_count": 5157,
-                            "reading_minutes": 21,
+                            "word_count": 5548,
+                            "reading_minutes": 23,
                             "date": "2024-09-28",
                             "start_time": "18:45",
                             "location": "Fletcher Beanstalk Sanctuary, Outer Eldridge County, Washington",
@@ -4119,6 +4119,10 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-elevator-embrace-1420ft.jpg",
                                     "alt": "Halfway up the 6.5-minute elevator climb at 1,420 feet inside the warm walnut-and-stainless-steel traction cab, Rebecca kneels on the rain-puddled slate floor hugging crying nineteen-year-old Preston tightly in his folding hospital wheelchair while her eyes widen in stunned realization reading Matt Caldwell's folded cream memo card and petite eighteen-year-old Hannah Peterson in her soaked grey hoodie and narrow dark-blue rectangular glasses clings anxiously to Preston's left shoulder right beside his chair."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-elevator-ascent-rear-wall-storm-screen.jpg",
+                                    "alt": "Ascending past 2,180 feet at 6:56 PM inside the solid vertical-walnut Beanstalk Tree Elevator cab on Rescue Night, visibly upset twenty-three-year-old Rebecca Fletcher in her wet maroon-and-black plaid flannel and damp-kneed blue jeans holds Matt Caldwell's folded cream memo card in her right hand while comforting tear-streaked nineteen-year-old Preston Fletcher in his chrome folding hospital wheelchair beside her, as wide-eyed, frightened eighteen-year-old Hannah Peterson stands gripping the stainless handrails in her soaked grey hoodie beneath the rear-wall touchscreen showing 6:56 PM, 2,180 FT Ascending to Sky, the heavy rain forecast for Sky Cottage and Forest Bus Stop Star-G, and Route 348's evening tracker."
                                 },
                                 {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-sky-cottage-rainy-threshold.jpg",
@@ -4137,7 +4141,7 @@
                                     "alt": "Inside Rebecca's cozy botanical-wallpapered sky-cottage bedroom beneath exposed oak ceiling beams as cloud-level rain streaks the diamond-leaded casement windows, nineteen-year-old Preston in dry heather-grey sweats and petite eighteen-year-old Hannah Peterson in her oversized slate-lavender fleece sweatshirt and narrow dark-blue rectangular glasses sit huddled side by side beneath the quilt on the white-framed Queen bed beside Preston's parked folding wheelchair looking up startled together at the recessed ceiling lights while barefoot Rebecca in a modest forest-green tee and grey sweatpants stands smiling reassuringly by the open doorway explaining the synchronized smart-washer light pulse."
                                 }
                             ],
-                            "image_count": 6,
+                            "image_count": 7,
                             "backstage": [
                                 "books/rebecca/beanstalk-traction-hoistway-and-smart-light-architecture",
                                 "books/rebecca/august-2024-leaving-meridian-and-the-pobox-firewall"
@@ -4618,5 +4622,5 @@
             ]
         }
     ],
-    "content_revision": "a49c7427fd45"
+    "content_revision": "de59a33c6103"
 }
