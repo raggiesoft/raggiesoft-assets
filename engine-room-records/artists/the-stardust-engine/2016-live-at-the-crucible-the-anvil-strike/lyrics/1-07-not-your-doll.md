@@ -8,10 +8,12 @@ A massive stadium production number where Cassidy hands her wraparound synthesiz
 
 [Spoken Word Intro]
 [female]
-Back in nineteen eighty-seven, a record executive in a three-thousand-dollar suit looked at my brother and me and decided that a girl from Blacksburg wasn't allowed to play heavy rock and roll! They pointed at Ryan and called him the Engine... and they pointed at me, handed me a pink plastic script, and told me to smile, stay quiet behind the keyboards, and be their little Stardust! Well, tonight I'm standing front and center in our house—and nobody puts a cage around this voice ever again!
+Growing up in the eighties, the fiercest women on rock radio taught me that a girl never had to whisper, smile on cue, or play somebody's porcelain ornament to own a stage! Back in Los Angeles, a record executive in a three-thousand-dollar suit hid the fact that Ryan was my brother, handed me a pastel-pink script, and told me to soften up, sing pretty, and never touch heavy rock and roll! Well, tonight I'm standing front and center in our house—the amps are on ten, and nobody puts a leash on this voice ever again!
 
 [Intro]
-(Explosive twin-lead 1980s hard rock electric guitars, thundering dual drum kits, and punchy stadium brass stabs)
+(Explosive dual-kit stadium drum detonation, crunching high-gain twin hard-rock electric guitars, and Cassidy's roof-shattering rock wail)
+Yeeeeaaaah-ohhh!
+Ohhh, yeah!
 
 [Verse 1]
 [female]

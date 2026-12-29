@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible: Sanctuary`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `11` (`6` WAV Masters Ready / `5` In Studio)
+* **Total Tracks:** `11` (`7` WAV Masters Ready / `4` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -99,10 +99,10 @@
 * **Name:** Silent Ocean (Mare Tranquillitatis)
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Silent Ocean (Mare Tranquillitatis) (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 5:59 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600106
+* **Duration:** 6:11 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-sanctuary-moon-1/vault/wav/1-08-silent-ocean-mare-tranquillitatis.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-sanctuary-moon-1/vault/wav/1-08-silent-ocean-mare-tranquillitatis.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/1-08-silent-ocean-mare-tranquillitatis.txt`
 
 9. The Penumbra

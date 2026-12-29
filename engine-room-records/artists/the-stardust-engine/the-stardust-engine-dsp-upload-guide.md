@@ -2702,7 +2702,7 @@
 * Name: Our Own Frequency
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Our Own Frequency (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600107
 
 2. Upright & Amplifier
 * Name: Upright & Amplifier
@@ -2802,7 +2802,7 @@
 * Name: Silent Ocean (Mare Tranquillitatis)
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Silent Ocean (Mare Tranquillitatis) (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600106
 
 9. The Penumbra
 * Name: The Penumbra
@@ -2866,7 +2866,7 @@
 * Name: Not Your Doll
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Not Your Doll (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600105
 
 8. Another Night
 * Name: Another Night
@@ -2954,7 +2954,7 @@
 * Name: Not Your Doll
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Not Your Doll (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600105
 
 8 (D1-T8). Another Night
 * Name: Another Night
@@ -3128,7 +3128,7 @@
 * Name: Silent Ocean (Mare Tranquillitatis)
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Silent Ocean (Mare Tranquillitatis) (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600106
 
 37 (D3-T9). The Penumbra
 * Name: The Penumbra
@@ -3212,7 +3212,7 @@
 * Name: Our Own Frequency
 * Version: Live at the Crucible
 * ID3 / Vorbis Tag: Our Own Frequency (Live at the Crucible)
-* ISRC: Pending (Auto-mints QTAHP code when WAV is in master-wav)
+* ISRC: QTAHP2600107
 
 51 (D5-T2). Upright & Amplifier
 * Name: Upright & Amplifier

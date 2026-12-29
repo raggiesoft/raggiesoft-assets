@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible: Our Own Frequency`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `9` (`0` WAV Masters Ready / `9` In Studio)
+* **Total Tracks:** `9` (`1` WAV Masters Ready / `8` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -29,10 +29,10 @@
 * **Name:** Our Own Frequency
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Our Own Frequency (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 3:24 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600107
+* **Duration:** 4:21 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-our-own-frequency/vault/wav/1-01-our-own-frequency.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-our-own-frequency/vault/wav/1-01-our-own-frequency.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/1-01-our-own-frequency.txt`
 
 2. Upright & Amplifier

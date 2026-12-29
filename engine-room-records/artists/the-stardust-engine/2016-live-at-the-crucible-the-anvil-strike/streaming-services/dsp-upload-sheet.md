@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible: The Anvil Strike`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `14` (`3` WAV Masters Ready / `11` In Studio)
+* **Total Tracks:** `14` (`4` WAV Masters Ready / `10` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -89,10 +89,10 @@
 * **Name:** Not Your Doll
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Not Your Doll (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 3:21 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600105
+* **Duration:** 5:54 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike/vault/wav/1-07-not-your-doll.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike/vault/wav/1-07-not-your-doll.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/1-07-not-your-doll.txt`
 
 8. Another Night

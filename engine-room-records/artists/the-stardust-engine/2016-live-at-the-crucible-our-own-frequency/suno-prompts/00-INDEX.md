@@ -6,7 +6,7 @@
 
 | Track | File Name | Title | Act / Suite | Runtime | Status |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| `1-01` | `1-01-our-own-frequency` | **Our Own Frequency** | Act IX: Our Own Frequency (Living-Room Sanctuary) | 3:24 | 🎙️ Queued |
+| `1-01` | `1-01-our-own-frequency` | **Our Own Frequency** | Act IX: Our Own Frequency (Living-Room Sanctuary) | 4:22 | ✅ `QTAHP2600107` |
 | `1-02` | `1-02-upright-and-amplifier` | **Upright & Amplifier** | Act IX: Our Own Frequency (Living-Room Sanctuary) | 6:07 | 🎙️ Queued |
 | `1-03` | `1-03-ten-years-in-the-quiet` | **Ten Years in the Quiet** | Act IX: Our Own Frequency (Living-Room Sanctuary) | 6:00 | 🎙️ Queued |
 | `1-04` | `1-04-brothers-keeper` | **Brother's Keeper** | Act IX: Our Own Frequency (Living-Room Sanctuary) | 4:29 | 🎙️ Queued |

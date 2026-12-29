@@ -37,6 +37,8 @@ fast punk, thrash, upbeat dance, country, hip hop, rap, dry studio room, brass b
 
 ## IV. Lyrics & Live Stage / Planetarium Cues (`Copy-Paste into Suno`)
 
+> **Pronunciation Note (`Mare Tranquillitātis` — Restored Classical Latin):** Spelled phonetically below as `Mah-reh Trahn-kwil-lih-tah-tiss` (`[ˈma.rɛ traːŋ.kʷɪl.lɪˈtaː.tɪs]` — short `-reh`, open `Trahn-`, geminate `-kwil-lih-`, long stressed `-tah-`, short `-tiss`; neither Church Latin `-kwee-lee-tah-tees` nor the 2003 studio cut's Anglicized `"Mair Tran-kwil-ih-tat-is"`). Public `.md`/`.vtt` lyrics keep the clean Latin spelling `Mare Tranquillitatis`.
+
 ```text
 [Pin-Drop Starlit Stadium Hush]
 [Slow Rhythmic Electronic Heartbeat Pulse & Deep Sub-Bass Hum]
@@ -44,7 +46,7 @@ fast punk, thrash, upbeat dance, country, hip hop, rap, dry studio room, brass b
 [Spoken Word Intro]
 [female]
 (soft, reverent, echoing gently across the dark stadium)
-Thirteen years ago on Progress Street, I looked up through a telescope at the Sea of Tranquility and wondered what it would feel like to float somewhere completely quiet. This next song is the reason we built the Engine Room Records Planetarium. Welcome to the Silent Ocean.
+Thirteen years ago on Progress Street, I looked up through a telescope at Mah-reh Trahn-kwil-lih-tah-tiss, the Sea of Tranquility, and wondered what it would feel like to float somewhere completely quiet. This next song is the reason we built the Engine Room Records Planetarium. Welcome to the Silent Ocean.
 
 [Intro]
 (A slow, rhythmic electronic pulse mimicking a fading heartbeat. A massive, deep sub-bass rumbles underneath. The spatial reverb is cranked to maximum, creating an ocean of empty, terrifying space.)
@@ -112,7 +114,7 @@ A story of the void that was never told
 The silent ocean
 
 [Outro]
-Mare Tranquillitatis.
+Mah-reh Trahn-kwil-lih-tah-tiss.
 Not a single sound.
 (The electronic pulse slowly fades away, leaving only the sound of deep, sustained, echoing spatial reverb before cutting to total silence)
 ```

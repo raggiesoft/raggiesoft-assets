@@ -2,8 +2,8 @@
 
 - **Artist:** The Stardust Engine
 - **Album:** *Live at the Crucible* (`2016-live-at-the-crucible` — 6-Disc Live Album, Every CD Strictly `<= 74:00`)
-- **Evening Schedule (Saturday, May 21, 2016):** `12:00` Tailgate • `15:00` Gates • `16:30–17:28` Disc 1 (`58:19`) • `17:45–18:51` Disc 2 (`65:58`) • **⏸️ `18:51–20:00` Sunset Dinner Intermission #1** • `20:00–21:10` Disc 3 *Sanctuary: Moon 1* (`69:46`) • **⏸️ `21:10–21:35` Planetarium Intermission #2** • `21:35–22:36` Disc 4 *Mile Marker 98: Moon 2* (`61:01`) • **⏸️ `22:36–23:00` Living-Room Stage Conversion Intermission #3** • `23:00–23:40` Disc 5 *Our Own Frequency* (`40:06`) • `23:45–00:43` Disc 6 *Operation Anvil* (`57:46`)
-- **Build Status:** `19` Completed WAVs • `50` Queued in [`00-BUILD-QUEUE.md`](./00-BUILD-QUEUE.md) (`69` Total Tracks)
+- **Evening Schedule (Saturday, May 21, 2016):** `12:00` Tailgate • `15:00` Gates • `16:30–17:31` Disc 1 (`60:53`) • `17:45–18:51` Disc 2 (`65:58`) • **⏸️ `18:51–20:00` Sunset Dinner Intermission #1** • `20:00–21:10` Disc 3 *Sanctuary: Moon 1* (`69:58`) • **⏸️ `21:10–21:35` Planetarium Intermission #2** • `21:35–22:36` Disc 4 *Mile Marker 98: Moon 2* (`61:01`) • **⏸️ `22:36–23:00` Living-Room Stage Conversion Intermission #3** • `23:00–23:41` Disc 5 *Our Own Frequency* (`41:04`) • `23:45–00:43` Disc 6 *Operation Anvil* (`57:46`)
+- **Build Status:** `22` Completed WAVs • `47` Queued in [`00-BUILD-QUEUE.md`](./00-BUILD-QUEUE.md) (`69` Total Tracks)
 
 | Disc-Track | File Name | Title | Act / Suite | Runtime | Status |
 | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -13,7 +13,7 @@
 | `1-04` | `1-04-main-engine-start` | **Main Engine Start** | Act II: Without the Leash & The Architect's Shield | 4:15 | 🎙️ Queued |
 | `1-05` | `1-05-same-old-song` | **Same Old Song** | Act II: Without the Leash & The Architect's Shield | 4:07 | 🎙️ Queued |
 | `1-06` | `1-06-out-of-time` | **Out of Time** | Act II: Without the Leash & The Architect's Shield | 2:56 | 🎙️ Queued |
-| `1-07` | `1-07-not-your-doll` | **Not Your Doll** | Act II: Without the Leash & The Architect's Shield | 3:21 | 🎙️ Queued |
+| `1-07` | `1-07-not-your-doll` | **Not Your Doll** | Act II: Without the Leash & The Architect's Shield | 5:55 | ✅ `QTAHP2600105` |
 | `1-08` | `1-08-another-night` | **Another Night** | Act II: Without the Leash & The Architect's Shield | 3:17 | 🎙️ Queued |
 | `1-09` | `1-09-radio-silence` | **Radio Silence** | Act II: Without the Leash & The Architect's Shield | 4:29 | 🎙️ Queued |
 | `1-10` | `1-10-shadow-dancing` | **Shadow Dancing** | Act II: Without the Leash & The Architect's Shield | 4:37 | 🎙️ Queued |
@@ -42,7 +42,7 @@
 | `3-05` | `3-05-plastic-sky` | **Plastic Sky** | Act V: Liftoff, Planetarium Rotunda & Tidal Lock (Moon 1) | 5:40 | ✅ `QTAHP2600096` |
 | `3-06` | `3-06-moon-1-tidal-lock` | **Moon 1: Tidal Lock** | Act V: Liftoff, Planetarium Rotunda & Tidal Lock (Moon 1) | 5:34 | ✅ `QTAHP2600058` |
 | `3-07` | `3-07-periapsis-closest-approach` | **Periapsis (Closest Approach)** | Act VI: Sanctuary — The Sea of Tranquility & Goldilocks Zone (Moon 1) | 4:58 | 🎙️ Queued |
-| `3-08` | `3-08-silent-ocean-mare-tranquillitatis` | **Silent Ocean (Mare Tranquillitatis)** | Act VI: Sanctuary — The Sea of Tranquility & Goldilocks Zone (Moon 1) | 5:59 | 🎙️ Queued |
+| `3-08` | `3-08-silent-ocean-mare-tranquillitatis` | **Silent Ocean (Mare Tranquillitatis)** | Act VI: Sanctuary — The Sea of Tranquility & Goldilocks Zone (Moon 1) | 6:11 | ✅ `QTAHP2600106` |
 | `3-09` | `3-09-the-penumbra` | **The Penumbra** | Act VI: Sanctuary — The Sea of Tranquility & Goldilocks Zone (Moon 1) | 6:00 | 🎙️ Queued |
 | `3-10` | `3-10-goldilocks-zone` | **Goldilocks Zone** | Act VI: Sanctuary — The Sea of Tranquility & Goldilocks Zone (Moon 1) | 5:02 | 🎙️ Queued |
 | `3-11` | `3-11-sanctuary-zero-g` | **Sanctuary: Zero G** | Act VI: Sanctuary — The Sea of Tranquility & Goldilocks Zone (Moon 1) | 5:59 | 🎙️ Queued |
@@ -56,7 +56,7 @@
 | `4-08` | `4-08-artificial-gravity` | **Artificial Gravity** | Act VIII: Artificial Gravity, Re-Entry & Touchdown (Moon 2) | 6:01 | 🎙️ Queued |
 | `4-09` | `4-09-atmosphere` | **Atmosphere** | Act VIII: Artificial Gravity, Re-Entry & Touchdown (Moon 2) | 5:20 | ✅ `QTAHP2600102` |
 | `4-10` | `4-10-twin-moons-touchdown` | **Twin Moons: Touchdown** | Act VIII: Artificial Gravity, Re-Entry & Touchdown (Moon 2) | 6:09 | ✅ `QTAHP2600101` |
-| `5-01` | `5-01-our-own-frequency` | **Our Own Frequency** | Act IX: Our Own Frequency (Living-Room Sanctuary) | 3:24 | 🎙️ Queued |
+| `5-01` | `5-01-our-own-frequency` | **Our Own Frequency** | Act IX: Our Own Frequency (Living-Room Sanctuary) | 4:22 | ✅ `QTAHP2600107` |
 | `5-02` | `5-02-upright-and-amplifier` | **Upright & Amplifier** | Act IX: Our Own Frequency (Living-Room Sanctuary) | 6:07 | 🎙️ Queued |
 | `5-03` | `5-03-ten-years-in-the-quiet` | **Ten Years in the Quiet** | Act IX: Our Own Frequency (Living-Room Sanctuary) | 6:00 | 🎙️ Queued |
 | `5-04` | `5-04-brothers-keeper` | **Brother's Keeper** | Act IX: Our Own Frequency (Living-Room Sanctuary) | 4:29 | 🎙️ Queued |

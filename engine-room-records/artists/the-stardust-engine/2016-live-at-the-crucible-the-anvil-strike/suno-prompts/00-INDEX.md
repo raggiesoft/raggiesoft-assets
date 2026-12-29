@@ -12,7 +12,7 @@
 | `1-04` | `1-04-main-engine-start` | **Main Engine Start** | Act II: Without the Leash & The Architect's Shield | 4:15 | 🎙️ Queued |
 | `1-05` | `1-05-same-old-song` | **Same Old Song** | Act II: Without the Leash & The Architect's Shield | 4:07 | 🎙️ Queued |
 | `1-06` | `1-06-out-of-time` | **Out of Time** | Act II: Without the Leash & The Architect's Shield | 2:56 | 🎙️ Queued |
-| `1-07` | `1-07-not-your-doll` | **Not Your Doll** | Act II: Without the Leash & The Architect's Shield | 3:21 | 🎙️ Queued |
+| `1-07` | `1-07-not-your-doll` | **Not Your Doll** | Act II: Without the Leash & The Architect's Shield | 5:55 | ✅ `QTAHP2600105` |
 | `1-08` | `1-08-another-night` | **Another Night** | Act II: Without the Leash & The Architect's Shield | 3:17 | 🎙️ Queued |
 | `1-09` | `1-09-radio-silence` | **Radio Silence** | Act II: Without the Leash & The Architect's Shield | 4:29 | 🎙️ Queued |
 | `1-10` | `1-10-shadow-dancing` | **Shadow Dancing** | Act II: Without the Leash & The Architect's Shield | 4:37 | 🎙️ Queued |

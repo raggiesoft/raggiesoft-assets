@@ -8,7 +8,7 @@
 * **Artist / Band Name:** `The Stardust Engine`
 * **Album Title:** `Live at the Crucible`
 * **Release Type:** `Live Album` (`LiveAlbum`)
-* **Total Tracks:** `69` (`19` WAV Masters Ready / `50` In Studio)
+* **Total Tracks:** `69` (`22` WAV Masters Ready / `47` In Studio)
 * **Record Label:** `Engine Room Records`
 * **Primary Genre:** `Live Stadium Rock / 1980s AOR / Progressive Symphonic Space-Rock / Collegiate Marching Band Rock`
 * **In-Universe Release Date:** `2016-10-15`
@@ -89,10 +89,10 @@
 * **Name:** Not Your Doll
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Not Your Doll (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 3:21 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600105
+* **Duration:** 5:54 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/1-07-not-your-doll.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/1-07-not-your-doll.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/1-07-not-your-doll.txt`
 
 8. [Disc 1 • Track 8] Another Night
@@ -379,10 +379,10 @@
 * **Name:** Silent Ocean (Mare Tranquillitatis)
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Silent Ocean (Mare Tranquillitatis) (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 5:59 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600106
+* **Duration:** 6:11 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-08-silent-ocean-mare-tranquillitatis.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/3-08-silent-ocean-mare-tranquillitatis.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/3-08-silent-ocean-mare-tranquillitatis.txt`
 
 37. [Disc 3 • Track 9] The Penumbra
@@ -519,10 +519,10 @@
 * **Name:** Our Own Frequency
 * **Version:** Live at the Crucible
 * **ID3 / Vorbis Tagged Title:** `Our Own Frequency (Live at the Crucible)`
-* **ISRC:** Pending (Auto-mints QTAHP code when WAV is in master-wav)
-* **Duration:** 3:24 • **Instrumental:** No • **Explicit:** No
+* **ISRC:** QTAHP2600107
+* **Duration:** 4:21 • **Instrumental:** No • **Explicit:** No
 * **Songwriter (Lyricist):** Michael P. Ragsdale
-* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/5-01-our-own-frequency.wav` (⏳ In Studio)
+* **WAV File:** `/Users/michael/Developer/raggiesoft-servers/raggiesoft-vaults/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible/vault/wav/5-01-our-own-frequency.wav` (✅ Ready)
 * **Clean DSP Lyrics:** `streaming-services/lyrics/5-01-our-own-frequency.txt`
 
 51. [Disc 5 • Track 2] Upright & Amplifier
