@@ -16,21 +16,21 @@
         "pdf": "54.7 MB",
         "text_epub": "986 KB",
         "text_pdf": "4.9 MB",
-        "package_7z": "712 KB",
-        "epub_bytes": 69225933,
-        "pdf_bytes": 57391760,
-        "text_epub_bytes": 1009297,
-        "text_pdf_bytes": 5153492,
-        "package_7z_bytes": 729332
+        "package_7z": "713 KB",
+        "epub_bytes": 69226362,
+        "pdf_bytes": 57393116,
+        "text_epub_bytes": 1009728,
+        "text_pdf_bytes": 5155755,
+        "package_7z_bytes": 729632
     },
     "illustration_count": 72,
     "word_stats": {
-        "story_word_count": 414627,
+        "story_word_count": 414790,
         "lore_word_count": 60428,
-        "combined_word_count": 475055,
+        "combined_word_count": 475218,
         "story_page_count": 1508,
-        "combined_page_count": 1727,
-        "reading_hours": 27.6,
+        "combined_page_count": 1728,
+        "reading_hours": 27.7,
         "reading_minutes": 1659,
         "novel_equivalent": 4.6,
         "scale_category": "Multi-Volume Epic Omnibus",
@@ -3469,7 +3469,7 @@
             "era_title": "Spring Semester 2016",
             "era_url": "/raggiesoft-books/books/aubrie/spring-semester-2016",
             "illustration_count": 13,
-            "word_count": 25120,
+            "word_count": 25283,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -3563,7 +3563,7 @@
                     "chap_title": "Live at the Crucible & Senior Commencement",
                     "chap_url": "/raggiesoft-books/books/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement",
                     "illustration_count": 13,
-                    "word_count": 17959,
+                    "word_count": 18122,
                     "parts": [
                         {
                             "part_num": 1,
@@ -3620,7 +3620,7 @@
                             "part_title": "Part 3: Not Your Doll & Fifty-Two to Nothing",
                             "file_path": "e008/c004/p003.md",
                             "url": "/aubrie/spring-semester-2016/live-at-the-crucible-senior-commencement/part-3-not-your-doll-fifty-two-to-nothing",
-                            "word_count": 2012,
+                            "word_count": 2175,
                             "reading_minutes": 9,
                             "date": "2016-05-21",
                             "start_time": "18:15",
@@ -3927,5 +3927,5 @@
             ]
         }
     ],
-    "content_revision": "fc5c1c97f498"
+    "content_revision": "44922d2b1f83"
 }
