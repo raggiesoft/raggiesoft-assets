@@ -17,17 +17,17 @@
         "text_epub": "51 KB",
         "text_pdf": "171 KB",
         "package_7z": "45 KB",
-        "epub_bytes": 9771327,
-        "pdf_bytes": 12326147,
-        "text_epub_bytes": 52153,
-        "text_pdf_bytes": 175322,
-        "package_7z_bytes": 45807
+        "epub_bytes": 9771361,
+        "pdf_bytes": 12326230,
+        "text_epub_bytes": 52191,
+        "text_pdf_bytes": 175483,
+        "package_7z_bytes": 45837
     },
     "illustration_count": 17,
     "word_stats": {
-        "story_word_count": 17666,
+        "story_word_count": 17680,
         "lore_word_count": 235,
-        "combined_word_count": 17901,
+        "combined_word_count": 17915,
         "story_page_count": 64,
         "combined_page_count": 65,
         "reading_hours": 1.2,
@@ -50,21 +50,21 @@
             "era_title": "Book 1: Down to Bare Rock",
             "era_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock",
             "illustration_count": 17,
-            "word_count": 17666,
+            "word_count": 17680,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: The Welcome Table and the Wire Grate",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-1-the-welcome-table-and-the-wire-grate",
                     "illustration_count": 2,
-                    "word_count": 1951,
+                    "word_count": 1965,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Welcome Table and the Wire Grate",
                             "file_path": "e001/c001/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-1-the-welcome-table-and-the-wire-grate/the-welcome-table-and-the-wire-grate",
-                            "word_count": 1951,
+                            "word_count": 1965,
                             "reading_minutes": 8,
                             "date": "2023-06-04",
                             "start_time": "09:20",
@@ -347,5 +347,5 @@
             ]
         }
     ],
-    "content_revision": "ebaf9b5b43c3"
+    "content_revision": "d88f8151eb9b"
 }
