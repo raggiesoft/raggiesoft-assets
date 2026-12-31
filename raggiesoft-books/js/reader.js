@@ -2745,6 +2745,9 @@ function initOceanViewReader() {
         let storyWalkthroughs = {};
         try { storyWalkthroughs = JSON.parse(localStorage.getItem('rs-story-walkthroughs') || '{}') || {}; } catch (e) {}
 
+        let completedPerspectives = {};
+        try { completedPerspectives = JSON.parse(localStorage.getItem('rs-perspectives-read') || '{}') || {}; } catch (e) {}
+
         return {
             format: 'raggiesoft-reading-backup',
             version: 2,
@@ -2771,6 +2774,7 @@ function initOceanViewReader() {
             readingProgress: (readingProgress && typeof readingProgress === 'object') ? readingProgress : {},
             readingJournal: (readingJournal && typeof readingJournal === 'object') ? readingJournal : {},
             crossroadsChoices: crossroadsChoices,
+            completedPerspectives: (completedPerspectives && typeof completedPerspectives === 'object') ? completedPerspectives : {},
             storyWalkthroughs: (storyWalkthroughs && typeof storyWalkthroughs === 'object') ? storyWalkthroughs : {},
             readingQueue: Array.isArray(readingQueue) ? readingQueue : [],
             hiddenBooks: Array.isArray(hiddenBooks) ? hiddenBooks : []
@@ -2956,6 +2960,21 @@ function initOceanViewReader() {
                 }
             });
             localStorage.setItem('rs-story-walkthroughs', JSON.stringify(curWt));
+        }
+
+        if (parsed.completedPerspectives && typeof parsed.completedPerspectives === 'object') {
+            let curPp = {};
+            try { curPp = JSON.parse(localStorage.getItem('rs-perspectives-read') || '{}') || {}; } catch (e) {}
+            Object.keys(parsed.completedPerspectives).forEach((bSlug) => {
+                const grpMap = parsed.completedPerspectives[bSlug];
+                if (!grpMap || typeof grpMap !== 'object') return;
+                if (!curPp[bSlug] || typeof curPp[bSlug] !== 'object') curPp[bSlug] = {};
+                Object.keys(grpMap).forEach((gId) => {
+                    const merged = Array.from(new Set([...(Array.isArray(curPp[bSlug][gId]) ? curPp[bSlug][gId] : []), ...(Array.isArray(grpMap[gId]) ? grpMap[gId] : [])]));
+                    curPp[bSlug][gId] = merged;
+                });
+            });
+            localStorage.setItem('rs-perspectives-read', JSON.stringify(curPp));
         }
 
         if (Array.isArray(parsed.hiddenBooks)) {
@@ -3854,12 +3873,15 @@ function initOceanViewReader() {
                     if (hiddenSet.has(slug)) return;
                     const words = parseInt(card.getAttribute('data-words') || '0', 10) || 0;
                     const isCx = card.getAttribute('data-is-crossroads') === '1';
+                    const isPp = card.getAttribute('data-is-perspectives') === '1';
                     const prog = progMap[slug];
                     let match = true;
                     if (mode === 'queue') {
                         match = queueSet.has(slug) || Boolean(prog && prog.percentComplete > 0 && prog.percentComplete < 99);
                     } else if (mode === 'crossroads') {
                         match = isCx;
+                    } else if (mode === 'perspectives') {
+                        match = isPp;
                     } else if (mode === 'northwood') {
                         match = WORLD_GROUPS.northwood.has(slug);
                     } else if (mode === 'blacksburg') {
@@ -4447,11 +4469,128 @@ function initOceanViewReader() {
             recalcTimer: null
         };
 
-        // Dedicated Full-Page Story Crossroads Stage (`Book Pages` Mode):
-        // Keeps `#rs-story-crossroads` out of `.rs-paged-columns` when paginated so the
-        // Crossroads cards & 16:9 artwork get their own full-width final page instead of
+        // ====================================================================
+        // PARALLEL PERSPECTIVES COMPLETION TRACKER & NUDGE-BASED REUNION CARD
+        // ====================================================================
+        // Plain-English 100-Level Walkthrough:
+        //   - Stores which character perspective tracks a reader has completed
+        //     inside `localStorage['rs-perspectives-read']` (`{ "<bookSlug>": { "<groupId>": ["<trackId>"] } }`).
+        //   - When the reader finishes a perspective track (`[data-pp-mode="reunion"]`),
+        //     we mark `data-pp-completed-track` as Read (`✓`).
+        //   -Choices are NEVER locked:
+        //       * If another perspective hasn't been read yet, its "Read <Perspective>"
+        //         button is highlighted while "Continue to Reunion" remains freely unlocked.
+        //       * Once ALL perspectives in the split have been read, we gently NUDGE the
+        //         reader forward to the Reunion (`rs-btn-primary` on "All Perspectives Complete — Continue to Reunion")!
+        try {
+            const loadPerspReadMap = () => {
+                try { return JSON.parse(localStorage.getItem('rs-perspectives-read') || '{}') || {}; } catch (e) { return {}; }
+            };
+            const markPerspTrackRead = (bSlug, gId, trId) => {
+                if (!bSlug || !gId || !trId) return loadPerspReadMap();
+                const map = loadPerspReadMap();
+                if (!map[bSlug] || typeof map[bSlug] !== 'object') map[bSlug] = {};
+                const cur = Array.isArray(map[bSlug][gId]) ? map[bSlug][gId] : [];
+                if (!cur.includes(trId)) {
+                    cur.push(trId);
+                    map[bSlug][gId] = cur;
+                    localStorage.setItem('rs-perspectives-read', JSON.stringify(map));
+                }
+                return map;
+            };
+
+            // Hydrate "Read" pills on Series Overview (`landing.php`)
+            const ppMapInit = loadPerspReadMap();
+            document.querySelectorAll('[data-perspective-read-badge]').forEach((badgeEl) => {
+                const parts = (badgeEl.getAttribute('data-perspective-read-badge') || '').split(':');
+                if (parts.length === 3) {
+                    const doneList = (ppMapInit[parts[0]] && ppMapInit[parts[0]][parts[1]]) || [];
+                    badgeEl.hidden = !doneList.includes(parts[2]);
+                }
+            });
+
+            // Hide or update the post-reunion reminder bar on `reunion_part` once all perspectives are read
+            document.querySelectorAll('[data-pp-rejoined-bar]').forEach((barEl) => {
+                const bSlug = barEl.getAttribute('data-pp-book') || '';
+                const gId   = barEl.getAttribute('data-pp-group') || '';
+                const allIds = (barEl.getAttribute('data-pp-all-tracks') || '').split(',').filter(Boolean);
+                const doneList = (ppMapInit[bSlug] && ppMapInit[bSlug][gId]) || [];
+                if (allIds.length > 0 && allIds.every((id) => doneList.includes(id))) {
+                    barEl.hidden = true;
+                }
+            });
+
+            // Hydrate Separation & Reunion Loop-Back Card (`#rs-parallel-perspectives`)
+            const ppSection = document.getElementById('rs-parallel-perspectives');
+            if (ppSection) {
+                const ppMode   = ppSection.getAttribute('data-pp-mode') || 'separation';
+                const ppBook   = ppSection.getAttribute('data-pp-book') || '';
+                const ppGroup  = ppSection.getAttribute('data-pp-group') || '';
+                const ppJustDone = ppSection.getAttribute('data-pp-completed-track') || '';
+                const allTrackIds = (ppSection.getAttribute('data-pp-all-tracks') || '').split(',').filter(Boolean);
+
+                const liveMap = (ppMode === 'reunion' && ppJustDone)
+                    ? markPerspTrackRead(ppBook, ppGroup, ppJustDone)
+                    : ppMapInit;
+                const readSet = new Set((liveMap[ppBook] && liveMap[ppBook][ppGroup]) || []);
+                const allPerspectivesRead = allTrackIds.length > 0 && allTrackIds.every((id) => readSet.has(id));
+                const unreadCount = allTrackIds.filter((id) => !readSet.has(id)).length;
+
+                // Update per-track cards (`✓ Read` pills & button labels/highlights)
+                ppSection.querySelectorAll('[data-pp-track-card]').forEach((cardEl) => {
+                    const trId = cardEl.getAttribute('data-pp-track-card') || '';
+                    const isRead = readSet.has(trId);
+                    const statusPill = cardEl.querySelector('[data-pp-track-status]');
+                    const statusLbl  = cardEl.querySelector('[data-pp-track-status-label]');
+                    const btnEl      = cardEl.querySelector('[data-pp-track-btn]');
+                    const btnLbl     = cardEl.querySelector('[data-pp-track-btn-label]');
+                    const shortName  = (btnEl && btnEl.getAttribute('data-pp-track-short')) || 'Perspective';
+
+                    if (statusPill) {
+                        statusPill.style.display = isRead ? 'inline-flex' : 'none';
+                        if (statusLbl) {
+                            statusLbl.textContent = (ppMode === 'reunion' && trId === ppJustDone) ? 'Just Read' : 'Read';
+                        }
+                    }
+                    if (btnEl && btnLbl) {
+                        if (ppMode === 'reunion') {
+                            btnLbl.textContent = isRead ? ('Read ' + shortName + ' Again') : ('Read ' + shortName + ' Now');
+                            btnEl.classList.toggle('rs-btn-primary', !isRead && !allPerspectivesRead);
+                            cardEl.classList.toggle('is-selected', !isRead && !allPerspectivesRead);
+                        } else if (isRead) {
+                            btnLbl.textContent = 'Read ' + shortName + ' Again';
+                        }
+                    }
+                });
+
+                // Update the Reunion Nudge Bar (`allPerspectivesRead` nudges forward to the Reunion!)
+                if (ppMode === 'reunion') {
+                    const nudgeBadge = ppSection.querySelector('[data-pp-reunion-nudge-badge]');
+                    const nudgeText  = ppSection.querySelector('[data-pp-reunion-nudge-text]');
+                    const contBtn    = ppSection.querySelector('[data-pp-reunion-continue-btn]');
+                    const contLbl    = ppSection.querySelector('[data-pp-reunion-btn-label]');
+                    if (allPerspectivesRead) {
+                        if (nudgeBadge) nudgeBadge.textContent = 'All Perspectives Read \u2022 Ready to Reunite';
+                        if (nudgeText) nudgeText.textContent = 'You have experienced every perspective of this separation! Continue on together into their reunion chapter whenever you are ready.';
+                        if (contBtn) contBtn.classList.add('rs-btn-primary');
+                        if (contLbl) contLbl.textContent = 'All Perspectives Read \u2014 Continue to Reunion';
+                    } else {
+                        if (nudgeBadge) nudgeBadge.textContent = `${readSet.size} of ${allTrackIds.length} Perspectives Read \u2022 Your Choice`;
+                        if (nudgeText) nudgeText.textContent = unreadCount === 1
+                            ? 'You can jump back below to read the other character\u2019s perspective first, or continue straight into the reunion chapter right now.'
+                            : 'You can explore the other perspectives below first, or continue straight into the reunion chapter right now.';
+                        if (contBtn) contBtn.classList.remove('rs-btn-primary');
+                        if (contLbl) contLbl.textContent = 'Continue Straight to Reunion';
+                    }
+                }
+            }
+        } catch (e) {}
+
+        // Dedicated Full-Page Story Crossroads / Parallel Perspectives Stage (`Book Pages` Mode):
+        // Keeps `#rs-story-crossroads` and `#rs-parallel-perspectives` out of `.rs-paged-columns` when paginated so the
+        // cards & 16:9 artwork get their own full-width final page instead of
         // slicing across narrow prose columns, while restoring inline placement in Scroll mode!
-        const crossroadsOriginalEl = document.getElementById('rs-story-crossroads');
+        const crossroadsOriginalEl = document.getElementById('rs-story-crossroads') || document.getElementById('rs-parallel-perspectives');
         let crossroadsInlineAnchor = null;
         let crossroadsStageEl = null;
         if (pagedViewport && crossroadsOriginalEl && crossroadsOriginalEl.parentNode) {
@@ -4464,10 +4603,10 @@ function initOceanViewReader() {
             pagedViewport.appendChild(crossroadsStageEl);
         }
 
-        // In Book Pages mode, tapping the inline bottom "Choose Story Path" link jumps straight
-        // to the dedicated full-page Story Crossroads spread!
+        // In Book Pages mode, tapping the inline bottom "Choose Story Path" or "Choose Perspective" link jumps straight
+        // to the dedicated full-page spread!
         const inlineNextChooseLink = document.getElementById('reader-btn-next');
-        if (inlineNextChooseLink && inlineNextChooseLink.getAttribute('href') === '#rs-story-crossroads') {
+        if (inlineNextChooseLink && (inlineNextChooseLink.getAttribute('href') === '#rs-story-crossroads' || inlineNextChooseLink.getAttribute('href') === '#rs-parallel-perspectives')) {
             inlineNextChooseLink.addEventListener('click', (ev) => {
                 if (isPagedModeActive() && pgState.hasDedicatedCrossroads) {
                     ev.preventDefault();
@@ -4559,7 +4698,7 @@ function initOceanViewReader() {
             pageTurnBar.hidden = false;
             const curHuman = pgState.currentSpread + 1;
             const totHuman = pgState.totalSpreads;
-            const hasCrossroadsEnd = Boolean(crossroadsOriginalEl || document.getElementById('rs-story-crossroads'));
+            const hasCrossroadsEnd = Boolean(crossroadsOriginalEl || document.getElementById('rs-story-crossroads') || document.getElementById('rs-parallel-perspectives'));
             const onCrossroadsSpread = Boolean(pgState.hasDedicatedCrossroads && pgState.currentSpread >= pgState.proseSpreads);
             const nextChapterLink = document.getElementById('reader-btn-next');
             const prevChapterLink = document.getElementById('reader-btn-prev');

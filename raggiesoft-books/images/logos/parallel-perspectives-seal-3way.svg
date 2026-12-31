@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%" role="img" aria-labelledby="pp-seal-3-title pp-seal-3-desc">
+  <!--
+    ============================================================================
+    RaggieSoft Parallel Perspectives — Official Imprint Seal (3-Perspective Variant)
+    ============================================================================
+    Plain-English Overview:
+      Three-perspective variant of the RaggieSoft Parallel Perspectives publishing
+      medallion for major 3-way canonical character separations (such as three
+      POV tracks running simultaneously in the same timeline before reconverging),
+      rendered in #0F4C5C midnight teal and #E3B27C burnished brass with zero
+      sparkle glyphs.
+  -->
+  <title id="pp-seal-3-title">RaggieSoft Parallel Perspectives Seal (Three Perspectives)</title>
+  <desc id="pp-seal-3-desc">Circular midnight-teal and burnished-brass medallion showing three parallel story tracks rising from an open book, running simultaneously, and reconverging at a single reunion ring.</desc>
+  <defs>
+    <path id="top-curve" d="M 86 250 a 164 164 0 0 1 328 0" fill="transparent" />
+    <path id="bottom-curve" d="M 60 250 a 190 190 0 0 0 380 0" fill="transparent" />
+  </defs>
+
+  <!-- Outer Midnight-Teal Medallion Disc & Burnished-Brass Rings -->
+  <circle cx="250" cy="250" r="230" fill="#0F4C5C" />
+  <circle cx="250" cy="250" r="215" fill="none" stroke="#E3B27C" stroke-width="4.5" />
+  <circle cx="250" cy="250" r="140" fill="none" stroke="#E3B27C" stroke-width="2.8" />
+
+  <!-- Geometric Diamond Equator Separators (Straight-edged lozenges, zero sparkle glyphs) -->
+  <polygon points="72.5,240 82.5,250 72.5,260 62.5,250" fill="#E3B27C" />
+  <polygon points="427.5,240 437.5,250 427.5,260 417.5,250" fill="#E3B27C" />
+
+  <!-- Curved Serif Imprint Typography -->
+  <text fill="#E3B27C" font-family="'Playfair Display', Baskerville, Georgia, 'Times New Roman', serif" font-size="33" font-weight="bold" letter-spacing="5">
+    <textPath href="#top-curve" startOffset="50%" text-anchor="middle">RAGGIESOFT</textPath>
+  </text>
+  <text fill="#E3B27C" font-family="'Playfair Display', Baskerville, Georgia, 'Times New Roman', serif" font-size="22.5" font-weight="bold" letter-spacing="1.8">
+    <textPath href="#bottom-curve" startOffset="50%" text-anchor="middle">PARALLEL PERSPECTIVES</textPath>
+  </text>
+
+  <!-- Subtle Horizontal Shared-Timeline Sync Rungs Across All Three Tracks -->
+  <g stroke="#E3B27C" stroke-width="2.2" stroke-dasharray="5 6" opacity="0.42" stroke-linecap="round">
+    <line x1="192" y1="204" x2="308" y2="204" />
+    <line x1="198" y1="256" x2="302" y2="256" />
+  </g>
+
+  <!-- Open Book Base Cradling the Shared Story Origin -->
+  <g fill="none" stroke="#E3B27C" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 250 324 Q 214 308 174 316 L 174 342 Q 214 334 250 350" stroke-width="5.2" />
+    <path d="M 250 324 Q 286 308 326 316 L 326 342 Q 286 334 250 350" stroke-width="5.2" />
+    <path d="M 184 328 Q 216 321 244 334" stroke-width="2.8" opacity="0.82" />
+    <path d="M 316 328 Q 284 321 256 334" stroke-width="2.8" opacity="0.82" />
+  </g>
+
+  <!-- Three Symmetrical Parallel Perspective Tracks (Left, Center, Right) -->
+  <g fill="none" stroke="#E3B27C" stroke-width="6.8" stroke-linecap="round">
+    <path d="M 250 306 C 160 282, 160 178, 250 154" />
+    <line x1="250" y1="306" x2="250" y2="154" />
+    <path d="M 250 306 C 340 282, 340 178, 250 154" />
+  </g>
+
+  <!-- Three Character Perspective Viewpoint Nodes (Simultaneous Midpoints) -->
+  <circle cx="183" cy="230" r="14.5" fill="#0F4C5C" stroke="#E3B27C" stroke-width="5" />
+  <circle cx="183" cy="230" r="5.5" fill="#E3B27C" />
+
+  <circle cx="250" cy="230" r="14.5" fill="#0F4C5C" stroke="#E3B27C" stroke-width="5" />
+  <circle cx="250" cy="230" r="5.5" fill="#E3B27C" />
+
+  <circle cx="317" cy="230" r="14.5" fill="#0F4C5C" stroke="#E3B27C" stroke-width="5" />
+  <circle cx="317" cy="230" r="5.5" fill="#E3B27C" />
+
+  <!-- Lower Separation Origin Node & Upper Reunion Convergence Medallion -->
+  <circle cx="250" cy="306" r="11.5" fill="#0F4C5C" stroke="#E3B27C" stroke-width="5" />
+  <circle cx="250" cy="306" r="4.5" fill="#E3B27C" />
+
+  <circle cx="250" cy="154" r="15.5" fill="#0F4C5C" stroke="#E3B27C" stroke-width="5.5" />
+  <circle cx="250" cy="154" r="6.5" fill="#E3B27C" />
+</svg>

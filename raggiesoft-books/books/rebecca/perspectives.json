@@ -1,0 +1,44 @@
+{
+  "perspectives": [
+    {
+      "id": "year-apart-2023-2024",
+      "kicker": "RaggieSoft Parallel Perspectives",
+      "title": "Twelve Months on Two Sides of the Granite",
+      "mini_novel_title": "The Year Above the Clouds",
+      "prompt": "As Rebecca, Evelyn, and Martin ride the escalator up to Star Ground on October 15, 2023, brother and sister spend the next twelve months separated by forty miles of mountain highway in the exact same storyline. You can read either perspective first—or loop back at their September 28, 2024 reunion to experience the other side before continuing together.",
+      "reunion_title": "September 28, 2024 — Two Perspectives Reunite at Milepost 124",
+      "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
+      "separation_part": "e001/c003/p003.md",
+      "reunion_part": "e001/c005/p003.md",
+      "recommended_first": "preston-underground",
+      "recommended_note": "Recommended First for First-Time Readers",
+      "tracks": [
+        {
+          "id": "preston-underground",
+          "pov": "Preston Fletcher",
+          "short_label": "Preston's Perspective",
+          "label": "Preston's Perspective: Twelve Months Underground",
+          "subtitle": "Stay four floors beneath State Route 20 with eighteen-year-old Preston from winter 2023 through Kendra's departure, Sister Brenda's rough-handed care, the Dougan siblings' freight-hoist blueprint, and his escape pact with Hannah Peterson.",
+          "badge": "Mainline Chapters 4–5",
+          "source_type": "inline_mainline",
+          "entry_part": "e001/c004/p001.md",
+          "end_part": "e001/c005/p002.md",
+          "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg"
+        },
+        {
+          "id": "rebecca-year-outside",
+          "pov": "Rebecca Fletcher",
+          "short_label": "Rebecca's Mini-Novel",
+          "label": "Rebecca's Mini-Novel: The Year Above the Clouds",
+          "subtitle": "Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months—from Matt's Tuesday-night lies and steroid rage over Preston's hugs to Unit B-114, her parents' fourth-floorboard blessing, and Dr. Solberg's 2,850-foot sky-cottage.",
+          "badge": "Attached 6-Part Mini-Novel",
+          "source_type": "perspectives_dir",
+          "source_dir": "perspectives/rebecca-year-outside",
+          "entry_part": "perspectives/rebecca-year-outside/e001/c001/p001.md",
+          "end_part": "perspectives/rebecca-year-outside/e001/c001/p006.md",
+          "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg"
+        }
+      ]
+    }
+  ]
+}

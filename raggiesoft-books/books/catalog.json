@@ -9,10 +9,12 @@
         "folder": "ad-astra",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "8dafd1dab15d",
+        "content_revision": "11494be6013e",
         "ebook_sizes": {
             "epub": "26.7 MB",
             "pdf": "34.8 MB",
@@ -23,7 +25,7 @@
             "pdf_bytes": 36473574,
             "text_epub_bytes": 106359,
             "text_pdf_bytes": 318359,
-            "package_7z_bytes": 85865
+            "package_7z_bytes": 85861
         },
         "illustration_count": 42,
         "story_arc_count": 0,
@@ -57,10 +59,12 @@
         "folder": "aethel",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "907cd3029ec4",
+        "content_revision": "d1353b1f2e18",
         "ebook_sizes": {
             "epub": "295 KB",
             "pdf": "837 KB",
@@ -105,6 +109,8 @@
         "folder": "alex-chloe",
         "library": "story-crossroads",
         "is_crossroads": true,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [
             {
@@ -114,7 +120,7 @@
             }
         ],
         "hide": false,
-        "content_revision": "ee91de3f070e",
+        "content_revision": "31cc6194910b",
         "ebook_sizes": {
             "epub": "37.9 MB",
             "pdf": "43.7 MB",
@@ -125,7 +131,7 @@
             "pdf_bytes": 45787980,
             "text_epub_bytes": 920645,
             "text_pdf_bytes": 2328896,
-            "package_7z_bytes": 615119
+            "package_7z_bytes": 615110
         },
         "illustration_count": 102,
         "story_arc_count": 3,
@@ -214,10 +220,12 @@
         "folder": "apex-fall-of-earth",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "85b82cae8f6b",
+        "content_revision": "6f649306b9c4",
         "ebook_sizes": {
             "epub": "590 KB",
             "pdf": "1.7 MB",
@@ -228,7 +236,7 @@
             "pdf_bytes": 1746485,
             "text_epub_bytes": 603690,
             "text_pdf_bytes": 1746485,
-            "package_7z_bytes": 422676
+            "package_7z_bytes": 422686
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -262,10 +270,12 @@
         "folder": "ashley-tower",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "94340ff9e5f2",
+        "content_revision": "b640b65d2fdc",
         "ebook_sizes": {
             "epub": "82 KB",
             "pdf": "235 KB",
@@ -276,7 +286,7 @@
             "pdf_bytes": 240755,
             "text_epub_bytes": 83828,
             "text_pdf_bytes": 240755,
-            "package_7z_bytes": 68460
+            "package_7z_bytes": 68459
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -310,10 +320,12 @@
         "folder": "aubrie",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "ff8aa88f9bc3",
+        "content_revision": "5f86ad6b199c",
         "ebook_sizes": {
             "epub": "66 MB",
             "pdf": "54.7 MB",
@@ -324,7 +336,7 @@
             "pdf_bytes": 57396406,
             "text_epub_bytes": 1010625,
             "text_pdf_bytes": 5157564,
-            "package_7z_bytes": 730282
+            "package_7z_bytes": 730281
         },
         "illustration_count": 72,
         "story_arc_count": 2,
@@ -395,10 +407,12 @@
         "folder": "bare-rock",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "6e8c1e7049ed",
+        "content_revision": "ebaf9b5b43c3",
         "ebook_sizes": {
             "epub": "9.3 MB",
             "pdf": "11.8 MB",
@@ -409,7 +423,7 @@
             "pdf_bytes": 12326147,
             "text_epub_bytes": 52153,
             "text_pdf_bytes": 175322,
-            "package_7z_bytes": 45803
+            "package_7z_bytes": 45807
         },
         "illustration_count": 17,
         "story_arc_count": 0,
@@ -443,10 +457,12 @@
         "folder": "beth",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": true,
-        "content_revision": "9f975ffbd749",
+        "content_revision": "c6050ffbaaec",
         "ebook_sizes": {
             "epub": "5.3 KB",
             "pdf": "3.5 KB",
@@ -491,10 +507,12 @@
         "folder": "bob-emily",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "352e4caac7a9",
+        "content_revision": "052aef496451",
         "ebook_sizes": {
             "epub": "84 KB",
             "pdf": "229 KB",
@@ -505,7 +523,7 @@
             "pdf_bytes": 234787,
             "text_epub_bytes": 85521,
             "text_pdf_bytes": 234787,
-            "package_7z_bytes": 63760
+            "package_7z_bytes": 63758
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -539,10 +557,12 @@
         "folder": "cedar-run",
         "library": "story-crossroads",
         "is_crossroads": true,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "9043b48a7b43",
+        "content_revision": "3edf886e7a87",
         "ebook_sizes": {
             "epub": "11.8 MB",
             "pdf": "5.5 MB",
@@ -553,7 +573,7 @@
             "pdf_bytes": 5735068,
             "text_epub_bytes": 114591,
             "text_pdf_bytes": 258599,
-            "package_7z_bytes": 74642
+            "package_7z_bytes": 74637
         },
         "illustration_count": 31,
         "story_arc_count": 0,
@@ -587,10 +607,12 @@
         "folder": "crimson-node",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "a39c53ec9dbe",
+        "content_revision": "86dc8a2c2ec6",
         "ebook_sizes": {
             "epub": "43.9 MB",
             "pdf": "46.2 MB",
@@ -601,7 +623,7 @@
             "pdf_bytes": 48458581,
             "text_epub_bytes": 286038,
             "text_pdf_bytes": 784079,
-            "package_7z_bytes": 229082
+            "package_7z_bytes": 229074
         },
         "illustration_count": 77,
         "story_arc_count": 0,
@@ -635,10 +657,12 @@
         "folder": "drew",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "1118ecf4906b",
+        "content_revision": "5214dad8cbc1",
         "ebook_sizes": {
             "epub": "72 KB",
             "pdf": "201 KB",
@@ -683,6 +707,8 @@
         "folder": "early-train-home",
         "library": "great-beyond",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [
             {
                 "slug": "waystation",
@@ -712,7 +738,7 @@
         ],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "654f3909508a",
+        "content_revision": "568f7bd36897",
         "ebook_sizes": {
             "epub": "728 KB",
             "pdf": "333 KB",
@@ -757,10 +783,12 @@
         "folder": "erin",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "a2bbb2061528",
+        "content_revision": "159c936b9f36",
         "ebook_sizes": {
             "epub": "20 KB",
             "pdf": "62 KB",
@@ -805,10 +833,12 @@
         "folder": "fractured-prisms",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "f2082a19c16e",
+        "content_revision": "948c6c3336a7",
         "ebook_sizes": {
             "epub": "5.3 KB",
             "pdf": "3.7 KB",
@@ -819,7 +849,7 @@
             "pdf_bytes": 3759,
             "text_epub_bytes": 5423,
             "text_pdf_bytes": 3759,
-            "package_7z_bytes": 2081
+            "package_7z_bytes": 2080
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -853,6 +883,8 @@
         "folder": "harbor-line-bennetts",
         "library": "great-beyond",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [
             {
                 "slug": "nichole",
@@ -862,7 +894,7 @@
         ],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "cac0370fee35",
+        "content_revision": "896fb926ade4",
         "ebook_sizes": {
             "epub": "672 KB",
             "pdf": "494 KB",
@@ -907,10 +939,12 @@
         "folder": "heather",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "251f3a732cfc",
+        "content_revision": "61f9d1957a97",
         "ebook_sizes": {
             "epub": "717 KB",
             "pdf": "767 KB",
@@ -921,7 +955,7 @@
             "pdf_bytes": 785826,
             "text_epub_bytes": 15387,
             "text_pdf_bytes": 47154,
-            "package_7z_bytes": 13948
+            "package_7z_bytes": 13949
         },
         "illustration_count": 2,
         "story_arc_count": 1,
@@ -974,10 +1008,12 @@
         "folder": "jack-sarah",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "3ab30954a648",
+        "content_revision": "3b065138067a",
         "ebook_sizes": {
             "epub": "185 KB",
             "pdf": "3.2 MB",
@@ -988,7 +1024,7 @@
             "pdf_bytes": 3364957,
             "text_epub_bytes": 189422,
             "text_pdf_bytes": 3364957,
-            "package_7z_bytes": 144861
+            "package_7z_bytes": 144858
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1022,10 +1058,12 @@
         "folder": "julian",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "e0ede95f98aa",
+        "content_revision": "b546ecbbeabe",
         "ebook_sizes": {
             "epub": "165 KB",
             "pdf": "470 KB",
@@ -1036,7 +1074,7 @@
             "pdf_bytes": 480994,
             "text_epub_bytes": 168757,
             "text_pdf_bytes": 480994,
-            "package_7z_bytes": 125790
+            "package_7z_bytes": 125797
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1070,10 +1108,12 @@
         "folder": "katie",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "c38e53ab278c",
+        "content_revision": "938522c91773",
         "ebook_sizes": {
             "epub": "61.2 MB",
             "pdf": "59.1 MB",
@@ -1084,7 +1124,7 @@
             "pdf_bytes": 61991180,
             "text_epub_bytes": 749571,
             "text_pdf_bytes": 2037636,
-            "package_7z_bytes": 566370
+            "package_7z_bytes": 566368
         },
         "illustration_count": 135,
         "story_arc_count": 4,
@@ -1191,10 +1231,12 @@
         "folder": "luna-leo",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "a9b4e34215cf",
+        "content_revision": "ba659a14a39e",
         "ebook_sizes": {
             "epub": "44.2 MB",
             "pdf": "47.6 MB",
@@ -1205,7 +1247,7 @@
             "pdf_bytes": 49906868,
             "text_epub_bytes": 797876,
             "text_pdf_bytes": 2349785,
-            "package_7z_bytes": 574041
+            "package_7z_bytes": 574047
         },
         "illustration_count": 27,
         "story_arc_count": 0,
@@ -1239,10 +1281,12 @@
         "folder": "mary-childhood",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "8cb9caa11046",
+        "content_revision": "7ef34fb31b9a",
         "ebook_sizes": {
             "epub": "9.4 KB",
             "pdf": "25 KB",
@@ -1287,10 +1331,12 @@
         "folder": "meredith",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "9e42f4f03af5",
+        "content_revision": "89a4b8ac9a87",
         "ebook_sizes": {
             "epub": "40 KB",
             "pdf": "119 KB",
@@ -1301,7 +1347,7 @@
             "pdf_bytes": 121729,
             "text_epub_bytes": 41110,
             "text_pdf_bytes": 121729,
-            "package_7z_bytes": 32563
+            "package_7z_bytes": 32564
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1335,10 +1381,12 @@
         "folder": "nate",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "8ee067e9af8b",
+        "content_revision": "8b6c68f4152d",
         "ebook_sizes": {
             "epub": "69 KB",
             "pdf": "199 KB",
@@ -1383,6 +1431,8 @@
         "folder": "nichole",
         "library": "story-crossroads",
         "is_crossroads": true,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [
             {
@@ -1392,7 +1442,7 @@
             }
         ],
         "hide": false,
-        "content_revision": "662e3f3689eb",
+        "content_revision": "da89eaeaf421",
         "ebook_sizes": {
             "epub": "15.5 MB",
             "pdf": "21.5 MB",
@@ -1437,6 +1487,8 @@
         "folder": "orchard-light",
         "library": "great-beyond",
         "is_crossroads": true,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [
             {
                 "slug": "alex-chloe",
@@ -1446,7 +1498,7 @@
         ],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "38bacfcdca8b",
+        "content_revision": "86336d24b880",
         "ebook_sizes": {
             "epub": "4.1 MB",
             "pdf": "1.7 MB",
@@ -1457,7 +1509,7 @@
             "pdf_bytes": 1763186,
             "text_epub_bytes": 20774,
             "text_pdf_bytes": 52479,
-            "package_7z_bytes": 12940
+            "package_7z_bytes": 12941
         },
         "illustration_count": 16,
         "story_arc_count": 0,
@@ -1491,10 +1543,12 @@
         "folder": "paige",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "6bfb08e07969",
+        "content_revision": "ca1e8a2c9f36",
         "ebook_sizes": {
             "epub": "495 KB",
             "pdf": "1.4 MB",
@@ -1539,10 +1593,12 @@
         "folder": "pebble-borrow",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "6e3877f7886c",
+        "content_revision": "024aaddbfbf9",
         "ebook_sizes": {
             "epub": "137 KB",
             "pdf": "386 KB",
@@ -1587,10 +1643,12 @@
         "folder": "pieralta",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "a7cd3c9516ca",
+        "content_revision": "f18848f9c5a7",
         "ebook_sizes": {
             "epub": "13.7 MB",
             "pdf": "6.3 MB",
@@ -1601,7 +1659,7 @@
             "pdf_bytes": 6568562,
             "text_epub_bytes": 151785,
             "text_pdf_bytes": 420417,
-            "package_7z_bytes": 124021
+            "package_7z_bytes": 124017
         },
         "illustration_count": 42,
         "story_arc_count": 2,
@@ -1672,10 +1730,12 @@
         "folder": "quantum-directive-1-jessica",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "4c216317d995",
+        "content_revision": "f3d1b3bd44c2",
         "ebook_sizes": {
             "epub": "85 KB",
             "pdf": "250 KB",
@@ -1686,7 +1746,7 @@
             "pdf_bytes": 256359,
             "text_epub_bytes": 87034,
             "text_pdf_bytes": 256359,
-            "package_7z_bytes": 70796
+            "package_7z_bytes": 70793
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1720,10 +1780,12 @@
         "folder": "quantum-directive-2-kelly",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "20c24d5a5c83",
+        "content_revision": "b6bccd899098",
         "ebook_sizes": {
             "epub": "93 KB",
             "pdf": "5.3 MB",
@@ -1734,7 +1796,7 @@
             "pdf_bytes": 5554279,
             "text_epub_bytes": 95423,
             "text_pdf_bytes": 5554279,
-            "package_7z_bytes": 73990
+            "package_7z_bytes": 73989
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -1768,10 +1830,12 @@
         "folder": "quantum-directive-3-casey",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "51a4d4facba8",
+        "content_revision": "26df465b26e0",
         "ebook_sizes": {
             "epub": "5.1 MB",
             "pdf": "4.8 MB",
@@ -1782,7 +1846,7 @@
             "pdf_bytes": 5056898,
             "text_epub_bytes": 407488,
             "text_pdf_bytes": 1261854,
-            "package_7z_bytes": 305021
+            "package_7z_bytes": 305019
         },
         "illustration_count": 10,
         "story_arc_count": 2,
@@ -1853,10 +1917,12 @@
         "folder": "rachel",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "487be4c987bf",
+        "content_revision": "7ed86de68576",
         "ebook_sizes": {
             "epub": "79.3 MB",
             "pdf": "83.4 MB",
@@ -1867,7 +1933,7 @@
             "pdf_bytes": 87431837,
             "text_epub_bytes": 1182324,
             "text_pdf_bytes": 3293171,
-            "package_7z_bytes": 824110
+            "package_7z_bytes": 824111
         },
         "illustration_count": 138,
         "story_arc_count": 2,
@@ -1938,41 +2004,43 @@
         "folder": "rebecca",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": true,
+        "perspective_count": 1,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "9acf8ce04ced",
+        "content_revision": "842683bb5648",
         "ebook_sizes": {
-            "epub": "60.6 MB",
-            "pdf": "86.7 MB",
-            "text_epub": "223 KB",
-            "text_pdf": "622 KB",
-            "package_7z": "190 KB",
-            "epub_bytes": 63568329,
-            "pdf_bytes": 90880872,
-            "text_epub_bytes": 228013,
-            "text_pdf_bytes": 637270,
-            "package_7z_bytes": 194496
+            "epub": "66.1 MB",
+            "pdf": "93.6 MB",
+            "text_epub": "254 KB",
+            "text_pdf": "687 KB",
+            "package_7z": "209 KB",
+            "epub_bytes": 69281309,
+            "pdf_bytes": 98145303,
+            "text_epub_bytes": 260235,
+            "text_pdf_bytes": 703621,
+            "package_7z_bytes": 214254
         },
-        "illustration_count": 98,
+        "illustration_count": 105,
         "story_arc_count": 0,
         "story_arcs": [],
         "word_stats": {
-            "story_word_count": 89477,
+            "story_word_count": 98737,
             "lore_word_count": 247,
-            "combined_word_count": 89724,
-            "story_page_count": 325,
-            "combined_page_count": 326,
-            "reading_hours": 6,
-            "reading_minutes": 358,
-            "novel_equivalent": 1,
+            "combined_word_count": 98984,
+            "story_page_count": 359,
+            "combined_page_count": 360,
+            "reading_hours": 6.6,
+            "reading_minutes": 395,
+            "novel_equivalent": 1.1,
             "scale_category": "Full-Length Contemporary Novel",
             "scale_badge": "Full-Length Novel",
-            "benchmark_note": "1.0\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
+            "benchmark_note": "1.1\u00d7 a standard 90,000-word contemporary novel (70k\u2013110k trade benchmark)",
             "era_count": 1,
-            "chapter_count": 11,
-            "part_count": 40,
-            "illustration_count": 98,
+            "chapter_count": 12,
+            "part_count": 46,
+            "illustration_count": 105,
             "story_arc_count": 0
         }
     },
@@ -1986,10 +2054,12 @@
         "folder": "ruby-mountain",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "3e6c0231e13a",
+        "content_revision": "0d048b408d6f",
         "ebook_sizes": {
             "epub": "234 KB",
             "pdf": "652 KB",
@@ -2000,7 +2070,7 @@
             "pdf_bytes": 667140,
             "text_epub_bytes": 239168,
             "text_pdf_bytes": 667140,
-            "package_7z_bytes": 173666
+            "package_7z_bytes": 173667
         },
         "illustration_count": 0,
         "story_arc_count": 0,
@@ -2034,10 +2104,12 @@
         "folder": "runebreaker",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "5c1fbe1c2313",
+        "content_revision": "58010db3589f",
         "ebook_sizes": {
             "epub": "14 KB",
             "pdf": "41 KB",
@@ -2048,7 +2120,7 @@
             "pdf_bytes": 41824,
             "text_epub_bytes": 14620,
             "text_pdf_bytes": 41824,
-            "package_7z_bytes": 46358
+            "package_7z_bytes": 46365
         },
         "illustration_count": 10,
         "story_arc_count": 0,
@@ -2082,10 +2154,12 @@
         "folder": "samantha",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "e6105f0ab238",
+        "content_revision": "43e96b79ab37",
         "ebook_sizes": {
             "epub": "6.7 MB",
             "pdf": "3.3 MB",
@@ -2096,7 +2170,7 @@
             "pdf_bytes": 3418694,
             "text_epub_bytes": 123335,
             "text_pdf_bytes": 345917,
-            "package_7z_bytes": 101919
+            "package_7z_bytes": 101921
         },
         "illustration_count": 27,
         "story_arc_count": 1,
@@ -2149,10 +2223,12 @@
         "folder": "stardust-engine",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "0f04916c6ccf",
+        "content_revision": "3e332788004f",
         "ebook_sizes": {
             "epub": "65.1 MB",
             "pdf": "99.5 MB",
@@ -2163,7 +2239,7 @@
             "pdf_bytes": 104368861,
             "text_epub_bytes": 317510,
             "text_pdf_bytes": 900169,
-            "package_7z_bytes": 251588
+            "package_7z_bytes": 251589
         },
         "illustration_count": 96,
         "story_arc_count": 2,
@@ -2234,10 +2310,12 @@
         "folder": "water-planet",
         "library": "ocean-view-archives",
         "is_crossroads": false,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "e6d4e2baa832",
+        "content_revision": "4eb122ffff1c",
         "ebook_sizes": {
             "epub": "5.3 KB",
             "pdf": "3.2 KB",
@@ -2282,10 +2360,12 @@
         "folder": "waystation",
         "library": "story-crossroads",
         "is_crossroads": true,
+        "is_perspectives": false,
+        "perspective_count": 0,
         "earthly_books": [],
         "great_beyond_books": [],
         "hide": false,
-        "content_revision": "8afa42543ed7",
+        "content_revision": "b4ca399f08c8",
         "ebook_sizes": {
             "epub": "24 MB",
             "pdf": "22.4 MB",
@@ -2296,7 +2376,7 @@
             "pdf_bytes": 23443745,
             "text_epub_bytes": 535945,
             "text_pdf_bytes": 1272944,
-            "package_7z_bytes": 289971
+            "package_7z_bytes": 289980
         },
         "illustration_count": 84,
         "story_arc_count": 0,

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="100%" height="100%" aria-hidden="true">
+  <!-- RaggieSoft Parallel Perspectives Compact Mark (3-Perspective Variant, Zero Sparkle Glyphs) -->
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 32 48 C 12 42, 12 20, 32 14" stroke-width="3.8" />
+    <line x1="32" y1="48" x2="32" y2="14" stroke-width="3.8" />
+    <path d="M 32 48 C 52 42, 52 20, 32 14" stroke-width="3.8" />
+    <path d="M 32 52 Q 22 48 12 50 L 12 57 Q 22 55 32 59" stroke-width="2.8" />
+    <path d="M 32 52 Q 42 48 52 50 L 52 57 Q 42 55 32 59" stroke-width="2.8" />
+  </g>
+  <circle cx="17" cy="31" r="3.8" fill="currentColor" />
+  <circle cx="32" cy="31" r="3.8" fill="currentColor" />
+  <circle cx="47" cy="31" r="3.8" fill="currentColor" />
+  <circle cx="32" cy="14" r="4.4" fill="currentColor" />
+  <circle cx="32" cy="48" r="3.5" fill="currentColor" />
+</svg>
