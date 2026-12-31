@@ -14,24 +14,24 @@
     "ebook_sizes": {
         "epub": "9.3 MB",
         "pdf": "11.8 MB",
-        "text_epub": "51 KB",
-        "text_pdf": "171 KB",
-        "package_7z": "45 KB",
-        "epub_bytes": 9771361,
-        "pdf_bytes": 12326230,
-        "text_epub_bytes": 52191,
-        "text_pdf_bytes": 175483,
-        "package_7z_bytes": 45837
+        "text_epub": "52 KB",
+        "text_pdf": "174 KB",
+        "package_7z": "46 KB",
+        "epub_bytes": 9772450,
+        "pdf_bytes": 12328309,
+        "text_epub_bytes": 53203,
+        "text_pdf_bytes": 177906,
+        "package_7z_bytes": 46713
     },
     "illustration_count": 17,
     "word_stats": {
-        "story_word_count": 17680,
+        "story_word_count": 18102,
         "lore_word_count": 235,
-        "combined_word_count": 17915,
-        "story_page_count": 64,
-        "combined_page_count": 65,
+        "combined_word_count": 18337,
+        "story_page_count": 66,
+        "combined_page_count": 67,
         "reading_hours": 1.2,
-        "reading_minutes": 71,
+        "reading_minutes": 72,
         "novel_equivalent": 0.2,
         "scale_category": "Novella",
         "scale_badge": "Novella",
@@ -50,7 +50,7 @@
             "era_title": "Book 1: Down to Bare Rock",
             "era_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock",
             "illustration_count": 17,
-            "word_count": 17680,
+            "word_count": 18102,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -128,14 +128,14 @@
                     "chap_title": "Chapter 3: Notice to Quit",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-3-notice-to-quit",
                     "illustration_count": 3,
-                    "word_count": 3008,
+                    "word_count": 3243,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Notice to Quit",
                             "file_path": "e001/c003/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-3-notice-to-quit/notice-to-quit",
-                            "word_count": 3008,
+                            "word_count": 3243,
                             "reading_minutes": 13,
                             "date": "2024-12-06",
                             "start_time": "09:40",
@@ -170,14 +170,14 @@
                     "chap_title": "Chapter 4: Certified Copies and Child Support",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-4-certified-copies-and-child-support",
                     "illustration_count": 2,
-                    "word_count": 3766,
+                    "word_count": 3953,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Certified Copies and Child Support",
                             "file_path": "e001/c004/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-4-certified-copies-and-child-support/certified-copies-and-child-support",
-                            "word_count": 3766,
+                            "word_count": 3953,
                             "reading_minutes": 16,
                             "date": "2024-12-10",
                             "start_time": "10:20",
@@ -347,5 +347,5 @@
             ]
         }
     ],
-    "content_revision": "d88f8151eb9b"
+    "content_revision": "adc464e7bcdf"
 }
