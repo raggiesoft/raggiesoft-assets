@@ -16,22 +16,22 @@
         "pdf": "10.7 MB",
         "text_epub": "50 KB",
         "text_pdf": "168 KB",
-        "package_7z": "43 KB",
-        "epub_bytes": 8834288,
-        "pdf_bytes": 11241848,
-        "text_epub_bytes": 50893,
-        "text_pdf_bytes": 171704,
-        "package_7z_bytes": 44461
+        "package_7z": "44 KB",
+        "epub_bytes": 8834499,
+        "pdf_bytes": 11242217,
+        "text_epub_bytes": 51088,
+        "text_pdf_bytes": 172062,
+        "package_7z_bytes": 44644
     },
     "illustration_count": 16,
     "word_stats": {
-        "story_word_count": 17115,
+        "story_word_count": 17195,
         "lore_word_count": 235,
-        "combined_word_count": 17350,
-        "story_page_count": 62,
+        "combined_word_count": 17430,
+        "story_page_count": 63,
         "combined_page_count": 63,
         "reading_hours": 1.1,
-        "reading_minutes": 68,
+        "reading_minutes": 69,
         "novel_equivalent": 0.19,
         "scale_category": "Short Fiction & Novelette",
         "scale_badge": "Short Fiction",
@@ -50,26 +50,26 @@
             "era_title": "Book 1: Down to Bare Rock",
             "era_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock",
             "illustration_count": 16,
-            "word_count": 17115,
+            "word_count": 17195,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: The Welcome Table and the Wire Grate",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-1-the-welcome-table-and-the-wire-grate",
                     "illustration_count": 2,
-                    "word_count": 1876,
+                    "word_count": 1951,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "The Welcome Table and the Wire Grate",
                             "file_path": "e001/c001/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-1-the-welcome-table-and-the-wire-grate/the-welcome-table-and-the-wire-grate",
-                            "word_count": 1876,
+                            "word_count": 1951,
                             "reading_minutes": 8,
                             "date": "2023-06-04",
                             "start_time": "09:20",
                             "location": "Level B1 Founders Commons, Level B2 Cleft Rock Sanctuary & Level B3 Novice Wing, Mount Horeb Tabernacle, Eldridge County, Washington",
-                            "excerpt": "Twin cream-enamel escalators hummed smoothly downward from the mountain coffee counter into Founders Commons at nine-twenty on a June Sunday morning, carrying smiling valley families in pressed sweaters and\u2026",
+                            "excerpt": "Twin cream-enamel escalators\u2014both keyed downward in Grandfather Horeb's 1964 Sunday morning arrival mode so every arriving worshipper glided strictly down into the mountain until an usher reversed all four units\u2026",
                             "image": "/raggiesoft-books/images/scenes/bare-rock/e001-c001-p001-sunday-welcome-table-hannah-and-pre18-kendra.jpg",
                             "image_alt": "Viewed right from the bottom steps of the descending 1964 cream-enamel escalators arriving on Level B1 Founders Commons of Mount Horeb Tabernacle, petite seventeen-year-old Hannah Peterson sits and leans forward from the wooden ladder-back chair behind the centered gold-and-cream-skirted Welcome Table in her wholesome slate-blue wool jumper, crisp white long-sleeve blouse, and narrow dark-blue rectangular glasses handing folded Sunday worship bulletins to seventeen-year-old Kendra Sloane, her parents, and her younger brother Danny stepping off the escalator across the crimson carpet\u2014framed by the long tufted gold banquette on the left, the woven peacock tapestry on the right partition, the floral rattan settee and olive sofa under twin rows of warm cube pendants in back, and Taylor and Andy Dougan watching quietly near the right hallway.",
                             "images": [
@@ -233,19 +233,19 @@
                     "chap_title": "Chapter 6: Glazed Concrete and Nine Feet by Nine",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-6-glazed-concrete-and-nine-feet-by-nine",
                     "illustration_count": 3,
-                    "word_count": 1722,
+                    "word_count": 1727,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Glazed Concrete and Nine Feet by Nine",
                             "file_path": "e001/c006/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-6-glazed-concrete-and-nine-feet-by-nine/glazed-concrete-and-nine-feet-by-nine",
-                            "word_count": 1722,
+                            "word_count": 1727,
                             "reading_minutes": 7,
                             "date": "2025-01-18",
                             "start_time": "14:10",
                             "location": "Star Ground Glazed Breeze-Block Pavilion & Level B3 Home Gym and Cedar Family Loft, Milepost 124 Outpost, Eldridge County, Washington",
-                            "excerpt": "Outside on the five-thousand-two-hundred-foot granite bench, a fierce January snow squall whipped white powder sideways through the subalpine hemlocks at thirty miles an hour\u2014and two inches inside the 1960s\u2026",
+                            "excerpt": "Outside on the quarter-mile granite bench turnout right off State Route 20, a fierce January snow squall whipped white powder sideways through the hemlocks at thirty miles an hour\u2014and two inches inside the 1960s\u2026",
                             "image": "/raggiesoft-books/images/scenes/bare-rock/e001-c005-p001-b3-alaskan-king-cedar-loft.jpg",
                             "image_alt": "Inside their rebuilt Level B3 Douglas-fir and exposed North Cascades granite loft with the retired thirteen-inch rabbit-ear CRT television resting on the cedar bookshelf, Taylor, Andy, Cindy, and Cassie Dougan\u2014visibly heavy-set and dressed warmly in full long-sleeved cotton and flannel loungewear, with Andy's chrome hospital wheelchair parked at easy transfer height right beside the bed\u2014sit smiling side by side across their massive custom nine-foot-by-nine-foot solid white-oak Alaskan King bed beneath a thick cream down comforter.",
                             "images": [
@@ -339,5 +339,5 @@
             ]
         }
     ],
-    "content_revision": "826df716c80b"
+    "content_revision": "d605eb33a5a1"
 }
