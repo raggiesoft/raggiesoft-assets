@@ -12,26 +12,26 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "55.7 MB",
-        "pdf": "80.3 MB",
-        "text_epub": "222 KB",
-        "text_pdf": "621 KB",
-        "package_7z": "189 KB",
-        "epub_bytes": 58399090,
-        "pdf_bytes": 84166631,
-        "text_epub_bytes": 227305,
-        "text_pdf_bytes": 635490,
-        "package_7z_bytes": 193843
+        "epub": "56.5 MB",
+        "pdf": "82.5 MB",
+        "text_epub": "223 KB",
+        "text_pdf": "622 KB",
+        "package_7z": "190 KB",
+        "epub_bytes": 59266554,
+        "pdf_bytes": 86482730,
+        "text_epub_bytes": 228009,
+        "text_pdf_bytes": 637270,
+        "package_7z_bytes": 194494
     },
-    "illustration_count": 97,
+    "illustration_count": 98,
     "word_stats": {
-        "story_word_count": 89163,
+        "story_word_count": 89477,
         "lore_word_count": 247,
-        "combined_word_count": 89410,
-        "story_page_count": 324,
-        "combined_page_count": 325,
-        "reading_hours": 5.9,
-        "reading_minutes": 357,
+        "combined_word_count": 89724,
+        "story_page_count": 325,
+        "combined_page_count": 326,
+        "reading_hours": 6,
+        "reading_minutes": 358,
         "novel_equivalent": 1,
         "scale_category": "Full-Length Contemporary Novel",
         "scale_badge": "Full-Length Novel",
@@ -39,7 +39,7 @@
         "era_count": 1,
         "chapter_count": 11,
         "part_count": 40,
-        "illustration_count": 97,
+        "illustration_count": 98,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -3362,8 +3362,8 @@
             "era_num": 1,
             "era_title": "Book 1: Sanctuary in the Clouds",
             "era_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds",
-            "illustration_count": 97,
-            "word_count": 89163,
+            "illustration_count": 98,
+            "word_count": 89477,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -4524,8 +4524,8 @@
                     "chap_num": 11,
                     "chap_title": "Chapter 11: Cleft Rock Hall",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall",
-                    "illustration_count": 6,
-                    "word_count": 6042,
+                    "illustration_count": 7,
+                    "word_count": 6356,
                     "parts": [
                         {
                             "part_num": 1,
@@ -4613,8 +4613,8 @@
                             "part_title": "Part 4: Salish Sea Soil in Cleft Rock Hall",
                             "file_path": "e001/c011/p004.md",
                             "url": "/rebecca/book-1-sanctuary-in-the-clouds/chapter-11-cleft-rock-hall/part-4-salish-sea-soil-in-cleft-rock-hall",
-                            "word_count": 1485,
-                            "reading_minutes": 6,
+                            "word_count": 1799,
+                            "reading_minutes": 8,
                             "date": "2025-10-14",
                             "start_time": "10:15",
                             "location": "Level B2 Cleft Rock Hall (Salish Sea University & Meridian Community College Mountain Field Station), Milepost 124 Outpost, Eldridge County, Washington",
@@ -4625,9 +4625,13 @@
                                 {
                                     "src": "/raggiesoft-books/images/scenes/rebecca/e001-c011-p002-ssu-horticulture-class-cleft-rock-hall.jpg",
                                     "alt": "Inside the reclaimed Level B2 Cleft Rock Hall at Milepost 124 Outpost\u2014stripped clean of every church pew, pulpit, and chancel rail to expose warm wood floors and accessible cedar-and-steel Salish Sea University horticulture lab tables while preserving the monumental 1964 Custom Pipe Organ on the left, the gleaming nine-foot Concert Ebony Grand Piano on the right, the three glowing stained-glass windows, and the propped-open oak door into real-soil Underground Greens\u2014twenty-year-old Preston Fletcher sits poised in his matte-charcoal wheelchair at the front of the hall leading a live alpine soil-telemetry seminar via his scissor-arm MagnaBook Pro alongside beaming Rebecca Fletcher, twenty-year-old Hannah Peterson accompanied right inside the former sanctuary by her thirty-one-inch chestnut-and-white pinto ADA service miniature horse Clover standing calmly in four dark-slate rubber hoof boots and a leather counterbalance harness, Andy and Cassie Dougan, and Salish Sea University horticulture students."
+                                },
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/rebecca/e001-c011-p004-sky-cottage-happy-trio-curled-up-finale.jpg",
+                                    "alt": "Framed in an intimate, golden-lamplit medium portrait inside Preston's glass-roofed sky-cottage sunroom bedroom at 2,850 feet with twinkling warm fairy lights, the softly glowing white cast-iron stove, Preston's matte-charcoal wheelchair parked beside the nightstand, and a clear starry October night sky shining overhead, twenty-year-old Preston Fletcher in his wire-rimmed oval glasses and navy long-sleeve cotton sleep shirt beams with pure contentment tucked right in the middle of the wide oak Queen bed beneath the thick slate-blue-and-green quilted comforter\u2014wrapping both arms warmly around petite twenty-year-old Hannah Peterson in her narrow dark-blue rectangular glasses and soft lavender flannel pajama top snuggled happily against one side of his chest and smiling twenty-four-year-old Rebecca Fletcher in her black rectangular glasses and forest-green long-sleeve sleep tee curled fondly against his other shoulder."
                                 }
                             ],
-                            "image_count": 1,
+                            "image_count": 2,
                             "backstage": [
                                 "locations/mount-horeb-to-milepost-124",
                                 "universal/regional-public-transit-and-multi-agency-passes"
@@ -4638,5 +4642,5 @@
             ]
         }
     ],
-    "content_revision": "ec738ab5d1d5"
+    "content_revision": "3d0fcc716d39"
 }
