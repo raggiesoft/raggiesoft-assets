@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "8.4 MB",
-        "pdf": "10.7 MB",
-        "text_epub": "50 KB",
-        "text_pdf": "168 KB",
-        "package_7z": "44 KB",
-        "epub_bytes": 8834494,
-        "pdf_bytes": 11242217,
-        "text_epub_bytes": 51083,
-        "text_pdf_bytes": 172062,
-        "package_7z_bytes": 44640
+        "epub": "9.1 MB",
+        "pdf": "11.7 MB",
+        "text_epub": "51 KB",
+        "text_pdf": "171 KB",
+        "package_7z": "45 KB",
+        "epub_bytes": 9581466,
+        "pdf_bytes": 12246248,
+        "text_epub_bytes": 52149,
+        "text_pdf_bytes": 175322,
+        "package_7z_bytes": 45803
     },
-    "illustration_count": 16,
+    "illustration_count": 17,
     "word_stats": {
-        "story_word_count": 17195,
+        "story_word_count": 17666,
         "lore_word_count": 235,
-        "combined_word_count": 17430,
-        "story_page_count": 63,
-        "combined_page_count": 63,
-        "reading_hours": 1.1,
-        "reading_minutes": 69,
-        "novel_equivalent": 0.19,
-        "scale_category": "Short Fiction & Novelette",
-        "scale_badge": "Short Fiction",
-        "benchmark_note": "Short story / novelette companion (< 17,500 words)",
+        "combined_word_count": 17901,
+        "story_page_count": 64,
+        "combined_page_count": 65,
+        "reading_hours": 1.2,
+        "reading_minutes": 71,
+        "novel_equivalent": 0.2,
+        "scale_category": "Novella",
+        "scale_badge": "Novella",
+        "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
         "era_count": 1,
         "chapter_count": 8,
         "part_count": 8,
-        "illustration_count": 16,
+        "illustration_count": 17,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -49,8 +49,8 @@
             "era_num": 1,
             "era_title": "Book 1: Down to Bare Rock",
             "era_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock",
-            "illustration_count": 16,
-            "word_count": 17195,
+            "illustration_count": 17,
+            "word_count": 17666,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -127,16 +127,16 @@
                     "chap_num": 3,
                     "chap_title": "Chapter 3: Notice to Quit",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-3-notice-to-quit",
-                    "illustration_count": 2,
-                    "word_count": 2537,
+                    "illustration_count": 3,
+                    "word_count": 3008,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Notice to Quit",
                             "file_path": "e001/c003/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-3-notice-to-quit/notice-to-quit",
-                            "word_count": 2537,
-                            "reading_minutes": 11,
+                            "word_count": 3008,
+                            "reading_minutes": 13,
                             "date": "2024-12-06",
                             "start_time": "09:40",
                             "location": "Level B4 Administrative Filing Office & Level B1 Founders Commons, Mount Horeb Tabernacle, Eldridge County, Washington",
@@ -149,11 +149,19 @@
                                     "alt": "Wearing brand-new winter footwear inside the Level B4 cinderblock administrative filing office, twenty-one-year-old Cindy Dougan in her black rectangular glasses and twenty-four-year-old Taylor Dougan inspect the black Elevated Fruitfulness ledger pulled from Brother Gable's abandoned canvas mail sack beside the walnut desk while twenty-two-year-old Andy sits alertly beside the desk in his chrome hospital wheelchair and nineteen-year-old golden-blonde Cassie holds an evidence box."
                                 },
                                 {
+                                    "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c003-p001-trooper-arrests-brenda-west-solitary.jpg",
+                                    "alt": "Along the windowless painted-cinderblock corridor of the Level B4 West Disciplinary Spur outside open solid-steel Solitary Cell B4-W2, uniformed female Washington State Patrol Trooper Mara Lindstrom in her dark-navy uniform and campaign hat firmly escorts behind-the-back handcuffed twenty-six-year-old Sister Brenda Vane\u2014fully clothed in her austere high-collared floor-length slate-grey wool dress and dark-blonde crown braid with an unrepentant, coldly defiant glare\u2014toward the elevator while tall red-haired Taylor Dougan in blue plaid flannel, bespectacled Cindy Dougan holding the crimson disciplinary evidence binder, and dark-haired Andy Dougan in his chrome hospital wheelchair watch calmly."
+                                },
+                                {
                                     "src": "/raggiesoft-books/images/scenes/bare-rock/e001-c002-p001-b1-twelve-suits-lease-termination.jpg",
                                     "alt": "Across the deep crimson carpet of Level B1 Founders Commons in front of the motionless 1964 cream-enamel escalators and the marble-and-wrought-iron grand staircase, newly booted Andy Dougan sits in his chrome hospital wheelchair pointing up the marble stairs while five-foot-eleven Taylor Dougan places the stamped Notice of Immediate Lease Termination into stunned Elder Hollis's palms before twelve suited elders, flanked by Cindy cradling the sealed white evidence box, golden-blonde Cassie in her green fleece, attorney Walter Sato, and Washington State Patrol Trooper Mara Lindstrom."
                                 }
                             ],
-                            "image_count": 2
+                            "image_count": 3,
+                            "backstage": [
+                                "books/rebecca/sister-brenda-vane-unloved-childhood-and-nursery-crowns",
+                                "books/rebecca/dougan-llc-lease-termination-and-dshs-paternity-cascade"
+                            ]
                         }
                     ]
                 },
@@ -339,5 +347,5 @@
             ]
         }
     ],
-    "content_revision": "9825b388ef8b"
+    "content_revision": "6e8c1e7049ed"
 }
