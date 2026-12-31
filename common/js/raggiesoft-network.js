@@ -697,7 +697,7 @@
     { id: 'valdaura', href: 'https://valdaura.raggiesoft.com', host: 'valdaura.raggiesoft.com', icon: '🏔️', label: 'Republica de Valdaura' },
     { id: 'pieralta', href: 'https://pieralta.raggiesoft.com', host: 'pieralta.raggiesoft.com', icon: '🏰', label: 'Castèld de Pieralta' },
     { id: 'backstage', href: 'https://backstage.raggiesoft.com', host: 'backstage.raggiesoft.com', icon: '🎬', label: 'RaggieSoft Backstage' },
-    { id: 'music', href: 'https://music.raggiesoft.com', host: 'music.raggiesoft.com', icon: '🎧', label: 'The Listening Room' },
+    { id: 'music', href: 'https://music.raggiesoft.com', host: 'music.raggiesoft.com', icon: '🎧', label: 'RaggieSoft Engine Room' },
     { id: 'engineroom', href: 'https://engineroom.raggiesoft.com', host: 'engineroom.raggiesoft.com', icon: '⚙️', label: 'Engine Room' },
     { id: 'corporate', href: 'https://corporate.raggiesoft.com', host: 'corporate.raggiesoft.com', icon: '🏢', label: 'Corporate Media' },
     { id: 'storetrainer', href: 'https://storetrainer.raggiesoft.com', host: 'storetrainer.raggiesoft.com', icon: '💾', label: 'StoreTrainer' },
@@ -910,8 +910,8 @@
     },
     {
       id: 'listening-room-app',
-      name: 'The Listening Room',
-      mobileLabel: 'The Listening Room',
+      name: 'RaggieSoft Engine Room',
+      mobileLabel: 'RaggieSoft Engine Room',
       href: 'https://music.raggiesoft.com',
       icon: '🎧'
     },
@@ -1562,7 +1562,7 @@
       (isListeningRoomActive ? ' class="is-active" aria-current="page"' : '') +
       ' data-no-spa="true">' +
       '<span aria-hidden="true">🎧</span>' +
-      '<span>The Listening Room</span>' +
+      '<span>RaggieSoft Engine Room</span>' +
       '</a>' +
       '</li>' +
       '<li>' +
@@ -2251,7 +2251,7 @@
       (isListeningRoomActive ? ' aria-current="page"' : '') +
       ' data-no-spa="true">' +
       '<span class="rs-mobile-network-icon" aria-hidden="true">🎧</span>' +
-      '<span class="rs-mobile-network-text">The Listening Room</span>' +
+      '<span class="rs-mobile-network-text">RaggieSoft Engine Room</span>' +
       '</a>' +
       '</li>';
 
@@ -2912,7 +2912,7 @@
               { '@type': 'WebPage', name: 'Escape Velocity: Ad Astra Book Series', url: 'https://books.raggiesoft.com/ad-astra' },
               { '@type': 'WebPage', name: 'RaggieSoft Lore Graph', url: 'https://lore.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Backstage', url: 'https://backstage.raggiesoft.com/' },
-              { '@type': 'WebPage', name: 'The Listening Room', url: 'https://music.raggiesoft.com/' },
+              { '@type': 'WebPage', name: 'RaggieSoft Engine Room', url: 'https://music.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'The Stardust Engine', url: 'https://stardust.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'Engine Room Records', url: 'https://engineroom.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Media (Corporate & Licensing)', url: 'https://corporate.raggiesoft.com/' },

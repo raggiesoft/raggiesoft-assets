@@ -210,7 +210,7 @@
         general: 'General & Language',
         appearance: 'Appearance & Layout',
         books: 'Book Reader',
-        music: 'The Listening Room',
+        music: 'RaggieSoft Engine Room',
         backstage: 'Backstage & Worlds',
         sync: 'Devices & Backup'
       },
@@ -237,7 +237,7 @@
         colorSepia: 'Warm Reading Lamp',
         colorSepiaSub: 'Soft archival paper tone gentle on tired eyes.',
         layoutTitle: 'App Top Bar Style',
-        layoutDesc: 'Pick how menus and action buttons appear at the top of RaggieSoft Book Reader, The Listening Room, Backstage, and Launcher.',
+        layoutDesc: 'Pick how menus and action buttons appear at the top of RaggieSoft Book Reader, RaggieSoft Engine Room, Backstage, and Launcher.',
         modeClassic: 'Classic Toolbar',
         modeClassicSub: 'Familiar top menus paired with a clean row of icon buttons.',
         modeCompact: 'Compact Bar',
@@ -272,14 +272,14 @@
       },
       music: {
         eyebrow: 'Engine Room Records',
-        title: 'The Listening Room',
+        title: 'RaggieSoft Engine Room',
         desc: 'Choose your favorite music service, sound shaping preset, streaming quality, and studio color palette.',
         dspTitle: 'Favorite Streaming Service',
         qualityTitle: 'Streaming Audio Quality',
         presetTitle: 'Sound Shaping Preset',
         fadeTitle: 'Playlist Song Transitions (Rock Operas Stay Pure Gapless)',
-        paletteTitle: 'Listening Room Color Palette',
-        colorModeTitle: 'Listening Room Brightness',
+        paletteTitle: 'Engine Room Color Palette',
+        colorModeTitle: 'Engine Room Brightness',
         autoplayToggle: 'Autoplay When Opening a Direct Shared Song Link'
       },
       backstage: {
