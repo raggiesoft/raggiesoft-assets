@@ -15,23 +15,23 @@
         "epub": "9.3 MB",
         "pdf": "11.8 MB",
         "text_epub": "52 KB",
-        "text_pdf": "174 KB",
+        "text_pdf": "175 KB",
         "package_7z": "46 KB",
-        "epub_bytes": 9772450,
-        "pdf_bytes": 12328309,
-        "text_epub_bytes": 53203,
-        "text_pdf_bytes": 177906,
-        "package_7z_bytes": 46713
+        "epub_bytes": 9772810,
+        "pdf_bytes": 12329554,
+        "text_epub_bytes": 53561,
+        "text_pdf_bytes": 178752,
+        "package_7z_bytes": 47022
     },
     "illustration_count": 17,
     "word_stats": {
-        "story_word_count": 18102,
+        "story_word_count": 18208,
         "lore_word_count": 235,
-        "combined_word_count": 18337,
+        "combined_word_count": 18443,
         "story_page_count": 66,
         "combined_page_count": 67,
         "reading_hours": 1.2,
-        "reading_minutes": 72,
+        "reading_minutes": 73,
         "novel_equivalent": 0.2,
         "scale_category": "Novella",
         "scale_badge": "Novella",
@@ -50,7 +50,7 @@
             "era_title": "Book 1: Down to Bare Rock",
             "era_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock",
             "illustration_count": 17,
-            "word_count": 18102,
+            "word_count": 18208,
             "chapters": [
                 {
                     "chap_num": 1,
@@ -128,14 +128,14 @@
                     "chap_title": "Chapter 3: Notice to Quit",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-3-notice-to-quit",
                     "illustration_count": 3,
-                    "word_count": 3243,
+                    "word_count": 3174,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Notice to Quit",
                             "file_path": "e001/c003/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-3-notice-to-quit/notice-to-quit",
-                            "word_count": 3243,
+                            "word_count": 3174,
                             "reading_minutes": 13,
                             "date": "2024-12-06",
                             "start_time": "09:40",
@@ -316,14 +316,14 @@
                     "chap_title": "Chapter 8: Organs, Grand Pianos, and Salish Sea Soil",
                     "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-8-organs-grand-pianos-and-salish-sea-soil",
                     "illustration_count": 1,
-                    "word_count": 1073,
+                    "word_count": 1248,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Organs, Grand Pianos, and Salish Sea Soil",
                             "file_path": "e001/c008/p001.md",
                             "url": "/bare-rock/book-1-down-to-bare-rock/chapter-8-organs-grand-pianos-and-salish-sea-soil/organs-grand-pianos-and-salish-sea-soil",
-                            "word_count": 1073,
+                            "word_count": 1248,
                             "reading_minutes": 5,
                             "date": "2025-10-14",
                             "start_time": "09:50",
@@ -347,5 +347,5 @@
             ]
         }
     ],
-    "content_revision": "adc464e7bcdf"
+    "content_revision": "60385cacd203"
 }
