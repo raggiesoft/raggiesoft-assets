@@ -38,7 +38,7 @@
  *          • The Arctic Symphony Project (engineroom.raggiesoft.com/artists/the-arctic-symphony-project)
  *          • The Paper Wall (engineroom.raggiesoft.com/artists/the-paper-wall)
  *          • The Stardust Engine (stardust.raggiesoft.com)
- *   8. music.raggiesoft.com (The Listening Room)
+ *   8. music.raggiesoft.com (RaggieSoft Engine Room)
  *   9. stardust.raggiesoft.com (The Stardust Engine)
  *  10. lore.raggiesoft.com (Lore Encyclopedia)
  *  11. corporate.raggiesoft.com (RaggieSoft Media)
@@ -1515,7 +1515,7 @@
       currentHost === 'music.raggiesoft.com' ||
       currentHost === 'planetarium.raggiesoft.com';
     // The Engine Room Records Planetarium (PHP 8.5 + Web Awesome Pro) sits
-    // right under The Listening Room, since Engine Room Records is the label
+    // right under RaggieSoft Engine Room, since Engine Room Records is the label
     // behind all of the music.
     var isPlanetariumActive = currentHost === 'planetarium.raggiesoft.com';
     var isImprintHomeActive =
@@ -2255,7 +2255,7 @@
       '</a>' +
       '</li>';
 
-    // Engine Room Records Planetarium (mobile drawer item, under The Listening Room).
+    // Engine Room Records Planetarium (mobile drawer item, under RaggieSoft Engine Room).
     var isPlanetariumMobileActive = currentHost === 'planetarium.raggiesoft.com';
     var planetariumMobileItem =
       '<li>' +

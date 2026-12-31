@@ -14,7 +14,7 @@
 * **In-Universe Release Date:** `2012-09-19`
 * **Real-World DSP Release Date:** `2026-12-25`
 * **Album UPC / GTIN-12:** `None (Use Distributor-Assigned UPC)`
-* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Recorded live on October 17, 1989 at Northern Lakes Arena in Minneapolis and released from the Engine Room Records archival vault on September 19, 2012 during the band's 2004–2014 Burnout Hiatus (both as a standalone concert album and as Disc 7 of 'From Plastic Sky to Emancipation'). Available for streaming in The Listening Room.*
+* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Recorded live on October 17, 1989 at Northern Lakes Arena in Minneapolis and released from the Engine Room Records archival vault on September 19, 2012 during the band's 2004–2014 Burnout Hiatus (both as a standalone concert album and as Disc 7 of 'From Plastic Sky to Emancipation'). Available for streaming in RaggieSoft Engine Room.*
 * **3000×3000 Cover Art File:** `streaming-services/album-art/album-art.jpg`
 * **Songwriter / Lyricist (Real Human Name):** `Michael P. Ragsdale`
 * **P-Line & C-Line (`℗` & `©`):** `2026 Engine Room Records / Michael P. Ragsdale`

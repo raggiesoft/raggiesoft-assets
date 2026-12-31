@@ -27,7 +27,7 @@
  *   2. Bidirectional Local App Hydration:
  *      Automatically mirrors values to and from each app's native storage keys
  *      (`reader-settings` on Book Reader, `engine_room_settings` /
- *      `engine_room_audio_prefs_v1` / `user_preferred_dsp` on The Listening Room,
+ *      `engine_room_audio_prefs_v1` / `user_preferred_dsp` on RaggieSoft Engine Room,
  *      `color-scheme` / `bs-wa-theme` / `bs-wa-palette` on Backstage,
  *      `rs_ui_shell_prefs` on the Switchable UI Shell, and `rs_valdaura_locale`
  *      on the Shared Network Bar).
@@ -627,7 +627,7 @@
       if (lb && VALID_BOOK_LAUNCH.indexOf(lb) !== -1) p.books.launchBehavior = lb;
     } catch (_e3) {}
 
-    /* 5. The Listening Room (`engine_room_settings`, `user_preferred_dsp`, `engine_room_audio_prefs_v1`) */
+    /* 5. RaggieSoft Engine Room (`engine_room_settings`, `user_preferred_dsp`, `engine_room_audio_prefs_v1`) */
     try {
       var erRaw = safeGetLocal('engine_room_settings');
       if (erRaw) {
@@ -801,7 +801,7 @@
       if (typeof window.applyUnrollDestinationSigns === 'function') window.applyUnrollDestinationSigns(p.books.unrollDestinationSigns);
     }
 
-    /* 5. The Listening Room (`engine_room_settings`, `user_preferred_dsp`, `engine_room_audio_prefs_v1`) */
+    /* 5. RaggieSoft Engine Room (`engine_room_settings`, `user_preferred_dsp`, `engine_room_audio_prefs_v1`) */
     safeSetLocal('engine_room_settings', JSON.stringify({
       theme: p.music.theme,
       colorMode: p.music.colorMode
@@ -1495,7 +1495,7 @@
                   '</div>' +
                 '</section>' +
 
-                /* TAB 4: THE LISTENING ROOM */
+                /* TAB 4: RAGGIESOFT ENGINE ROOM */
                 '<section class="rss-section" data-rss-section="music"' + (activeTab === 'music' ? '' : ' hidden') + '>' +
                   '<div class="rss-card">' +
                     '<div class="rss-card-header">' +

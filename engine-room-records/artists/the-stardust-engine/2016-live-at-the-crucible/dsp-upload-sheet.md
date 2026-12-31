@@ -14,7 +14,7 @@
 * **In-Universe Release Date:** `2016-10-15`
 * **Real-World DSP Release Date:** `2026-10-28`
 * **Album UPC / GTIN-12:** `None (Use Distributor-Assigned UPC)`
-* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Complete 6-disc, 69-track May 21, 2016 CPI homecoming live concert recording ('An Evening with The Stardust Engine'). Stream free in The Listening Room and explore all 6 individual disc dossiers at stardust.raggiesoft.com/live-at-the-crucible.*
+* **DSP Exemption Status:** `EXEMPT FROM COMMERCIAL DSPs` — *Complete 6-disc, 69-track May 21, 2016 CPI homecoming live concert recording ('An Evening with The Stardust Engine'). Stream free in RaggieSoft Engine Room and explore all 6 individual disc dossiers at stardust.raggiesoft.com/live-at-the-crucible.*
 * **3000×3000 Cover Art File:** `streaming-services/album-art/album-art.jpg`
 * **Songwriter / Lyricist (Real Human Name):** `Michael P. Ragsdale`
 * **P-Line & C-Line (`℗` & `©`):** `2026 Engine Room Records / Michael P. Ragsdale`

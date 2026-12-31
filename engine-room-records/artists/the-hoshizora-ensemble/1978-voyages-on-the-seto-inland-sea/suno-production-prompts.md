@@ -9,7 +9,7 @@
   2. **United States Release on Engine Room Records, LLC (`2002-07-12`):**
      During the Japanese leg of **The Stardust Engine**'s **2001–2002 *Midnight Drivers* World Tour**, CEO **Holly O'Connell** refused to subject her brother **Ryan O'Connell** to another exhausting short-haul domestic airport transfer and narrow aisle chair between their Osaka concert dates and Kyushu. Instead, she booked accessible cabins for Ryan, Cassidy, Evan, Tyler, and herself aboard the overnight *Ferry Hoshizora* across the Seto Inland Sea.
      When the polite four-tone chime echoed over the cabin PA and *Hoshizora no Uta* floated across the water, Ryan and Cassidy—both autistic and sensory-exhausted from months of nocturnal arena touring—felt their environmental threat level drop to zero. That serene overnight crossing on the Seto Inland Sea not only inspired the band's **2003 *Twin Moons* planetarium project (*Moon 1: Sanctuary [Zero-G]*)**, it moved Holly so deeply that before leaving Japan she tracked down the 1978 Osaka studio masters, negotiated the **American distribution rights** for *Engine Room Records, LLC*, and commissioned an official **English-language studio translation** alongside the Japanese originals.
-  3. **Real-World Digital Release (`2026-10-18`):** Published to **The Listening Room** (`https://music.raggiesoft.com/the-hoshizora-ensemble`) and streaming platforms.
+  3. **Real-World Digital Release (`2026-10-18`):** Published to **RaggieSoft Engine Room** (`https://music.raggiesoft.com/the-hoshizora-ensemble`) and streaming platforms.
 
 ---
 

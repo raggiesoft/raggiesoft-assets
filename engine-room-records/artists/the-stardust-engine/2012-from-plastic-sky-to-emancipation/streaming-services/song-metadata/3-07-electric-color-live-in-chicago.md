@@ -45,7 +45,7 @@
 * **Commercial Rights:** 100% cleared via commercial-tier Suno Premium.
 * **Tri-License Model:**
   1. **CC BY-SA 4.0 International:** Open-culture sharing & remixing with attribution to *Michael P. Ragsdale / Engine Room Records / RaggieSoft Media*.
-  2. **Standard DSP Consumer License:** Personal streaming via Apple Music, Spotify, YouTube Music, Amazon Music, Pandora, Qobuz, and The Listening Room.
+  2. **Standard DSP Consumer License:** Personal streaming via Apple Music, Spotify, YouTube Music, Amazon Music, Pandora, Qobuz, and RaggieSoft Engine Room.
   3. **Direct Commercial Non-Exclusive Sync License:** Available via `https://raggiesoft.com/raggiesoft-media/licensing/commercial` for commercial productions waiving ShareAlike copyleft terms.
 * **Automated Content ID / Rights Manager:** Strictly opted out (Zero Content-ID Ambush Guarantee).
 * **Impersonation:** NONE. Synthetic vocals only.

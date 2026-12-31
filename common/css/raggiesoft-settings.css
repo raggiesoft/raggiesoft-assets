@@ -18,7 +18,7 @@
  *
  * WHY ALL CLASSES START WITH `.rss-`:
  *   Each RaggieSoft web property uses its own CSS framework (DaisyUI 5 on the
- *   Hub, custom Stardust CSS on Book Reader, Tailwind on The Listening Room,
+ *   Hub, custom Stardust CSS on Book Reader, Tailwind on RaggieSoft Engine Room,
  *   and Web Awesome on Backstage). Prefixing every rule with `.rss-` prevents
  *   class-name collisions while letting the panel adapt seamlessly to Light,
  *   Dark, and Warm Sepia color modes with strong readable contrast!
