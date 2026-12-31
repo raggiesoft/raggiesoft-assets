@@ -1,0 +1,878 @@
+/**
+ * @license MIT
+ * =============================================================================
+ * FILE: raggiesoft-assets/raggiesoft-books/v2/css/book-reader-shell.css
+ * APP:  RaggieSoft Book Reader v0.2 — Human-First Library & Book Window Chrome
+ * =============================================================================
+ * PLAIN-ENGLISH OVERVIEW FOR 100-LEVEL READERS:
+ *   What is this file?
+ *     This stylesheet styles the human-centered application interface around
+ *     the book canvas across Web/PWA, Windows `WebView2`, and shared components:
+ *       1. **Library Window / Bookshelf**: Flush-left (`left: 0`) collection
+ *          sidebar, "Currently Reading & Up Next" strip, `2:3` book cover grid,
+ *          and calm Book Overview page.
+ *       2. **Kindle-Calm Book Window**: Auto-whispering top and bottom bars
+ *          that tuck gently out of sight while you read and wake up on hover,
+ *          center-page tap, or `Escape`.
+ *       3. **Live Anchored `Aa` Reading Comfort Popover**: Adjust typeface,
+ *          size, spacing, paper color, and layout while watching the live page
+ *          morph underneath (zero blocking full-screen modals!).
+ *       4. **Side-by-Side Companion Study Drawer**: Replaces cramped centered
+ *          popups with a roomy right-hand split pane (`44%` width on desktop/
+ *          landscape tablet, full sheet on phone) for Backstage Bonus Dossiers,
+ *          Pocket Transit Timetables, Spoiler-Safe Search, "Who & Where?", and
+ *          Notes & Highlights—with 100% fluid `max-width: 100%` artwork.
+ *       5. **Apple Books iOS-Inspired Now Playing Mini-Bar & Expanded Card**:
+ *          Tactile chapter soundtrack & Read-Aloud player with `-15s/+15s`,
+ *          narration pace, Cozy Sleep Timer, and steady 3-Line Teleprompter.
+ * =============================================================================
+ */
+
+/* =============================================================================
+   SECTION 1: SHARED BUTTONS, INPUTS & PILLS
+   ============================================================================= */
+
+.bc-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.42rem;
+    font-family: var(--bc-font-ui);
+    font-size: 0.86rem;
+    font-weight: 600;
+    line-height: 1.2;
+    min-height: 36px;
+    padding: 0.42rem 0.82rem;
+    border-radius: var(--bc-radius-sm);
+    border: 1px solid var(--rs-border);
+    background: var(--rs-surface);
+    color: var(--rs-text);
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.bc-btn:hover {
+    background: var(--rs-bg-alt);
+    border-color: color-mix(in srgb, var(--rs-primary) 50%, var(--rs-border));
+}
+
+.bc-btn-primary {
+    background: var(--rs-primary);
+    border-color: var(--rs-primary);
+    color: var(--rs-on-primary);
+}
+
+.bc-btn-primary:hover {
+    filter: brightness(1.07);
+    background: var(--rs-primary);
+    color: var(--rs-on-primary);
+}
+
+.bc-btn-ghost {
+    border-color: transparent;
+    background: transparent;
+}
+
+.bc-btn-ghost:hover {
+    background: color-mix(in srgb, var(--rs-text) 7%, transparent);
+    border-color: transparent;
+}
+
+.bc-btn[disabled],
+.bc-btn[aria-disabled="true"] {
+    opacity: 0.38;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.bc-input,
+.bc-select {
+    font-family: var(--bc-font-ui);
+    font-size: 0.9rem;
+    min-height: 38px;
+    padding: 0.45rem 0.75rem;
+    border-radius: var(--bc-radius-sm);
+    border: 1px solid var(--rs-border);
+    background: var(--rs-surface);
+    color: var(--rs-text);
+}
+
+/* =============================================================================
+   SECTION 2: LIBRARY SHELL & FLUSH-LEFT COLLECTION SIDEBAR (`left: 0`)
+   ============================================================================= */
+
+.bc-library-shell {
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 60px);
+    align-items: stretch;
+}
+
+/* Flush-left (`left: 0`) sidebar per RaggieSoft Web & Desktop Standard */
+.bc-library-sidebar {
+    width: 256px;
+    flex-shrink: 0;
+    margin-left: 0;
+    padding: 1.15rem 0.85rem 2rem;
+    background: var(--rs-bg-alt);
+    border-right: 1px solid var(--rs-border);
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+}
+
+.bc-sidebar-group-label {
+    font-size: 0.71rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--rs-text-muted);
+    padding: 0 0.6rem;
+    margin-bottom: 0.3rem;
+}
+
+.bc-sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.18rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.bc-sidebar-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.55rem;
+    width: 100%;
+    text-align: left;
+    padding: 0.52rem 0.68rem;
+    border-radius: var(--bc-radius-sm);
+    border: 0;
+    background: transparent;
+    color: var(--rs-text);
+    font-family: var(--bc-font-ui);
+    font-size: 0.89rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.bc-sidebar-link:hover {
+    background: color-mix(in srgb, var(--rs-text) 6%, transparent);
+}
+
+.bc-sidebar-link.is-active,
+.bc-sidebar-link[aria-current="page"] {
+    background: color-mix(in srgb, var(--rs-primary) 15%, var(--rs-surface));
+    color: var(--rs-heading);
+    font-weight: 700;
+}
+
+.bc-library-main {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: clamp(1.25rem, 2.8vw, 2.25rem);
+}
+
+.bc-library-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.bc-library-title {
+    margin: 0;
+    font-family: var(--rs-font-family);
+    font-size: clamp(1.55rem, 2.4vw, 2.1rem);
+    color: var(--rs-heading);
+}
+
+.bc-library-subtitle {
+    margin: 0.3rem 0 0 0;
+    font-size: 0.94rem;
+    color: var(--rs-text-muted);
+    max-width: 68ch;
+}
+
+/* Airy Apple Books `2:3` Cover Grid */
+.bc-book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+    gap: 1.45rem;
+}
+
+.bc-book-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--rs-surface);
+    border: 1px solid var(--rs-border);
+    border-radius: var(--bc-radius-md);
+    overflow: hidden;
+    transition: transform 160ms var(--bc-ease), box-shadow 160ms var(--bc-ease), border-color 160ms ease;
+}
+
+.bc-book-card:hover {
+    transform: translateY(-3px);
+    border-color: color-mix(in srgb, var(--rs-primary) 55%, var(--rs-border));
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.11);
+}
+
+.bc-book-cover-wrap {
+    position: relative;
+    aspect-ratio: 2 / 3;
+    width: 100%;
+    background: var(--rs-bg-alt);
+    overflow: hidden;
+    display: block;
+}
+
+.bc-book-cover-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.bc-cover-badge {
+    position: absolute;
+    top: 0.55rem;
+    left: 0.55rem;
+    padding: 0.22rem 0.56rem;
+    border-radius: var(--bc-radius-pill);
+    font-size: 0.72rem;
+    font-weight: 700;
+    background: rgba(9, 24, 32, 0.86);
+    color: #f8fafc;
+    backdrop-filter: blur(8px);
+}
+
+.bc-cover-badge.is-finished {
+    background: #065f46;
+    color: #ecfdf5;
+}
+
+.bc-cover-badge.is-update {
+    background: #b45309;
+    color: #fffbeb;
+}
+
+.bc-book-card-body {
+    padding: 0.85rem 0.95rem 1rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+}
+
+.bc-book-card-title {
+    margin: 0 0 0.35rem 0;
+    font-family: var(--rs-font-family);
+    font-size: 1.02rem;
+    line-height: 1.3;
+    color: var(--rs-heading);
+}
+
+.bc-book-card-title a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.bc-book-card-desc {
+    margin: 0 0 0.8rem 0;
+    font-size: 0.83rem;
+    line-height: 1.48;
+    color: var(--rs-text-muted);
+    flex: 1 1 auto;
+}
+
+.bc-book-card-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--rs-border);
+}
+
+/* =============================================================================
+   SECTION 3: DEDICATED BOOK WINDOW & AUTO-WHISPERING KINDLE CHROME
+   ============================================================================= */
+
+.bc-reader-window {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    background: var(--rs-bg);
+    color: var(--rs-text);
+}
+
+html[data-reading-flow="paged"] .bc-reader-window {
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+}
+
+/* Whisper-quiet Book Window Top Bar */
+.bc-reader-topbar {
+    height: var(--bc-topbar-height);
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    padding: 0 0.9rem;
+    background: var(--bc-chrome-glass);
+    border-bottom: 1px solid var(--rs-border);
+    backdrop-filter: saturate(160%) blur(12px);
+    -webkit-backdrop-filter: saturate(160%) blur(12px);
+    z-index: 25;
+    transition: opacity var(--bc-chrome-fade), transform var(--bc-chrome-fade);
+}
+
+/* Auto-whispering Kindle immersion: when `.is-chrome-quiet` is active while reading,
+   the top bar fades quietly so your eyes only see calm paper and prose! */
+.bc-reader-window.is-chrome-quiet .bc-reader-topbar {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.bc-reader-topbar:hover,
+.bc-reader-topbar:focus-within {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+}
+
+.bc-topbar-group {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-width: 0;
+}
+
+.bc-topbar-book-title {
+    font-family: var(--bc-font-ui);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--rs-heading);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: min(42vw, 440px);
+}
+
+/* Split Workspace row inside a Book Window:
+   [Optional Left Contents Drawer] | [Book Pages Stage] | [Side-by-Side Companion Study Drawer] */
+.bc-reader-split-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    min-width: 0;
+    display: flex;
+    position: relative;
+}
+
+/* Left Contents / Illustrations / Story Map / Perspectives Drawer (`[` Shortcut) */
+.bc-contents-drawer {
+    width: 310px;
+    flex-shrink: 0;
+    background: var(--rs-bg-alt);
+    border-right: 1px solid var(--rs-border);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    z-index: 20;
+}
+
+.bc-contents-drawer[hidden] {
+    display: none !important;
+}
+
+.bc-drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.7rem 0.85rem;
+    border-bottom: 1px solid var(--rs-border);
+}
+
+.bc-segmented-tabs {
+    display: flex;
+    gap: 0.25rem;
+    padding: 0.45rem 0.65rem;
+    border-bottom: 1px solid var(--rs-border);
+    background: var(--rs-surface);
+    overflow-x: auto;
+}
+
+.bc-seg-tab {
+    flex: 1 1 auto;
+    font-family: var(--bc-font-ui);
+    font-size: 0.77rem;
+    font-weight: 600;
+    padding: 0.35rem 0.55rem;
+    border-radius: 6px;
+    border: 0;
+    background: transparent;
+    color: var(--rs-text-muted);
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.bc-seg-tab.is-active,
+.bc-seg-tab[aria-selected="true"] {
+    background: var(--rs-primary);
+    color: var(--rs-on-primary);
+}
+
+.bc-drawer-scroll {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 0.85rem 1rem 1.75rem;
+}
+
+/* =============================================================================
+   SECTION 4: GENEROUS SIDE-BY-SIDE COMPANION STUDY DRAWER
+   (Fixes Cramped Backstage & Pocket Transit Modals Across All Platforms!)
+   ============================================================================= */
+
+.bc-study-drawer {
+    width: clamp(360px, 44vw, 660px);
+    flex-shrink: 0;
+    background: var(--rs-surface);
+    border-left: 1px solid var(--rs-border);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    z-index: 22;
+    box-shadow: -8px 0 28px rgba(0, 0, 0, 0.08);
+}
+
+.bc-study-drawer[hidden] {
+    display: none !important;
+}
+
+/* Guarantee 100% fluid images & tables inside Backstage Dossiers and Transit Schedules */
+.bc-study-drawer img,
+.bc-study-drawer figure,
+.bc-study-drawer video,
+.bc-study-drawer .bs-inline-figure,
+.bc-study-drawer .bs-inline-img {
+    display: block;
+    width: 100%;
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: var(--bc-radius-sm);
+}
+
+.bc-study-drawer .bs-inline-figure {
+    margin: 1.15rem 0;
+}
+
+.bc-study-drawer .bs-inline-caption {
+    margin-top: 0.45rem;
+    font-size: 0.81rem;
+    line-height: 1.48;
+    color: var(--rs-text-muted);
+}
+
+/* Hide Backstage's Font Awesome `.bs-zoom-pill` badge inside Book Reader (which uses Phosphor
+   and already makes every image zoomable on click/tap with a clean caption prompt). */
+.bc-study-drawer .bs-zoom-pill {
+    display: none !important;
+}
+
+.bc-study-drawer .bc-drawer-scroll {
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.bc-study-drawer table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.83rem;
+}
+
+.bc-study-drawer th,
+.bc-study-drawer td {
+    padding: 0.42rem 0.55rem;
+    border-bottom: 1px solid var(--rs-border);
+    text-align: left;
+}
+
+.bc-study-drawer tr.is-in-scene-trip {
+    background: color-mix(in srgb, var(--rs-primary) 16%, transparent);
+    font-weight: 700;
+}
+
+/* =============================================================================
+   SECTION 5: TAPPABLE KINDLE-STYLE BOTTOM STATUS BAR & SCRUBBER
+   ============================================================================= */
+
+.bc-reader-footer {
+    height: var(--bc-footer-height);
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0 1rem;
+    background: var(--bc-chrome-glass);
+    border-top: 1px solid var(--rs-border);
+    font-family: var(--bc-font-ui);
+    font-size: 0.78rem;
+    color: var(--rs-text-muted);
+    z-index: 20;
+}
+
+.bc-status-cycle-btn {
+    border: 0;
+    background: transparent;
+    color: var(--rs-text-muted);
+    font-family: var(--bc-font-ui);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.25rem 0.55rem;
+    border-radius: var(--bc-radius-sm);
+    cursor: pointer;
+}
+
+.bc-status-cycle-btn:hover {
+    background: color-mix(in srgb, var(--rs-text) 6%, transparent);
+    color: var(--rs-text);
+}
+
+.bc-page-scrubber {
+    width: clamp(90px, 18vw, 220px);
+    accent-color: var(--rs-primary);
+    cursor: pointer;
+}
+
+/* =============================================================================
+   SECTION 6: LIVE ANCHORED `Aa` READING COMFORT POPOVER
+   ============================================================================= */
+
+.bc-aa-popover {
+    position: fixed;
+    top: calc(var(--bc-topbar-height) + 8px);
+    right: 1rem;
+    width: min(356px, calc(100vw - 1.5rem));
+    max-height: calc(100vh - 76px);
+    overflow-y: auto;
+    padding: 1rem;
+    background: var(--rs-surface);
+    border: 1px solid var(--rs-border);
+    border-radius: var(--bc-radius-lg);
+    box-shadow: var(--bc-popover-shadow);
+    z-index: 45;
+    font-family: var(--bc-font-ui);
+}
+
+.bc-aa-popover[hidden] {
+    display: none !important;
+}
+
+.bc-aa-section {
+    margin-bottom: 0.9rem;
+}
+
+.bc-aa-section:last-child {
+    margin-bottom: 0;
+}
+
+.bc-aa-label {
+    display: block;
+    font-size: 0.73rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--rs-text-muted);
+    margin-bottom: 0.42rem;
+}
+
+/* Tactile Paper Color Swatches inside `Aa` Popover */
+.bc-theme-swatch-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.42rem;
+}
+
+.bc-theme-chip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    min-height: 36px;
+    padding: 0.35rem 0.5rem;
+    border-radius: var(--bc-radius-sm);
+    border: 1.5px solid var(--rs-border);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.bc-theme-chip.is-active {
+    border-color: var(--rs-primary);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--rs-primary) 28%, transparent);
+}
+
+.bc-theme-chip[data-theme-pick="light"]        { background: #faf9f5; color: #18181b; }
+.bc-theme-chip[data-theme-pick="sepia"]        { background: #f4ecd8; color: #271e14; }
+.bc-theme-chip[data-theme-pick="dark"]         { background: #0c121b; color: #e7edf5; }
+.bc-theme-chip[data-theme-pick="dark-sepia"]   { background: #17130f; color: #efe5d4; }
+.bc-theme-chip[data-theme-pick="auto"]         { background: linear-gradient(135deg, #faf9f5 50%, #0c121b 50%); color: #0f4c5c; background-clip: padding-box; }
+.bc-theme-chip[data-theme-pick="sepia-system"] { background: linear-gradient(135deg, #f4ecd8 50%, #17130f 50%); color: #7c3a0a; }
+.bc-theme-chip[data-theme-pick="auto"] span,
+.bc-theme-chip[data-theme-pick="sepia-system"] span {
+    background: var(--rs-surface);
+    color: var(--rs-text);
+    padding: 0.1rem 0.38rem;
+    border-radius: 4px;
+}
+
+.bc-font-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.38rem;
+}
+
+.bc-size-stepper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    background: var(--rs-bg-alt);
+    padding: 0.3rem;
+    border-radius: var(--bc-radius-sm);
+}
+
+/* =============================================================================
+   SECTION 7: APPLE BOOKS iOS-INSPIRED NOW PLAYING MINI-BAR & EXPANDED CARD
+   ============================================================================= */
+
+.bc-audio-dock {
+    position: relative;
+    flex-shrink: 0;
+    background: var(--rs-surface);
+    border-top: 1px solid var(--rs-border);
+    z-index: 26;
+    font-family: var(--bc-font-ui);
+}
+
+.bc-audio-dock[hidden] {
+    display: none !important;
+}
+
+.bc-audio-mini {
+    min-height: var(--bc-audio-mini-height);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.45rem 1rem;
+}
+
+.bc-audio-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    min-width: 0;
+    cursor: pointer;
+}
+
+.bc-audio-thumb {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    object-fit: cover;
+    background: var(--rs-bg-alt);
+    flex-shrink: 0;
+}
+
+.bc-audio-titles {
+    min-width: 0;
+}
+
+.bc-audio-title {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--rs-heading);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.bc-audio-sub {
+    font-size: 0.76rem;
+    color: var(--rs-text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.bc-audio-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-shrink: 0;
+}
+
+/* Expanded Apple Books Audio Sheet + Steady 3-Line Sing-Along Lyric Teleprompter */
+.bc-audio-expanded {
+    padding: 0.9rem 1.15rem 1.1rem;
+    border-bottom: 1px solid var(--rs-border);
+    background: var(--rs-bg-alt);
+}
+
+.bc-audio-expanded[hidden] {
+    display: none !important;
+}
+
+.bc-teleprompter {
+    max-width: 760px;
+    margin: 0 auto 0.85rem;
+    padding: 0.75rem 1rem;
+    border-radius: var(--bc-radius-md);
+    background: var(--rs-surface);
+    border: 1px solid var(--rs-border);
+    text-align: center;
+    min-height: 88px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.25rem;
+}
+
+.bc-lyric-prev,
+.bc-lyric-next {
+    font-size: 0.83rem;
+    color: var(--rs-text-muted);
+    opacity: 0.72;
+    min-height: 1.25em;
+}
+
+.bc-lyric-active {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--rs-heading);
+    min-height: 1.4em;
+}
+
+/* =============================================================================
+   SECTION 8: FLOATING TEXT-SELECTION TOOLBAR & SCENE LIGHTBOX
+   ============================================================================= */
+
+.bc-selection-bar {
+    position: fixed;
+    z-index: 55;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.5rem;
+    background: var(--rs-surface);
+    border: 1px solid var(--rs-border);
+    border-radius: var(--bc-radius-pill);
+    box-shadow: var(--bc-popover-shadow);
+}
+
+.bc-selection-bar[hidden] {
+    display: none !important;
+}
+
+.bc-swatch-dot {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid rgba(0, 0, 0, 0.18);
+    cursor: pointer;
+}
+.bc-swatch-dot[data-color="amber"] { background: #f59e0b; }
+.bc-swatch-dot[data-color="sage"]  { background: #10b981; }
+.bc-swatch-dot[data-color="ocean"] { background: #0ea5e9; }
+.bc-swatch-dot[data-color="rose"]  { background: #f43f5e; }
+
+.bc-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    background: rgba(6, 10, 16, 0.92);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+    color: #f8fafc;
+}
+
+.bc-lightbox[hidden] {
+    display: none !important;
+}
+
+.bc-lightbox img {
+    max-width: min(94vw, 1520px);
+    max-height: 78vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: var(--bc-radius-md);
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+}
+
+.bc-lightbox-caption {
+    margin-top: 0.85rem;
+    max-width: 78ch;
+    text-align: center;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #e2e8f0;
+}
+
+/* =============================================================================
+   SECTION 9: RESPONSIVE MOBILE & TABLET ADAPTATIONS (`< 900px` & `< 768px`)
+   ============================================================================= */
+
+@media (max-width: 900px) {
+    .bc-contents-drawer,
+    .bc-study-drawer {
+        position: fixed;
+        top: var(--bc-topbar-height);
+        bottom: 0;
+        width: min(440px, 100vw);
+        box-shadow: var(--bc-popover-shadow);
+    }
+    .bc-contents-drawer {
+        left: 0;
+    }
+    .bc-study-drawer {
+        right: 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .bc-library-shell {
+        flex-direction: column;
+    }
+    .bc-library-sidebar {
+        width: 100%;
+        border-right: 0;
+        border-bottom: 1px solid var(--rs-border);
+        padding: 0.75rem;
+    }
+    .bc-book-grid {
+        grid-template-columns: repeat(auto-fill, minmax(152px, 1fr));
+        gap: 1rem;
+    }
+    .bc-study-drawer,
+    .bc-contents-drawer {
+        top: 0;
+        width: 100vw;
+        z-index: 60;
+    }
+}

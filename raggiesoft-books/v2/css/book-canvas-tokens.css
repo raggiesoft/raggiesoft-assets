@@ -1,0 +1,324 @@
+/**
+ * @license MIT
+ * =============================================================================
+ * FILE: raggiesoft-assets/raggiesoft-books/v2/css/book-canvas-tokens.css
+ * APP:  RaggieSoft Book Reader v0.2 — Shared `@raggiesoft/book-canvas` Core
+ * =============================================================================
+ * PLAIN-ENGLISH OVERVIEW FOR 100-LEVEL READERS:
+ *   What is this file?
+ *     Think of this stylesheet as the "paint box and paper mill" for RaggieSoft
+ *     Book Reader v0.2 across all four platforms:
+ *       1. Web & PWA (`https://books.raggiesoft.com`)
+ *       2. macOS Native (`BookReader.app` WKWebView)
+ *       3. iPhone & iPad Native (`BookReader.app` WKWebView)
+ *       4. Windows 11 Native (`BookReader.exe` WebView2)
+ *
+ *   Why do we use CSS Custom Properties (`--rs-*` and `--bc-*` variables)?
+ *     In CSS, any property name starting with two hyphens (such as `--rs-bg` or
+ *     `--bc-paper`) is a reusable variable. Instead of hard-coding hex colors
+ *     like `#faf8f3` onto fifty separate buttons and paragraphs, every surface
+ *     reads `var(--rs-bg)` and `var(--rs-text)`. When a reader taps "Sepia" or
+ *     "Warm Night" inside the `Aa` Reading Comfort Popover, we simply change a
+ *     single class on `<body>` (for example, `body.theme-sepia`), and the entire
+ *     book morphs smoothly in under one millisecond!
+ *
+ *   How does this preserve all 105 per-chapter atmosphere themes?
+ *     Ocean View Archives novels can declare a per-chapter atmosphere in YAML
+ *     frontmatter (such as `theme: "80s-garage-warm"` or `theme: "trauma-healing"`).
+ *     Those 105 existing stylesheets in `raggiesoft-books/css/themes/*.css` set
+ *     `--rs-bg`, `--rs-surface`, `--rs-text`, `--rs-heading`, `--rs-primary`, and
+ *     `--rs-border` on `body.theme-oceanview[data-narrative-theme="<slug>"]`.
+ *     By naming our core color variables identically (`--rs-*`) and deriving our
+ *     new Book Canvas elevation/chrome tokens (`--bc-*`) from them, all 105
+ *     chapter atmosphere themes work automatically with zero duplication!
+ * =============================================================================
+ */
+
+/* =============================================================================
+   SECTION 1: ROOT TYPOGRAPHY, SPACING & GEOMETRY DEFAULTS (`:root`)
+   =============================================================================
+   `:root` targets the top-level `<html>` element so every descendant inherits
+   these baseline font stacks, spacing scales, and animation curves.
+   ============================================================================= */
+:root {
+    /* Six accessible reader font stacks selectable from the `Aa` Popover */
+    --bc-font-georgia: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+    --bc-font-lora: "Lora", "Charter", Georgia, serif;
+    --bc-font-system: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --bc-font-inter: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --bc-font-atkinson: "Atkinson Hyperlegible", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --bc-font-dyslexic: "OpenDyslexic", "Atkinson Hyperlegible", sans-serif;
+    --bc-font-ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", Inter, Roboto, sans-serif;
+    --bc-font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+
+    /* Active prose typography (updated live without page reload by `Aa` Popover) */
+    --rs-font-family: var(--bc-font-georgia);
+    --rs-font-size: 1.15rem;
+    --rs-line-height: 1.78;
+    --rs-reading-max-width: 780px;
+    --bc-paragraph-gap: 1.05em;
+
+    /* Kindle-calm page spread geometry */
+    --bc-topbar-height: 48px;
+    --bc-footer-height: 38px;
+    --bc-audio-mini-height: 60px;
+    --bc-column-gap: clamp(2.25rem, 4.5vw, 4.25rem);
+    --bc-page-pad-x: clamp(1.25rem, 3.5vw, 3.25rem);
+    --bc-page-pad-y: clamp(0.85rem, 2vh, 1.6rem);
+    --bc-radius-sm: 8px;
+    --bc-radius-md: 12px;
+    --bc-radius-lg: 18px;
+    --bc-radius-pill: 999px;
+
+    /* Smooth, gentle transitions honoring human eyes */
+    --bc-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --bc-chrome-fade: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Respect OS "Reduce Motion" preference by disabling sliding/fading animations */
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        --bc-chrome-fade: 0ms linear;
+    }
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* =============================================================================
+   SECTION 2: SIX ADAPTIVE PAPER PALETTES (`>= 7:1` BODY CONTRAST TARGET)
+   =============================================================================
+   Every palette defines `--rs-*` tokens so prose, cards, popovers, and the
+   Split Companion Study Drawer stay legible and calm in bright daylight or a
+   dark bedroom.
+   ============================================================================= */
+
+/* Palette 1: Daylight Paper (`theme-light` and `theme-auto` under OS Light Mode)
+   Soft archival book paper (`#faf9f5`) instead of harsh `#ffffff` LCD glare. */
+body,
+body.theme-light,
+body.theme-auto {
+    color-scheme: light;
+    --rs-bg: #faf9f5;
+    --rs-bg-alt: #f1efe8;
+    --rs-surface: #ffffff;
+    --rs-card-bg: #ffffff;
+    --rs-text: #18181b;
+    --rs-text-muted: #52525b;
+    --rs-heading: #09222a;
+    --rs-primary: #0f4c5c;
+    --rs-on-primary: #ffffff;
+    --rs-secondary: #8a4b08;
+    --rs-border: #dfd9cc;
+    --rs-asl: #0369a1;
+    --rs-gesture: #4338ca;
+    --bc-spine-shadow: rgba(15, 23, 42, 0.08);
+    --bc-chrome-glass: rgba(250, 249, 245, 0.92);
+    --bc-popover-shadow: 0 18px 44px rgba(15, 23, 42, 0.16), 0 2px 8px rgba(15, 23, 42, 0.08);
+    --bc-hl-amber: rgba(245, 158, 11, 0.28);
+    --bc-hl-sage: rgba(16, 185, 129, 0.25);
+    --bc-hl-ocean: rgba(14, 165, 233, 0.25);
+    --bc-hl-rose: rgba(244, 63, 94, 0.22);
+}
+
+/* Palette 2: Classic Kindle Warm Sepia (`theme-sepia` and `theme-sepia-system` in Light Mode)
+   Modeled after warm cotton book paper under an incandescent reading lamp. */
+body.theme-sepia,
+body.theme-sepia-system {
+    color-scheme: light;
+    --rs-bg: #f4ecd8;
+    --rs-bg-alt: #eadfc5;
+    --rs-surface: #fbf6ea;
+    --rs-card-bg: #fbf6ea;
+    --rs-text: #271e14;
+    --rs-text-muted: #5c4934;
+    --rs-heading: #3b2310;
+    --rs-primary: #7c3a0a;
+    --rs-on-primary: #fffaf0;
+    --rs-secondary: #0f4c5c;
+    --rs-border: #d6c5a3;
+    --rs-asl: #075985;
+    --rs-gesture: #4c1d95;
+    --bc-spine-shadow: rgba(59, 35, 16, 0.11);
+    --bc-chrome-glass: rgba(244, 236, 216, 0.93);
+    --bc-popover-shadow: 0 18px 44px rgba(45, 28, 12, 0.18), 0 2px 8px rgba(45, 28, 12, 0.09);
+    --bc-hl-amber: rgba(217, 119, 6, 0.28);
+    --bc-hl-sage: rgba(5, 150, 105, 0.24);
+    --bc-hl-ocean: rgba(2, 132, 199, 0.24);
+    --bc-hl-rose: rgba(225, 29, 72, 0.22);
+}
+
+/* Palette 3: Midnight Slate (`theme-dark`)
+   Deep ocean-slate canvas that eliminates OLED/Mini-LED eye fatigue at night. */
+body.theme-dark {
+    color-scheme: dark;
+    --rs-bg: #0c121b;
+    --rs-bg-alt: #131c29;
+    --rs-surface: #162131;
+    --rs-card-bg: #162131;
+    --rs-text: #e7edf5;
+    --rs-text-muted: #a3b3c6;
+    --rs-heading: #f8fafc;
+    --rs-primary: #e3b27c;
+    --rs-on-primary: #091820;
+    --rs-secondary: #5eead4;
+    --rs-border: #263549;
+    --rs-asl: #7dd3fc;
+    --rs-gesture: #c4b5fd;
+    --bc-spine-shadow: rgba(0, 0, 0, 0.42);
+    --bc-chrome-glass: rgba(12, 18, 27, 0.92);
+    --bc-popover-shadow: 0 22px 52px rgba(0, 0, 0, 0.56), 0 2px 10px rgba(0, 0, 0, 0.35);
+    --bc-hl-amber: rgba(245, 158, 11, 0.34);
+    --bc-hl-sage: rgba(16, 185, 129, 0.32);
+    --bc-hl-ocean: rgba(56, 189, 248, 0.32);
+    --bc-hl-rose: rgba(251, 113, 133, 0.30);
+}
+
+/* Palette 4: Warm Night / Evening Wind-Down (`theme-dark-sepia`)
+   Espresso-amber dark palette with ultra-low blue light for bedtime reading. */
+body.theme-dark-sepia {
+    color-scheme: dark;
+    --rs-bg: #17130f;
+    --rs-bg-alt: #211b15;
+    --rs-surface: #261f18;
+    --rs-card-bg: #261f18;
+    --rs-text: #efe5d4;
+    --rs-text-muted: #bfb09a;
+    --rs-heading: #fbf3e4;
+    --rs-primary: #e6b57e;
+    --rs-on-primary: #1a120b;
+    --rs-secondary: #7dd3fc;
+    --rs-border: #3c3126;
+    --rs-asl: #7dd3fc;
+    --rs-gesture: #d8b4fe;
+    --bc-spine-shadow: rgba(0, 0, 0, 0.48);
+    --bc-chrome-glass: rgba(23, 19, 15, 0.93);
+    --bc-popover-shadow: 0 22px 52px rgba(0, 0, 0, 0.6), 0 2px 10px rgba(0, 0, 0, 0.38);
+    --bc-hl-amber: rgba(245, 158, 11, 0.35);
+    --bc-hl-sage: rgba(16, 185, 129, 0.32);
+    --bc-hl-ocean: rgba(56, 189, 248, 0.32);
+    --bc-hl-rose: rgba(251, 113, 133, 0.30);
+}
+
+/* Automatic OS Dark Mode support for `theme-auto` (-> Midnight Slate)
+   and `theme-sepia-system` (-> Warm Night) */
+@media (prefers-color-scheme: dark) {
+    body.theme-auto {
+        color-scheme: dark;
+        --rs-bg: #0c121b;
+        --rs-bg-alt: #131c29;
+        --rs-surface: #162131;
+        --rs-card-bg: #162131;
+        --rs-text: #e7edf5;
+        --rs-text-muted: #a3b3c6;
+        --rs-heading: #f8fafc;
+        --rs-primary: #e3b27c;
+        --rs-on-primary: #091820;
+        --rs-secondary: #5eead4;
+        --rs-border: #263549;
+        --rs-asl: #7dd3fc;
+        --rs-gesture: #c4b5fd;
+        --bc-spine-shadow: rgba(0, 0, 0, 0.42);
+        --bc-chrome-glass: rgba(12, 18, 27, 0.92);
+        --bc-popover-shadow: 0 22px 52px rgba(0, 0, 0, 0.56), 0 2px 10px rgba(0, 0, 0, 0.35);
+        --bc-hl-amber: rgba(245, 158, 11, 0.34);
+        --bc-hl-sage: rgba(16, 185, 129, 0.32);
+        --bc-hl-ocean: rgba(56, 189, 248, 0.32);
+        --bc-hl-rose: rgba(251, 113, 133, 0.30);
+    }
+
+    body.theme-sepia-system {
+        color-scheme: dark;
+        --rs-bg: #17130f;
+        --rs-bg-alt: #211b15;
+        --rs-surface: #261f18;
+        --rs-card-bg: #261f18;
+        --rs-text: #efe5d4;
+        --rs-text-muted: #bfb09a;
+        --rs-heading: #fbf3e4;
+        --rs-primary: #e6b57e;
+        --rs-on-primary: #1a120b;
+        --rs-secondary: #7dd3fc;
+        --rs-border: #3c3126;
+        --rs-asl: #7dd3fc;
+        --rs-gesture: #d8b4fe;
+        --bc-spine-shadow: rgba(0, 0, 0, 0.48);
+        --bc-chrome-glass: rgba(23, 19, 15, 0.93);
+        --bc-popover-shadow: 0 22px 52px rgba(0, 0, 0, 0.6), 0 2px 10px rgba(0, 0, 0, 0.38);
+        --bc-hl-amber: rgba(245, 158, 11, 0.35);
+        --bc-hl-sage: rgba(16, 185, 129, 0.32);
+        --bc-hl-ocean: rgba(56, 189, 248, 0.32);
+        --bc-hl-rose: rgba(251, 113, 133, 0.30);
+    }
+}
+
+/* Windows Contrast Themes / Forced Colors Accessibility Mode */
+@media (forced-colors: active) {
+    body {
+        --rs-bg: Canvas;
+        --rs-bg-alt: Canvas;
+        --rs-surface: Canvas;
+        --rs-card-bg: Canvas;
+        --rs-text: CanvasText;
+        --rs-text-muted: CanvasText;
+        --rs-heading: CanvasText;
+        --rs-primary: Highlight;
+        --rs-on-primary: HighlightText;
+        --rs-border: ButtonText;
+    }
+}
+
+/* =============================================================================
+   SECTION 3: GLOBAL BASE RESET & ACCESSIBLE FOCUS RINGS
+   ============================================================================= */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--rs-bg);
+    color: var(--rs-text);
+    font-family: var(--bc-font-ui);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* Clear, high-contrast keyboard focus outline on every interactive element */
+:focus-visible {
+    outline: 2px solid var(--rs-primary);
+    outline-offset: 2px;
+}
+
+/* Screen-reader-only utility class (`visually-hidden`): hides text visually
+   without using `display: none` (which would hide it from VoiceOver / NVDA!). */
+.visually-hidden {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}
+
+.visually-hidden-focusable:focus,
+.visually-hidden-focusable:focus-visible {
+    position: fixed !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+    clip: auto !important;
+    white-space: normal !important;
+}
