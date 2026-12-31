@@ -5528,6 +5528,74 @@ function initOceanViewReader() {
         bsDialog.addEventListener('click', (e) => {
             if (e.target === bsDialog) bsDialog.close();
         });
+
+        // Delegate clicks (and Enter/Space keyboard activations) on `.bs-lightbox-trigger`
+        // or `.bs-inline-img` inside `#rs-backstage-dialog-body` so tapping any illustration
+        // opens a full-screen top-layer `<dialog id="rs-bs-img-lightbox">` right above the modal!
+        const openBsInlineZoom = (src, alt) => {
+            if (!src) return;
+            let lb = document.getElementById('rs-bs-img-lightbox');
+            if (!lb) {
+                lb = document.createElement('dialog');
+                lb.id = 'rs-bs-img-lightbox';
+                lb.setAttribute('aria-label', 'Enlarged Backstage illustration');
+                lb.style.cssText = 'padding:1rem;border:none;border-radius:14px;background:rgba(8,12,22,0.96);color:#f8fafc;max-width:min(96vw,1360px);max-height:92vh;width:fit-content;box-shadow:0 24px 64px rgba(0,0,0,0.7);overflow:auto;';
+                lb.innerHTML =
+                    '<div style="display:flex;justify-content:flex-end;margin-bottom:0.5rem;">' +
+                    '<button type="button" id="rs-bs-img-lightbox-close" class="rs-btn" style="background:rgba(255,255,255,0.14);color:#fff;border:1px solid rgba(255,255,255,0.3);padding:0.35rem 0.75rem;cursor:pointer;">✕ Close</button>' +
+                    '</div>' +
+                    '<figure style="margin:0;text-align:center;">' +
+                    '<img id="rs-bs-img-lightbox-img" src="" alt="" style="display:block;max-width:100%;max-height:76vh;width:auto;height:auto;margin:0 auto;border-radius:8px;object-fit:contain;" />' +
+                    '<figcaption id="rs-bs-img-lightbox-cap" style="margin-top:0.65rem;font-size:0.88rem;line-height:1.5;color:#e2e8f0;max-width:85ch;margin-inline:auto;"></figcaption>' +
+                    '</figure>';
+                document.body.appendChild(lb);
+                lb.querySelector('#rs-bs-img-lightbox-close').addEventListener('click', () => lb.close());
+                lb.addEventListener('click', (ev) => {
+                    if (ev.target === lb) lb.close();
+                });
+            }
+            const imgEl = lb.querySelector('#rs-bs-img-lightbox-img');
+            const capEl = lb.querySelector('#rs-bs-img-lightbox-cap');
+            if (imgEl) {
+                imgEl.src = src;
+                imgEl.alt = alt || '';
+            }
+            if (capEl) {
+                capEl.textContent = alt || '';
+            }
+            if (typeof lb.showModal === 'function' && !lb.open) {
+                lb.showModal();
+            }
+        };
+
+        if (bsBodyEl) {
+            bsBodyEl.addEventListener('click', (ev) => {
+                const trig = ev.target.closest('.bs-lightbox-trigger');
+                if (trig) {
+                    ev.preventDefault();
+                    openBsInlineZoom(
+                        trig.getAttribute('data-bs-lightbox-src') || (trig.querySelector('img') && trig.querySelector('img').src),
+                        trig.getAttribute('data-bs-lightbox-alt') || (trig.querySelector('img') && trig.querySelector('img').alt) || ''
+                    );
+                    return;
+                }
+                if (ev.target && ev.target.tagName === 'IMG' && ev.target.src) {
+                    openBsInlineZoom(ev.target.src, ev.target.alt || '');
+                }
+            });
+            bsBodyEl.addEventListener('keydown', (ev) => {
+                if (ev.key === 'Enter' || ev.key === ' ') {
+                    const trig = ev.target.closest && ev.target.closest('.bs-lightbox-trigger');
+                    if (trig) {
+                        ev.preventDefault();
+                        openBsInlineZoom(
+                            trig.getAttribute('data-bs-lightbox-src') || (trig.querySelector('img') && trig.querySelector('img').src),
+                            trig.getAttribute('data-bs-lightbox-alt') || (trig.querySelector('img') && trig.querySelector('img').alt) || ''
+                        );
+                    }
+                }
+            });
+        }
     }
 
     // ========================================================================
@@ -5900,13 +5968,13 @@ function initOceanViewReader() {
             const primaryApiUrl = 'https://backstage.raggiesoft.com/api/v1/' + slug + '.json';
             const fallbackCdnApiUrl = 'https://assets.raggiesoft.com/raggiesoft-backstage/api/v1/' + slug + '.json';
 
-            fetch(primaryApiUrl)
+            fetch(primaryApiUrl, { cache: 'no-cache' })
                 .then((res) => {
                     if (!res.ok) throw new Error('Primary Backstage API returned ' + res.status);
                     return res.json();
                 })
                 .catch(() =>
-                    fetch(fallbackCdnApiUrl).then((res) => {
+                    fetch(fallbackCdnApiUrl, { cache: 'no-cache' }).then((res) => {
                         if (!res.ok) throw new Error('CDN Backstage API returned ' + res.status);
                         return res.json();
                     })
@@ -5926,7 +5994,29 @@ function initOceanViewReader() {
                         }
                     }
                     if (bodyEl) {
-                        bodyEl.innerHTML = data.html || '<p>No content available.</p>';
+                        const escBsAttr = (s) =>
+                            String(s == null ? '' : s)
+                                .replace(/&/g, '&amp;')
+                                .replace(/</g, '&lt;')
+                                .replace(/>/g, '&gt;')
+                                .replace(/"/g, '&quot;');
+                        let heroHtml = '';
+                        const rawHtml = data.html || '';
+                        if (data.image) {
+                            const baseImgPath = String(data.image).replace(/[?#].*$/, '');
+                            if (!baseImgPath || rawHtml.indexOf(baseImgPath) === -1) {
+                                const heroAlt = data.imageAlt || data.title || 'Illustration';
+                                heroHtml =
+                                    '<figure class="bs-inline-figure" style="margin-top:0;">' +
+                                    '<div class="bs-lightbox-trigger" role="button" tabindex="0" data-bs-lightbox-src="' + escBsAttr(data.image) + '" data-bs-lightbox-alt="' + escBsAttr(heroAlt) + '">' +
+                                    '<img src="' + escBsAttr(data.image) + '" alt="' + escBsAttr(heroAlt) + '" class="bs-inline-img" decoding="async" />' +
+                                    '<span class="bs-zoom-pill" aria-hidden="true">Inspect</span>' +
+                                    '</div>' +
+                                    (data.imageAlt ? '<figcaption class="bs-inline-caption">' + escBsAttr(data.imageAlt) + '</figcaption>' : '') +
+                                    '</figure>';
+                            }
+                        }
+                        bodyEl.innerHTML = (heroHtml + rawHtml) || '<p>No content available.</p>';
                         bodyEl.scrollTop = 0;
                     }
                     if (bounceEl && data.canonicalUrl) {
