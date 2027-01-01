@@ -2933,6 +2933,30 @@
    * and `MutationObserver` callbacks. Detects which of the 3 mobile navigation
    * architectures the current property uses and injects the matching switcher!
    */
+  /**
+   * Synchronizes any `[data-rs-copyright-start]` footer year span with the active
+   * Eastern-Time (`America/New_York`) calendar year so static SSG sites roll over
+   * live in visitors' browsers at 00:00:00 EST on January 1 every year.
+   */
+  function syncDynamicCopyrightYears() {
+    try {
+      var cal = getEasternCalendarDate();
+      var yr = cal && cal.year ? cal.year : new Date().getFullYear();
+      var nodes = document.querySelectorAll('[data-rs-copyright-start]');
+      for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var startYr = parseInt(el.getAttribute('data-rs-copyright-start') || '2026', 10);
+        if (el.getAttribute('data-rs-copyright-single') === 'true') {
+          el.textContent = String(yr);
+        } else if (startYr > 0 && yr > startYr) {
+          el.textContent = startYr + '\u2013' + yr;
+        } else if (startYr > 0) {
+          el.textContent = String(startYr);
+        }
+      }
+    } catch (e) {}
+  }
+
   function initRaggieSoftNetworkMenu() {
     ensureNetworkStylesInjected();
     ensureEcosystemJsonLdInjected();
@@ -2951,6 +2975,7 @@
       document.body.classList.add('is-pwa-standalone');
       syncMemoriamRibbon();
       syncHolidaySeason();
+      syncDynamicCopyrightYears();
       var pwaBar = document.querySelector('.rs-network-bar');
       if (pwaBar) {
         pwaBar.hidden = true;
@@ -2969,6 +2994,7 @@
     upgradeDesktopNetworkBar();
     syncMemoriamRibbon();
     syncHolidaySeason();
+    syncDynamicCopyrightYears();
 
     /* 1. Group A: Properties using #primary-navigation (1120px mobile breakpoint) */
     var primaryNav = document.getElementById('primary-navigation');
