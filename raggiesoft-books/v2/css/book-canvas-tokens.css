@@ -58,7 +58,7 @@
     --rs-reading-max-width: 780px;
     --bc-paragraph-gap: 1.05em;
 
-    /* Kindle-calm page spread geometry */
+    /* paper-calm page spread geometry */
     --bc-topbar-height: 48px;
     --bc-footer-height: 38px;
     --bc-audio-mini-height: 60px;
@@ -126,7 +126,7 @@ body.theme-auto {
     --bc-hl-rose: rgba(244, 63, 94, 0.22);
 }
 
-/* Palette 2: Classic Kindle Warm Sepia (`theme-sepia` and `theme-sepia-system` in Light Mode)
+/* Palette 2: Archival Warm Sepia (`theme-sepia` and `theme-sepia-system` in Light Mode)
    Modeled after warm cotton book paper under an incandescent reading lamp. */
 body.theme-sepia,
 body.theme-sepia-system {

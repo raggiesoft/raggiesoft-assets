@@ -6,7 +6,7 @@
  * =============================================================================
  * PLAIN-ENGLISH OVERVIEW FOR 100-LEVEL READERS:
  *   What is this file?
- *     This module is the heart of our "Classic Kindle Calm" reading experience.
+ *     This module is the heart of our "Paper-First Reading Calm" reading experience.
  *     It converts a flowing HTML chapter into crisp, distraction-free book
  *     pages (`Two-Page Spread` on wide screens or `Single Centered Page` on
  *     phones and narrow windows), plus optional `Continuous Vertical Scroll`.

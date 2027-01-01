@@ -11,7 +11,7 @@
  *       1. **Library Window / Bookshelf**: Flush-left (`left: 0`) collection
  *          sidebar, "Currently Reading & Up Next" strip, `2:3` book cover grid,
  *          and calm Book Overview page.
- *       2. **Kindle-Calm Book Window**: Auto-whispering top and bottom bars
+ *       2. **Paper-Calm Book Window**: Auto-whispering top and bottom bars
  *          that tuck gently out of sight while you read and wake up on hover,
  *          center-page tap, or `Escape`.
  *       3. **Live Anchored `Aa` Reading Comfort Popover**: Adjust typeface,
@@ -22,7 +22,7 @@
  *          landscape tablet, full sheet on phone) for Backstage Bonus Dossiers,
  *          Pocket Transit Timetables, Spoiler-Safe Search, "Who & Where?", and
  *          Notes & Highlights—with 100% fluid `max-width: 100%` artwork.
- *       5. **Apple Books iOS-Inspired Now Playing Mini-Bar & Expanded Card**:
+ *       5. **Tactile Chapter Audio & Now Playing Mini-Bar & Expanded Card**:
  *          Tactile chapter soundtrack & Read-Aloud player with `-15s/+15s`,
  *          narration pace, Cozy Sleep Timer, and steady 3-Line Teleprompter.
  * =============================================================================
@@ -200,7 +200,7 @@
     max-width: 68ch;
 }
 
-/* Airy Apple Books `2:3` Cover Grid */
+/* Airy Book Library `2:3` Cover Grid */
 .bc-book-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
@@ -300,7 +300,7 @@
 }
 
 /* =============================================================================
-   SECTION 3: DEDICATED BOOK WINDOW & AUTO-WHISPERING KINDLE CHROME
+   SECTION 3: DEDICATED BOOK WINDOW & AUTO-WHISPERING PAPER CHROME
    ============================================================================= */
 
 .bc-reader-window {
@@ -336,7 +336,7 @@ html[data-reading-flow="paged"] .bc-reader-window {
     transition: opacity var(--bc-chrome-fade), transform var(--bc-chrome-fade);
 }
 
-/* Auto-whispering Kindle immersion: when `.is-chrome-quiet` is active while reading,
+/* Auto-whispering Book immersion: when `.is-chrome-quiet` is active while reading,
    the top bar fades quietly so your eyes only see calm paper and prose! */
 .bc-reader-window.is-chrome-quiet .bc-reader-topbar {
     opacity: 0;
@@ -513,7 +513,7 @@ html[data-reading-flow="paged"] .bc-reader-window {
 }
 
 /* =============================================================================
-   SECTION 5: TAPPABLE KINDLE-STYLE BOTTOM STATUS BAR & SCRUBBER
+   SECTION 5: TAPPABLE BOOK-PAGE BOTTOM STATUS BAR & SCRUBBER
    ============================================================================= */
 
 .bc-reader-footer {
@@ -654,7 +654,7 @@ html[data-reading-flow="paged"] .bc-reader-window {
 }
 
 /* =============================================================================
-   SECTION 7: APPLE BOOKS iOS-INSPIRED NOW PLAYING MINI-BAR & EXPANDED CARD
+   SECTION 7: TACTILE CHAPTER AUDIO & NOW PLAYING MINI-BAR & EXPANDED CARD
    ============================================================================= */
 
 .bc-audio-dock {
@@ -724,7 +724,7 @@ html[data-reading-flow="paged"] .bc-reader-window {
     flex-shrink: 0;
 }
 
-/* Expanded Apple Books Audio Sheet + Steady 3-Line Sing-Along Lyric Teleprompter */
+/* Expanded Book Library Audio Sheet + Steady 3-Line Sing-Along Lyric Teleprompter */
 .bc-audio-expanded {
     padding: 0.9rem 1.15rem 1.1rem;
     border-bottom: 1px solid var(--rs-border);

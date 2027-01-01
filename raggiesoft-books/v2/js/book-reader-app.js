@@ -11,9 +11,9 @@
  *     macOS `WKWebView`, iPhone/iPad `WKWebView`, and Windows `WebView2`:
  *       - `book-storage.js`          (zero-account state & portable v2 backups)
  *       - `book-markdown.js`         (Markdown, Crossroads & narrative tags)
- *       - `book-paginator.js`        (Kindle multi-column spreads & gestures)
+ *       - `book-paginator.js`        (Book multi-column spreads & gestures)
  *       - `book-companion-drawer.js` (Backstage & Transit split study drawer)
- *       - `book-audio-player.js`     (Apple Books iOS-style soundtrack & TTS)
+ *       - `book-audio-player.js`     (tactile chapter audio soundtrack & TTS)
  *
  *   What interactive controls does this coordinator wire up?
  *     1. **Live `Aa` Reading Comfort Popover**: Updates font family, font size,
@@ -21,7 +21,7 @@
  *        Evening Wind-Down, and `Line Focus` ruler while morphing the open page
  *        live behind the popover.
  *     2. **Left Contents / Illustrations / Story Map / Perspectives Drawer (`[`)**.
- *     3. **Tappable Kindle Bottom Status Counter**: Cycles between
+ *     3. **Tappable Book Bottom Status Counter**: Cycles between
  *        `Pages X–Y of Z • N%`, `~X min left in chapter`, and `N%`.
  *     4. **Floating Text-Selection Toolbar**: 4 highlight colors, personal
  *        margin note, shareable Quote Postcard, and Read Aloud from here.
@@ -108,7 +108,7 @@
                 }
             });
 
-            /* 1B. Initialize Kindle Multi-Column Paginator */
+            /* 1B. Initialize Book Multi-Column Paginator */
             if (viewportEl && clipEl && trackEl) {
                 const prefs = this.storage.getPreferences();
                 this.paginator = new globalScope.RaggieSoftBookPaginator.BookCanvasPaginator({
@@ -150,7 +150,7 @@
                 }
             }
 
-            /* 1C. Initialize Apple Books iOS-Style Soundtrack & Read-Aloud Dock */
+            /* 1C. Initialize Tactile Chapter Audio Soundtrack & Read-Aloud Dock */
             const audioEl = document.querySelector('#stardust-bgm') || document.querySelector('#bc-audio-el');
             const dockEl = readerWindow.querySelector('#bc-audio-dock');
             if (dockEl) {
@@ -256,7 +256,7 @@
                 });
             });
 
-            /* Bottom Kindle Status Counter & Page Scrubber */
+            /* Bottom Book Status Counter & Page Scrubber */
             const statusBtn = readerWindow.querySelector('#bc-footer-status-btn');
             if (statusBtn) {
                 statusBtn.addEventListener('click', () => {

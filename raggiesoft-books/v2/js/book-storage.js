@@ -64,7 +64,7 @@
     };
 
     /**
-     * Default human-first Kindle-calm reading preferences.
+     * Default human-first paper-calm reading preferences.
      */
     const DEFAULT_PREFERENCES = {
         theme: 'auto',

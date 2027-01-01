@@ -11,14 +11,14 @@
  *       1. **Engine Room Records Chapter Soundtracks** (with synchronized
  *          3-line or 1-line sing-along timed lyrics, never shifting book pages)
  *       2. **Read-Aloud Chapter Narration** (highlighting each spoken paragraph
- *          and turning the Kindle book page automatically when narration reaches
+ *          and turning the Book book page automatically when narration reaches
  *          the top of the next spread!)
  *
  *   Key Human-First & Accessibility Rules Enforced Here:
  *     - **Zero Autoplay (`autoplay: false` Always)**: Audio NEVER starts on its
  *       own when opening a chapter; you always tap Play intentionally.
  *     - **15-Second Skip Back & Forward (`-15s` / `+15s`) + Speed (`0.75x–1.75x`)**:
- *       Familiar Apple Books iOS audiobook transport buttons.
+ *       Familiar tactile audiobook transport buttons.
  *     - **Cozy Sleep Timer (`Off` / `15 min` / `30 min` / `45 min` / `End of Chapter`)**:
  *       Gently fades audio volume down over the final 10 seconds, pauses cleanly,
  *       and drops a `"Paused by Sleep Timer"` bookmark so you never lose your spot.
@@ -418,7 +418,7 @@
         }
 
         /* =====================================================================
-           READ-ALOUD SPEECH SYNTHESIS WITH AUTOMATIC KINDLE PAGE TURNS
+           READ-ALOUD SPEECH SYNTHESIS WITH AUTOMATIC BOOK PAGE TURNS
            ===================================================================== */
 
         startReadAloud(fromParaIdx = 0) {

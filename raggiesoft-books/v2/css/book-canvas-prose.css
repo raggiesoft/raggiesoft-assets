@@ -10,10 +10,10 @@
  *     Story Crossroads spreads, Parallel Perspectives cards, and RaggieSoft
  *     narrative tags (`<aac>`, `<asl>`, `<pa>`, `<led>`, `<say>`, `<lang>`,
  *     `<shout>`, `<caps>`, `ZOË.Systems.Logs`, Corporate Emails, and Pocket
- *     Transit Tickets) into a calm, classic Kindle-style book page!
+ *     Transit Tickets) into a calm, classic book-page book page!
  *
  *   How does CSS Multi-Column Pagination (`Book Pages`) work without clipping lines?
- *     1. `.bc-page-viewport` acts like a physical Kindle screen window with
+ *     1. `.bc-page-viewport` acts like a dedicated e-reader page viewport with
  *        `overflow: hidden` and a fixed pixel height between the whisper-quiet
  *        top and bottom bars.
  *     2. Inside it, `.bc-column-track` sets `column-count: 2` (on wide screens
@@ -28,7 +28,7 @@
  */
 
 /* =============================================================================
-   SECTION 1: KINDLE-CALM PAGE STAGE, SPINE CREASE & MARGIN TAP ZONES
+   SECTION 1: PAPER-CALM PAGE STAGE, SPINE CREASE & MARGIN TAP ZONES
    ============================================================================= */
 
 .bc-book-stage {
@@ -43,7 +43,7 @@
     transition: background-color 180ms ease, color 180ms ease;
 }
 
-/* Mode A: Default Kindle-Style Paged Flow (`html[data-reading-flow="paged"]`) */
+/* Mode A: Default Book-Page Paged Flow (`html[data-reading-flow="paged"]`) */
 html[data-reading-flow="paged"] .bc-book-stage {
     height: 100%;
     overflow: hidden;
@@ -105,7 +105,7 @@ html[data-reading-flow="paged"] .bc-column-track.is-instant {
     transition: none !important;
 }
 
-/* Outer left & right margin tap zones (just like tapping the edges of a Kindle!).
+/* Outer left & right margin tap zones (just like tapping the margins of a printed book!).
    Notice they sit only in the outer 8% margins so selecting text in the prose never misfires. */
 .bc-edge-tap-zone {
     position: absolute;
