@@ -213,6 +213,45 @@
                         });
                     });
                 });
+
+                /* Hierarchical Book -> Chapter -> Part + Inline Attached Mini-Novel Accordion Controls */
+                contentsDrawerEl.querySelectorAll('[data-bc-toc-toggle]').forEach((toggleBtn) => {
+                    toggleBtn.addEventListener('click', () => {
+                        const targetId = toggleBtn.getAttribute('aria-controls');
+                        const panel = targetId ? contentsDrawerEl.querySelector(`#${targetId}`) : null;
+                        if (!panel) return;
+                        const nextOpen = toggleBtn.getAttribute('aria-expanded') !== 'true';
+                        toggleBtn.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+                        panel.hidden = !nextOpen;
+                    });
+                });
+
+                const setAllTocOpen = (open) => {
+                    contentsDrawerEl.querySelectorAll('[data-bc-toc-toggle]').forEach((btn) => {
+                        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                        const id = btn.getAttribute('aria-controls');
+                        const p = id ? contentsDrawerEl.querySelector(`#${id}`) : null;
+                        if (p) p.hidden = !open;
+                    });
+                };
+
+                const expandBtn = contentsDrawerEl.querySelector('[data-bc-toc-expand-all]');
+                if (expandBtn) expandBtn.addEventListener('click', () => setAllTocOpen(true));
+
+                const collapseBtn = contentsDrawerEl.querySelector('[data-bc-toc-collapse-all]');
+                if (collapseBtn) collapseBtn.addEventListener('click', () => setAllTocOpen(false));
+
+                const filterInput = contentsDrawerEl.querySelector('#bc-toc-filter');
+                if (filterInput) {
+                    filterInput.addEventListener('input', () => {
+                        const q = String(filterInput.value || '').trim().toLowerCase();
+                        if (q) setAllTocOpen(true);
+                        contentsDrawerEl.querySelectorAll('[data-bc-toc-item]').forEach((item) => {
+                            const hay = (item.getAttribute('data-bc-toc-item') || '').toLowerCase();
+                            item.hidden = Boolean(q && !hay.includes(q));
+                        });
+                    });
+                }
             }
 
             /* Top bar actions (`Search`, `Notes`, `Bookmark`, `Read Aloud`, `Open in New Window`, `Focus`) */

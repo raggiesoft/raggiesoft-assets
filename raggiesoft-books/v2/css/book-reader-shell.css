@@ -438,6 +438,94 @@ html[data-reading-flow="paged"] .bc-reader-window {
     padding: 0.85rem 1rem 1.75rem;
 }
 
+/* Hierarchical Book -> Chapter -> Part + Inline Attached Mini-Novel TOC Tree */
+.bc-toc-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.42rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid var(--rs-border);
+}
+
+.bc-toc-era-group {
+    margin-bottom: 0.65rem;
+    border: 1px solid var(--rs-border);
+    border-radius: var(--bc-radius-sm);
+    background: var(--rs-surface);
+    overflow: hidden;
+}
+
+.bc-toc-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+    width: 100%;
+    text-align: left;
+    padding: 0.55rem 0.68rem;
+    border: 0;
+    background: transparent;
+    color: var(--rs-heading);
+    font-family: var(--bc-font-ui);
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.bc-toc-toggle:hover {
+    background: color-mix(in srgb, var(--rs-text) 5%, transparent);
+}
+
+.bc-toc-toggle--chapter {
+    padding: 0.44rem 0.65rem;
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: var(--rs-text);
+}
+
+.bc-toc-toggle--chapter.has-active {
+    color: var(--rs-primary);
+    font-weight: 700;
+}
+
+.bc-toc-chevron {
+    font-size: 0.72rem;
+    color: var(--rs-text-muted);
+    transition: transform 150ms ease;
+    flex-shrink: 0;
+}
+
+.bc-toc-toggle[aria-expanded="true"] .bc-toc-chevron {
+    transform: rotate(90deg);
+}
+
+.bc-toc-children {
+    padding: 0.15rem 0.35rem 0.45rem 0.55rem;
+    border-top: 1px solid color-mix(in srgb, var(--rs-border) 55%, transparent);
+}
+
+.bc-toc-children[hidden] {
+    display: none !important;
+}
+
+.bc-toc-count-pill {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.1rem 0.42rem;
+    border-radius: var(--bc-radius-pill);
+    background: var(--rs-bg-alt);
+    color: var(--rs-text-muted);
+    flex-shrink: 0;
+}
+
+.bc-toc-persp-branch {
+    margin: 0.4rem 0.25rem;
+    border: 1.5px solid color-mix(in srgb, var(--rs-primary) 45%, var(--rs-border));
+    border-radius: var(--bc-radius-sm);
+    background: color-mix(in srgb, var(--rs-primary) 7%, var(--rs-surface));
+}
+
 /* =============================================================================
    SECTION 4: GENEROUS SIDE-BY-SIDE COMPANION STUDY DRAWER
    (Fixes Cramped Backstage & Pocket Transit Modals Across All Platforms!)

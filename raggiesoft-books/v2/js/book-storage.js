@@ -348,7 +348,26 @@
 
         getBookProgress(bookSlug) {
             const all = this.getAllProgress();
-            return all[bookSlug] || null;
+            const entry = all[bookSlug] || null;
+            if (entry && bookSlug === 'rebecca' && typeof entry.filePath === 'string') {
+                const map = [
+                    ['e001/c004/', 'e002/c001/'],
+                    ['e001/c005/', 'e002/c002/'],
+                    ['e001/c006/', 'e002/c003/'],
+                    ['e001/c007/', 'e003/c001/'],
+                    ['e001/c008/', 'e003/c002/'],
+                    ['e001/c009/', 'e003/c003/'],
+                    ['e001/c010/', 'e003/c004/'],
+                    ['e001/c011/', 'e003/c005/']
+                ];
+                for (const [oldP, newP] of map) {
+                    if (entry.filePath.startsWith(oldP)) {
+                        entry.filePath = newP + entry.filePath.slice(oldP.length);
+                        break;
+                    }
+                }
+            }
+            return entry;
         }
 
         saveBookProgress(bookSlug, entry) {
