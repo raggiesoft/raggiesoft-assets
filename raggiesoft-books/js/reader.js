@@ -4424,7 +4424,7 @@ function initOceanViewReader() {
         const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
         // ====================================================================
-        // 10C-1. KINDLE-STYLE BOOK PAGES MULTI-COLUMN ENGINE (`#rs-paged-viewport`)
+        // 10C-1. BOOK-STYLE PAGES MULTI-COLUMN ENGINE (`#rs-paged-viewport`)
         // ====================================================================
         // Flows the chapter horizontally into integer-pixel 1-page or 2-page
         // hardcover spreads (`colsPerSpread = 2` on wide viewports >= 900px when
@@ -7634,10 +7634,97 @@ if (!window.oceanViewReaderInitialized) {
         } catch (e) {}
     }
 
+    function hydrateBookUpdatedTocBanner() {
+        const banner = document.getElementById('rs-book-updated-banner');
+        if (!banner) return;
+
+        const slug = banner.getAttribute('data-book-slug') || '';
+        const fromPath = banner.getAttribute('data-from-path') || '';
+        const hasServerTitle = banner.getAttribute('data-has-server-title') === '1';
+        const headingEl = banner.querySelector('[data-updated-heading]');
+        const bodyEl = banner.querySelector('[data-updated-body]');
+        const relocWrap = banner.querySelector('[data-updated-relocated-wrap]');
+        const relocLink = banner.querySelector('[data-updated-relocated-link]');
+        const relocLabel = banner.querySelector('[data-updated-relocated-label]');
+        const dismissBtn = banner.querySelector('[data-dismiss-book-updated]');
+
+        const stripUpdatedParamsFromHistory = () => {
+            try {
+                const u = new URL(window.location.href);
+                if (u.searchParams.has('updated') || u.searchParams.has('from') || u.searchParams.has('prev_title')) {
+                    u.searchParams.delete('updated');
+                    u.searchParams.delete('from');
+                    u.searchParams.delete('prev_title');
+                    const cleanUrl = u.pathname + (u.search ? u.search : '') + (u.hash ? u.hash : '');
+                    window.history.replaceState({}, '', cleanUrl);
+                }
+            } catch (_e) {}
+        };
+
+        if (dismissBtn && !dismissBtn.dataset.boundDismiss) {
+            dismissBtn.dataset.boundDismiss = '1';
+            dismissBtn.addEventListener('click', () => {
+                banner.style.display = 'none';
+                stripUpdatedParamsFromHistory();
+            });
+        }
+
+        // If the server only saw the redirected URL (`?updated=1&from=...`), check localStorage
+        // (`rs-reading-progress` and `rs-bookmarks`) so we can upgrade Option 1 fallback -> Option 3
+        // with the reader's exact saved chapter title and match its relocated TOC link!
+        let savedTitle = '';
+        try {
+            const progMap = JSON.parse(localStorage.getItem('rs-reading-progress') || '{}') || {};
+            const entry = progMap[slug];
+            if (entry && entry.title && (!fromPath || entry.url === fromPath || !hasServerTitle)) {
+                savedTitle = String(entry.title).trim();
+            }
+            if (!savedTitle && fromPath) {
+                const bms = JSON.parse(localStorage.getItem('rs-bookmarks') || '[]') || [];
+                const hitBm = bms.find((b) => b && (b.url === fromPath || b.series === slug));
+                if (hitBm && hitBm.title) savedTitle = String(hitBm.title).trim();
+            }
+        } catch (_e) {}
+
+        if (savedTitle && !hasServerTitle && headingEl && bodyEl) {
+            headingEl.textContent = 'This Book Was Recently Updated';
+            bodyEl.textContent = `Since your last visit, this book was updated, so “${savedTitle}” may have been relocated or removed. Please use the Table of Contents below to find your place.`;
+        }
+
+        const normKey = (raw) =>
+            String(raw || '')
+                .replace(/^(?:book|episode|era|chapter|part|scene)\s+\d+\s*[:\-–—]\s*/i, '')
+                .toLowerCase()
+                .replace(/[^a-z0-9]+/g, ' ')
+                .trim();
+
+        if (savedTitle && relocWrap && relocLink && relocLabel && relocWrap.style.display === 'none') {
+            const wanted = normKey(savedTitle);
+            if (wanted.length >= 4) {
+                const tocLinks = Array.from(document.querySelectorAll('.book-page a[href^="/' + slug + '/"]'));
+                const matchedAnchor = tocLinks.find((a) => {
+                    if (a === relocLink) return false;
+                    const href = a.getAttribute('href') || '';
+                    if (!href || href.endsWith('/toc') || href.includes('?')) return false;
+                    const titleSpan = a.querySelector('span');
+                    const candidateText = titleSpan ? titleSpan.textContent : a.textContent;
+                    return normKey(candidateText) === wanted;
+                });
+                if (matchedAnchor) {
+                    const cleanLabel = (matchedAnchor.querySelector('span') ? matchedAnchor.querySelector('span').textContent : matchedAnchor.textContent || '').trim();
+                    relocLink.setAttribute('href', matchedAnchor.getAttribute('href'));
+                    relocLabel.textContent = `Go to “${cleanLabel || savedTitle}”`;
+                    relocWrap.style.display = 'flex';
+                }
+            }
+        }
+    }
+
     /* Run `initOceanViewReader()` on initial load AND after every `stardust:loaded` SPA swap! */
     const bootReaderAndSigns = () => {
         initOceanViewReader();
         syncMultiScreenDestinationSigns();
+        hydrateBookUpdatedTocBanner();
     };
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', bootReaderAndSigns);

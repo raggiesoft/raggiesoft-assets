@@ -53,6 +53,7 @@
             this.startLedSignCycler();
             this.initLibraryFilterControls();
             this.initOfflineBookControls();
+            this.initBookUpdatedBanner();
 
             const readerWindow = document.querySelector('.bc-reader-window');
             if (readerWindow) {
@@ -823,6 +824,86 @@
                     btn.disabled = false;
                 }
             });
+        }
+
+        /**
+         * Hydrates `#rs-book-updated-banner` on `/<series>/toc?updated=1` with the
+         * reader's saved local chapter title (`Option 3`, falling back to `Option 1`),
+         * matches relocated chapters in the Table of Contents if moved, and wires the
+         * Dismiss (`✕`) button while cleaning transient query parameters from URL history.
+         */
+        initBookUpdatedBanner() {
+            const banner = document.getElementById('rs-book-updated-banner');
+            if (!banner) return;
+
+            const slug = banner.getAttribute('data-book-slug') || '';
+            const fromPath = banner.getAttribute('data-from-path') || '';
+            const hasServerTitle = banner.getAttribute('data-has-server-title') === '1';
+            const headingEl = banner.querySelector('[data-updated-heading]');
+            const bodyEl = banner.querySelector('[data-updated-body]');
+            const relocWrap = banner.querySelector('[data-updated-relocated-wrap]');
+            const relocLink = banner.querySelector('[data-updated-relocated-link]');
+            const relocLabel = banner.querySelector('[data-updated-relocated-label]');
+            const dismissBtn = banner.querySelector('[data-dismiss-book-updated]');
+
+            const cleanHistoryUrl = () => {
+                try {
+                    const u = new URL(globalScope.location.href);
+                    if (u.searchParams.has('updated') || u.searchParams.has('from') || u.searchParams.has('prev_title')) {
+                        u.searchParams.delete('updated');
+                        u.searchParams.delete('from');
+                        u.searchParams.delete('prev_title');
+                        globalScope.history.replaceState({}, '', u.pathname + (u.search || '') + (u.hash || ''));
+                    }
+                } catch (_err) {}
+            };
+
+            if (dismissBtn) {
+                dismissBtn.addEventListener('click', () => {
+                    banner.hidden = true;
+                    banner.style.display = 'none';
+                    cleanHistoryUrl();
+                });
+            }
+
+            const savedProg = slug ? this.storage.getBookProgress(slug) : null;
+            let savedTitle = (savedProg && savedProg.title) ? String(savedProg.title).trim() : '';
+            if (!savedTitle && fromPath && typeof this.storage.getBookmarks === 'function') {
+                const hitBm = (this.storage.getBookmarks() || []).find((b) => b && (b.url === fromPath || b.series === slug));
+                if (hitBm && hitBm.title) savedTitle = String(hitBm.title).trim();
+            }
+
+            if (savedTitle && !hasServerTitle && headingEl && bodyEl) {
+                headingEl.textContent = 'This Book Was Recently Updated';
+                bodyEl.textContent = `Since your last visit, this book was updated, so “${savedTitle}” may have been relocated or removed. Please use the Table of Contents below to find your place.`;
+            }
+
+            const normKey = (raw) =>
+                String(raw || '')
+                    .replace(/^(?:book|episode|era|chapter|part|scene)\s+\d+\s*[:\-–—]\s*/i, '')
+                    .toLowerCase()
+                    .replace(/[^a-z0-9]+/g, ' ')
+                    .trim();
+
+            if (savedTitle && relocWrap && relocLink && relocLabel && relocWrap.style.display === 'none') {
+                const wanted = normKey(savedTitle);
+                if (wanted.length >= 4) {
+                    const anchors = Array.from(document.querySelectorAll(`a[href^="/${slug}/"]`));
+                    const hit = anchors.find((a) => {
+                        if (a === relocLink) return false;
+                        const href = a.getAttribute('href') || '';
+                        if (!href || href.endsWith('/toc') || href.includes('?')) return false;
+                        const span = a.querySelector('span');
+                        return normKey(span ? span.textContent : a.textContent) === wanted;
+                    });
+                    if (hit) {
+                        const cleanLbl = (hit.querySelector('span') ? hit.querySelector('span').textContent : hit.textContent || '').trim();
+                        relocLink.setAttribute('href', hit.getAttribute('href'));
+                        relocLabel.textContent = `Go to “${cleanLbl || savedTitle}” →`;
+                        relocWrap.style.display = 'flex';
+                    }
+                }
+            }
         }
 
         startLedSignCycler() {
