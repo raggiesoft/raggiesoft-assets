@@ -12,34 +12,34 @@
     "next_series_url": "",
     "next_series_text": "",
     "ebook_sizes": {
-        "epub": "9.3 MB",
-        "pdf": "11.8 MB",
-        "text_epub": "52 KB",
-        "text_pdf": "175 KB",
-        "package_7z": "46 KB",
-        "epub_bytes": 9772807,
-        "pdf_bytes": 12329556,
-        "text_epub_bytes": 53557,
-        "text_pdf_bytes": 178753,
-        "package_7z_bytes": 47022
+        "epub": "9.9 MB",
+        "pdf": "12.5 MB",
+        "text_epub": "60 KB",
+        "text_pdf": "189 KB",
+        "package_7z": "51 KB",
+        "epub_bytes": 10409686,
+        "pdf_bytes": 13101632,
+        "text_epub_bytes": 61546,
+        "text_pdf_bytes": 193110,
+        "package_7z_bytes": 51903
     },
-    "illustration_count": 17,
+    "illustration_count": 18,
     "word_stats": {
-        "story_word_count": 18208,
+        "story_word_count": 20354,
         "lore_word_count": 235,
-        "combined_word_count": 18443,
-        "story_page_count": 66,
-        "combined_page_count": 67,
-        "reading_hours": 1.2,
-        "reading_minutes": 73,
+        "combined_word_count": 20589,
+        "story_page_count": 74,
+        "combined_page_count": 75,
+        "reading_hours": 1.4,
+        "reading_minutes": 81,
         "novel_equivalent": 0.2,
         "scale_category": "Novella",
         "scale_badge": "Novella",
         "benchmark_note": "Standard contemporary novella length (17,500\u201340,000 words)",
-        "era_count": 1,
-        "chapter_count": 8,
-        "part_count": 8,
-        "illustration_count": 17,
+        "era_count": 2,
+        "chapter_count": 9,
+        "part_count": 10,
+        "illustration_count": 18,
         "story_arc_count": 0
     },
     "story_arcs": [],
@@ -47,15 +47,15 @@
     "eras": [
         {
             "era_num": 1,
-            "era_title": "Book 1: Down to Bare Rock",
-            "era_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock",
-            "illustration_count": 17,
-            "word_count": 18208,
+            "era_title": "Book 1: Notice to Quit",
+            "era_url": "/raggiesoft-books/books/bare-rock/book-1-notice-to-quit",
+            "illustration_count": 11,
+            "word_count": 12854,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: The Welcome Table and the Wire Grate",
-                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-1-the-welcome-table-and-the-wire-grate",
+                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-notice-to-quit/chapter-1-the-welcome-table-and-the-wire-grate",
                     "illustration_count": 2,
                     "word_count": 1965,
                     "parts": [
@@ -63,7 +63,7 @@
                             "part_num": 1,
                             "part_title": "The Welcome Table and the Wire Grate",
                             "file_path": "e001/c001/p001.md",
-                            "url": "/bare-rock/book-1-down-to-bare-rock/chapter-1-the-welcome-table-and-the-wire-grate/the-welcome-table-and-the-wire-grate",
+                            "url": "/bare-rock/book-1-notice-to-quit/chapter-1-the-welcome-table-and-the-wire-grate/the-welcome-table-and-the-wire-grate",
                             "word_count": 1965,
                             "reading_minutes": 8,
                             "date": "2023-06-04",
@@ -92,7 +92,7 @@
                 {
                     "chap_num": 2,
                     "chap_title": "Chapter 2: Milepost One Hundred Eight",
-                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-2-milepost-one-hundred-eight",
+                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-notice-to-quit/chapter-2-milepost-one-hundred-eight",
                     "illustration_count": 2,
                     "word_count": 2329,
                     "parts": [
@@ -100,7 +100,7 @@
                             "part_num": 1,
                             "part_title": "Milepost One Hundred Eight",
                             "file_path": "e001/c002/p001.md",
-                            "url": "/bare-rock/book-1-down-to-bare-rock/chapter-2-milepost-one-hundred-eight/milepost-one-hundred-eight",
+                            "url": "/bare-rock/book-1-notice-to-quit/chapter-2-milepost-one-hundred-eight/milepost-one-hundred-eight",
                             "word_count": 2329,
                             "reading_minutes": 10,
                             "date": "2024-12-06",
@@ -126,7 +126,7 @@
                 {
                     "chap_num": 3,
                     "chap_title": "Chapter 3: Notice to Quit",
-                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-3-notice-to-quit",
+                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-notice-to-quit/chapter-3-notice-to-quit",
                     "illustration_count": 3,
                     "word_count": 3174,
                     "parts": [
@@ -134,7 +134,7 @@
                             "part_num": 1,
                             "part_title": "Notice to Quit",
                             "file_path": "e001/c003/p001.md",
-                            "url": "/bare-rock/book-1-down-to-bare-rock/chapter-3-notice-to-quit/notice-to-quit",
+                            "url": "/bare-rock/book-1-notice-to-quit/chapter-3-notice-to-quit/notice-to-quit",
                             "word_count": 3174,
                             "reading_minutes": 13,
                             "date": "2024-12-06",
@@ -168,7 +168,7 @@
                 {
                     "chap_num": 4,
                     "chap_title": "Chapter 4: Certified Copies and Child Support",
-                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-4-certified-copies-and-child-support",
+                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-notice-to-quit/chapter-4-certified-copies-and-child-support",
                     "illustration_count": 2,
                     "word_count": 3953,
                     "parts": [
@@ -176,7 +176,7 @@
                             "part_num": 1,
                             "part_title": "Certified Copies and Child Support",
                             "file_path": "e001/c004/p001.md",
-                            "url": "/bare-rock/book-1-down-to-bare-rock/chapter-4-certified-copies-and-child-support/certified-copies-and-child-support",
+                            "url": "/bare-rock/book-1-notice-to-quit/chapter-4-certified-copies-and-child-support/certified-copies-and-child-support",
                             "word_count": 3953,
                             "reading_minutes": 16,
                             "date": "2024-12-10",
@@ -205,7 +205,7 @@
                 {
                     "chap_num": 5,
                     "chap_title": "Chapter 5: Tiger Fur in the Freight Shaft",
-                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-5-tiger-fur-in-the-freight-shaft",
+                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-notice-to-quit/chapter-5-tiger-fur-in-the-freight-shaft",
                     "illustration_count": 2,
                     "word_count": 1433,
                     "parts": [
@@ -213,7 +213,7 @@
                             "part_num": 1,
                             "part_title": "Tiger Fur in the Freight Shaft",
                             "file_path": "e001/c005/p001.md",
-                            "url": "/bare-rock/book-1-down-to-bare-rock/chapter-5-tiger-fur-in-the-freight-shaft/tiger-fur-in-the-freight-shaft",
+                            "url": "/bare-rock/book-1-notice-to-quit/chapter-5-tiger-fur-in-the-freight-shaft/tiger-fur-in-the-freight-shaft",
                             "word_count": 1433,
                             "reading_minutes": 6,
                             "date": "2024-12-14",
@@ -235,19 +235,28 @@
                             "image_count": 2
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "era_num": 2,
+            "era_title": "Book 2: Milepost One Hundred Twenty-Four",
+            "era_url": "/raggiesoft-books/books/bare-rock/book-2-milepost-one-hundred-twenty-four",
+            "illustration_count": 7,
+            "word_count": 7500,
+            "chapters": [
                 {
-                    "chap_num": 6,
-                    "chap_title": "Chapter 6: Glazed Concrete and Nine Feet by Nine",
-                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-6-glazed-concrete-and-nine-feet-by-nine",
+                    "chap_num": 1,
+                    "chap_title": "Chapter 1: Glazed Concrete and Nine Feet by Nine",
+                    "chap_url": "/raggiesoft-books/books/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-1-glazed-concrete-and-nine-feet-by-nine",
                     "illustration_count": 3,
                     "word_count": 1727,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Glazed Concrete and Nine Feet by Nine",
-                            "file_path": "e001/c006/p001.md",
-                            "url": "/bare-rock/book-1-down-to-bare-rock/chapter-6-glazed-concrete-and-nine-feet-by-nine/glazed-concrete-and-nine-feet-by-nine",
+                            "file_path": "e002/c001/p001.md",
+                            "url": "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-1-glazed-concrete-and-nine-feet-by-nine/glazed-concrete-and-nine-feet-by-nine",
                             "word_count": 1727,
                             "reading_minutes": 7,
                             "date": "2025-01-18",
@@ -278,17 +287,17 @@
                     ]
                 },
                 {
-                    "chap_num": 7,
-                    "chap_title": "Chapter 7: Real Strawberries Under Level B2",
-                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-7-real-strawberries-under-level-b2",
+                    "chap_num": 2,
+                    "chap_title": "Chapter 2: Real Strawberries Under Level B2",
+                    "chap_url": "/raggiesoft-books/books/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-2-real-strawberries-under-level-b2",
                     "illustration_count": 2,
                     "word_count": 2379,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Real Strawberries Under Level B2",
-                            "file_path": "e001/c007/p001.md",
-                            "url": "/bare-rock/book-1-down-to-bare-rock/chapter-7-real-strawberries-under-level-b2/real-strawberries-under-level-b2",
+                            "file_path": "e002/c002/p001.md",
+                            "url": "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-2-real-strawberries-under-level-b2/real-strawberries-under-level-b2",
                             "word_count": 2379,
                             "reading_minutes": 10,
                             "date": "2025-03-29",
@@ -312,18 +321,68 @@
                     ]
                 },
                 {
-                    "chap_num": 8,
-                    "chap_title": "Chapter 8: Organs, Grand Pianos, and Salish Sea Soil",
-                    "chap_url": "/raggiesoft-books/books/bare-rock/book-1-down-to-bare-rock/chapter-8-organs-grand-pianos-and-salish-sea-soil",
+                    "chap_num": 3,
+                    "chap_title": "Chapter 3: One Roof in Sedro-Woolley",
+                    "chap_url": "/raggiesoft-books/books/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-3-one-roof-in-sedro-woolley",
                     "illustration_count": 1,
-                    "word_count": 1248,
+                    "word_count": 2272,
+                    "parts": [
+                        {
+                            "part_num": 1,
+                            "part_title": "Part 1: Cedar Cubbies and the Walnut Upright",
+                            "file_path": "e002/c003/p001.md",
+                            "url": "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-3-one-roof-in-sedro-woolley/part-1-cedar-cubbies-and-the-walnut-upright",
+                            "word_count": 1252,
+                            "reading_minutes": 6,
+                            "date": "2025-06-21",
+                            "start_time": "10:15",
+                            "location": "Cole Family Orchard Farmhouse, Sedro-Woolley, Eldridge County, Washington",
+                            "excerpt": "Warm June beeswax polish and fresh western-red-cedar shavings drifted across the covered wooden porch as Cassie Dougan eased her end of the low handcrafted bookshelf clear of the multipane French doors and set\u2026",
+                            "backstage": [
+                                "books/rebecca/sister-brenda-vane-unloved-childhood-and-nursery-crowns",
+                                "books/rebecca/dougan-llc-lease-termination-and-dshs-paternity-cascade"
+                            ]
+                        },
+                        {
+                            "part_num": 2,
+                            "part_title": "Part 2: Four Coles on the Patchwork Quilt",
+                            "file_path": "e002/c003/p002.md",
+                            "url": "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-3-one-roof-in-sedro-woolley/part-2-four-coles-on-the-patchwork-quilt",
+                            "word_count": 1020,
+                            "reading_minutes": 5,
+                            "date": "2025-06-21",
+                            "start_time": "11:20",
+                            "location": "Sunny Ground-Floor Garden Wing, Cole Family Orchard Farmhouse, Sedro-Woolley, Eldridge County, Washington",
+                            "excerpt": "Parked comfortably beside the smooth western-red-cedar toy cubbies he and Taylor had sanded to two-hundred-twenty grit on Wednesday afternoon, twenty-two-year-old Andy Dougan rested his left palm lightly against\u2026",
+                            "image": "/raggiesoft-books/images/scenes/bare-rock/e002-c003-p002-cole-orchard-piano-four-kids-cuddle.jpg",
+                            "image_alt": "Inside the sunlit ground-floor garden-suite family room of the Cole Family Orchard Farmhouse in Sedro-Woolley with multipane French doors open to the green June apple orchard and handcrafted western-red-cedar kid bookshelves on the right, loving fifty-eight-year-old house matron Great-Aunt Clara Holm smiles at her upright walnut piano on the left while all four Cole children cuddle happily together on the deep oatmeal-linen sofa over a colorful patchwork quilt\u2014three-year-old pale-blond Lily Cole in her soft sky-blue cotton t-shirt and modest denim overalls beaming right between five-year-old Owen Cole and four-year-old Lucas Cole in everyday cotton tees and jeans around two-month-old baby Noah Cole in a cream cotton romper cradled safely in nineteen-year-old Dad Ethan Cole's arms beside twenty-four-year-old Uncle Caleb Cole\u2014as visiting Andy Dougan in his chrome wheelchair, Cassie, and Taylor Dougan watch warmly.",
+                            "images": [
+                                {
+                                    "src": "/raggiesoft-books/images/scenes/bare-rock/e002-c003-p002-cole-orchard-piano-four-kids-cuddle.jpg",
+                                    "alt": "Inside the sunlit ground-floor garden-suite family room of the Cole Family Orchard Farmhouse in Sedro-Woolley with multipane French doors open to the green June apple orchard and handcrafted western-red-cedar kid bookshelves on the right, loving fifty-eight-year-old house matron Great-Aunt Clara Holm smiles at her upright walnut piano on the left while all four Cole children cuddle happily together on the deep oatmeal-linen sofa over a colorful patchwork quilt\u2014three-year-old pale-blond Lily Cole in her soft sky-blue cotton t-shirt and modest denim overalls beaming right between five-year-old Owen Cole and four-year-old Lucas Cole in everyday cotton tees and jeans around two-month-old baby Noah Cole in a cream cotton romper cradled safely in nineteen-year-old Dad Ethan Cole's arms beside twenty-four-year-old Uncle Caleb Cole\u2014as visiting Andy Dougan in his chrome wheelchair, Cassie, and Taylor Dougan watch warmly."
+                                }
+                            ],
+                            "image_count": 1,
+                            "backstage": [
+                                "books/rebecca/sister-brenda-vane-unloved-childhood-and-nursery-crowns",
+                                "books/rebecca/dougan-llc-lease-termination-and-dshs-paternity-cascade"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "chap_num": 4,
+                    "chap_title": "Chapter 4: Organs, Grand Pianos, and Salish Sea Soil",
+                    "chap_url": "/raggiesoft-books/books/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-4-organs-grand-pianos-and-salish-sea-soil",
+                    "illustration_count": 1,
+                    "word_count": 1122,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Organs, Grand Pianos, and Salish Sea Soil",
-                            "file_path": "e001/c008/p001.md",
-                            "url": "/bare-rock/book-1-down-to-bare-rock/chapter-8-organs-grand-pianos-and-salish-sea-soil/organs-grand-pianos-and-salish-sea-soil",
-                            "word_count": 1248,
+                            "file_path": "e002/c004/p001.md",
+                            "url": "/bare-rock/book-2-milepost-one-hundred-twenty-four/chapter-4-organs-grand-pianos-and-salish-sea-soil/organs-grand-pianos-and-salish-sea-soil",
+                            "word_count": 1122,
                             "reading_minutes": 5,
                             "date": "2025-10-14",
                             "start_time": "09:50",
@@ -347,5 +406,5 @@
             ]
         }
     ],
-    "content_revision": "60385cacd203"
+    "content_revision": "f2a8bda4f325"
 }

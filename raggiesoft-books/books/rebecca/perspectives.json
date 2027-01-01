@@ -5,6 +5,8 @@
       "kicker": "RaggieSoft Parallel Perspectives",
       "title": "Twelve Months on Two Sides of the Granite",
       "mini_novel_title": "The Year Above the Clouds",
+      "mini_novel_cover_2x3": "/raggiesoft-books/images/covers/2x3/rebecca-year-above-the-clouds.jpg",
+      "mini_novel_cover_og": "/raggiesoft-books/images/covers/og/rebecca-year-above-the-clouds.jpg",
       "prompt": "As Rebecca, Evelyn, and Martin ride the escalator up to Star Ground on October 15, 2023, brother and sister spend the next twelve months separated by forty miles of mountain highway in the exact same storyline. You can read either perspective first—or loop back at their September 28, 2024 reunion to experience the other side before continuing together.",
       "reunion_title": "September 28, 2024 — Two Perspectives Reunite at Milepost 124",
       "reunion_prompt": "Both storylines converge at 3:34 PM on Saturday, September 28, 2024, when Preston's six rising keypad tones ring Rebecca's van in Marblemount. You can explore the other perspective first or continue straight into their reunion.",
@@ -23,6 +25,8 @@
           "source_type": "inline_mainline",
           "entry_part": "e002/c001/p001.md",
           "end_part": "e002/c002/p002.md",
+          "cover_2x3": "/raggiesoft-books/images/covers/2x3/rebecca.jpg",
+          "cover_og": "/raggiesoft-books/images/covers/og/rebecca.jpg",
           "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg"
         },
         {
@@ -30,13 +34,15 @@
           "pov": "Rebecca Fletcher",
           "short_label": "Rebecca's Mini-Novel",
           "label": "Rebecca's Mini-Novel: The Year Above the Clouds",
-          "subtitle": "Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months—from Matt's Tuesday-night lies and steroid rage over Preston's hugs to Unit B-114, her parents' fourth-floorboard blessing, and Dr. Solberg's 2,850-foot sky-cottage.",
-          "badge": "Attached 6-Part Mini-Novel",
+          "subtitle": "Follow twenty-three-year-old Rebecca down in Meridian City across the exact same twelve months—from winter visits without Kendra, a lonely anniversary beneath the green I-96 river truss, and April's canceled-visit ledger to Unit B-114, her parents' fourth-floorboard blessing, Dr. Solberg's 2,850-foot sky-cottage, and Henrik Lindqvist's forty-eight-hour certified demand.",
+          "badge": "Attached 3-Chapter Mini-Novel",
           "source_type": "perspectives_dir",
           "source_dir": "perspectives/rebecca-year-outside",
           "entry_part": "perspectives/rebecca-year-outside/e001/c001/p001.md",
-          "end_part": "perspectives/rebecca-year-outside/e001/c001/p006.md",
-          "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg"
+          "end_part": "perspectives/rebecca-year-outside/e001/c003/p003.md",
+          "cover_2x3": "/raggiesoft-books/images/covers/2x3/rebecca-year-above-the-clouds.jpg",
+          "cover_og": "/raggiesoft-books/images/covers/og/rebecca-year-above-the-clouds.jpg",
+          "image": "/raggiesoft-books/images/covers/og/rebecca-year-above-the-clouds.jpg"
         }
       ]
     }
