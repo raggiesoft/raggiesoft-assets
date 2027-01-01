@@ -217,6 +217,7 @@
       'RaggieSoft Store': 'Botiga RaggieSoft',
       'Store': 'Botiga',
       'Desktop Launcher': 'Lançador d’Aplicacions',
+      'Download Center': 'Centre de Telecargaments',
       'Global Directory': 'Directòri Global',
       'Studio Updates': 'Novèlas de Vaeloria'
     }
@@ -686,6 +687,7 @@
    */
   var NETWORK_SITES = [
     { id: 'hub', href: 'https://raggiesoft.com', host: 'raggiesoft.com', icon: '🌐', label: 'RaggieSoft Hub' },
+    { id: 'downloads', href: 'https://downloads.raggiesoft.com', host: 'downloads.raggiesoft.com', icon: '📥', label: 'Download Center' },
     { id: 'launcher', href: 'https://launcher.raggiesoft.com', host: 'launcher.raggiesoft.com', icon: '🚀', label: 'Desktop Launcher' },
     { id: 'delivery-studio', href: 'https://raggiesoftstudio.com', host: 'raggiesoftstudio.com', icon: '🧰', label: 'RaggieSoft Studio' },
     { id: 'dev-hub', href: 'https://raggiesoft.dev', host: 'raggiesoft.dev', icon: '💻', label: 'Developer Hub' },
@@ -894,6 +896,13 @@
    *    shared-computer cleanup — intentionally free of version numbers and developer jargon!
    */
   var RAGGIESOFT_HOME_ITEMS = [
+    {
+      id: 'downloads-center',
+      name: 'RaggieSoft Download Center',
+      mobileLabel: 'Download Center',
+      href: 'https://downloads.raggiesoft.com',
+      icon: '📥'
+    },
     {
       id: 'launcher',
       name: 'RaggieSoft Launcher',
@@ -1183,6 +1192,9 @@
 
   /* Checks whether the visitor is currently viewing one of the software products in RaggieSoft Home or RaggieSoft Studio. */
   function isProductItemActive(product, currentHost, currentPath) {
+    if (product.id === 'downloads-center') {
+      return currentHost === 'downloads.raggiesoft.com';
+    }
     if (product.id === 'launcher') {
       return currentHost === 'launcher.raggiesoft.com' && currentPath.indexOf('/cleanup') !== 0;
     }
@@ -1674,6 +1686,7 @@
    */
   function buildProductsDropdownLiHtml(currentHost, currentPath) {
     var isProductsGroupActive =
+      currentHost === 'downloads.raggiesoft.com' ||
       currentHost === 'launcher.raggiesoft.com' ||
       currentHost === 'raggiesoftstudio.com' ||
       currentHost === 'a11y.raggiesoft.com' ||
@@ -2900,6 +2913,7 @@
               { '@type': 'WebPage', name: 'AI & Creative Process | RaggieSoft Governance', url: 'https://raggiesoft.com/about/ai-disclaimer' },
               { '@type': 'WebPage', name: 'In Memoriam: Sir Patrick Stewart', url: 'https://raggiesoft.com/in-memoriam' },
               { '@type': 'WebPage', name: 'RaggieSoft Nebulae (Caelum-IV Survey)', url: 'https://nebulae.raggiesoft.com/' },
+              { '@type': 'WebPage', name: 'RaggieSoft Download Center (Mac, Windows, Mobile & Offline Books)', url: 'https://downloads.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Book Reader (Ocean View Archives)', url: 'https://books.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'The Great Beyond — Grand Concourse Zero (The Timekeeper)', url: 'https://greatbeyond.raggiesoft.com/' },
               { '@type': 'WebPage', name: 'RaggieSoft Story Crossroads Imprint', url: 'https://crossroads.raggiesoft.com/' },

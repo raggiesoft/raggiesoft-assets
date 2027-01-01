@@ -431,7 +431,7 @@ function initOceanViewReader() {
     }
 
     // Starts playback synchronously inside the user gesture on the persistent liveAudio element
-    // (matching The Listening Room's Player.svelte pattern for Safari/WebKit macOS & iOS PWAs)
+    // (matching RaggieSoft Engine Room's Player.svelte pattern for Safari/WebKit macOS & iOS PWAs)
     function playLiveTrackUrl(targetUrl) {
         if (!liveAudio || !targetUrl) return;
         const loadedSrc = liveAudio.getAttribute('src') || '';
@@ -500,7 +500,7 @@ function initOceanViewReader() {
         }
         if (coverLink && track.listeningRoomAlbumUrl) {
             coverLink.href = track.listeningRoomAlbumUrl;
-            coverLink.title = 'Open album ' + (track.album || '') + ' in The Listening Room';
+            coverLink.title = 'Open album ' + (track.album || '') + ' in RaggieSoft Engine Room';
         }
 
         // Update Track Title, Artist, and Album Links
@@ -509,14 +509,14 @@ function initOceanViewReader() {
         if (titleText) titleText.textContent = track.title || '';
         if (titleLink && track.listeningRoomTrackUrl) {
             titleLink.href = track.listeningRoomTrackUrl;
-            titleLink.title = 'Listen to "' + (track.title || '') + '" in The Listening Room';
+            titleLink.title = 'Listen to "' + (track.title || '') + '" in RaggieSoft Engine Room';
         }
 
         const artistLink = document.getElementById('narrative-audio-artist-link');
         if (artistLink) {
             artistLink.textContent = track.artist || '';
             if (track.listeningRoomArtistUrl) artistLink.href = track.listeningRoomArtistUrl;
-            artistLink.title = 'View ' + (track.artist || '') + ' in The Listening Room';
+            artistLink.title = 'View ' + (track.artist || '') + ' in RaggieSoft Engine Room';
         }
 
         const albumText = document.getElementById('narrative-audio-album-text');
@@ -524,7 +524,7 @@ function initOceanViewReader() {
         if (albumText) albumText.textContent = track.album || '';
         if (albumLink && track.listeningRoomAlbumUrl) {
             albumLink.href = track.listeningRoomAlbumUrl;
-            albumLink.title = 'Open album ' + (track.album || '') + ' in The Listening Room';
+            albumLink.title = 'Open album ' + (track.album || '') + ' in RaggieSoft Engine Room';
         }
 
         // Update Lyrics Button, Timed Lyric URL, & Dialog Footer Links
@@ -573,18 +573,18 @@ function initOceanViewReader() {
         const headphonesLink = document.getElementById('narrative-audio-headphones-link');
         if (headphonesLink && track.listeningRoomTrackUrl) {
             headphonesLink.href = track.listeningRoomTrackUrl;
-            headphonesLink.title = 'Open "' + (track.title || '') + '" in The Listening Room';
-            headphonesLink.setAttribute('aria-label', 'Open "' + (track.title || '') + '" in The Listening Room');
+            headphonesLink.title = 'Open "' + (track.title || '') + '" in RaggieSoft Engine Room';
+            headphonesLink.setAttribute('aria-label', 'Open "' + (track.title || '') + '" in RaggieSoft Engine Room');
         }
         const lrSongBtn = document.getElementById('narrative-audio-lr-song-btn');
         if (lrSongBtn && track.listeningRoomTrackUrl) {
             lrSongBtn.href = track.listeningRoomTrackUrl;
-            lrSongBtn.title = 'Listen to "' + (track.title || '') + '" in The Listening Room';
+            lrSongBtn.title = 'Listen to "' + (track.title || '') + '" in RaggieSoft Engine Room';
         }
         const lrAlbumBtn = document.getElementById('narrative-audio-lr-album-btn');
         if (lrAlbumBtn && track.listeningRoomAlbumUrl) {
             lrAlbumBtn.href = track.listeningRoomAlbumUrl;
-            lrAlbumBtn.title = 'Open ' + (track.album || '') + ' in The Listening Room';
+            lrAlbumBtn.title = 'Open ' + (track.album || '') + ' in RaggieSoft Engine Room';
         }
 
         // Update DSP Links if present
@@ -1087,7 +1087,7 @@ function initOceanViewReader() {
         }
 
         // Automatically pause in-page background audio if the reader opens the track or album
-        // in The Listening Room (music.raggiesoft.com) or an external DSP to prevent dual-stream audio collision.
+        // in RaggieSoft Engine Room (music.raggiesoft.com) or an external DSP to prevent dual-stream audio collision.
         const externalAudioLinks = document.querySelectorAll('.reader-audio-external-link');
         externalAudioLinks.forEach(link => {
             link.addEventListener('click', () => {
