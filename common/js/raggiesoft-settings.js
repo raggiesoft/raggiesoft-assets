@@ -76,7 +76,7 @@
   var VALID_MUSIC_DSPS = ['spotify', 'apple', 'amazon', 'youtube'];
   var VALID_MUSIC_COLORS = ['auto', 'light', 'dark'];
   var VALID_MUSIC_THEMES = ['studio', 'industrial', 'sepia', 'stardust', 'solstice'];
-  var VALID_MUSIC_QUALITY = ['auto', 'high', 'saver'];
+  var VALID_MUSIC_QUALITY = ['saver', 'auto', 'high', 'lossless'];
   var VALID_MUSIC_PRESETS = ['studio', 'vinyl', 'vocals', 'night'];
   var VALID_MUSIC_FADES = [0, 2, 4, 6];
 
@@ -138,7 +138,7 @@
         autoplayDeepLinks: false,
         colorMode: 'auto',
         theme: 'studio',
-        streamingQuality: 'auto',
+        streamingQuality: 'saver',
         soundPreset: 'studio',
         crossfadeSeconds: 0
       },
@@ -1522,9 +1522,10 @@
                         '<label class="rss-label" for="rss-music-quality">' + escapeHtml(t.music.qualityTitle) + '</label>' +
                         '<select id="rss-music-quality" class="rss-select" data-rss-field="music.streamingQuality">' +
                           renderSelectOptions([
-                            { value: 'auto', label: 'Auto Smart Quality (High Quality on Wi-Fi)' },
-                            { value: 'high', label: 'Always High Quality (320 kbps)' },
-                            { value: 'saver', label: 'Data Saver (128 kbps)' }
+                            { value: 'saver', label: 'Standard Free (128 kbps MP3)' },
+                            { value: 'auto', label: 'Auto Studio Quality (320 kbps on Wi-Fi • Unlocked)' },
+                            { value: 'high', label: 'High Quality (320 kbps MP3 • Unlocked)' },
+                            { value: 'lossless', label: 'Apple Lossless (ALAC • Unlocked)' }
                           ], p.music.streamingQuality) +
                         '</select>' +
                       '</div>' +
