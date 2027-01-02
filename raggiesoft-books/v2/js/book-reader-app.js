@@ -272,8 +272,19 @@
                             filePath: this.context.filePath,
                             paragraphIndex: para
                         });
-                        btn.textContent = 'Saved';
-                        setTimeout(() => { btn.textContent = 'Bookmark'; }, 1400);
+                        const bmLbl = btn.querySelector('[data-bc-bm-label]');
+                        const bmIcon = btn.querySelector('i');
+                        if (bmLbl) {
+                            bmLbl.textContent = 'Saved';
+                            if (bmIcon) bmIcon.className = 'ph-fill ph-bookmark-simple';
+                            setTimeout(() => {
+                                bmLbl.textContent = 'Bookmark';
+                                if (bmIcon) bmIcon.className = 'ph ph-bookmark-simple';
+                            }, 1400);
+                        } else {
+                            btn.textContent = 'Saved';
+                            setTimeout(() => { btn.textContent = 'Bookmark'; }, 1400);
+                        }
                     } else if (act === 'readaloud' && this.audio) {
                         const para = this.paginator ? this.paginator.captureVisibleParagraphIndex() : 0;
                         this.audio.startReadAloud(para);
