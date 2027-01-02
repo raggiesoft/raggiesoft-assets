@@ -18,8 +18,8 @@
     "@type": "Organization",
     "name": "DistroKid"
   },
-  "conditionsOfAccess": "Pending Distribution",
-  "creativeWorkStatus": "Upcoming Release",
+  "conditionsOfAccess": "Cleared for Distribution",
+  "creativeWorkStatus": "Active Release",
   "isRockOpera": true,
   "gtin12": "882011684321",
   "distroKidUploadDate": "2026-08-14",
@@ -42,5 +42,7 @@
       "url": "https://books.raggiesoft.com/luna-leo",
       "description": "The full literary chronicle of Leo, Olivia, Luna, and the Safe Harbor."
     }
-  ]
+  ],
+  "isComplete": true,
+  "status": "released"
 }

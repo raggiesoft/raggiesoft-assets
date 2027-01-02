@@ -17,21 +17,21 @@
         "text_epub": "269 KB",
         "text_pdf": "724 KB",
         "package_7z": "220 KB",
-        "epub_bytes": 72039915,
-        "pdf_bytes": 101852907,
-        "text_epub_bytes": 275399,
-        "text_pdf_bytes": 741453,
-        "package_7z_bytes": 225172
+        "epub_bytes": 72040177,
+        "pdf_bytes": 101853364,
+        "text_epub_bytes": 275672,
+        "text_pdf_bytes": 741173,
+        "package_7z_bytes": 225377
     },
     "illustration_count": 109,
     "word_stats": {
-        "story_word_count": 104049,
+        "story_word_count": 104158,
         "lore_word_count": 247,
-        "combined_word_count": 104296,
-        "story_page_count": 378,
-        "combined_page_count": 379,
+        "combined_word_count": 104405,
+        "story_page_count": 379,
+        "combined_page_count": 380,
         "reading_hours": 6.9,
-        "reading_minutes": 416,
+        "reading_minutes": 417,
         "novel_equivalent": 1.2,
         "scale_category": "Full-Length Contemporary Novel",
         "scale_badge": "Full-Length Novel",
@@ -3363,21 +3363,21 @@
             "era_title": "Book 1: Raised Beds and Brass Keys",
             "era_url": "/raggiesoft-books/books/rebecca/book-1-raised-beds-and-brass-keys",
             "illustration_count": 27,
-            "word_count": 22229,
+            "word_count": 22280,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Raised Beds and Thunder",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-1-raised-beds-and-brass-keys/chapter-1-raised-beds-and-thunder",
                     "illustration_count": 5,
-                    "word_count": 2885,
+                    "word_count": 2936,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Raised Beds and Thunder",
                             "file_path": "e001/c001/p001.md",
                             "url": "/rebecca/book-1-raised-beds-and-brass-keys/chapter-1-raised-beds-and-thunder/raised-beds-and-thunder",
-                            "word_count": 2885,
+                            "word_count": 2936,
                             "reading_minutes": 12,
                             "date": "2019-06-15",
                             "start_time": "09:40",
@@ -3803,14 +3803,14 @@
             "era_title": "Book 2: Twelve Months Apart",
             "era_url": "/raggiesoft-books/books/rebecca/book-2-twelve-months-apart",
             "illustration_count": 37,
-            "word_count": 36410,
+            "word_count": 36468,
             "chapters": [
                 {
                     "chap_num": 1,
                     "chap_title": "Chapter 1: Plastic Daisies and Brass Keys",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys",
                     "illustration_count": 21,
-                    "word_count": 20598,
+                    "word_count": 20629,
                     "parts": [
                         {
                             "part_num": 1,
@@ -3917,7 +3917,7 @@
                             "part_title": "Part 4: The Door With the Hazard Stripes",
                             "file_path": "e002/c001/p004.md",
                             "url": "/rebecca/book-2-twelve-months-apart/chapter-1-plastic-daisies-and-brass-keys/part-4-the-door-with-the-hazard-stripes",
-                            "word_count": 3968,
+                            "word_count": 3999,
                             "reading_minutes": 16,
                             "date": "2024-08-24",
                             "start_time": "14:45",
@@ -4022,14 +4022,14 @@
                     "chap_title": "Chapter 2: Star Recall",
                     "chap_url": "/raggiesoft-books/books/rebecca/book-2-twelve-months-apart/chapter-2-star-recall",
                     "illustration_count": 9,
-                    "word_count": 9384,
+                    "word_count": 9411,
                     "parts": [
                         {
                             "part_num": 1,
                             "part_title": "Part 1: The First of the High Honors",
                             "file_path": "e002/c002/p001.md",
                             "url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-1-the-first-of-the-high-honors",
-                            "word_count": 3101,
+                            "word_count": 3113,
                             "reading_minutes": 13,
                             "date": "2024-09-28",
                             "start_time": "14:15",
@@ -4090,7 +4090,7 @@
                             "part_title": "Part 3: Twelve Minutes From Marblemount",
                             "file_path": "e002/c002/p003.md",
                             "url": "/rebecca/book-2-twelve-months-apart/chapter-2-star-recall/part-3-twelve-minutes-from-marblemount",
-                            "word_count": 3978,
+                            "word_count": 3993,
                             "reading_minutes": 16,
                             "date": "2024-09-28",
                             "start_time": "15:34",
@@ -4723,7 +4723,7 @@
                     "cover_og": "/raggiesoft-books/images/covers/og/rebecca.jpg",
                     "image": "/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
                     "part_count": 8,
-                    "word_count": 26004,
+                    "word_count": 26047,
                     "reading_minutes": 107,
                     "illustration_count": 8,
                     "part_files": [
@@ -5038,5 +5038,5 @@
     ],
     "parallel_perspectives_logo": "/raggiesoft-books/images/logos/parallel-perspectives-logo-2way-512.png",
     "parallel_perspectives_seal": "/raggiesoft-books/images/logos/parallel-perspectives-seal-2way.svg",
-    "content_revision": "54eba99ab7fa"
+    "content_revision": "e791377e837c"
 }

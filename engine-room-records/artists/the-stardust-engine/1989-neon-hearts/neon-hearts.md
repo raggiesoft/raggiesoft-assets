@@ -5,7 +5,7 @@
 ***
 
 **LORE NOTE:**
-The "safe" title track—rushed together from scratch in forty-eight hours after Apex Records slammed on the brakes on their aborted February 1989 gospel-pop project (*"The Promise"*) and refused to move the album's April 18 release deadline. Apex forced the band to include a callback lyric to their first hit ("It's an electric-colored feeling") to ensure brand consistency, demanding it open the hurriedly rebuilt album to assure fans the "Stardust" sound hadn't changed. To Los Angeles's panic, however, the formulaic lead single stalled out mid-chart in autumn 1989—leaving *Neon Hearts* on the verge of being a commercial dud until *"If You Walked Away"* rescued the album.
+The "safe" title track. Apex forced the band to include a callback lyric to their first hit ("It's an electric-colored feeling") to ensure brand consistency. The studio demanded this track open the album to assure fans that the "Stardust" sound hadn't changed, despite the band's desire to move toward rock.
 
 **LYRICS:**
 
@@ -70,7 +70,7 @@ My neon heart...
 ***
 
 **LORE NOTE:**
-Ryan's act of "malicious compliance" recorded the Monday morning after Cydele's burning-cross *"Worship"* broadcast clip blew up Cobalt Cola's *"Count Your Blessings"* commercial and terrified Apex into scrapping *"The Promise."* Ordered to deliver a polite synth-pop track on a frantic six-week deadline to rebuild the album from scratch, Ryan delivered the requested polished keyboard sheen—but stretched the song to **5:31** so radio wouldn't touch it and sang straight into the mic, "They're all afraid of the burning cross / Terrified of what they lost." Too desperate for finished minutes of tape to throw it away, producer Vance Sterling had to keep it on Side A.
+Ryan's act of "malicious compliance." He delivered the requested synth-pop sound but made the track **5:31 long**—knowing it was too long for radio—and included the protest line, "They're all afraid of the burning cross" (a reference to the canceled "Promise" single). It stands as a middle finger to the studio's "safe" direction.
 
 **LYRICS:**
 

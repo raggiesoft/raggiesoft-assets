@@ -20,8 +20,8 @@
     "@type": "Organization",
     "name": "DistroKid"
   },
-  "conditionsOfAccess": "Pending Distribution",
-  "creativeWorkStatus": "Upcoming Release",
+  "conditionsOfAccess": "Cleared for Distribution",
+  "creativeWorkStatus": "Active Release",
   "distroKidUploadDate": "2026-08-14",
   "distroKidPreorderDate": "2026-09-18",
   "albumRelease": {
@@ -30,5 +30,7 @@
   },
   "sameAs": [
     "https://distrokid.com/hyperfollow/thepaperwall/theeleventhchildbook2systemrestore"
-  ]
+  ],
+  "isComplete": true,
+  "status": "released"
 }

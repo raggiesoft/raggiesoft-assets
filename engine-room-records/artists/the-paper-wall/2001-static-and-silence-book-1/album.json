@@ -20,8 +20,8 @@
     "@type": "Organization",
     "name": "DistroKid"
   },
-  "conditionsOfAccess": "Pending Distribution",
-  "creativeWorkStatus": "Upcoming Release",
+  "conditionsOfAccess": "Cleared for Distribution",
+  "creativeWorkStatus": "Active Release",
   "distroKidUploadDate": "2026-08-13",
   "distroKidPreorderDate": "2026-08-27",
   "albumRelease": {
@@ -56,5 +56,7 @@
       "url": "https://books.raggiesoft.com/luna-leo",
       "description": "The full literary chronicle behind Static & Silence."
     }
-  ]
+  ],
+  "isComplete": true,
+  "status": "released"
 }

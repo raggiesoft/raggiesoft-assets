@@ -166,6 +166,101 @@ Watch it shatter!
 *(The instruments collide in a massive, chaotic final hit, ringing out with heavy, squealing amplifier feedback until it abruptly cuts to dead silence)*
 
 ***
+### **1-03-impact.md**
+***
+
+**LORE NOTE:**
+Translating the events of December 10, 1990, this track is the cosmic recreation of the devastating Crash of '90. Ryan was carefully piloting the "Holt Freighter" (a nod to the band's 1988 touring van) through a treacherous, low-visibility debris field, keeping his speed down and his hazard beacons active. Despite doing everything right, a high-speed fragment from the shattered planet clips the vessel's rear quarter panel, sending the ship violently spinning and rolling out of control. The track captures the terrifying, dissonant moments of the collision and the immediate, suffocating aftermath of Ryan waking up pinned in the wreckage—alive, but only just barely.
+
+**LYRICS:**
+
+**LORE NOTE:**
+This track transposes the defining tragedy of the band's history into the cosmos. On December 10, 1990, Ryan was driving the band's 1988 Holt Freighter Van on Interstate 81 Northbound near Exit 98. Attempting to beat a winter storm, he was driving cautiously at 40 MPH with hazard lights active when a speeding commercial sedan lost control on the iced road and clipped the van's rear quarter panel. The collision caused the van to spin off the roadway and roll twice into an embankment. 
+
+While the rest of the family escaped with minor injuries, Ryan was pinned in the wreckage and had to be airlifted to Star City General Hospital. The crash left him with a complete T10 spinal cord injury, resulting in the permanent loss of all function and sensation below his waist. 
+
+*Impact* translates this terrestrial nightmare into a cosmic collision. Operating from Ryan's point of view, the song describes his vessel being struck by a high-velocity fragment in the newly created debris field. Sonically, it pivots away from the 1990s industrial tone of the previous track to embrace a heavy, driving 1980s hard rock sound.
+
+**LYRICS:**
+
+[Intro]
+*(A driving, heavy 1980s electric guitar riff cuts through the silence, backed by a pounding, relentless hard-rock drumbeat. It feels urgent, fast, and dangerous.)*
+
+[Verse 1]
+*(Aggressive Male Rock Vocal)*
+I was holding the controls, trying to beat the storm
+Trying to keep the Freighter steady, trying to keep it warm
+Running forty through the dark, the hazard beacons bright
+We were making steady time across the frozen night
+But a shadow came flying through the passing lane
+Too fast for the ice, too fast for the rain!
+
+[Pre-Chorus]
+A sudden violent strike on the quarter panel!
+Ripped us right out of the safety channel!
+Caught inside the debris field, spinning out of control
+The massive broken planet taking its toll!
+
+[Chorus]
+Impact! Spinning off the line!
+Impact! Shattering the design!
+Rolled twice in the black, thrown into the cold
+The heaviest gravity the metal can hold
+We hit a massive fragment in the great unknown
+At Mile Marker 98, I lost the throne!
+We're barely alive, but we survived the night!
+Yeah, we're barely alive!
+
+[Verse 2]
+I wake up pinned underneath the twisted steel
+I'm screaming to the console but I cannot feel
+The alarms are blaring, everything is red
+But I can hear the crew breathing in the bed
+The T-10 circuit is completely blown
+I'm looking at a body that is not my own!
+
+[Pre-Chorus]
+A sudden violent strike on the quarter panel!
+Ripped us right out of the safety channel!
+Caught inside the debris field, spinning out of control
+The massive broken planet taking its toll!
+
+[Chorus]
+Impact! Spinning off the line!
+Impact! Shattering the design!
+Rolled twice in the black, thrown into the cold
+The heaviest gravity the metal can hold
+We hit a massive fragment in the great unknown
+At Mile Marker 98, I lost the throne!
+We're barely alive, but we survived the night!
+Yeah, we're barely alive!
+
+[Guitar Solo]
+*(The rhythm section drops into a heavy, stomping groove. A blistering, emotional 1980s electric guitar solo screams over the track, perfectly capturing the panic, the adrenaline, and the catastrophic loss of control.)*
+
+[Bridge]
+The engine is running, but the connection is dead.
+Nothing below the damage, just the static in my head.
+They pulled me from the wreckage, pulled me from the fire.
+But I left half of myself in the twisting wire.
+
+[Chorus]
+Impact! Spinning off the line!
+Impact! Shattering the design!
+Rolled twice in the black, thrown into the cold
+The heaviest gravity the metal can hold
+We hit a massive fragment in the great unknown
+At Mile Marker 98, I lost the throne!
+We're barely alive, but we survived the night!
+Yeah, we're barely alive!
+
+[Outro]
+We're barely alive.
+The T-10 circuit is blown.
+Mile Marker 98.
+*(The heavy guitar riff chugs to a slow, grinding halt, followed by the fading sound of emergency warning klaxons ringing out in the empty vacuum)*
+
+***
 ### **1-04-mayday-the-intercept.md**
 ***
 
@@ -710,4 +805,87 @@ Burn the contract!
 Burn it in the atmosphere!
 Friction!
 *(The track ends with a massive, heavy, synchronized band hit. Amplifier feedback squeals for two seconds before abruptly cutting out)*
+
+***
+### **1-10-twin-moons-touchdown.md**
+***
+
+**LORE NOTE:**
+This is the grand finale of the 2003 *Twin Moons* project. Surviving the violent atmospheric friction of 1992, the broken "Engine" finally reaches the surface, guided safely to the ground by his "Anchor." 
+
+This track is the ultimate musical collision of the two siblings. It actively fuses Ryan's 1980s heavy, distorted arena rock with Cassidy's sweeping analog synthesizers and icy spatial reverb. Structured as a massive, triumphant duet, it brings the listener out of the freezing vacuum of space and sets them safely down on solid ground. The album concludes with the 1990s Planetarium Narrator powering down the simulation and thanking the audience for their time.
+
+**LYRICS:**
+
+[Intro]
+*(A massive, thundering 1980s hard rock drum fill explodes out of the gate. Instantly, a heavy, distorted electric guitar locks into a triumphant riff, perfectly mirrored by a sweeping, cinematic analog synthesizer. The hard rock and synth-pop are playing in perfect unison.)*
+
+[Verse 1]
+*(Ryan - Gritty Male Rock Vocals)*
+The heat shield cracked but the metal held the line
+I'm breaking through the clouds, I'm reading every sign
+The atmospheric fire is fading in the rear
+I'm dropping down the landing gear!
+I spent a stalemate year floating in the dark
+But I brought the heavy engine back to light the spark!
+
+[Verse 2]
+*(Cassidy - Clear Female Vocals, Spatial Reverb)*
+I tracked the telemetry across the velvet black
+I held the heavy tether just to pull you back
+The gravity is equal, the orbital is done
+We're landing in the light of the setting sun
+The silent ocean fades, the violent friction ends
+We're touching down exactly where the atmosphere bends!
+
+[Pre-Chorus]
+*(Duet - Male and Female Vocals Harmonizing)*
+The altitude is dropping, the horizon is wide
+We're crossing the terminator side by side!
+The pressure is returning, the compass is true
+The center of the universe is coming into view!
+
+[Chorus]
+*(Duet - Maximum Arena Rock Energy)*
+Twin Moons! Touching down on the solid ground!
+Twin Moons! Listen to the heavy sound!
+The metal and the stardust shining in the light
+We're walking from the shadow and surviving the night!
+The Engine and the Anchor locking into the groove
+We finally found the gravity, we're ready to move!
+Touchdown!
+
+[Guitar and Synthesizer Solo]
+*(Ryan and Cassidy trade solos. Ryan unleashes a blistering, bluesy hard rock guitar riff, and Cassidy immediately answers it with a soaring, ethereal synth run. They go back and forth, intertwining their distinct sounds into a massive, unified progression.)*
+
+[Bridge]
+*(Ryan - Male Vocals)* I thought I lost the wheels in the middle of the crash.
+*(Cassidy - Female Vocals)* But we built a sanctuary right out of the ash!
+*(Duet)* No more floating in the freezing unknown!
+The orbit is over, we are finally home!
+
+[Chorus]
+*(Duet - Maximum Arena Rock Energy)*
+Twin Moons! Touching down on the solid ground!
+Twin Moons! Listen to the heavy sound!
+The metal and the stardust shining in the light
+We're walking from the shadow and surviving the night!
+The Engine and the Anchor locking into the groove
+We finally found the gravity, we're ready to move!
+Touchdown!
+
+[Outro]
+*(The heavy music crescendos into a massive, sustained final chord. The guitars and drums slowly fade away, leaving only a warm, pulsing synthesizer drone. The music drops to a whisper.)*
+
+[Music Fades Out Completely]
+[Beat Stops]
+
+[Spoken Word Outro]
+*(The Planetarium Narrator, spoken calmly and clearly)*
+Atmospheric entry complete. Gravity is stable. 
+On behalf of the crew, we would like to thank you for visiting the Engine Room Records Planetarium. 
+The simulation is now concluded. 
+Please exit safely, and welcome home.
+
+[End]
 

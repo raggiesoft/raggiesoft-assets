@@ -28,6 +28,8 @@
   "albumRelease": {
     "@type": "MusicRelease",
     "datePublished": "2026-10-18"
-  }
+  },
+  "isComplete": false,
+  "status": "in-progress",
+  "plannedTrackCount": 8
 }
-

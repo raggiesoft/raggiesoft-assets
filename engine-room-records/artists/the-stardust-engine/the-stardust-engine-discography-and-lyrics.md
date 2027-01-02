@@ -1,6 +1,6 @@
 
 # The Stardust Engine - Master Discography & Lore
-Compiled on: 01-01-2027 06:23:05 PM
+Compiled on: 01-01-2027 10:57:34 PM
 
 # Electric Color (1987)
 * **Narrative Era:** 1987
@@ -40149,6 +40149,8 @@ Thank you so much! We love you! Goodnight!
 (Music ends on a clean synth hit, final drum crash, and roaring 20,000-person arena applause)
 
 ---
-### Production Disclaimer
-All lyrics and lore are human-authored. Audio composition, instrumentation, and vocals were generated via AI platforms.
+### Production & Two-Tier Licensing Disclaimer
+All song lyrics and narrative lore are human-authored by Michael P. Ragsdale. Audio composition, instrumentation, and synthetic vocals were generated via commercial-tier Suno AI.
+
+**Two-Tier Licensing Policy:** Written lyrics, narrative lore, `/suno-prompts/` sheets, and **128 kbps MP3 Community Edition** streams/archives (`web-mp3/`) are licensed under **CC BY-SA 4.0** (free to share and remix with attribution + ShareAlike). All higher-bitrate and lossless studio audio masters (**320 kbps MP3, LAME V0 MP3, Vorbis Q9 OGG, Apple Lossless ALAC, Lossless FLAC, and BWF Studio Master WAV**) and all **Story Cinema™** visual presentations are **Copyright (c) Michael P. Ragsdale (Engine Room Records) — All Rights Reserved (Personal-Use Collector License)**. Full terms & commercial sync licensing: `https://raggiesoft.com/raggiesoft-media/licensing`.
 
